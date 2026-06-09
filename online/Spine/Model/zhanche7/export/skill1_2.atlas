@@ -1,0 +1,97 @@
+
+skill1_2.png
+size: 736,516
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+texiao/00001
+  rotate: true
+  xy: 217, 73
+  size: 209, 208
+  orig: 400, 400
+  offset: 96, 97
+  index: -1
+texiao/002
+  rotate: true
+  xy: 2, 2
+  size: 26, 10
+  orig: 42, 15
+  offset: 7, 2
+  index: -1
+texiao/bao/00001
+  rotate: false
+  xy: 2, 284
+  size: 226, 227
+  orig: 640, 640
+  offset: 207, 207
+  index: -1
+texiao/bao/00002
+  rotate: true
+  xy: 2, 66
+  size: 216, 213
+  orig: 640, 640
+  offset: 211, 214
+  index: -1
+texiao/bao/00003
+  rotate: true
+  xy: 230, 312
+  size: 199, 194
+  orig: 640, 640
+  offset: 224, 222
+  index: -1
+texiao/bao/00004
+  rotate: true
+  xy: 426, 327
+  size: 184, 171
+  orig: 640, 640
+  offset: 237, 241
+  index: -1
+texiao/bao/00005
+  rotate: false
+  xy: 427, 9
+  size: 183, 149
+  orig: 640, 640
+  offset: 237, 239
+  index: -1
+texiao/bao/00006
+  rotate: false
+  xy: 427, 177
+  size: 165, 148
+  orig: 640, 640
+  offset: 237, 239
+  index: -1
+texiao/bao/00007
+  rotate: true
+  xy: 594, 160
+  size: 111, 140
+  orig: 640, 640
+  offset: 264, 238
+  index: -1
+texiao/fx_guanban1
+  rotate: false
+  xy: 2, 30
+  size: 34, 34
+  orig: 43, 43
+  offset: 5, 4
+  index: -1
+texiao/shan/sj2_00013
+  rotate: false
+  xy: 612, 41
+  size: 117, 117
+  orig: 119, 119
+  offset: 0, 1
+  index: -1
+texiao/shan/sj2_00014
+  rotate: false
+  xy: 599, 273
+  size: 119, 117
+  orig: 119, 119
+  offset: 0, 1
+  index: -1
+texiao/shan/sj2_00015
+  rotate: false
+  xy: 599, 392
+  size: 119, 119
+  orig: 119, 119
+  offset: 0, 0
+  index: -1

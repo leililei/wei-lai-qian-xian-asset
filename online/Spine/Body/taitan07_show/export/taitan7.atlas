@@ -1,0 +1,223 @@
+
+taitan7.png
+size: 932,440
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+img0
+  rotate: false
+  xy: 641, 132
+  size: 20, 19
+  orig: 22, 21
+  offset: 1, 1
+  index: -1
+img1
+  rotate: true
+  xy: 536, 2
+  size: 28, 31
+  orig: 30, 34
+  offset: 1, 1
+  index: -1
+img10
+  rotate: false
+  xy: 2, 166
+  size: 254, 272
+  orig: 256, 275
+  offset: 1, 2
+  index: -1
+img11
+  rotate: true
+  xy: 602, 5
+  size: 118, 185
+  orig: 120, 187
+  offset: 1, 1
+  index: -1
+img12
+  rotate: true
+  xy: 602, 130
+  size: 21, 37
+  orig: 23, 39
+  offset: 1, 1
+  index: -1
+img13
+  rotate: false
+  xy: 507, 21
+  size: 27, 41
+  orig: 29, 43
+  offset: 1, 1
+  index: -1
+img14
+  rotate: true
+  xy: 860, 2
+  size: 24, 22
+  orig: 26, 24
+  offset: 1, 1
+  index: -1
+img15
+  rotate: false
+  xy: 487, 296
+  size: 20, 23
+  orig: 22, 25
+  offset: 1, 1
+  index: -1
+img16
+  rotate: false
+  xy: 891, 36
+  size: 21, 25
+  orig: 23, 27
+  offset: 1, 1
+  index: -1
+img17
+  rotate: false
+  xy: 569, 12
+  size: 20, 18
+  orig: 23, 20
+  offset: 1, 1
+  index: -1
+img18
+  rotate: false
+  xy: 538, 300
+  size: 18, 19
+  orig: 20, 21
+  offset: 1, 1
+  index: -1
+img19
+  rotate: false
+  xy: 487, 130
+  size: 18, 21
+  orig: 20, 23
+  offset: 1, 1
+  index: -1
+img2
+  rotate: false
+  xy: 860, 28
+  size: 29, 33
+  orig: 33, 35
+  offset: 1, 1
+  index: -1
+img20
+  rotate: false
+  xy: 558, 304
+  size: 18, 15
+  orig: 20, 17
+  offset: 1, 1
+  index: -1
+img21
+  rotate: false
+  xy: 914, 44
+  size: 16, 17
+  orig: 18, 19
+  offset: 1, 1
+  index: -1
+img22
+  rotate: true
+  xy: 448, 2
+  size: 13, 18
+  orig: 15, 20
+  offset: 1, 1
+  index: -1
+img23
+  rotate: false
+  xy: 448, 17
+  size: 57, 97
+  orig: 59, 99
+  offset: 1, 1
+  index: -1
+img24
+  rotate: true
+  xy: 487, 153
+  size: 141, 180
+  orig: 143, 182
+  offset: 1, 1
+  index: -1
+img25
+  rotate: true
+  xy: 247, 5
+  size: 109, 199
+  orig: 111, 201
+  offset: 1, 1
+  index: -1
+img26
+  rotate: true
+  xy: 2, 5
+  size: 159, 243
+  orig: 159, 243
+  offset: 0, 0
+  index: -1
+img27
+  rotate: true
+  xy: 790, 63
+  size: 168, 140
+  orig: 172, 142
+  offset: 1, 1
+  index: -1
+img28
+  rotate: true
+  xy: 581, 296
+  size: 142, 210
+  orig: 142, 210
+  offset: 0, 0
+  index: -1
+img29
+  rotate: true
+  xy: 258, 116
+  size: 203, 227
+  orig: 203, 227
+  offset: 0, 0
+  index: -1
+img3
+  rotate: false
+  xy: 509, 300
+  size: 27, 19
+  orig: 29, 21
+  offset: 1, 1
+  index: -1
+img30
+  rotate: false
+  xy: 258, 321
+  size: 321, 117
+  orig: 323, 119
+  offset: 1, 1
+  index: -1
+img4
+  rotate: false
+  xy: 536, 32
+  size: 30, 30
+  orig: 32, 32
+  offset: 1, 1
+  index: -1
+img5
+  rotate: false
+  xy: 568, 32
+  size: 25, 30
+  orig: 27, 32
+  offset: 1, 1
+  index: -1
+img6
+  rotate: false
+  xy: 789, 15
+  size: 69, 46
+  orig: 72, 49
+  offset: 1, 2
+  index: -1
+img7
+  rotate: false
+  xy: 507, 64
+  size: 93, 87
+  orig: 95, 89
+  offset: 1, 1
+  index: -1
+img8
+  rotate: false
+  xy: 669, 125
+  size: 119, 169
+  orig: 121, 171
+  offset: 1, 1
+  index: -1
+img9
+  rotate: false
+  xy: 793, 233
+  size: 134, 205
+  orig: 136, 207
+  offset: 1, 1
+  index: -1

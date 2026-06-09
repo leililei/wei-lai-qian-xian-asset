@@ -1,0 +1,48 @@
+
+bd.png
+size: 848,220
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+effect/baodianadd/00000
+  rotate: true
+  xy: 403, 37
+  size: 178, 173
+  orig: 270, 234
+  offset: 44, 23
+  index: -1
+effect/baodianadd/00001
+  rotate: false
+  xy: 2, 10
+  size: 220, 205
+  orig: 270, 234
+  offset: 27, 11
+  index: -1
+effect/baodianadd/00002
+  rotate: true
+  xy: 224, 17
+  size: 198, 177
+  orig: 270, 234
+  offset: 48, 36
+  index: -1
+effect/baodianadd/00003
+  rotate: true
+  xy: 578, 35
+  size: 180, 167
+  orig: 270, 234
+  offset: 56, 40
+  index: -1
+effect/baodianadd/00004
+  rotate: true
+  xy: 747, 96
+  size: 119, 96
+  orig: 270, 234
+  offset: 61, 64
+  index: -1
+effect/baodianadd/00005
+  rotate: false
+  xy: 224, 2
+  size: 60, 13
+  orig: 270, 234
+  offset: 81, 130
+  index: -1

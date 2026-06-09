@@ -1,0 +1,41 @@
+
+bd1.png
+size: 176,200
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+effect/attack/baodianadd/00000
+  rotate: false
+  xy: 2, 14
+  size: 81, 81
+  orig: 107, 107
+  offset: 13, 13
+  index: -1
+effect/attack/baodianadd/00001
+  rotate: false
+  xy: 2, 97
+  size: 101, 101
+  orig: 107, 107
+  offset: 3, 3
+  index: -1
+effect/attack/baodianadd/00002
+  rotate: false
+  xy: 105, 61
+  size: 63, 82
+  orig: 107, 107
+  offset: 22, 12
+  index: -1
+effect/attack/baodianadd/00003
+  rotate: true
+  xy: 85, 2
+  size: 57, 75
+  orig: 107, 107
+  offset: 25, 16
+  index: -1
+effect/attack/baodianadd/00004
+  rotate: true
+  xy: 105, 145
+  size: 53, 69
+  orig: 107, 107
+  offset: 27, 19
+  index: -1

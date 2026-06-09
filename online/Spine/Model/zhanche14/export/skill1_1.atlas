@@ -1,0 +1,279 @@
+
+skill1_1.png
+size: 1844,732
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+images/effects/at_g1
+  rotate: true
+  xy: 1414, 404
+  size: 216, 144
+  orig: 216, 144
+  offset: 0, 0
+  index: -1
+images/effects/at_guangzhu/at_guangzhu_00
+  rotate: true
+  xy: 2, 370
+  size: 360, 108
+  orig: 360, 108
+  offset: 0, 0
+  index: -1
+images/effects/at_guangzhu/at_guangzhu_01
+  rotate: true
+  xy: 2, 8
+  size: 360, 108
+  orig: 360, 108
+  offset: 0, 0
+  index: -1
+images/effects/at_guangzhu/at_guangzhu_02
+  rotate: true
+  xy: 112, 370
+  size: 360, 108
+  orig: 360, 108
+  offset: 0, 0
+  index: -1
+images/effects/at_guangzhu/at_guangzhu_03
+  rotate: true
+  xy: 112, 8
+  size: 360, 108
+  orig: 360, 108
+  offset: 0, 0
+  index: -1
+images/effects/at_guangzhu/at_guangzhu_04
+  rotate: true
+  xy: 222, 370
+  size: 360, 108
+  orig: 360, 108
+  offset: 0, 0
+  index: -1
+images/effects/at_guangzhu/at_guangzhu_05
+  rotate: true
+  xy: 222, 8
+  size: 360, 108
+  orig: 360, 108
+  offset: 0, 0
+  index: -1
+images/effects/at_guangzhu/at_guangzhu_06
+  rotate: true
+  xy: 332, 370
+  size: 360, 108
+  orig: 360, 108
+  offset: 0, 0
+  index: -1
+images/effects/at_guangzhu/at_guangzhu_07
+  rotate: true
+  xy: 332, 8
+  size: 360, 108
+  orig: 360, 108
+  offset: 0, 0
+  index: -1
+images/effects/at_guangzhu/at_guangzhu_08
+  rotate: true
+  xy: 442, 370
+  size: 360, 108
+  orig: 360, 108
+  offset: 0, 0
+  index: -1
+images/effects/at_guangzhu/at_guangzhu_09
+  rotate: true
+  xy: 442, 8
+  size: 360, 108
+  orig: 360, 108
+  offset: 0, 0
+  index: -1
+images/effects/at_guangzhu/at_guangzhu_10
+  rotate: true
+  xy: 552, 370
+  size: 360, 108
+  orig: 360, 108
+  offset: 0, 0
+  index: -1
+images/effects/at_guangzhu/at_guangzhu_11
+  rotate: true
+  xy: 552, 8
+  size: 360, 108
+  orig: 360, 108
+  offset: 0, 0
+  index: -1
+images/effects/at_guangzhu/at_guangzhu_12
+  rotate: true
+  xy: 662, 370
+  size: 360, 108
+  orig: 360, 108
+  offset: 0, 0
+  index: -1
+images/effects/at_guangzhu/at_guangzhu_13
+  rotate: true
+  xy: 662, 8
+  size: 360, 108
+  orig: 360, 108
+  offset: 0, 0
+  index: -1
+images/effects/at_guangzhu/at_guangzhu_14
+  rotate: true
+  xy: 772, 370
+  size: 360, 108
+  orig: 360, 108
+  offset: 0, 0
+  index: -1
+images/effects/at_guangzhu/at_guangzhu_15
+  rotate: true
+  xy: 772, 8
+  size: 360, 108
+  orig: 360, 108
+  offset: 0, 0
+  index: -1
+images/effects/at_guangzhu/at_guangzhu_16
+  rotate: true
+  xy: 882, 370
+  size: 360, 108
+  orig: 360, 108
+  offset: 0, 0
+  index: -1
+images/effects/at_guangzhu/at_guangzhu_17
+  rotate: true
+  xy: 882, 8
+  size: 360, 108
+  orig: 360, 108
+  offset: 0, 0
+  index: -1
+images/effects/at_guangzhu/at_guangzhu_18
+  rotate: true
+  xy: 992, 370
+  size: 360, 108
+  orig: 360, 108
+  offset: 0, 0
+  index: -1
+images/effects/at_guangzhu/at_guangzhu_19
+  rotate: true
+  xy: 992, 8
+  size: 360, 108
+  orig: 360, 108
+  offset: 0, 0
+  index: -1
+images/effects/at_guangzhu/at_guangzhu_20
+  rotate: true
+  xy: 1102, 370
+  size: 360, 108
+  orig: 360, 108
+  offset: 0, 0
+  index: -1
+images/effects/at_guangzhu/at_guangzhu_21
+  rotate: true
+  xy: 1102, 8
+  size: 360, 108
+  orig: 360, 108
+  offset: 0, 0
+  index: -1
+images/effects/at_guangzhu/at_guangzhu_22
+  rotate: false
+  xy: 1212, 622
+  size: 360, 108
+  orig: 360, 108
+  offset: 0, 0
+  index: -1
+images/effects/at_sf/at_sf_00
+  rotate: false
+  xy: 1776, 652
+  size: 66, 78
+  orig: 216, 216
+  offset: 107, 127
+  index: -1
+images/effects/at_sf/at_sf_01
+  rotate: true
+  xy: 1588, 265
+  size: 142, 100
+  orig: 216, 216
+  offset: 29, 116
+  index: -1
+images/effects/at_sf/at_sf_02
+  rotate: true
+  xy: 1573, 91
+  size: 161, 153
+  orig: 216, 216
+  offset: 8, 63
+  index: -1
+images/effects/at_sf/at_sf_03
+  rotate: true
+  xy: 1574, 537
+  size: 193, 200
+  orig: 216, 216
+  offset: 8, 16
+  index: -1
+images/effects/at_sf/at_sf_04
+  rotate: true
+  xy: 1212, 427
+  size: 193, 200
+  orig: 216, 216
+  offset: 6, 16
+  index: -1
+images/effects/at_sf/at_sf_05
+  rotate: false
+  xy: 1212, 34
+  size: 190, 196
+  orig: 216, 216
+  offset: 6, 20
+  index: -1
+images/effects/at_sf/at_sf_06
+  rotate: false
+  xy: 1212, 232
+  size: 194, 193
+  orig: 216, 216
+  offset: 9, 23
+  index: -1
+images/effects/at_sf/at_sf_07
+  rotate: false
+  xy: 1404, 46
+  size: 167, 184
+  orig: 216, 216
+  offset: 24, 28
+  index: -1
+images/effects/at_sf/at_sf_08
+  rotate: true
+  xy: 1408, 254
+  size: 148, 178
+  orig: 216, 216
+  offset: 40, 28
+  index: -1
+images/effects/at_sf/at_sf_09
+  rotate: false
+  xy: 1722, 377
+  size: 114, 158
+  orig: 216, 216
+  offset: 55, 35
+  index: -1
+images/effects/at_sf/at_sf_10
+  rotate: true
+  xy: 1560, 409
+  size: 126, 160
+  orig: 216, 216
+  offset: 62, 30
+  index: -1
+images/effects/at_sf/at_sf_11
+  rotate: true
+  xy: 1573, 2
+  size: 87, 159
+  orig: 216, 216
+  offset: 70, 32
+  index: -1
+images/effects/at_sf/at_sf_12
+  rotate: false
+  xy: 1728, 122
+  size: 100, 164
+  orig: 216, 216
+  offset: 60, 31
+  index: -1
+images/effects/at_sf/at_sf_13
+  rotate: true
+  xy: 1690, 288
+  size: 87, 141
+  orig: 216, 216
+  offset: 71, 30
+  index: -1
+images/effects/at_sf/at_sf_14
+  rotate: true
+  xy: 1734, 35
+  size: 85, 94
+  orig: 216, 216
+  offset: 71, 70
+  index: -1

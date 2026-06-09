@@ -1,0 +1,13 @@
+
+HYJQ_Jiantou.png
+size: 80,48
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+sucai/JianTou
+  rotate: false
+  xy: 2, 2
+  size: 75, 42
+  orig: 75, 42
+  offset: 0, 0
+  index: -1

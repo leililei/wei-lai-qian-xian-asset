@@ -1,0 +1,62 @@
+
+attack.png
+size: 472,308
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+attack/00004
+  rotate: false
+  xy: 314, 9
+  size: 107, 96
+  orig: 344, 344
+  offset: 105, 116
+  index: -1
+attack/00008
+  rotate: true
+  xy: 214, 2
+  size: 103, 98
+  orig: 344, 344
+  offset: 105, 116
+  index: -1
+attack/00012
+  rotate: false
+  xy: 225, 107
+  size: 149, 97
+  orig: 344, 344
+  offset: 104, 116
+  index: -1
+attack/00016
+  rotate: false
+  xy: 2, 107
+  size: 221, 97
+  orig: 344, 344
+  offset: 123, 112
+  index: -1
+attack/00020
+  rotate: false
+  xy: 2, 206
+  size: 230, 100
+  orig: 344, 344
+  offset: 112, 112
+  index: -1
+attack/00024
+  rotate: false
+  xy: 2, 4
+  size: 210, 101
+  orig: 344, 344
+  offset: 104, 115
+  index: -1
+attack/00028
+  rotate: false
+  xy: 234, 209
+  size: 166, 97
+  orig: 344, 344
+  offset: 112, 117
+  index: -1
+effect_attack/0001
+  rotate: true
+  xy: 402, 112
+  size: 194, 65
+  orig: 240, 160
+  offset: 17, 41
+  index: -1

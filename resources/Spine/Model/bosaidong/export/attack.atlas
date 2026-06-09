@@ -1,0 +1,202 @@
+
+attack.png
+size: 2020,376
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+0000
+  rotate: false
+  xy: 152, 6
+  size: 72, 33
+  orig: 76, 34
+  offset: 2, 1
+  index: -1
+attack/010000
+  rotate: false
+  xy: 396, 173
+  size: 154, 201
+  orig: 736, 736
+  offset: 282, 244
+  index: -1
+attack/010003
+  rotate: false
+  xy: 656, 4
+  size: 152, 174
+  orig: 736, 736
+  offset: 286, 242
+  index: -1
+attack/010006
+  rotate: false
+  xy: 1270, 209
+  size: 144, 165
+  orig: 736, 736
+  offset: 295, 243
+  index: -1
+attack/010009
+  rotate: false
+  xy: 243, 3
+  size: 147, 159
+  orig: 736, 736
+  offset: 291, 257
+  index: -1
+attack/010036
+  rotate: true
+  xy: 810, 2
+  size: 184, 153
+  orig: 736, 736
+  offset: 279, 267
+  index: -1
+attack/010048
+  rotate: false
+  xy: 1567, 218
+  size: 145, 156
+  orig: 736, 736
+  offset: 271, 280
+  index: -1
+attack/010051
+  rotate: false
+  xy: 1416, 211
+  size: 149, 163
+  orig: 736, 736
+  offset: 276, 281
+  index: -1
+attack/010054
+  rotate: false
+  xy: 995, 200
+  size: 152, 174
+  orig: 736, 736
+  offset: 282, 280
+  index: -1
+attack/010057
+  rotate: false
+  xy: 965, 6
+  size: 164, 181
+  orig: 736, 736
+  offset: 291, 281
+  index: -1
+attack/010060
+  rotate: false
+  xy: 829, 189
+  size: 164, 185
+  orig: 736, 736
+  offset: 298, 284
+  index: -1
+attack/010063
+  rotate: false
+  xy: 552, 180
+  size: 152, 194
+  orig: 736, 736
+  offset: 293, 289
+  index: -1
+attack/010066.bk
+  rotate: true
+  xy: 2, 26
+  size: 348, 148
+  orig: 800, 800
+  offset: 350, 320
+  index: -1
+attack/010069
+  rotate: true
+  xy: 1695, 60
+  size: 156, 129
+  orig: 736, 736
+  offset: 324, 296
+  index: -1
+attack/010072
+  rotate: false
+  xy: 1714, 222
+  size: 151, 152
+  orig: 736, 736
+  offset: 325, 288
+  index: -1
+attack/010075
+  rotate: false
+  xy: 1544, 53
+  size: 149, 156
+  orig: 736, 736
+  offset: 324, 284
+  index: -1
+attack/010078
+  rotate: true
+  xy: 1274, 42
+  size: 165, 142
+  orig: 736, 736
+  offset: 327, 282
+  index: -1
+attack/010081
+  rotate: true
+  xy: 1131, 25
+  size: 173, 141
+  orig: 736, 736
+  offset: 330, 268
+  index: -1
+attack/010084
+  rotate: false
+  xy: 392, 4
+  size: 108, 158
+  orig: 736, 736
+  offset: 331, 256
+  index: -1
+attack/010087
+  rotate: false
+  xy: 502, 3
+  size: 152, 168
+  orig: 736, 736
+  offset: 280, 248
+  index: -1
+attack/sanchaji_zishen_nor/0006
+  rotate: false
+  xy: 1826, 15
+  size: 124, 90
+  orig: 652, 310
+  offset: 89, 90
+  index: -1
+attack/sanchaji_zishen_nor/0010
+  rotate: true
+  xy: 1867, 107
+  size: 135, 140
+  orig: 652, 310
+  offset: 77, 63
+  index: -1
+attack/sanchaji_zishen_nor/0011
+  rotate: true
+  xy: 1867, 244
+  size: 130, 149
+  orig: 652, 310
+  offset: 81, 60
+  index: -1
+attack/sanchaji_zishen_nor/0012
+  rotate: false
+  xy: 1418, 48
+  size: 124, 161
+  orig: 652, 310
+  offset: 90, 58
+  index: -1
+attack/sanchaji_zishen_nor/0013
+  rotate: false
+  xy: 1149, 201
+  size: 119, 173
+  orig: 652, 310
+  offset: 99, 54
+  index: -1
+attack/sanchaji_zishen_nor/0014
+  rotate: false
+  xy: 706, 188
+  size: 121, 186
+  orig: 652, 310
+  offset: 106, 49
+  index: -1
+attack/sanchaji_zishen_nor/0015
+  rotate: false
+  xy: 243, 164
+  size: 151, 210
+  orig: 652, 310
+  offset: 99, 39
+  index: -1
+attack/sanchaji_zishen_nor/0016
+  rotate: true
+  xy: 152, 41
+  size: 333, 89
+  orig: 652, 310
+  offset: 267, 112
+  index: -1

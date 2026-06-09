@@ -1,0 +1,118 @@
+
+skill2_5.png
+size: 1360,372
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+DL100000
+  rotate: false
+  xy: 2, 4
+  size: 377, 366
+  orig: 480, 480
+  offset: 57, 62
+  index: -1
+DL200000
+  rotate: false
+  xy: 381, 32
+  size: 337, 338
+  orig: 480, 480
+  offset: 68, 69
+  index: -1
+DL2000001
+  rotate: false
+  xy: 720, 32
+  size: 337, 338
+  orig: 480, 480
+  offset: 68, 69
+  index: -1
+fx_bkyan1
+  rotate: true
+  xy: 1249, 2
+  size: 83, 81
+  orig: 83, 81
+  offset: 0, 0
+  index: -1
+fx_bkyan2
+  rotate: false
+  xy: 1163, 30
+  size: 84, 82
+  orig: 84, 82
+  offset: 0, 0
+  index: -1
+fx_bkyan3
+  rotate: false
+  xy: 1163, 206
+  size: 97, 90
+  orig: 97, 90
+  offset: 0, 0
+  index: -1
+fx_bkyan4
+  rotate: true
+  xy: 1266, 280
+  size: 90, 91
+  orig: 90, 91
+  offset: 0, 0
+  index: -1
+fx_bkyan5
+  rotate: false
+  xy: 1163, 114
+  size: 90, 90
+  orig: 90, 90
+  offset: 0, 0
+  index: -1
+fx_bkyan6
+  rotate: false
+  xy: 1262, 191
+  size: 94, 87
+  orig: 94, 87
+  offset: 0, 0
+  index: -1
+fx_dilieb
+  rotate: false
+  xy: 1059, 298
+  size: 205, 72
+  orig: 205, 72
+  offset: 0, 0
+  index: -1
+fx_dust1
+  rotate: false
+  xy: 381, 11
+  size: 205, 19
+  orig: 205, 19
+  offset: 0, 0
+  index: -1
+fx_guanban1
+  rotate: false
+  xy: 1109, 48
+  size: 40, 40
+  orig: 51, 51
+  offset: 6, 5
+  index: -1
+fx_qilan
+  rotate: false
+  xy: 1059, 194
+  size: 102, 102
+  orig: 102, 102
+  offset: 0, 0
+  index: -1
+fx_smokeradial
+  rotate: false
+  xy: 1059, 90
+  size: 102, 102
+  orig: 102, 102
+  offset: 0, 0
+  index: -1
+fx_yw
+  rotate: false
+  xy: 1255, 87
+  size: 102, 102
+  orig: 102, 102
+  offset: 0, 0
+  index: -1
+fx_zhouyujia01
+  rotate: true
+  xy: 1059, 8
+  size: 80, 48
+  orig: 80, 48
+  offset: 0, 0
+  index: -1

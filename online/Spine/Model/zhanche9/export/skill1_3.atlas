@@ -1,0 +1,83 @@
+
+skill1_3.png
+size: 816,300
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+kuokaia_0000
+  rotate: false
+  xy: 2, 150
+  size: 168, 148
+  orig: 212, 248
+  offset: 44, 28
+  index: -1
+kuokaia_0002
+  rotate: false
+  xy: 172, 151
+  size: 166, 147
+  orig: 212, 248
+  offset: 46, 28
+  index: -1
+kuokaia_0004
+  rotate: false
+  xy: 172, 4
+  size: 166, 145
+  orig: 212, 248
+  offset: 46, 28
+  index: -1
+kuokaia_0006
+  rotate: false
+  xy: 2, 3
+  size: 168, 145
+  orig: 212, 248
+  offset: 44, 28
+  index: -1
+kuokaia_0008
+  rotate: false
+  xy: 340, 159
+  size: 165, 139
+  orig: 212, 248
+  offset: 47, 31
+  index: -1
+kuokaia_0010
+  rotate: false
+  xy: 507, 160
+  size: 164, 138
+  orig: 212, 248
+  offset: 48, 31
+  index: -1
+kuokaia_0012
+  rotate: true
+  xy: 673, 137
+  size: 161, 131
+  orig: 212, 248
+  offset: 51, 34
+  index: -1
+kuokaia_0014
+  rotate: false
+  xy: 599, 5
+  size: 160, 130
+  orig: 212, 248
+  offset: 52, 35
+  index: -1
+kuokaia_0016
+  rotate: true
+  xy: 340, 2
+  size: 155, 129
+  orig: 212, 248
+  offset: 57, 35
+  index: -1
+kuokaia_0018
+  rotate: true
+  xy: 471, 3
+  size: 154, 126
+  orig: 212, 248
+  offset: 58, 35
+  index: -1
+paopaodd_0000
+  rotate: false
+  xy: 761, 81
+  size: 53, 54
+  orig: 78, 78
+  offset: 13, 12
+  index: -1

@@ -1,0 +1,125 @@
+
+skill2_4.png
+size: 984,680
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+bao01
+  rotate: false
+  xy: 590, 163
+  size: 228, 144
+  orig: 307, 228
+  offset: 43, 2
+  index: -1
+bao02
+  rotate: false
+  xy: 604, 476
+  size: 295, 201
+  orig: 307, 228
+  offset: 4, 0
+  index: -1
+bao03
+  rotate: false
+  xy: 304, 475
+  size: 298, 202
+  orig: 307, 228
+  offset: 4, 0
+  index: -1
+bao04
+  rotate: false
+  xy: 2, 453
+  size: 300, 224
+  orig: 307, 228
+  offset: 4, 0
+  index: -1
+bao05
+  rotate: false
+  xy: 2, 233
+  size: 294, 218
+  orig: 307, 228
+  offset: 5, 0
+  index: -1
+bao06
+  rotate: false
+  xy: 2, 35
+  size: 281, 196
+  orig: 307, 228
+  offset: 14, 0
+  index: -1
+bao07
+  rotate: false
+  xy: 604, 309
+  size: 284, 165
+  orig: 307, 228
+  offset: 11, 6
+  index: -1
+bao08
+  rotate: false
+  xy: 298, 141
+  size: 290, 167
+  orig: 307, 228
+  offset: 8, 5
+  index: -1
+bao09
+  rotate: false
+  xy: 304, 310
+  size: 294, 163
+  orig: 307, 228
+  offset: 5, 5
+  index: -1
+bao10
+  rotate: false
+  xy: 285, 3
+  size: 254, 136
+  orig: 307, 228
+  offset: 42, 11
+  index: -1
+bao11
+  rotate: true
+  xy: 820, 155
+  size: 152, 52
+  orig: 307, 228
+  offset: 83, 36
+  index: -1
+guang
+  rotate: false
+  xy: 874, 148
+  size: 100, 99
+  orig: 128, 128
+  offset: 12, 15
+  index: -1
+liudong01
+  rotate: false
+  xy: 541, 2
+  size: 216, 78
+  orig: 300, 300
+  offset: 31, 109
+  index: -1
+liudong02
+  rotate: true
+  xy: 901, 465
+  size: 212, 79
+  orig: 300, 300
+  offset: 35, 109
+  index: -1
+liudong03
+  rotate: true
+  xy: 890, 249
+  size: 214, 78
+  orig: 300, 300
+  offset: 33, 109
+  index: -1
+liudong04
+  rotate: false
+  xy: 590, 82
+  size: 217, 79
+  orig: 300, 300
+  offset: 30, 108
+  index: -1
+yan
+  rotate: true
+  xy: 759, 22
+  size: 58, 54
+  orig: 60, 60
+  offset: 1, 4
+  index: -1

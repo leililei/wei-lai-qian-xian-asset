@@ -1,0 +1,118 @@
+
+zuozhan3_2.png
+size: 416,144
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+3_1
+  rotate: false
+  xy: 2, 6
+  size: 48, 38
+  orig: 160, 160
+  offset: 56, 27
+  index: -1
+3_2
+  rotate: false
+  xy: 2, 46
+  size: 96, 96
+  orig: 160, 160
+  offset: 32, 38
+  index: -1
+3_3
+  rotate: false
+  xy: 100, 76
+  size: 66, 66
+  orig: 160, 160
+  offset: 47, 53
+  index: -1
+3_4
+  rotate: false
+  xy: 92, 4
+  size: 33, 40
+  orig: 33, 40
+  offset: 0, 0
+  index: -1
+3_5
+  rotate: false
+  xy: 100, 51
+  size: 8, 8
+  orig: 8, 8
+  offset: 0, 0
+  index: -1
+3_6_00000
+  rotate: false
+  xy: 227, 80
+  size: 55, 62
+  orig: 282, 282
+  offset: 115, 112
+  index: -1
+3_6_00001
+  rotate: false
+  xy: 244, 16
+  size: 55, 62
+  orig: 282, 282
+  offset: 115, 112
+  index: -1
+3_6_00002
+  rotate: false
+  xy: 186, 15
+  size: 56, 62
+  orig: 282, 282
+  offset: 114, 112
+  index: -1
+3_6_00003
+  rotate: false
+  xy: 127, 11
+  size: 57, 63
+  orig: 282, 282
+  offset: 113, 111
+  index: -1
+3_6_00004
+  rotate: false
+  xy: 168, 79
+  size: 57, 63
+  orig: 282, 282
+  offset: 113, 111
+  index: -1
+3_6_00005
+  rotate: false
+  xy: 284, 80
+  size: 55, 62
+  orig: 282, 282
+  offset: 115, 112
+  index: -1
+3_6_00006
+  rotate: false
+  xy: 301, 16
+  size: 55, 62
+  orig: 282, 282
+  offset: 115, 112
+  index: -1
+3_6_00007
+  rotate: false
+  xy: 341, 80
+  size: 55, 62
+  orig: 282, 282
+  offset: 115, 112
+  index: -1
+3_6_00008
+  rotate: false
+  xy: 358, 16
+  size: 55, 62
+  orig: 282, 282
+  offset: 115, 112
+  index: -1
+3_7_1
+  rotate: false
+  xy: 100, 61
+  size: 13, 13
+  orig: 13, 13
+  offset: 0, 0
+  index: -1
+3bg
+  rotate: false
+  xy: 52, 2
+  size: 38, 42
+  orig: 160, 160
+  offset: 60, 65
+  index: -1

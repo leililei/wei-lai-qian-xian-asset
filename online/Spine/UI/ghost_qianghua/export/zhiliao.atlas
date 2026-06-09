@@ -1,0 +1,216 @@
+
+zhiliao.png
+size: 968,852
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+buff76/00
+  rotate: false
+  xy: 2, 19
+  size: 144, 103
+  orig: 205, 229
+  offset: 24, 29
+  index: -1
+buff76/01
+  rotate: true
+  xy: 814, 520
+  size: 163, 137
+  orig: 205, 229
+  offset: 25, 29
+  index: -1
+buff76/02
+  rotate: true
+  xy: 657, 174
+  size: 165, 138
+  orig: 205, 229
+  offset: 24, 30
+  index: -1
+buff76/03
+  rotate: false
+  xy: 338, 2
+  size: 164, 141
+  orig: 205, 229
+  offset: 25, 31
+  index: -1
+buff76/04
+  rotate: true
+  xy: 811, 351
+  size: 164, 143
+  orig: 205, 229
+  offset: 26, 31
+  index: -1
+buff76/05
+  rotate: true
+  xy: 655, 685
+  size: 165, 153
+  orig: 205, 229
+  offset: 25, 24
+  index: -1
+buff76/06
+  rotate: true
+  xy: 810, 685
+  size: 165, 153
+  orig: 205, 229
+  offset: 26, 26
+  index: -1
+buff76/07
+  rotate: true
+  xy: 801, 9
+  size: 164, 154
+  orig: 205, 229
+  offset: 27, 27
+  index: -1
+buff76/08
+  rotate: true
+  xy: 797, 175
+  size: 164, 157
+  orig: 205, 229
+  offset: 27, 27
+  index: -1
+buff76/09
+  rotate: true
+  xy: 654, 517
+  size: 165, 158
+  orig: 205, 229
+  offset: 27, 28
+  index: -1
+buff76/10
+  rotate: true
+  xy: 649, 341
+  size: 165, 160
+  orig: 205, 229
+  offset: 27, 29
+  index: -1
+buff76/11
+  rotate: true
+  xy: 494, 159
+  size: 165, 161
+  orig: 205, 229
+  offset: 27, 30
+  index: -1
+buff76/12
+  rotate: false
+  xy: 170, 305
+  size: 164, 179
+  orig: 205, 229
+  offset: 28, 15
+  index: -1
+buff76/13
+  rotate: false
+  xy: 2, 305
+  size: 166, 179
+  orig: 205, 229
+  offset: 27, 18
+  index: -1
+buff76/14
+  rotate: false
+  xy: 2, 124
+  size: 166, 179
+  orig: 205, 229
+  offset: 27, 20
+  index: -1
+buff76/15
+  rotate: false
+  xy: 173, 494
+  size: 167, 177
+  orig: 205, 229
+  offset: 26, 24
+  index: -1
+buff76/16
+  rotate: false
+  xy: 170, 125
+  size: 166, 178
+  orig: 205, 229
+  offset: 26, 26
+  index: -1
+buff76/17
+  rotate: false
+  xy: 173, 673
+  size: 168, 177
+  orig: 205, 229
+  offset: 25, 29
+  index: -1
+buff76/18
+  rotate: false
+  xy: 2, 669
+  size: 169, 181
+  orig: 205, 229
+  offset: 24, 27
+  index: -1
+buff76/19
+  rotate: false
+  xy: 2, 486
+  size: 169, 181
+  orig: 205, 229
+  offset: 23, 28
+  index: -1
+buff76/20
+  rotate: true
+  xy: 653, 2
+  size: 155, 146
+  orig: 205, 229
+  offset: 22, 29
+  index: -1
+buff76/21
+  rotate: true
+  xy: 504, 2
+  size: 155, 147
+  orig: 205, 229
+  offset: 22, 30
+  index: -1
+buff76/22
+  rotate: false
+  xy: 499, 684
+  size: 154, 166
+  orig: 205, 229
+  offset: 23, 14
+  index: -1
+buff76/23
+  rotate: false
+  xy: 493, 326
+  size: 154, 169
+  orig: 205, 229
+  offset: 23, 14
+  index: -1
+buff76/24
+  rotate: false
+  xy: 338, 145
+  size: 154, 170
+  orig: 205, 229
+  offset: 23, 15
+  index: -1
+buff76/25
+  rotate: false
+  xy: 343, 678
+  size: 154, 172
+  orig: 205, 229
+  offset: 23, 16
+  index: -1
+buff76/26
+  rotate: false
+  xy: 342, 497
+  size: 154, 174
+  orig: 205, 229
+  offset: 23, 16
+  index: -1
+buff76/27
+  rotate: false
+  xy: 336, 317
+  size: 155, 175
+  orig: 205, 229
+  offset: 23, 18
+  index: -1
+buff76/28
+  rotate: false
+  xy: 498, 508
+  size: 154, 168
+  orig: 205, 229
+  offset: 24, 27
+  index: -1
+buff76/29
+  rotate: false
+  xy: 148, 20
+  size: 144, 102
+  orig: 205, 229
+  offset: 24, 28
+  index: -1

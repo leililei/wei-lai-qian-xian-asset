@@ -1,0 +1,111 @@
+
+skill1_5.png
+size: 800,284
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+images/effect/qf03
+  rotate: true
+  xy: 2, 124
+  size: 158, 86
+  orig: 250, 130
+  offset: 44, 25
+  index: -1
+images/effect/sd0500
+  rotate: false
+  xy: 90, 125
+  size: 116, 157
+  orig: 128, 187
+  offset: 8, 18
+  index: -1
+images/effect/sd0501
+  rotate: false
+  xy: 303, 127
+  size: 124, 155
+  orig: 128, 187
+  offset: 1, 21
+  index: -1
+images/effect/sd0502
+  rotate: true
+  xy: 651, 9
+  size: 126, 144
+  orig: 128, 187
+  offset: 1, 28
+  index: -1
+images/effect/sd0503
+  rotate: false
+  xy: 208, 125
+  size: 93, 157
+  orig: 128, 187
+  offset: 14, 18
+  index: -1
+images/effect/sd0504
+  rotate: false
+  xy: 693, 139
+  size: 76, 53
+  orig: 128, 187
+  offset: 20, 101
+  index: -1
+images/effect/shandian0300
+  rotate: true
+  xy: 655, 137
+  size: 55, 36
+  orig: 200, 171
+  offset: 74, 112
+  index: -1
+images/effect/shandian0301
+  rotate: false
+  xy: 429, 136
+  size: 126, 146
+  orig: 200, 171
+  offset: 47, 14
+  index: -1
+images/effect/shandian0302
+  rotate: false
+  xy: 557, 137
+  size: 96, 145
+  orig: 200, 171
+  offset: 52, 14
+  index: -1
+images/effect/shandian0303
+  rotate: true
+  xy: 257, 4
+  size: 119, 135
+  orig: 200, 171
+  offset: 50, 13
+  index: -1
+images/effect/shandian0304
+  rotate: true
+  xy: 2, 2
+  size: 120, 132
+  orig: 200, 171
+  offset: 44, 15
+  index: -1
+images/effect/shandian0305
+  rotate: true
+  xy: 522, 6
+  size: 128, 127
+  orig: 200, 171
+  offset: 31, 19
+  index: -1
+images/effect/shandian0307
+  rotate: true
+  xy: 394, 18
+  size: 107, 126
+  orig: 200, 171
+  offset: 61, 18
+  index: -1
+images/effect/shandian0308
+  rotate: true
+  xy: 136, 3
+  size: 120, 119
+  orig: 200, 171
+  offset: 48, 21
+  index: -1
+images/effect/shandian0310
+  rotate: true
+  xy: 655, 194
+  size: 88, 87
+  orig: 200, 171
+  offset: 74, 28
+  index: -1

@@ -1,0 +1,13 @@
+
+biaoshi.png
+size: 176,104
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+2
+  rotate: false
+  xy: 2, 2
+  size: 172, 100
+  orig: 256, 200
+  offset: 37, 83
+  index: -1

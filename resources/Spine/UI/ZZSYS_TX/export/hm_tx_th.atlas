@@ -1,0 +1,76 @@
+
+hm_tx_th.png
+size: 160,1500
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+xuanzhong/xuanzhong_00
+  rotate: false
+  xy: 2, 1196
+  size: 153, 148
+  orig: 720, 512
+  offset: 284, 181
+  index: -1
+xuanzhong/xuanzhong_01
+  rotate: false
+  xy: 2, 897
+  size: 153, 147
+  orig: 720, 512
+  offset: 284, 182
+  index: -1
+xuanzhong/xuanzhong_02
+  rotate: false
+  xy: 2, 598
+  size: 152, 147
+  orig: 720, 512
+  offset: 285, 182
+  index: -1
+xuanzhong/xuanzhong_03
+  rotate: false
+  xy: 2, 449
+  size: 152, 147
+  orig: 720, 512
+  offset: 285, 182
+  index: -1
+xuanzhong/xuanzhong_04
+  rotate: false
+  xy: 2, 747
+  size: 151, 148
+  orig: 720, 512
+  offset: 286, 181
+  index: -1
+xuanzhong/xuanzhong_05
+  rotate: false
+  xy: 2, 300
+  size: 152, 147
+  orig: 720, 512
+  offset: 285, 181
+  index: -1
+xuanzhong/xuanzhong_06
+  rotate: false
+  xy: 2, 151
+  size: 152, 147
+  orig: 720, 512
+  offset: 285, 181
+  index: -1
+xuanzhong/xuanzhong_07
+  rotate: false
+  xy: 2, 2
+  size: 152, 147
+  orig: 720, 512
+  offset: 285, 182
+  index: -1
+xuanzhong/xuanzhong_08
+  rotate: false
+  xy: 2, 1046
+  size: 153, 148
+  orig: 720, 512
+  offset: 284, 181
+  index: -1
+xuanzhong/xuanzhong_09
+  rotate: false
+  xy: 2, 1346
+  size: 153, 149
+  orig: 720, 512
+  offset: 284, 180
+  index: -1

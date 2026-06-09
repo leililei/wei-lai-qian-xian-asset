@@ -1,0 +1,20 @@
+
+hanwei.png
+size: 392,300
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+hanwei
+  rotate: true
+  xy: 2, 31
+  size: 264, 223
+  orig: 265, 223
+  offset: 1, 0
+  index: -1
+yingzi
+  rotate: true
+  xy: 227, 2
+  size: 293, 162
+  orig: 305, 174
+  offset: 6, 6
+  index: -1

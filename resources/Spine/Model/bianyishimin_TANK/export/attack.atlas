@@ -1,0 +1,188 @@
+
+attack.png
+size: 1884,360
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+0000
+  rotate: false
+  xy: 1623, 9
+  size: 72, 33
+  orig: 76, 34
+  offset: 2, 1
+  index: -1
+attack/00000
+  rotate: true
+  xy: 164, 6
+  size: 81, 160
+  orig: 800, 800
+  offset: 363, 254
+  index: -1
+attack/00004
+  rotate: true
+  xy: 486, 7
+  size: 80, 165
+  orig: 800, 800
+  offset: 363, 254
+  index: -1
+attack/00008
+  rotate: true
+  xy: 1712, 270
+  size: 88, 169
+  orig: 800, 800
+  offset: 354, 255
+  index: -1
+attack/00012
+  rotate: true
+  xy: 653, 8
+  size: 112, 167
+  orig: 800, 800
+  offset: 337, 254
+  index: -1
+attack/00016
+  rotate: false
+  xy: 1733, 85
+  size: 102, 183
+  orig: 800, 800
+  offset: 362, 255
+  index: -1
+attack/00020
+  rotate: false
+  xy: 1623, 44
+  size: 108, 125
+  orig: 800, 800
+  offset: 364, 254
+  index: -1
+attack/00024
+  rotate: false
+  xy: 1151, 9
+  size: 106, 129
+  orig: 800, 800
+  offset: 361, 254
+  index: -1
+attack/00028
+  rotate: false
+  xy: 929, 6
+  size: 109, 130
+  orig: 800, 800
+  offset: 360, 254
+  index: -1
+attack/00032
+  rotate: false
+  xy: 822, 4
+  size: 105, 132
+  orig: 800, 800
+  offset: 365, 254
+  index: -1
+attack/00036
+  rotate: false
+  xy: 1040, 2
+  size: 109, 136
+  orig: 800, 800
+  offset: 363, 254
+  index: -1
+attack/00040
+  rotate: false
+  xy: 1519, 23
+  size: 102, 145
+  orig: 800, 800
+  offset: 362, 254
+  index: -1
+attack/00044
+  rotate: false
+  xy: 1427, 15
+  size: 90, 153
+  orig: 800, 800
+  offset: 363, 254
+  index: -1
+attack/00048
+  rotate: true
+  xy: 326, 6
+  size: 81, 158
+  orig: 800, 800
+  offset: 363, 254
+  index: -1
+attack/00052
+  rotate: true
+  xy: 2, 6
+  size: 81, 160
+  orig: 800, 800
+  offset: 363, 254
+  index: -1
+effect/baodianadd/00
+  rotate: false
+  xy: 979, 140
+  size: 218, 218
+  orig: 288, 288
+  offset: 35, 35
+  index: -1
+effect/baodianadd/02
+  rotate: false
+  xy: 809, 138
+  size: 168, 220
+  orig: 288, 288
+  offset: 60, 34
+  index: -1
+effect/baodianadd/04
+  rotate: false
+  xy: 1569, 171
+  size: 141, 187
+  orig: 288, 288
+  offset: 73, 50
+  index: -1
+effect/baodianadd/06
+  rotate: false
+  xy: 1259, 10
+  size: 166, 155
+  orig: 288, 288
+  offset: 61, 86
+  index: -1
+effect/baodianadd/08
+  rotate: true
+  xy: 1391, 170
+  size: 188, 176
+  orig: 288, 288
+  offset: 49, 82
+  index: -1
+effect/baodianadd/10
+  rotate: false
+  xy: 1199, 167
+  size: 190, 191
+  orig: 288, 288
+  offset: 42, 78
+  index: -1
+effect/zhua1/00
+  rotate: true
+  xy: 510, 113
+  size: 245, 127
+  orig: 294, 192
+  offset: 41, 8
+  index: -1
+effect/zhua1/01
+  rotate: true
+  xy: 342, 89
+  size: 269, 166
+  orig: 294, 192
+  offset: 13, 14
+  index: -1
+effect/zhua1/02
+  rotate: true
+  xy: 2, 89
+  size: 269, 168
+  orig: 294, 192
+  offset: 12, 16
+  index: -1
+effect/zhua1/03
+  rotate: true
+  xy: 172, 89
+  size: 269, 168
+  orig: 294, 192
+  offset: 11, 19
+  index: -1
+effect/zhua1/04
+  rotate: true
+  xy: 639, 122
+  size: 236, 168
+  orig: 294, 192
+  offset: 12, 20
+  index: -1

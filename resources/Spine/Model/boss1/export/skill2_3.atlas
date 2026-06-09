@@ -1,0 +1,251 @@
+
+skill2_3.png
+size: 456,524
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+effect/TX_xl_0088
+  rotate: false
+  xy: 2, 366
+  size: 102, 156
+  orig: 102, 156
+  offset: 0, 0
+  index: -1
+effect/TX_xl_0090
+  rotate: false
+  xy: 2, 208
+  size: 102, 156
+  orig: 102, 156
+  offset: 0, 0
+  index: -1
+effect/TX_xl_0092
+  rotate: false
+  xy: 106, 366
+  size: 102, 156
+  orig: 102, 156
+  offset: 0, 0
+  index: -1
+effect/TX_xl_0094
+  rotate: false
+  xy: 2, 50
+  size: 102, 156
+  orig: 102, 156
+  offset: 0, 0
+  index: -1
+effect/TX_yan_00004
+  rotate: false
+  xy: 377, 468
+  size: 73, 54
+  orig: 73, 54
+  offset: 0, 0
+  index: -1
+effect/at_dianci__00003
+  rotate: true
+  xy: 196, 242
+  size: 122, 18
+  orig: 122, 18
+  offset: 0, 0
+  index: -1
+effect/at_dianci__00004
+  rotate: true
+  xy: 243, 20
+  size: 90, 19
+  orig: 90, 19
+  offset: 0, 0
+  index: -1
+effect/at_dianci__00005
+  rotate: true
+  xy: 431, 376
+  size: 90, 18
+  orig: 90, 18
+  offset: 0, 0
+  index: -1
+effect/guangqiu_gaoliang
+  rotate: false
+  xy: 270, 122
+  size: 65, 66
+  orig: 65, 66
+  offset: 0, 0
+  index: -1
+effect/modian1
+  rotate: false
+  xy: 333, 353
+  size: 96, 108
+  orig: 96, 108
+  offset: 0, 0
+  index: -1
+effect/modian2
+  rotate: false
+  xy: 197, 112
+  size: 71, 76
+  orig: 71, 76
+  offset: 0, 0
+  index: -1
+effect/modian3
+  rotate: false
+  xy: 106, 227
+  size: 88, 137
+  orig: 88, 137
+  offset: 0, 0
+  index: -1
+effect/modian4
+  rotate: false
+  xy: 202, 3
+  size: 39, 107
+  orig: 39, 107
+  offset: 0, 0
+  index: -1
+effect/shachen3
+  rotate: false
+  xy: 337, 159
+  size: 80, 36
+  orig: 80, 36
+  offset: 0, 0
+  index: -1
+effect/shouji11_1
+  rotate: false
+  xy: 361, 15
+  size: 36, 39
+  orig: 36, 39
+  offset: 0, 0
+  index: -1
+effect/shouji11_2
+  rotate: true
+  xy: 324, 56
+  size: 42, 46
+  orig: 42, 46
+  offset: 0, 0
+  index: -1
+effect/shouji11_3
+  rotate: true
+  xy: 372, 59
+  size: 39, 46
+  orig: 39, 46
+  offset: 0, 0
+  index: -1
+effect/shouji11_4
+  rotate: true
+  xy: 315, 16
+  size: 38, 44
+  orig: 38, 44
+  offset: 0, 0
+  index: -1
+effect/suduxian_mohu
+  rotate: true
+  xy: 330, 197
+  size: 61, 98
+  orig: 61, 98
+  offset: 0, 0
+  index: -1
+effect/wargolem_shield_buff_sheet_red_002
+  rotate: true
+  xy: 420, 54
+  size: 44, 29
+  orig: 44, 29
+  offset: 0, 0
+  index: -1
+effect/wargolem_shield_buff_sheet_red_003
+  rotate: true
+  xy: 419, 148
+  size: 47, 35
+  orig: 47, 35
+  offset: 0, 0
+  index: -1
+effect/wargolem_shield_buff_sheet_red_004
+  rotate: false
+  xy: 270, 78
+  size: 52, 42
+  orig: 52, 42
+  offset: 0, 0
+  index: -1
+effect/wargolem_shield_buff_sheet_red_005
+  rotate: false
+  xy: 397, 100
+  size: 53, 46
+  orig: 53, 46
+  offset: 0, 0
+  index: -1
+effect/wargolem_shield_buff_sheet_red_006
+  rotate: false
+  xy: 2, 2
+  size: 54, 46
+  orig: 54, 46
+  offset: 0, 0
+  index: -1
+effect/wargolem_shield_buff_sheet_red_007
+  rotate: false
+  xy: 264, 29
+  size: 49, 47
+  orig: 49, 47
+  offset: 0, 0
+  index: -1
+effect/wargolem_shield_buff_sheet_red_008
+  rotate: false
+  xy: 58, 2
+  size: 46, 46
+  orig: 46, 46
+  offset: 0, 0
+  index: -1
+effect/wargolem_shield_buff_sheet_red_009
+  rotate: false
+  xy: 264, 4
+  size: 30, 23
+  orig: 30, 23
+  offset: 0, 0
+  index: -1
+effect/y_smoke_001
+  rotate: false
+  xy: 337, 100
+  size: 58, 57
+  orig: 58, 57
+  offset: 0, 0
+  index: -1
+effect/yun_c
+  rotate: false
+  xy: 210, 463
+  size: 165, 59
+  orig: 165, 59
+  offset: 0, 0
+  index: -1
+effect/zsh1
+  rotate: false
+  xy: 216, 190
+  size: 112, 74
+  orig: 112, 74
+  offset: 0, 0
+  index: -1
+effect/zsh2
+  rotate: false
+  xy: 210, 368
+  size: 121, 93
+  orig: 121, 93
+  offset: 0, 0
+  index: -1
+effect/zsh3
+  rotate: true
+  xy: 106, 110
+  size: 115, 89
+  orig: 115, 89
+  offset: 0, 0
+  index: -1
+effect/zsh4
+  rotate: false
+  xy: 331, 260
+  size: 102, 91
+  orig: 102, 91
+  offset: 0, 0
+  index: -1
+effect/zsh5
+  rotate: true
+  xy: 106, 2
+  size: 106, 94
+  orig: 106, 94
+  offset: 0, 0
+  index: -1
+effect/zsh6
+  rotate: false
+  xy: 216, 266
+  size: 113, 100
+  orig: 113, 100
+  offset: 0, 0
+  index: -1

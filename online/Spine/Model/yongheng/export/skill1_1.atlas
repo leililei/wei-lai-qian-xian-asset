@@ -1,0 +1,20 @@
+
+skill1_1.png
+size: 264,192
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+effect/guang
+  rotate: false
+  xy: 2, 2
+  size: 186, 186
+  orig: 186, 186
+  offset: 0, 0
+  index: -1
+effect/zbt_d1
+  rotate: false
+  xy: 190, 10
+  size: 69, 178
+  orig: 69, 178
+  offset: 0, 0
+  index: -1

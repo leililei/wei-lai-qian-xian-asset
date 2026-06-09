@@ -1,0 +1,48 @@
+
+skill2_1.png
+size: 600,80
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+images/effect/saodian00
+  rotate: false
+  xy: 511, 2
+  size: 84, 73
+  orig: 84, 73
+  offset: 0, 0
+  index: -1
+images/effect/saodian02
+  rotate: false
+  xy: 422, 2
+  size: 87, 73
+  orig: 87, 73
+  offset: 0, 0
+  index: -1
+images/effect/saodian04
+  rotate: false
+  xy: 2, 2
+  size: 105, 73
+  orig: 105, 73
+  offset: 0, 0
+  index: -1
+images/effect/saodian06
+  rotate: false
+  xy: 109, 2
+  size: 104, 73
+  orig: 104, 73
+  offset: 0, 0
+  index: -1
+images/effect/saodian10
+  rotate: false
+  xy: 215, 2
+  size: 102, 73
+  orig: 102, 73
+  offset: 0, 0
+  index: -1
+images/effect/saodian13
+  rotate: false
+  xy: 319, 2
+  size: 101, 73
+  orig: 101, 73
+  offset: 0, 0
+  index: -1

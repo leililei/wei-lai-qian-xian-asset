@@ -1,0 +1,48 @@
+
+hm_tx_bd.png
+size: 1548,356
+format: RGBA8888
+filter: Nearest,Nearest
+repeat: none
+explore_point1/00000
+  rotate: true
+  xy: 687, 39
+  size: 313, 306
+  orig: 400, 400
+  offset: 44, 55
+  index: -1
+explore_point1/00001
+  rotate: true
+  xy: 349, 9
+  size: 343, 336
+  orig: 400, 400
+  offset: 29, 40
+  index: -1
+explore_point1/00002
+  rotate: true
+  xy: 1, 1
+  size: 351, 346
+  orig: 400, 400
+  offset: 25, 35
+  index: -1
+explore_point1/00003
+  rotate: true
+  xy: 995, 22
+  size: 330, 278
+  orig: 400, 400
+  offset: 32, 46
+  index: -1
+explore_point1/00004
+  rotate: true
+  xy: 1275, 182
+  size: 170, 270
+  orig: 400, 400
+  offset: 120, 48
+  index: -1
+explore_point1/00005
+  rotate: false
+  xy: 1275, 25
+  size: 134, 155
+  orig: 400, 400
+  offset: 136, 131
+  index: -1

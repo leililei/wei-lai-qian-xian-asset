@@ -1,0 +1,138 @@
+
+dilei6.png
+size: 2020,1012
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+6/6
+  rotate: false
+  xy: 398, 10
+  size: 301, 188
+  orig: 720, 720
+  offset: 150, 88
+  index: -1
+6/boom_000
+  rotate: true
+  xy: 1666, 574
+  size: 436, 352
+  orig: 499, 445
+  offset: 9, 31
+  index: -1
+6/boom_001
+  rotate: true
+  xy: 0, 169
+  size: 428, 396
+  orig: 499, 445
+  offset: 15, 28
+  index: -1
+6/boom_002
+  rotate: false
+  xy: 431, 600
+  size: 416, 410
+  orig: 499, 445
+  offset: 22, 25
+  index: -1
+6/boom_003
+  rotate: false
+  xy: 1631, 145
+  size: 356, 417
+  orig: 499, 445
+  offset: 61, 25
+  index: -1
+6/boom_004
+  rotate: false
+  xy: 853, 177
+  size: 376, 421
+  orig: 499, 445
+  offset: 50, 24
+  index: -1
+6/boom_005
+  rotate: true
+  xy: 431, 200
+  size: 398, 420
+  orig: 499, 445
+  offset: 47, 24
+  index: -1
+6/boom_006
+  rotate: false
+  xy: 849, 600
+  size: 413, 410
+  orig: 499, 445
+  offset: 50, 31
+  index: -1
+6/boom_007
+  rotate: false
+  xy: 0, 599
+  size: 429, 411
+  orig: 499, 445
+  offset: 47, 24
+  index: -1
+6/boom_008
+  rotate: true
+  xy: 1264, 564
+  size: 446, 400
+  orig: 499, 445
+  offset: 43, 28
+  index: -1
+6/boom_010
+  rotate: false
+  xy: 1231, 198
+  size: 398, 364
+  orig: 499, 445
+  offset: 37, 41
+  index: -1
+6/boom_020
+  rotate: false
+  xy: 0, 0
+  size: 177, 167
+  orig: 499, 445
+  offset: 121, 151
+  index: -1
+fx_guanban1
+  rotate: false
+  xy: 701, 148
+  size: 50, 50
+  orig: 64, 64
+  offset: 7, 7
+  index: -1
+
+dilei62.png
+size: 1568,388
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+6/boom_012
+  rotate: true
+  xy: 348, 4
+  size: 382, 348
+  orig: 499, 445
+  offset: 51, 64
+  index: -1
+6/boom_014
+  rotate: true
+  xy: 0, 0
+  size: 386, 346
+  orig: 499, 445
+  offset: 49, 68
+  index: -1
+6/boom_016
+  rotate: true
+  xy: 698, 3
+  size: 383, 347
+  orig: 499, 445
+  offset: 53, 66
+  index: -1
+6/boom_017
+  rotate: false
+  xy: 1047, 25
+  size: 290, 361
+  orig: 499, 445
+  offset: 66, 52
+  index: -1
+6/boom_019
+  rotate: false
+  xy: 1339, 10
+  size: 228, 376
+  orig: 499, 445
+  offset: 92, 24
+  index: -1

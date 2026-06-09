@@ -1,0 +1,111 @@
+
+tubiao_zhujiemian.png
+size: 300,376
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+img/00000
+  rotate: false
+  xy: 200, 2
+  size: 97, 80
+  orig: 144, 134
+  offset: 24, 15
+  index: -1
+img/00001
+  rotate: false
+  xy: 2, 12
+  size: 97, 78
+  orig: 144, 134
+  offset: 24, 17
+  index: -1
+img/00002
+  rotate: false
+  xy: 101, 89
+  size: 97, 76
+  orig: 144, 134
+  offset: 24, 19
+  index: -1
+img/00003
+  rotate: false
+  xy: 2, 92
+  size: 97, 75
+  orig: 144, 134
+  offset: 24, 20
+  index: -1
+img/00004
+  rotate: false
+  xy: 101, 167
+  size: 97, 71
+  orig: 144, 134
+  offset: 24, 23
+  index: -1
+img/00005
+  rotate: false
+  xy: 2, 169
+  size: 97, 69
+  orig: 144, 134
+  offset: 24, 25
+  index: -1
+img/00006
+  rotate: false
+  xy: 200, 237
+  size: 97, 67
+  orig: 144, 134
+  offset: 24, 27
+  index: -1
+img/00007
+  rotate: false
+  xy: 200, 306
+  size: 97, 65
+  orig: 144, 134
+  offset: 24, 28
+  index: -1
+img/00008
+  rotate: false
+  xy: 2, 240
+  size: 97, 65
+  orig: 144, 134
+  offset: 24, 28
+  index: -1
+img/00009
+  rotate: false
+  xy: 2, 307
+  size: 97, 64
+  orig: 144, 134
+  offset: 24, 28
+  index: -1
+img/00010
+  rotate: false
+  xy: 101, 307
+  size: 97, 64
+  orig: 144, 134
+  offset: 24, 28
+  index: -1
+img/00011
+  rotate: false
+  xy: 101, 240
+  size: 97, 65
+  orig: 144, 134
+  offset: 24, 28
+  index: -1
+img/00012
+  rotate: false
+  xy: 200, 163
+  size: 95, 72
+  orig: 144, 134
+  offset: 25, 21
+  index: -1
+img/00013
+  rotate: false
+  xy: 200, 84
+  size: 97, 77
+  orig: 144, 134
+  offset: 24, 17
+  index: -1
+img/00014
+  rotate: false
+  xy: 101, 8
+  size: 97, 79
+  orig: 144, 134
+  offset: 24, 16
+  index: -1

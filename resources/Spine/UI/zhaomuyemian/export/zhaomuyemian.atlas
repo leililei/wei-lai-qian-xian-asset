@@ -1,0 +1,111 @@
+
+zhaomuyemian.png
+size: 504,272
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+glow
+  rotate: false
+  xy: 163, 164
+  size: 102, 103
+  orig: 112, 111
+  offset: 5, 4
+  index: -1
+n1/n1_00000
+  rotate: true
+  xy: 267, 233
+  size: 34, 163
+  orig: 128, 256
+  offset: 47, 48
+  index: -1
+n1/n1_00001
+  rotate: true
+  xy: 267, 197
+  size: 34, 163
+  orig: 128, 256
+  offset: 47, 47
+  index: -1
+n1/n1_00002
+  rotate: true
+  xy: 267, 161
+  size: 34, 163
+  orig: 128, 256
+  offset: 47, 47
+  index: -1
+n1/n1_00003
+  rotate: true
+  xy: 250, 57
+  size: 32, 164
+  orig: 128, 256
+  offset: 48, 46
+  index: -1
+n1/n1_00004
+  rotate: true
+  xy: 312, 23
+  size: 32, 162
+  orig: 128, 256
+  offset: 48, 46
+  index: -1
+n1/n1_00005
+  rotate: false
+  xy: 468, 105
+  size: 33, 162
+  orig: 128, 256
+  offset: 48, 46
+  index: -1
+n1/n1_00006
+  rotate: true
+  xy: 148, 22
+  size: 33, 162
+  orig: 128, 256
+  offset: 48, 47
+  index: -1
+n1/n1_00007
+  rotate: true
+  xy: 250, 126
+  size: 33, 164
+  orig: 128, 256
+  offset: 48, 46
+  index: -1
+n1/n1_00008
+  rotate: true
+  xy: 250, 91
+  size: 33, 164
+  orig: 128, 256
+  offset: 48, 46
+  index: -1
+n1/n1_00009
+  rotate: false
+  xy: 432, 105
+  size: 34, 162
+  orig: 128, 256
+  offset: 47, 48
+  index: -1
+x2
+  rotate: false
+  xy: 2, 133
+  size: 159, 134
+  orig: 182, 176
+  offset: 12, 25
+  index: -1
+x3
+  rotate: false
+  xy: 2, 11
+  size: 144, 120
+  orig: 158, 126
+  offset: 7, 3
+  index: -1
+xiangzi
+  rotate: false
+  xy: 163, 78
+  size: 85, 84
+  orig: 89, 87
+  offset: 2, 1
+  index: -1
+zm_pr_jdt01
+  rotate: false
+  xy: 148, 2
+  size: 150, 18
+  orig: 150, 18
+  offset: 0, 0
+  index: -1

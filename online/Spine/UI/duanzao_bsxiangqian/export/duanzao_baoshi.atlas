@@ -1,0 +1,69 @@
+
+duanzao_baoshi.png
+size: 588,296
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+img/00000
+  rotate: false
+  xy: 440, 14
+  size: 59, 58
+  orig: 170, 168
+  offset: 55, 56
+  index: -1
+img/00001
+  rotate: false
+  xy: 461, 74
+  size: 93, 92
+  orig: 170, 168
+  offset: 38, 39
+  index: -1
+img/00002
+  rotate: false
+  xy: 461, 168
+  size: 123, 124
+  orig: 170, 168
+  offset: 23, 23
+  index: -1
+img/00003
+  rotate: false
+  xy: 307, 8
+  size: 131, 131
+  orig: 170, 168
+  offset: 19, 19
+  index: -1
+img/00004
+  rotate: true
+  xy: 167, 2
+  size: 137, 138
+  orig: 170, 168
+  offset: 16, 16
+  index: -1
+img/00005
+  rotate: false
+  xy: 314, 147
+  size: 145, 145
+  orig: 170, 168
+  offset: 12, 12
+  index: -1
+img/00006
+  rotate: false
+  xy: 161, 141
+  size: 151, 151
+  orig: 170, 168
+  offset: 9, 9
+  index: -1
+img/00007
+  rotate: false
+  xy: 2, 134
+  size: 157, 158
+  orig: 170, 168
+  offset: 6, 6
+  index: -1
+img/00008
+  rotate: false
+  xy: 2, 9
+  size: 163, 123
+  orig: 170, 168
+  offset: 3, 43
+  index: -1

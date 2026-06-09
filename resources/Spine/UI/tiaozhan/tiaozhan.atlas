@@ -1,0 +1,27 @@
+
+tiaozhan.png
+size: 304,110
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+png/cz_text_tz
+  rotate: true
+  xy: 252, 11
+  size: 97, 50
+  orig: 100, 52
+  offset: 1, 1
+  index: -1
+png/diqiu
+  rotate: true
+  xy: 150, 5
+  size: 103, 100
+  orig: 106, 106
+  offset: 1, 1
+  index: -1
+png/kuang
+  rotate: false
+  xy: 2, 2
+  size: 146, 106
+  orig: 146, 106
+  offset: 0, 0
+  index: -1

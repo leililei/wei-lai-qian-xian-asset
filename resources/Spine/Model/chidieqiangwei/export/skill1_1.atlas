@@ -1,0 +1,13 @@
+
+skill1_1.png
+size: 28,32
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+fx_heidong
+  rotate: false
+  xy: 2, 2
+  size: 24, 28
+  orig: 102, 102
+  offset: 37, 38
+  index: -1

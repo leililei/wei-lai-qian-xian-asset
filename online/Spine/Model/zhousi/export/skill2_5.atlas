@@ -1,0 +1,118 @@
+
+skill2_5.png
+size: 208,268
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+images/effect/gy100
+  rotate: false
+  xy: 129, 3
+  size: 17, 18
+  orig: 18, 18
+  offset: 1, 0
+  index: -1
+images/effect/gyj0000
+  rotate: true
+  xy: 77, 66
+  size: 15, 11
+  orig: 18, 13
+  offset: 1, 1
+  index: -1
+images/effect/lz2
+  rotate: true
+  xy: 148, 204
+  size: 62, 55
+  orig: 118, 113
+  offset: 27, 29
+  index: -1
+images/effect/ql01
+  rotate: false
+  xy: 90, 62
+  size: 34, 37
+  orig: 70, 110
+  offset: 13, 68
+  index: -1
+images/effect/ql03
+  rotate: true
+  xy: 141, 112
+  size: 38, 64
+  orig: 70, 110
+  offset: 8, 41
+  index: -1
+images/effect/ql05
+  rotate: false
+  xy: 36, 9
+  size: 39, 72
+  orig: 70, 110
+  offset: 8, 33
+  index: -1
+images/effect/ql07
+  rotate: false
+  xy: 2, 2
+  size: 32, 79
+  orig: 70, 110
+  offset: 11, 25
+  index: -1
+images/effect/ql09
+  rotate: false
+  xy: 97, 101
+  size: 42, 85
+  orig: 70, 110
+  offset: 13, 18
+  index: -1
+images/effect/ql11
+  rotate: true
+  xy: 2, 136
+  size: 50, 93
+  orig: 70, 110
+  offset: 16, 9
+  index: -1
+images/effect/ql13
+  rotate: true
+  xy: 2, 83
+  size: 51, 86
+  orig: 70, 110
+  offset: 11, 8
+  index: -1
+images/effect/ql15
+  rotate: true
+  xy: 129, 23
+  size: 35, 71
+  orig: 70, 110
+  offset: 2, 11
+  index: -1
+images/effect/ql17
+  rotate: true
+  xy: 148, 10
+  size: 11, 42
+  orig: 70, 110
+  offset: 3, 8
+  index: -1
+images/effect/sgy00
+  rotate: false
+  xy: 148, 152
+  size: 53, 50
+  orig: 62, 58
+  offset: 4, 4
+  index: -1
+images/effect/sgy02
+  rotate: false
+  xy: 141, 60
+  size: 53, 50
+  orig: 62, 58
+  offset: 4, 4
+  index: -1
+images/effect/sgy04
+  rotate: true
+  xy: 77, 5
+  size: 53, 50
+  orig: 62, 58
+  offset: 4, 4
+  index: -1
+images/effect/yun1
+  rotate: false
+  xy: 2, 188
+  size: 144, 78
+  orig: 156, 102
+  offset: 7, 18
+  index: -1

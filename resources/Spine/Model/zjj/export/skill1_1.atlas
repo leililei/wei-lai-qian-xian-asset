@@ -1,0 +1,48 @@
+
+skill1_1.png
+size: 408,288
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+quantou_00
+  rotate: true
+  xy: 166, 139
+  size: 145, 146
+  orig: 203, 197
+  offset: 29, 24
+  index: -1
+quantou_01
+  rotate: true
+  xy: 314, 181
+  size: 103, 91
+  orig: 203, 197
+  offset: 56, 54
+  index: -1
+quantou_02
+  rotate: false
+  xy: 2, 2
+  size: 161, 140
+  orig: 203, 197
+  offset: 29, 35
+  index: -1
+quantou_03
+  rotate: false
+  xy: 2, 144
+  size: 162, 140
+  orig: 203, 197
+  offset: 28, 35
+  index: -1
+quantou_04
+  rotate: false
+  xy: 165, 26
+  size: 113, 111
+  orig: 203, 197
+  offset: 52, 47
+  index: -1
+quantou_05
+  rotate: true
+  xy: 280, 26
+  size: 111, 110
+  orig: 203, 197
+  offset: 54, 48
+  index: -1

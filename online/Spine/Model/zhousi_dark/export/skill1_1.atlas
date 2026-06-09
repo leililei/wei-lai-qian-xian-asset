@@ -1,0 +1,181 @@
+
+skill1_1.png
+size: 156,932
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+images/effect/00000
+  rotate: false
+  xy: 2, 325
+  size: 80, 80
+  orig: 80, 80
+  offset: 0, 0
+  index: -1
+images/effect/dilie2_00075
+  rotate: false
+  xy: 2, 850
+  size: 123, 80
+  orig: 128, 82
+  offset: 0, 0
+  index: -1
+images/effect/guangquan1_00062
+  rotate: true
+  xy: 105, 404
+  size: 79, 39
+  orig: 118, 67
+  offset: 19, 4
+  index: -1
+images/effect/guangquan1_00063
+  rotate: true
+  xy: 108, 584
+  size: 83, 41
+  orig: 118, 67
+  offset: 17, 4
+  index: -1
+images/effect/guangquan1_00064
+  rotate: true
+  xy: 108, 669
+  size: 87, 43
+  orig: 118, 67
+  offset: 15, 4
+  index: -1
+images/effect/guangquan1_00065
+  rotate: true
+  xy: 108, 758
+  size: 90, 45
+  orig: 118, 67
+  offset: 14, 4
+  index: -1
+images/effect/guangquan1_00066
+  rotate: false
+  xy: 2, 470
+  size: 101, 63
+  orig: 118, 67
+  offset: 12, 4
+  index: -1
+images/effect/guangquan1_00067
+  rotate: false
+  xy: 2, 535
+  size: 102, 63
+  orig: 118, 67
+  offset: 11, 4
+  index: -1
+images/effect/guangquan1_00068
+  rotate: false
+  xy: 2, 786
+  size: 104, 62
+  orig: 118, 67
+  offset: 10, 4
+  index: -1
+images/effect/guangquan1_00069
+  rotate: false
+  xy: 2, 724
+  size: 104, 60
+  orig: 118, 67
+  offset: 11, 4
+  index: -1
+images/effect/guangquan1_00070
+  rotate: false
+  xy: 2, 662
+  size: 104, 60
+  orig: 118, 67
+  offset: 11, 4
+  index: -1
+images/effect/guangquan1_00071
+  rotate: false
+  xy: 2, 600
+  size: 104, 60
+  orig: 118, 67
+  offset: 11, 4
+  index: -1
+images/effect/guangquan1_00072
+  rotate: true
+  xy: 106, 485
+  size: 97, 48
+  orig: 118, 67
+  offset: 10, 4
+  index: -1
+images/effect/shandian1_00000
+  rotate: false
+  xy: 2, 264
+  size: 80, 59
+  orig: 89, 78
+  offset: 6, 13
+  index: -1
+images/effect/shandian1_00001
+  rotate: false
+  xy: 2, 407
+  size: 83, 61
+  orig: 89, 78
+  offset: 5, 13
+  index: -1
+images/effect/shandian1_00003
+  rotate: false
+  xy: 70, 10
+  size: 66, 61
+  orig: 89, 78
+  offset: 9, 11
+  index: -1
+images/effect/shandian1_00004
+  rotate: false
+  xy: 84, 269
+  size: 69, 65
+  orig: 89, 78
+  offset: 7, 9
+  index: -1
+images/effect/shandian1_00006
+  rotate: true
+  xy: 84, 204
+  size: 63, 67
+  orig: 89, 78
+  offset: 21, 8
+  index: -1
+images/effect/shandian1_00007
+  rotate: true
+  xy: 84, 336
+  size: 66, 70
+  orig: 89, 78
+  offset: 20, 7
+  index: -1
+images/effect/shandian1_00009
+  rotate: false
+  xy: 2, 132
+  size: 73, 63
+  orig: 89, 78
+  offset: 14, 7
+  index: -1
+images/effect/shandian1_00010
+  rotate: false
+  xy: 2, 197
+  size: 75, 65
+  orig: 89, 78
+  offset: 13, 6
+  index: -1
+images/effect/shandian1_00012
+  rotate: false
+  xy: 77, 73
+  size: 71, 63
+  orig: 89, 78
+  offset: 9, 4
+  index: -1
+images/effect/shandian1_00013
+  rotate: false
+  xy: 79, 138
+  size: 73, 64
+  orig: 89, 78
+  offset: 8, 4
+  index: -1
+images/effect/shandian1_00014
+  rotate: false
+  xy: 2, 2
+  size: 65, 63
+  orig: 89, 78
+  offset: 9, 4
+  index: -1
+images/effect/shandian1_00015
+  rotate: false
+  xy: 2, 67
+  size: 66, 63
+  orig: 89, 78
+  offset: 8, 4
+  index: -1

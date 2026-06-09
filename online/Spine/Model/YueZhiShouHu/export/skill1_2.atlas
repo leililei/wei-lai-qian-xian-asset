@@ -1,0 +1,55 @@
+
+skill1_2.png
+size: 592,180
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+skill1_effect/FanWeiDiCeng_loop/00
+  rotate: false
+  xy: 332, 91
+  size: 169, 87
+  orig: 179, 101
+  offset: 8, 4
+  index: -1
+skill1_effect/FanWeiDiCeng_loop/02
+  rotate: false
+  xy: 2, 2
+  size: 165, 85
+  orig: 179, 101
+  offset: 8, 5
+  index: -1
+skill1_effect/FanWeiDiCeng_loop/04
+  rotate: false
+  xy: 2, 89
+  size: 167, 89
+  orig: 179, 101
+  offset: 4, 5
+  index: -1
+skill1_effect/FanWeiDiCeng_loop/06
+  rotate: true
+  xy: 503, 16
+  size: 162, 86
+  orig: 179, 101
+  offset: 8, 5
+  index: -1
+skill1_effect/FanWeiDiCeng_loop/08
+  rotate: false
+  xy: 332, 4
+  size: 168, 85
+  orig: 179, 101
+  offset: 8, 5
+  index: -1
+skill1_effect/FanWeiDiCeng_loop/10
+  rotate: false
+  xy: 169, 2
+  size: 160, 85
+  orig: 179, 101
+  offset: 8, 5
+  index: -1
+skill1_effect/FanWeiDiCeng_loop/12
+  rotate: false
+  xy: 171, 90
+  size: 159, 88
+  orig: 179, 101
+  offset: 8, 2
+  index: -1

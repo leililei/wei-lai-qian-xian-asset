@@ -1,0 +1,111 @@
+
+hexin_fen.png
+size: 648,388
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+img/00000
+  rotate: false
+  xy: 518, 258
+  size: 127, 125
+  orig: 180, 180
+  offset: 27, 28
+  index: -1
+img/00001
+  rotate: false
+  xy: 2, 132
+  size: 127, 125
+  orig: 180, 180
+  offset: 27, 28
+  index: -1
+img/00002
+  rotate: false
+  xy: 2, 259
+  size: 127, 124
+  orig: 180, 180
+  offset: 27, 28
+  index: -1
+img/00003
+  rotate: false
+  xy: 131, 259
+  size: 127, 124
+  orig: 180, 180
+  offset: 27, 28
+  index: -1
+img/00004
+  rotate: true
+  xy: 2, 4
+  size: 126, 127
+  orig: 180, 180
+  offset: 28, 27
+  index: -1
+img/00005
+  rotate: true
+  xy: 131, 4
+  size: 126, 127
+  orig: 180, 180
+  offset: 28, 27
+  index: -1
+img/00006
+  rotate: true
+  xy: 131, 132
+  size: 125, 127
+  orig: 180, 180
+  offset: 28, 27
+  index: -1
+img/00007
+  rotate: true
+  xy: 260, 132
+  size: 125, 127
+  orig: 180, 180
+  offset: 28, 27
+  index: -1
+img/00008
+  rotate: true
+  xy: 389, 132
+  size: 125, 127
+  orig: 180, 180
+  offset: 28, 27
+  index: -1
+img/00009
+  rotate: true
+  xy: 260, 259
+  size: 124, 127
+  orig: 180, 180
+  offset: 29, 27
+  index: -1
+img/00010
+  rotate: true
+  xy: 389, 259
+  size: 124, 127
+  orig: 180, 180
+  offset: 29, 27
+  index: -1
+img/00011
+  rotate: true
+  xy: 260, 4
+  size: 126, 127
+  orig: 180, 180
+  offset: 28, 27
+  index: -1
+img/00012
+  rotate: false
+  xy: 389, 4
+  size: 127, 126
+  orig: 180, 180
+  offset: 27, 27
+  index: -1
+img/00013
+  rotate: false
+  xy: 518, 2
+  size: 127, 126
+  orig: 180, 180
+  offset: 27, 27
+  index: -1
+img/00014
+  rotate: false
+  xy: 518, 130
+  size: 127, 126
+  orig: 180, 180
+  offset: 27, 27
+  index: -1

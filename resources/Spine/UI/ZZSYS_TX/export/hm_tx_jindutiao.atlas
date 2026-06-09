@@ -1,0 +1,76 @@
+
+hm_tx_jindutiao.png
+size: 624,172
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+texiao/xueliao/xuetiao_00000
+  rotate: false
+  xy: 2, 155
+  size: 619, 15
+  orig: 720, 128
+  offset: 69, 61
+  index: -1
+texiao/xueliao/xuetiao_00001
+  rotate: false
+  xy: 2, 138
+  size: 619, 15
+  orig: 720, 128
+  offset: 69, 61
+  index: -1
+texiao/xueliao/xuetiao_00002
+  rotate: false
+  xy: 2, 121
+  size: 619, 15
+  orig: 720, 128
+  offset: 69, 61
+  index: -1
+texiao/xueliao/xuetiao_00003
+  rotate: false
+  xy: 2, 104
+  size: 619, 15
+  orig: 720, 128
+  offset: 69, 61
+  index: -1
+texiao/xueliao/xuetiao_00004
+  rotate: false
+  xy: 2, 87
+  size: 619, 15
+  orig: 720, 128
+  offset: 69, 61
+  index: -1
+texiao/xueliao/xuetiao_00005
+  rotate: false
+  xy: 2, 70
+  size: 619, 15
+  orig: 720, 128
+  offset: 69, 61
+  index: -1
+texiao/xueliao/xuetiao_00006
+  rotate: false
+  xy: 2, 53
+  size: 619, 15
+  orig: 720, 128
+  offset: 69, 61
+  index: -1
+texiao/xueliao/xuetiao_00007
+  rotate: false
+  xy: 2, 36
+  size: 619, 15
+  orig: 720, 128
+  offset: 69, 61
+  index: -1
+texiao/xueliao/xuetiao_00008
+  rotate: false
+  xy: 2, 19
+  size: 619, 15
+  orig: 720, 128
+  offset: 69, 61
+  index: -1
+texiao/xueliao/xuetiao_00009
+  rotate: false
+  xy: 2, 2
+  size: 619, 15
+  orig: 720, 128
+  offset: 69, 61
+  index: -1

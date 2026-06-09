@@ -1,0 +1,375 @@
+
+yuezhan.png
+size: 1004,968
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+first/yuezhan/highlv/bian/downnor/00002
+  rotate: false
+  xy: 437, 224
+  size: 450, 109
+  orig: 514, 172
+  offset: 30, 28
+  index: -1
+first/yuezhan/highlv/bian/downnor/00004
+  rotate: false
+  xy: 433, 113
+  size: 450, 109
+  orig: 514, 172
+  offset: 29, 28
+  index: -1
+first/yuezhan/highlv/bian/downnor/00005
+  rotate: false
+  xy: 2, 2
+  size: 451, 109
+  orig: 514, 172
+  offset: 28, 28
+  index: -1
+first/yuezhan/highlv/bian/downnor/00006
+  rotate: false
+  xy: 455, 2
+  size: 451, 109
+  orig: 514, 172
+  offset: 29, 28
+  index: -1
+first/yuezhan/middlelv/downadd/00000
+  rotate: false
+  xy: 2, 114
+  size: 429, 109
+  orig: 482, 154
+  offset: 23, 16
+  index: -1
+first/yuezhan/middlelv/downadd/00001
+  rotate: false
+  xy: 2, 525
+  size: 419, 108
+  orig: 482, 154
+  offset: 23, 19
+  index: -1
+first/yuezhan/middlelv/downadd/00002
+  rotate: true
+  xy: 831, 554
+  size: 411, 108
+  orig: 482, 154
+  offset: 32, 17
+  index: -1
+first/yuezhan/middlelv/downadd/00003
+  rotate: false
+  xy: 422, 335
+  size: 421, 108
+  orig: 482, 154
+  offset: 32, 17
+  index: -1
+first/yuezhan/middlelv/downadd/00004
+  rotate: true
+  xy: 889, 125
+  size: 427, 112
+  orig: 482, 154
+  offset: 23, 14
+  index: -1
+first/yuezhan/middlelv/downadd/00009
+  rotate: false
+  xy: 423, 445
+  size: 429, 107
+  orig: 482, 154
+  offset: 23, 18
+  index: -1
+first/yuezhan/middlelv/downadd/00010
+  rotate: false
+  xy: 2, 415
+  size: 418, 108
+  orig: 482, 154
+  offset: 25, 18
+  index: -1
+first/yuezhan/middlelv/downadd/00011
+  rotate: false
+  xy: 2, 225
+  size: 433, 108
+  orig: 482, 154
+  offset: 22, 17
+  index: -1
+first/yuezhan/middlelv/upadd/00000
+  rotate: false
+  xy: 618, 938
+  size: 150, 27
+  orig: 482, 154
+  offset: 39, 24
+  index: -1
+first/yuezhan/middlelv/upadd/00001
+  rotate: false
+  xy: 420, 781
+  size: 375, 49
+  orig: 482, 154
+  offset: 36, 18
+  index: -1
+first/yuezhan/middlelv/upadd/00002
+  rotate: false
+  xy: 409, 832
+  size: 420, 39
+  orig: 482, 154
+  offset: 25, 23
+  index: -1
+first/yuezhan/middlelv/upadd/00003
+  rotate: false
+  xy: 400, 873
+  size: 402, 32
+  orig: 482, 154
+  offset: 43, 24
+  index: -1
+first/yuezhan/middlelv/upadd/00004
+  rotate: false
+  xy: 2, 879
+  size: 396, 30
+  orig: 482, 154
+  offset: 49, 26
+  index: -1
+first/yuezhan/middlelv/upadd/00005
+  rotate: false
+  xy: 413, 907
+  size: 410, 29
+  orig: 482, 154
+  offset: 40, 27
+  index: -1
+first/yuezhan/middlelv/upadd/00006
+  rotate: false
+  xy: 2, 911
+  size: 409, 27
+  orig: 482, 154
+  offset: 36, 29
+  index: -1
+first/yuezhan/middlelv/upadd/00007
+  rotate: false
+  xy: 2, 834
+  size: 405, 37
+  orig: 482, 154
+  offset: 37, 23
+  index: -1
+first/yuezhan/middlelv/upadd/00008
+  rotate: false
+  xy: 2, 635
+  size: 423, 81
+  orig: 482, 154
+  offset: 29, 29
+  index: -1
+first/yuezhan/middlelv/upadd/00009
+  rotate: false
+  xy: 2, 951
+  size: 206, 14
+  orig: 482, 154
+  offset: 184, 32
+  index: -1
+first/yuezhan/middlelv/upadd/00010
+  rotate: false
+  xy: 427, 628
+  size: 362, 88
+  orig: 482, 154
+  offset: 75, 33
+  index: -1
+first/yuezhan/middlelv/upadd/00011
+  rotate: false
+  xy: 2, 726
+  size: 357, 61
+  orig: 482, 154
+  offset: 53, 9
+  index: -1
+first/yuezhan/middlelv/upadd/00014
+  rotate: false
+  xy: 2, 789
+  size: 416, 41
+  orig: 482, 154
+  offset: 28, 89
+  index: -1
+first/yuezhan/middlelv/upadd/00017
+  rotate: false
+  xy: 210, 940
+  size: 406, 25
+  orig: 482, 154
+  offset: 46, 94
+  index: -1
+first/yuezhan/middlelv/upadd/00018
+  rotate: false
+  xy: 361, 718
+  size: 391, 61
+  orig: 482, 154
+  offset: 48, 80
+  index: -1
+
+yuezhan2.png
+size: 964,1000
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+first/yuezhan/highlv/bian/downnor/00009
+  rotate: true
+  xy: 815, 543
+  size: 452, 111
+  orig: 514, 172
+  offset: 28, 27
+  index: -1
+first/yuezhan/highlv/bian/upadd/00001
+  rotate: false
+  xy: 439, 55
+  size: 504, 145
+  orig: 514, 172
+  offset: 0, 12
+  index: -1
+first/yuezhan/highlv/bian/upadd/00002
+  rotate: false
+  xy: 449, 350
+  size: 493, 146
+  orig: 514, 172
+  offset: 9, 12
+  index: -1
+first/yuezhan/highlv/bian/upadd/00003
+  rotate: true
+  xy: 667, 508
+  size: 487, 146
+  orig: 514, 172
+  offset: 13, 12
+  index: -1
+first/yuezhan/highlv/bian/upadd/00004
+  rotate: true
+  xy: 149, 355
+  size: 493, 149
+  orig: 514, 172
+  offset: 11, 11
+  index: -1
+first/yuezhan/highlv/bian/upadd/00005
+  rotate: true
+  xy: 516, 498
+  size: 497, 149
+  orig: 514, 172
+  offset: 8, 10
+  index: -1
+first/yuezhan/highlv/bian/upadd/00006
+  rotate: true
+  xy: 300, 337
+  size: 511, 147
+  orig: 514, 172
+  offset: 0, 11
+  index: -1
+first/yuezhan/highlv/bian/upadd/00007
+  rotate: false
+  xy: 2, 850
+  size: 512, 145
+  orig: 514, 172
+  offset: 0, 12
+  index: -1
+first/yuezhan/highlv/bian/upadd/00008
+  rotate: true
+  xy: 2, 336
+  size: 512, 145
+  orig: 514, 172
+  offset: 2, 12
+  index: -1
+first/yuezhan/highlv/bian/upadd/00009
+  rotate: false
+  xy: 449, 202
+  size: 511, 146
+  orig: 514, 172
+  offset: 0, 13
+  index: -1
+first/yuezhan/middlelv/downadd/00006
+  rotate: false
+  xy: 2, 113
+  size: 435, 109
+  orig: 482, 154
+  offset: 20, 16
+  index: -1
+first/yuezhan/middlelv/downadd/00007
+  rotate: false
+  xy: 2, 224
+  size: 437, 110
+  orig: 482, 154
+  offset: 20, 15
+  index: -1
+first/yuezhan/middlelv/downadd/00008
+  rotate: false
+  xy: 2, 2
+  size: 433, 109
+  orig: 482, 154
+  offset: 21, 16
+  index: -1
+
+yuezhan3.png
+size: 960,676
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+first/yuezhan/highlv/bian/downnor/00000
+  rotate: false
+  xy: 2, 126
+  size: 450, 111
+  orig: 514, 172
+  offset: 30, 27
+  index: -1
+first/yuezhan/highlv/bian/downnor/00001
+  rotate: false
+  xy: 505, 339
+  size: 451, 110
+  orig: 514, 172
+  offset: 30, 27
+  index: -1
+first/yuezhan/highlv/bian/downnor/00003
+  rotate: false
+  xy: 504, 227
+  size: 451, 110
+  orig: 514, 172
+  offset: 28, 28
+  index: -1
+first/yuezhan/highlv/bian/downnor/00007
+  rotate: false
+  xy: 454, 116
+  size: 450, 109
+  orig: 514, 172
+  offset: 30, 28
+  index: -1
+first/yuezhan/highlv/bian/downnor/00008
+  rotate: false
+  xy: 506, 451
+  size: 452, 110
+  orig: 514, 172
+  offset: 28, 27
+  index: -1
+first/yuezhan/highlv/bian/downnor/00010
+  rotate: false
+  xy: 506, 563
+  size: 452, 111
+  orig: 514, 172
+  offset: 29, 27
+  index: -1
+first/yuezhan/highlv/bian/downnor/00011
+  rotate: false
+  xy: 2, 13
+  size: 450, 111
+  orig: 514, 172
+  offset: 30, 27
+  index: -1
+first/yuezhan/highlv/bian/upadd/00000
+  rotate: false
+  xy: 2, 384
+  size: 501, 144
+  orig: 514, 172
+  offset: 0, 14
+  index: -1
+first/yuezhan/highlv/bian/upadd/00010
+  rotate: false
+  xy: 2, 530
+  size: 502, 144
+  orig: 514, 172
+  offset: 0, 13
+  index: -1
+first/yuezhan/highlv/bian/upadd/00011
+  rotate: false
+  xy: 2, 239
+  size: 500, 143
+  orig: 514, 172
+  offset: 0, 15
+  index: -1
+first/yuezhan/middlelv/downadd/00005
+  rotate: false
+  xy: 454, 2
+  size: 428, 112
+  orig: 482, 154
+  offset: 21, 14
+  index: -1

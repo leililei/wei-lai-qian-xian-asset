@@ -1,0 +1,76 @@
+
+skill2_3.png
+size: 1284,248
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+00001
+  rotate: false
+  xy: 2, 6
+  size: 256, 237
+  orig: 566, 526
+  offset: 152, 146
+  index: -1
+eye_moo_t_fir_dx5_02
+  rotate: false
+  xy: 480, 2
+  size: 98, 100
+  orig: 102, 102
+  offset: 2, 1
+  index: -1
+guangyunag_0000
+  rotate: false
+  xy: 661, 36
+  size: 64, 66
+  orig: 247, 247
+  offset: 91, 91
+  index: -1
+shanguang_0000
+  rotate: false
+  xy: 260, 25
+  size: 218, 218
+  orig: 576, 576
+  offset: 179, 179
+  index: -1
+xuqia_0001
+  rotate: false
+  xy: 892, 4
+  size: 120, 239
+  orig: 456, 456
+  offset: 277, 150
+  index: -1
+xuqia_0003
+  rotate: true
+  xy: 480, 104
+  size: 139, 270
+  orig: 456, 456
+  offset: 253, 110
+  index: -1
+xuqia_0005
+  rotate: false
+  xy: 752, 18
+  size: 138, 225
+  orig: 456, 456
+  offset: 250, 109
+  index: -1
+xuqia_0007
+  rotate: false
+  xy: 1014, 60
+  size: 142, 183
+  orig: 456, 456
+  offset: 239, 101
+  index: -1
+xuqia_0009
+  rotate: true
+  xy: 1158, 113
+  size: 130, 122
+  orig: 456, 456
+  offset: 235, 99
+  index: -1
+xuqia_0011
+  rotate: true
+  xy: 580, 17
+  size: 85, 79
+  orig: 456, 456
+  offset: 241, 103
+  index: -1

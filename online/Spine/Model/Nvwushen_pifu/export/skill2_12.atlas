@@ -1,0 +1,153 @@
+
+skill2_12.png
+size: 684,520
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+tx/hero_1033_g
+  rotate: true
+  xy: 260, 318
+  size: 200, 202
+  orig: 200, 203
+  offset: 0, 0
+  index: -1
+tx/hero_1033_guang
+  rotate: false
+  xy: 594, 346
+  size: 78, 78
+  orig: 90, 91
+  offset: 6, 6
+  index: -1
+tx/hero_1033_qifen
+  rotate: true
+  xy: 2, 6
+  size: 512, 256
+  orig: 512, 256
+  offset: 0, 0
+  index: -1
+tx/hero_1033_xuli11_02
+  rotate: false
+  xy: 674, 511
+  size: 8, 7
+  orig: 256, 256
+  offset: 155, 148
+  index: -1
+tx/hero_1033_xuli11_03
+  rotate: false
+  xy: 390, 74
+  size: 52, 37
+  orig: 256, 256
+  offset: 128, 136
+  index: -1
+tx/hero_1033_xuli11_05
+  rotate: false
+  xy: 591, 234
+  size: 89, 110
+  orig: 256, 256
+  offset: 99, 64
+  index: -1
+tx/hero_1033_xuli11_07
+  rotate: false
+  xy: 455, 140
+  size: 123, 123
+  orig: 256, 256
+  offset: 67, 64
+  index: -1
+tx/hero_1033_xuli11_09
+  rotate: false
+  xy: 464, 390
+  size: 128, 128
+  orig: 256, 256
+  offset: 64, 64
+  index: -1
+tx/hero_1033_xuli11_11
+  rotate: true
+  xy: 464, 265
+  size: 123, 125
+  orig: 256, 256
+  offset: 66, 67
+  index: -1
+tx/hero_1033_xuli11_13
+  rotate: true
+  xy: 260, 197
+  size: 119, 128
+  orig: 256, 256
+  offset: 66, 64
+  index: -1
+tx/hero_1033_xuli11_15
+  rotate: false
+  xy: 260, 80
+  size: 128, 115
+  orig: 256, 256
+  offset: 64, 76
+  index: -1
+tx/hero_1033_xuli11_17
+  rotate: false
+  xy: 453, 28
+  size: 113, 110
+  orig: 256, 256
+  offset: 66, 82
+  index: -1
+tx/hero_1033_xuli11_19
+  rotate: true
+  xy: 580, 126
+  size: 106, 97
+  orig: 256, 256
+  offset: 69, 89
+  index: -1
+tx/hero_1033_xuli11_21
+  rotate: false
+  xy: 568, 34
+  size: 98, 90
+  orig: 256, 256
+  offset: 71, 93
+  index: -1
+tx/hero_1033_xuli11_23
+  rotate: true
+  xy: 594, 426
+  size: 92, 78
+  orig: 256, 256
+  offset: 76, 97
+  index: -1
+tx/hero_1033_xuli11_25
+  rotate: true
+  xy: 390, 229
+  size: 87, 63
+  orig: 256, 256
+  offset: 80, 101
+  index: -1
+tx/hero_1033_xuli11_27
+  rotate: true
+  xy: 390, 152
+  size: 75, 49
+  orig: 256, 256
+  offset: 89, 102
+  index: -1
+tx/hero_1033_xuli11_28
+  rotate: false
+  xy: 390, 113
+  size: 61, 37
+  orig: 256, 256
+  offset: 102, 103
+  index: -1
+tx/hero_1033_xuli11_29
+  rotate: true
+  xy: 260, 40
+  size: 38, 36
+  orig: 256, 256
+  offset: 119, 99
+  index: -1
+tx/hero_1033_xuli11_30
+  rotate: false
+  xy: 568, 2
+  size: 33, 30
+  orig: 256, 256
+  offset: 126, 99
+  index: -1
+tx/hero_1033_xuli11_31
+  rotate: false
+  xy: 603, 16
+  size: 15, 16
+  orig: 256, 256
+  offset: 137, 104
+  index: -1

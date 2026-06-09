@@ -1,0 +1,279 @@
+
+skill1_2.png
+size: 2004,536
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+chongjiaa_0000
+  rotate: true
+  xy: 765, 107
+  size: 110, 288
+  orig: 525, 525
+  offset: 205, 82
+  index: -1
+chongjiaa_0001
+  rotate: true
+  xy: 635, 219
+  size: 116, 275
+  orig: 525, 525
+  offset: 201, 92
+  index: -1
+chongjiaa_0002
+  rotate: true
+  xy: 912, 224
+  size: 117, 262
+  orig: 525, 525
+  offset: 201, 105
+  index: -1
+chongjiaa_0003
+  rotate: true
+  xy: 351, 215
+  size: 120, 282
+  orig: 525, 525
+  offset: 201, 84
+  index: -1
+chongjiaa_0004
+  rotate: true
+  xy: 286, 55
+  size: 127, 284
+  orig: 525, 525
+  offset: 198, 82
+  index: -1
+chongjiaa_0005
+  rotate: true
+  xy: 2, 53
+  size: 129, 282
+  orig: 525, 525
+  offset: 195, 83
+  index: -1
+chongjiaa_0006
+  rotate: true
+  xy: 937, 399
+  size: 135, 226
+  orig: 525, 525
+  offset: 195, 115
+  index: -1
+chongjiaa_0007
+  rotate: true
+  xy: 1176, 224
+  size: 135, 191
+  orig: 525, 525
+  offset: 195, 110
+  index: -1
+guangyuna_0000
+  rotate: false
+  xy: 2, 184
+  size: 347, 350
+  orig: 478, 478
+  offset: 65, 63
+  index: -1
+kejiquana_0000
+  rotate: false
+  xy: 1381, 161
+  size: 173, 71
+  orig: 292, 292
+  offset: 59, 106
+  index: -1
+kejiquana_0001
+  rotate: true
+  xy: 1927, 190
+  size: 173, 70
+  orig: 292, 292
+  offset: 59, 107
+  index: -1
+kejiquana_0002
+  rotate: false
+  xy: 1556, 171
+  size: 174, 70
+  orig: 292, 292
+  offset: 59, 107
+  index: -1
+kejiquana_0003
+  rotate: false
+  xy: 1205, 149
+  size: 174, 73
+  orig: 292, 292
+  offset: 59, 104
+  index: -1
+kejiquana_0004
+  rotate: false
+  xy: 765, 30
+  size: 174, 75
+  orig: 292, 292
+  offset: 59, 102
+  index: -1
+kejiquana_0005
+  rotate: false
+  xy: 941, 31
+  size: 173, 74
+  orig: 292, 292
+  offset: 60, 102
+  index: -1
+kejiquana_0006
+  rotate: true
+  xy: 1929, 365
+  size: 169, 72
+  orig: 292, 292
+  offset: 62, 103
+  index: -1
+kejiquana_0007
+  rotate: true
+  xy: 1684, 4
+  size: 165, 72
+  orig: 292, 292
+  offset: 63, 103
+  index: -1
+kejiquana_0008
+  rotate: true
+  xy: 1926, 23
+  size: 165, 73
+  orig: 292, 292
+  offset: 63, 103
+  index: -1
+quanhh_0000
+  rotate: false
+  xy: 1485, 389
+  size: 145, 145
+  orig: 239, 239
+  offset: 94, 0
+  index: -1
+shoujia_0000
+  rotate: false
+  xy: 1661, 262
+  size: 135, 135
+  orig: 263, 263
+  offset: 64, 64
+  index: -1
+shoujia_0001
+  rotate: true
+  xy: 1369, 234
+  size: 148, 146
+  orig: 263, 263
+  offset: 63, 63
+  index: -1
+shoujia_0002
+  rotate: false
+  xy: 746, 343
+  size: 189, 191
+  orig: 263, 263
+  offset: 40, 36
+  index: -1
+shoujia_0003
+  rotate: false
+  xy: 351, 337
+  size: 197, 197
+  orig: 263, 263
+  offset: 39, 35
+  index: -1
+shoujia_0004
+  rotate: true
+  xy: 572, 17
+  size: 196, 191
+  orig: 263, 263
+  offset: 40, 43
+  index: -1
+shoujia_0005
+  rotate: true
+  xy: 550, 337
+  size: 197, 194
+  orig: 263, 263
+  offset: 43, 42
+  index: -1
+shoujia_0006
+  rotate: true
+  xy: 1632, 399
+  size: 135, 149
+  orig: 263, 263
+  offset: 64, 65
+  index: -1
+shoujia_0007
+  rotate: true
+  xy: 1165, 361
+  size: 173, 168
+  orig: 263, 263
+  offset: 63, 64
+  index: -1
+shoujia_0008
+  rotate: false
+  xy: 1412, 19
+  size: 139, 140
+  orig: 263, 263
+  offset: 62, 62
+  index: -1
+shoujia_0009
+  rotate: true
+  xy: 1517, 243
+  size: 144, 142
+  orig: 263, 263
+  offset: 59, 61
+  index: -1
+shoujia_0010
+  rotate: false
+  xy: 1264, 2
+  size: 146, 145
+  orig: 263, 263
+  offset: 58, 60
+  index: -1
+shoujia_0011
+  rotate: true
+  xy: 1335, 384
+  size: 150, 148
+  orig: 263, 263
+  offset: 55, 58
+  index: -1
+shoujia_0012
+  rotate: true
+  xy: 1798, 267
+  size: 139, 127
+  orig: 263, 263
+  offset: 53, 68
+  index: -1
+shoujia_0013
+  rotate: true
+  xy: 1798, 126
+  size: 139, 126
+  orig: 263, 263
+  offset: 51, 67
+  index: -1
+shoujia_0014
+  rotate: false
+  xy: 1783, 408
+  size: 144, 126
+  orig: 263, 263
+  offset: 48, 66
+  index: -1
+shoujia_0016
+  rotate: true
+  xy: 1553, 11
+  size: 148, 129
+  orig: 263, 263
+  offset: 46, 64
+  index: -1
+shoujia_0018
+  rotate: false
+  xy: 1055, 113
+  size: 148, 109
+  orig: 263, 263
+  offset: 46, 63
+  index: -1
+shoujia_0020
+  rotate: false
+  xy: 1116, 2
+  size: 146, 109
+  orig: 263, 263
+  offset: 47, 63
+  index: -1
+shoujia_0022
+  rotate: true
+  xy: 1758, 15
+  size: 109, 107
+  orig: 263, 263
+  offset: 84, 63
+  index: -1
+shoujia_0024
+  rotate: true
+  xy: 2, 27
+  size: 24, 107
+  orig: 263, 263
+  offset: 167, 63
+  index: -1

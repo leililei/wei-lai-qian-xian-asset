@@ -1,0 +1,90 @@
+
+skill1_1.png
+size: 1108,564
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+baocuoa_0000
+  rotate: false
+  xy: 531, 367
+  size: 199, 192
+  orig: 425, 425
+  offset: 114, 148
+  index: -1
+guangyuna_0000
+  rotate: true
+  xy: 2, 34
+  size: 525, 527
+  orig: 720, 720
+  offset: 98, 95
+  index: -1
+weixiuquan_0000
+  rotate: true
+  xy: 531, 133
+  size: 232, 107
+  orig: 368, 324
+  offset: 68, 95
+  index: -1
+weixiuquan_0002
+  rotate: false
+  xy: 873, 3
+  size: 230, 106
+  orig: 368, 324
+  offset: 70, 95
+  index: -1
+weixiuquan_0004
+  rotate: false
+  xy: 640, 217
+  size: 232, 106
+  orig: 368, 324
+  offset: 68, 95
+  index: -1
+weixiuquan_0006
+  rotate: false
+  xy: 531, 2
+  size: 229, 105
+  orig: 368, 324
+  offset: 69, 96
+  index: -1
+weixiuquan_0008
+  rotate: false
+  xy: 640, 109
+  size: 231, 106
+  orig: 368, 324
+  offset: 69, 95
+  index: -1
+weixiuquan_0010
+  rotate: true
+  xy: 874, 111
+  size: 232, 103
+  orig: 368, 324
+  offset: 68, 96
+  index: -1
+weixiuquan_0012
+  rotate: false
+  xy: 838, 453
+  size: 232, 106
+  orig: 368, 324
+  offset: 68, 94
+  index: -1
+weixiuquan_0014
+  rotate: true
+  xy: 732, 325
+  size: 234, 104
+  orig: 368, 324
+  offset: 67, 95
+  index: -1
+weixiuquan_0016
+  rotate: false
+  xy: 838, 345
+  size: 232, 106
+  orig: 368, 324
+  offset: 68, 94
+  index: -1
+weixiuquan_0018
+  rotate: true
+  xy: 979, 113
+  size: 230, 106
+  orig: 368, 324
+  offset: 68, 95
+  index: -1

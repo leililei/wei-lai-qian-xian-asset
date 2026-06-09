@@ -1,0 +1,153 @@
+
+attack.png
+size: 1272,284
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+0000
+  rotate: false
+  xy: 1037, 2
+  size: 72, 33
+  orig: 76, 34
+  offset: 2, 1
+  index: -1
+6050400101/fx_guanban1
+  rotate: false
+  xy: 1220, 191
+  size: 40, 40
+  orig: 51, 51
+  offset: 6, 5
+  index: -1
+6050400101/fx_guangxian
+  rotate: false
+  xy: 1220, 233
+  size: 49, 49
+  orig: 51, 51
+  offset: 1, 1
+  index: -1
+attack/00000
+  rotate: true
+  xy: 640, 173
+  size: 109, 158
+  orig: 784, 784
+  offset: 340, 247
+  index: -1
+attack/00002
+  rotate: false
+  xy: 1156, 25
+  size: 100, 146
+  orig: 784, 784
+  offset: 336, 248
+  index: -1
+attack/00004
+  rotate: false
+  xy: 693, 12
+  size: 108, 159
+  orig: 784, 784
+  offset: 316, 249
+  index: -1
+attack/00006
+  rotate: false
+  xy: 575, 22
+  size: 116, 149
+  orig: 784, 784
+  offset: 331, 251
+  index: -1
+attack/00008
+  rotate: false
+  xy: 435, 19
+  size: 138, 139
+  orig: 784, 784
+  offset: 330, 273
+  index: -1
+attack/00010
+  rotate: false
+  xy: 292, 8
+  size: 141, 142
+  orig: 784, 784
+  offset: 339, 271
+  index: -1
+attack/00012
+  rotate: true
+  xy: 152, 152
+  size: 130, 174
+  orig: 784, 784
+  offset: 340, 256
+  index: -1
+attack/00014
+  rotate: false
+  xy: 2, 125
+  size: 148, 157
+  orig: 784, 784
+  offset: 339, 247
+  index: -1
+attack/00016
+  rotate: false
+  xy: 154, 2
+  size: 136, 148
+  orig: 784, 784
+  offset: 352, 252
+  index: -1
+attack/00018
+  rotate: true
+  xy: 1084, 173
+  size: 109, 134
+  orig: 784, 784
+  offset: 340, 247
+  index: -1
+attack/00020
+  rotate: true
+  xy: 945, 173
+  size: 109, 137
+  orig: 784, 784
+  offset: 340, 247
+  index: -1
+attack/00022
+  rotate: true
+  xy: 800, 173
+  size: 109, 143
+  orig: 784, 784
+  offset: 340, 247
+  index: -1
+attack/00024
+  rotate: false
+  xy: 803, 23
+  size: 112, 148
+  orig: 784, 784
+  offset: 340, 247
+  index: -1
+attack/00026
+  rotate: true
+  xy: 2, 3
+  size: 120, 150
+  orig: 784, 784
+  offset: 340, 247
+  index: -1
+attack/00028
+  rotate: true
+  xy: 328, 160
+  size: 122, 149
+  orig: 784, 784
+  offset: 340, 247
+  index: -1
+attack/00030
+  rotate: false
+  xy: 917, 32
+  size: 118, 139
+  orig: 784, 784
+  offset: 340, 247
+  index: -1
+attack/00032
+  rotate: false
+  xy: 1037, 37
+  size: 117, 134
+  orig: 784, 784
+  offset: 340, 247
+  index: -1
+attack/00034
+  rotate: true
+  xy: 479, 173
+  size: 109, 159
+  orig: 784, 784
+  offset: 340, 247
+  index: -1

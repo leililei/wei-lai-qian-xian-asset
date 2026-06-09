@@ -1,0 +1,41 @@
+
+skill2_8.png
+size: 788,244
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+TX/guangyun
+  rotate: false
+  xy: 2, 2
+  size: 233, 237
+  orig: 252, 252
+  offset: 9, 5
+  index: -1
+TX/sd_l1
+  rotate: true
+  xy: 414, 174
+  size: 65, 370
+  orig: 65, 370
+  offset: 0, 0
+  index: -1
+TX/sparks_1
+  rotate: true
+  xy: 614, 44
+  size: 128, 101
+  orig: 263, 182
+  offset: 17, 10
+  index: -1
+TX/sparks_2
+  rotate: false
+  xy: 414, 3
+  size: 198, 169
+  orig: 263, 182
+  offset: 30, 4
+  index: -1
+TX/sparks_3
+  rotate: true
+  xy: 237, 13
+  size: 226, 175
+  orig: 263, 182
+  offset: 33, 2
+  index: -1

@@ -1,0 +1,118 @@
+
+zhuzai.png
+size: 1948,532
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+a0
+  rotate: false
+  xy: 661, 171
+  size: 344, 357
+  orig: 351, 357
+  offset: 7, 0
+  index: -1
+a1
+  rotate: false
+  xy: 913, 9
+  size: 70, 160
+  orig: 70, 160
+  offset: 0, 0
+  index: -1
+a10
+  rotate: false
+  xy: 467, 30
+  size: 78, 110
+  orig: 78, 110
+  offset: 0, 0
+  index: -1
+a11
+  rotate: false
+  xy: 642, 31
+  size: 92, 109
+  orig: 93, 109
+  offset: 1, 0
+  index: -1
+a12
+  rotate: false
+  xy: 376, 27
+  size: 89, 113
+  orig: 89, 113
+  offset: 0, 0
+  index: -1
+a13
+  rotate: true
+  xy: 736, 2
+  size: 167, 98
+  orig: 167, 98
+  offset: 0, 0
+  index: -1
+a14
+  rotate: false
+  xy: 985, 11
+  size: 65, 158
+  orig: 65, 158
+  offset: 0, 0
+  index: -1
+a15
+  rotate: false
+  xy: 1052, 95
+  size: 184, 77
+  orig: 185, 77
+  offset: 0, 0
+  index: -1
+a2
+  rotate: true
+  xy: 836, 5
+  size: 164, 75
+  orig: 164, 75
+  offset: 0, 0
+  index: -1
+a3
+  rotate: false
+  xy: 1052, 25
+  size: 188, 68
+  orig: 188, 68
+  offset: 0, 0
+  index: -1
+a4
+  rotate: false
+  xy: 2, 12
+  size: 372, 516
+  orig: 372, 516
+  offset: 0, 0
+  index: -1
+a5
+  rotate: true
+  xy: 376, 142
+  size: 386, 283
+  orig: 386, 283
+  offset: 0, 0
+  index: -1
+a6
+  rotate: true
+  xy: 1353, 230
+  size: 298, 292
+  orig: 298, 292
+  offset: 0, 0
+  index: -1
+a7
+  rotate: false
+  xy: 1647, 236
+  size: 298, 292
+  orig: 298, 292
+  offset: 0, 0
+  index: -1
+a8
+  rotate: true
+  xy: 1007, 174
+  size: 354, 344
+  orig: 354, 344
+  offset: 0, 0
+  index: -1
+a9
+  rotate: false
+  xy: 547, 31
+  size: 93, 109
+  orig: 93, 109
+  offset: 0, 0
+  index: -1

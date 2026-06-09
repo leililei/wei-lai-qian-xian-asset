@@ -1,0 +1,132 @@
+
+hurt.png
+size: 1392,280
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+hurt/010000
+  rotate: false
+  xy: 1053, 8
+  size: 117, 270
+  orig: 800, 800
+  offset: 337, 250
+  index: -1
+hurt/010003
+  rotate: false
+  xy: 779, 12
+  size: 142, 266
+  orig: 800, 800
+  offset: 325, 249
+  index: -1
+hurt/010006
+  rotate: false
+  xy: 487, 15
+  size: 148, 263
+  orig: 800, 800
+  offset: 292, 249
+  index: -1
+hurt/010009
+  rotate: false
+  xy: 325, 9
+  size: 160, 269
+  orig: 800, 800
+  offset: 280, 249
+  index: -1
+hurt/010012
+  rotate: false
+  xy: 2, 3
+  size: 163, 275
+  orig: 800, 800
+  offset: 281, 249
+  index: -1
+hurt/010015
+  rotate: false
+  xy: 167, 2
+  size: 156, 276
+  orig: 800, 800
+  offset: 289, 249
+  index: -1
+hurt/010018
+  rotate: false
+  xy: 637, 4
+  size: 140, 274
+  orig: 800, 800
+  offset: 303, 250
+  index: -1
+hurt/010021
+  rotate: false
+  xy: 923, 7
+  size: 128, 271
+  orig: 800, 800
+  offset: 316, 250
+  index: -1
+hurt/010024
+  rotate: false
+  xy: 1172, 8
+  size: 117, 270
+  orig: 800, 800
+  offset: 337, 250
+  index: -1
+hurt_wuqi/010000
+  rotate: true
+  xy: 1352, 157
+  size: 60, 34
+  orig: 728, 728
+  offset: 391, 379
+  index: -1
+hurt_wuqi/010003
+  rotate: true
+  xy: 1353, 219
+  size: 59, 35
+  orig: 728, 728
+  offset: 372, 369
+  index: -1
+hurt_wuqi/010006
+  rotate: true
+  xy: 1291, 144
+  size: 60, 34
+  orig: 728, 728
+  offset: 368, 371
+  index: -1
+hurt_wuqi/010009
+  rotate: false
+  xy: 1291, 243
+  size: 60, 35
+  orig: 728, 728
+  offset: 368, 373
+  index: -1
+hurt_wuqi/010012
+  rotate: false
+  xy: 1291, 206
+  size: 59, 35
+  orig: 728, 728
+  offset: 369, 376
+  index: -1
+hurt_wuqi/010015
+  rotate: false
+  xy: 1327, 121
+  size: 60, 34
+  orig: 728, 728
+  offset: 374, 378
+  index: -1
+hurt_wuqi/010018
+  rotate: false
+  xy: 1327, 50
+  size: 60, 33
+  orig: 728, 728
+  offset: 380, 379
+  index: -1
+hurt_wuqi/010021
+  rotate: true
+  xy: 1291, 82
+  size: 60, 34
+  orig: 728, 728
+  offset: 386, 379
+  index: -1
+hurt_wuqi/010024
+  rotate: false
+  xy: 1327, 85
+  size: 60, 34
+  orig: 728, 728
+  offset: 391, 379
+  index: -1

@@ -1,0 +1,111 @@
+
+beijing.png
+size: 1527,576
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+png/00000
+  rotate: false
+  xy: 871, 3
+  size: 311, 204
+  orig: 360, 212
+  offset: 12, 6
+  index: -1
+png/00001
+  rotate: false
+  xy: 584, 13
+  size: 285, 205
+  orig: 360, 212
+  offset: 12, 5
+  index: -1
+png/00002
+  rotate: false
+  xy: 1184, 2
+  size: 286, 205
+  orig: 360, 212
+  offset: 12, 5
+  index: -1
+png/00003
+  rotate: false
+  xy: 2, 39
+  size: 288, 204
+  orig: 360, 212
+  offset: 12, 6
+  index: -1
+png/00004
+  rotate: false
+  xy: 292, 26
+  size: 290, 204
+  orig: 360, 212
+  offset: 12, 6
+  index: -1
+png/00005
+  rotate: false
+  xy: 1205, 209
+  size: 291, 203
+  orig: 360, 212
+  offset: 12, 7
+  index: -1
+png/00006
+  rotate: false
+  xy: 598, 220
+  size: 293, 192
+  orig: 360, 212
+  offset: 12, 18
+  index: -1
+png/00007
+  rotate: false
+  xy: 301, 232
+  size: 295, 181
+  orig: 360, 212
+  offset: 12, 29
+  index: -1
+png/00008
+  rotate: false
+  xy: 2, 245
+  size: 297, 172
+  orig: 360, 212
+  offset: 12, 38
+  index: -1
+png/00009
+  rotate: false
+  xy: 618, 414
+  size: 300, 160
+  orig: 360, 212
+  offset: 12, 50
+  index: -1
+png/00010
+  rotate: false
+  xy: 920, 414
+  size: 301, 160
+  orig: 360, 212
+  offset: 12, 50
+  index: -1
+png/00011
+  rotate: false
+  xy: 1223, 414
+  size: 302, 160
+  orig: 360, 212
+  offset: 13, 50
+  index: -1
+png/00012
+  rotate: false
+  xy: 312, 415
+  size: 304, 159
+  orig: 360, 212
+  offset: 13, 51
+  index: -1
+png/00013
+  rotate: false
+  xy: 2, 419
+  size: 308, 155
+  orig: 360, 212
+  offset: 12, 55
+  index: -1
+png/00014
+  rotate: false
+  xy: 893, 209
+  size: 310, 203
+  orig: 360, 212
+  offset: 12, 7
+  index: -1

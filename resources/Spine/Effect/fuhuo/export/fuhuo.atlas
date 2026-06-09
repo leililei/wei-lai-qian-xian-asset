@@ -1,0 +1,200 @@
+
+fuhuo.png
+size: 968,940
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+effect_1/00000
+  rotate: true
+  xy: 584, 704
+  size: 129, 278
+  orig: 258, 592
+  offset: 64, 301
+  index: -1
+effect_1/00003
+  rotate: true
+  xy: 2, 61
+  size: 224, 527
+  orig: 258, 592
+  offset: 3, 4
+  index: -1
+effect_1/00004
+  rotate: true
+  xy: 2, 287
+  size: 214, 528
+  orig: 258, 592
+  offset: 6, 3
+  index: -1
+effect_1/00006
+  rotate: true
+  xy: 2, 503
+  size: 212, 532
+  orig: 258, 592
+  offset: 16, 0
+  index: -1
+effect_1/00009
+  rotate: true
+  xy: 532, 243
+  size: 233, 432
+  orig: 258, 592
+  offset: 6, 0
+  index: -1
+effect_1/00010
+  rotate: true
+  xy: 531, 2
+  size: 239, 414
+  orig: 258, 592
+  offset: 4, 0
+  index: -1
+effect_1/00018
+  rotate: true
+  xy: 536, 478
+  size: 224, 306
+  orig: 258, 592
+  offset: 10, 1
+  index: -1
+effect_1/00019
+  rotate: true
+  xy: 2, 724
+  size: 121, 289
+  orig: 258, 592
+  offset: 64, 20
+  index: -1
+effect_1/00020
+  rotate: true
+  xy: 293, 717
+  size: 125, 289
+  orig: 258, 592
+  offset: 62, 23
+  index: -1
+effect_1/00021
+  rotate: true
+  xy: 673, 835
+  size: 102, 202
+  orig: 258, 592
+  offset: 75, 112
+  index: -1
+effect_1/00022
+  rotate: true
+  xy: 87, 848
+  size: 89, 201
+  orig: 258, 592
+  offset: 85, 114
+  index: -1
+effect_1/00023
+  rotate: true
+  xy: 482, 844
+  size: 93, 189
+  orig: 258, 592
+  offset: 81, 116
+  index: -1
+effect_1/00024
+  rotate: true
+  xy: 290, 847
+  size: 90, 190
+  orig: 258, 592
+  offset: 84, 118
+  index: -1
+effect_1/00025
+  rotate: true
+  xy: 2, 910
+  size: 27, 83
+  orig: 258, 592
+  offset: 85, 220
+  index: -1
+
+fuhuo2.png
+size: 960,972
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+effect_1/00002
+  rotate: true
+  xy: 2, 516
+  size: 234, 526
+  orig: 258, 592
+  offset: 1, 5
+  index: -1
+effect_1/00005
+  rotate: true
+  xy: 2, 752
+  size: 217, 532
+  orig: 258, 592
+  offset: 7, 1
+  index: -1
+effect_1/00007
+  rotate: true
+  xy: 421, 255
+  size: 220, 533
+  orig: 258, 592
+  offset: 12, 0
+  index: -1
+effect_1/00008
+  rotate: true
+  xy: 2, 27
+  size: 226, 535
+  orig: 258, 592
+  offset: 9, 0
+  index: -1
+effect_1/00011
+  rotate: true
+  xy: 536, 726
+  size: 243, 416
+  orig: 258, 592
+  offset: 3, 0
+  index: -1
+effect_1/00012
+  rotate: true
+  xy: 2, 266
+  size: 248, 417
+  orig: 258, 592
+  offset: 1, 0
+  index: -1
+effect_1/00013
+  rotate: true
+  xy: 539, 2
+  size: 251, 418
+  orig: 258, 592
+  offset: 1, 0
+  index: -1
+effect_1/00017
+  rotate: true
+  xy: 530, 477
+  size: 247, 369
+  orig: 258, 592
+  offset: 3, 0
+  index: -1
+
+fuhuo3.png
+size: 916,512
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+effect_1/00001
+  rotate: true
+  xy: 2, 268
+  size: 240, 542
+  orig: 258, 592
+  offset: 1, 8
+  index: -1
+effect_1/00014
+  rotate: true
+  xy: 371, 2
+  size: 252, 363
+  orig: 258, 592
+  offset: 0, 0
+  index: -1
+effect_1/00015
+  rotate: true
+  xy: 546, 256
+  size: 252, 365
+  orig: 258, 592
+  offset: 0, 0
+  index: -1
+effect_1/00016
+  rotate: true
+  xy: 2, 15
+  size: 251, 367
+  orig: 258, 592
+  offset: 1, 0
+  index: -1

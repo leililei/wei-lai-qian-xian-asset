@@ -1,0 +1,41 @@
+
+skill2_6.png
+size: 392,80
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+effect/bat00
+  rotate: false
+  xy: 185, 2
+  size: 73, 73
+  orig: 120, 147
+  offset: 24, 59
+  index: -1
+effect/bat01
+  rotate: false
+  xy: 260, 2
+  size: 70, 73
+  orig: 120, 147
+  offset: 24, 62
+  index: -1
+effect/bat02
+  rotate: false
+  xy: 90, 24
+  size: 93, 51
+  orig: 120, 147
+  offset: 18, 47
+  index: -1
+effect/bat03
+  rotate: true
+  xy: 2, 7
+  size: 68, 86
+  orig: 120, 147
+  offset: 27, 11
+  index: -1
+effect/bat04
+  rotate: true
+  xy: 332, 5
+  size: 70, 58
+  orig: 120, 147
+  offset: 27, 52
+  index: -1

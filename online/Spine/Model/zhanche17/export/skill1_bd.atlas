@@ -1,0 +1,55 @@
+
+skill1_bd.png
+size: 352,468
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+skill1_1/qf_js_nu_jn2_ctj_mz/qf_js_nu_jn2_ctj_mz_00
+  rotate: false
+  xy: 188, 191
+  size: 98, 98
+  orig: 200, 200
+  offset: 51, 51
+  index: -1
+skill1_1/qf_js_nu_jn2_ctj_mz/qf_js_nu_jn2_ctj_mz_02
+  rotate: false
+  xy: 2, 104
+  size: 180, 180
+  orig: 200, 200
+  offset: 10, 10
+  index: -1
+skill1_1/qf_js_nu_jn2_ctj_mz/qf_js_nu_jn2_ctj_mz_06
+  rotate: false
+  xy: 2, 286
+  size: 184, 179
+  orig: 200, 200
+  offset: 15, 17
+  index: -1
+skill1_1/qf_js_nu_jn2_ctj_mz/qf_js_nu_jn2_ctj_mz_10
+  rotate: true
+  xy: 184, 4
+  size: 185, 166
+  orig: 200, 200
+  offset: 15, 32
+  index: -1
+skill1_1/qf_js_nu_jn2_ctj_mz/qf_js_nu_jn2_ctj_mz_14
+  rotate: true
+  xy: 188, 291
+  size: 174, 162
+  orig: 200, 200
+  offset: 26, 31
+  index: -1
+skill1_1/qf_js_nu_jn2_ctj_mz/qf_js_nu_jn2_ctj_mz_18
+  rotate: false
+  xy: 2, 2
+  size: 94, 100
+  orig: 200, 200
+  offset: 80, 54
+  index: -1
+skill1_1/qf_js_nu_jn2_ctj_mz/qf_js_nu_jn2_ctj_mz_22
+  rotate: true
+  xy: 288, 255
+  size: 34, 50
+  orig: 200, 200
+  offset: 81, 78
+  index: -1

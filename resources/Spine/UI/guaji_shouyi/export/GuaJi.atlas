@@ -1,0 +1,13 @@
+
+GuaJi.png
+size: 380,112
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+cz_text_gjsy
+  rotate: false
+  xy: 2, 2
+  size: 374, 108
+  orig: 382, 114
+  offset: 5, 3
+  index: -1

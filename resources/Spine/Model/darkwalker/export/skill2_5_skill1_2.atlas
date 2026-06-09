@@ -1,0 +1,27 @@
+
+skill2_5_skill1_2.png
+size: 264,96
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+TX/baoci0010003
+  rotate: false
+  xy: 2, 2
+  size: 93, 90
+  orig: 94, 90
+  offset: 0, 0
+  index: -1
+attack/sg
+  rotate: false
+  xy: 97, 7
+  size: 82, 85
+  orig: 82, 85
+  offset: 0, 0
+  index: -1
+skill/skill1_3_1
+  rotate: false
+  xy: 181, 12
+  size: 80, 80
+  orig: 80, 80
+  offset: 0, 0
+  index: -1

@@ -1,0 +1,104 @@
+
+jinbibaokai.png
+size: 800,532
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+dian/00001
+  rotate: false
+  xy: 384, 2
+  size: 136, 126
+  orig: 400, 400
+  offset: 129, 152
+  index: -1
+dian/00002
+  rotate: false
+  xy: 199, 33
+  size: 183, 156
+  orig: 400, 400
+  offset: 101, 134
+  index: -1
+dian/00003
+  rotate: true
+  xy: 635, 344
+  size: 186, 162
+  orig: 400, 400
+  offset: 107, 127
+  index: -1
+dian/00004
+  rotate: false
+  xy: 435, 356
+  size: 198, 174
+  orig: 400, 400
+  offset: 101, 117
+  index: -1
+dian/00005
+  rotate: false
+  xy: 225, 351
+  size: 208, 179
+  orig: 400, 400
+  offset: 96, 109
+  index: -1
+dian/00006
+  rotate: false
+  xy: 2, 353
+  size: 221, 177
+  orig: 400, 400
+  offset: 88, 106
+  index: -1
+dian/00007
+  rotate: true
+  xy: 2, 124
+  size: 227, 170
+  orig: 400, 400
+  offset: 86, 105
+  index: -1
+dian/00008
+  rotate: false
+  xy: 174, 191
+  size: 214, 158
+  orig: 400, 400
+  offset: 99, 109
+  index: -1
+dian/00009
+  rotate: true
+  xy: 390, 130
+  size: 219, 150
+  orig: 400, 400
+  offset: 99, 105
+  index: -1
+dian/00010
+  rotate: false
+  xy: 542, 217
+  size: 217, 125
+  orig: 400, 400
+  offset: 96, 106
+  index: -1
+dian/00011
+  rotate: false
+  xy: 2, 12
+  size: 195, 110
+  orig: 400, 400
+  offset: 98, 113
+  index: -1
+dian/00012
+  rotate: false
+  xy: 522, 5
+  size: 194, 109
+  orig: 400, 400
+  offset: 101, 105
+  index: -1
+dian/00013
+  rotate: false
+  xy: 542, 116
+  size: 196, 99
+  orig: 400, 400
+  offset: 100, 106
+  index: -1
+dian/00014
+  rotate: true
+  xy: 740, 61
+  size: 154, 44
+  orig: 400, 400
+  offset: 98, 150
+  index: -1

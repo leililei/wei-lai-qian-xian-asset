@@ -1,0 +1,118 @@
+
+wuxingrenzhe.png
+size: 980,192
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+gaojizm/00000
+  rotate: false
+  xy: 2, 62
+  size: 128, 128
+  orig: 128, 128
+  offset: 0, 0
+  index: -1
+gaojizm/wuxing/00000
+  rotate: false
+  xy: 488, 134
+  size: 175, 56
+  orig: 208, 70
+  offset: 14, 8
+  index: -1
+gaojizm/wuxing/00001
+  rotate: false
+  xy: 132, 73
+  size: 176, 57
+  orig: 208, 70
+  offset: 15, 8
+  index: -1
+gaojizm/wuxing/00002
+  rotate: false
+  xy: 310, 133
+  size: 176, 57
+  orig: 208, 70
+  offset: 16, 9
+  index: -1
+gaojizm/wuxing/00003
+  rotate: false
+  xy: 2, 2
+  size: 177, 58
+  orig: 208, 70
+  offset: 16, 9
+  index: -1
+gaojizm/wuxing/00004
+  rotate: false
+  xy: 132, 132
+  size: 176, 58
+  orig: 208, 70
+  offset: 18, 9
+  index: -1
+gaojizm/wuxing/00005
+  rotate: false
+  xy: 310, 73
+  size: 174, 58
+  orig: 208, 70
+  offset: 20, 8
+  index: -1
+gaojizm/wuxing/00006
+  rotate: false
+  xy: 181, 13
+  size: 171, 58
+  orig: 208, 70
+  offset: 22, 8
+  index: -1
+gaojizm/wuxing/00007
+  rotate: false
+  xy: 694, 15
+  size: 166, 57
+  orig: 208, 70
+  offset: 26, 8
+  index: -1
+gaojizm/wuxing/00008
+  rotate: true
+  xy: 862, 22
+  size: 168, 57
+  orig: 208, 70
+  offset: 23, 8
+  index: -1
+gaojizm/wuxing/00009
+  rotate: true
+  xy: 921, 22
+  size: 168, 57
+  orig: 208, 70
+  offset: 22, 8
+  index: -1
+gaojizm/wuxing/00010
+  rotate: false
+  xy: 354, 13
+  size: 169, 58
+  orig: 208, 70
+  offset: 19, 8
+  index: -1
+gaojizm/wuxing/00011
+  rotate: false
+  xy: 488, 73
+  size: 169, 59
+  orig: 208, 70
+  offset: 17, 7
+  index: -1
+gaojizm/wuxing/00012
+  rotate: false
+  xy: 525, 13
+  size: 167, 58
+  orig: 208, 70
+  offset: 16, 8
+  index: -1
+gaojizm/wuxing/00013
+  rotate: false
+  xy: 659, 74
+  size: 171, 57
+  orig: 208, 70
+  offset: 15, 8
+  index: -1
+gaojizm/wuxing/00014
+  rotate: false
+  xy: 665, 133
+  size: 172, 57
+  orig: 208, 70
+  offset: 15, 8
+  index: -1

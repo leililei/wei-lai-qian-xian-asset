@@ -1,0 +1,83 @@
+
+skill2_1.png
+size: 208,220
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+effect/daoguang_red
+  rotate: true
+  xy: 2, 191
+  size: 26, 96
+  orig: 26, 96
+  offset: 0, 0
+  index: -1
+effect/f02
+  rotate: false
+  xy: 2, 131
+  size: 71, 58
+  orig: 71, 58
+  offset: 0, 0
+  index: -1
+effect/f04
+  rotate: false
+  xy: 75, 122
+  size: 71, 58
+  orig: 71, 58
+  offset: 0, 0
+  index: -1
+effect/f06
+  rotate: true
+  xy: 148, 89
+  size: 71, 58
+  orig: 71, 58
+  offset: 0, 0
+  index: -1
+effect/f07
+  rotate: false
+  xy: 2, 71
+  size: 71, 58
+  orig: 71, 58
+  offset: 0, 0
+  index: -1
+effect/f08
+  rotate: false
+  xy: 75, 62
+  size: 71, 58
+  orig: 71, 58
+  offset: 0, 0
+  index: -1
+effect/f09
+  rotate: true
+  xy: 148, 16
+  size: 71, 58
+  orig: 71, 58
+  offset: 0, 0
+  index: -1
+effect/f10
+  rotate: false
+  xy: 2, 11
+  size: 71, 58
+  orig: 71, 58
+  offset: 0, 0
+  index: -1
+effect/f11
+  rotate: false
+  xy: 75, 2
+  size: 71, 58
+  orig: 71, 58
+  offset: 0, 0
+  index: -1
+effect/ksx_gq
+  rotate: true
+  xy: 148, 162
+  size: 55, 56
+  orig: 55, 56
+  offset: 0, 0
+  index: -1
+effect/yanwu_ftgd
+  rotate: false
+  xy: 100, 182
+  size: 46, 35
+  orig: 46, 35
+  offset: 0, 0
+  index: -1

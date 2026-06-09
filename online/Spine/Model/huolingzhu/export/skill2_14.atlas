@@ -1,0 +1,90 @@
+
+skill2_14.png
+size: 1096,176
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+huoxin
+  rotate: false
+  xy: 2, 26
+  size: 184, 148
+  orig: 184, 148
+  offset: 0, 0
+  index: -1
+hy1
+  rotate: false
+  xy: 690, 17
+  size: 159, 75
+  orig: 165, 80
+  offset: 3, 3
+  index: -1
+hy10
+  rotate: false
+  xy: 854, 87
+  size: 159, 87
+  orig: 162, 92
+  offset: 2, 2
+  index: -1
+hy11
+  rotate: false
+  xy: 526, 2
+  size: 141, 88
+  orig: 146, 91
+  offset: 2, 2
+  index: -1
+hy2
+  rotate: false
+  xy: 188, 16
+  size: 161, 72
+  orig: 166, 79
+  offset: 2, 4
+  index: -1
+hy3
+  rotate: false
+  xy: 188, 90
+  size: 168, 84
+  orig: 175, 90
+  offset: 4, 3
+  index: -1
+hy4
+  rotate: false
+  xy: 358, 91
+  size: 166, 83
+  orig: 173, 88
+  offset: 3, 2
+  index: -1
+hy5
+  rotate: true
+  xy: 1015, 13
+  size: 161, 77
+  orig: 166, 86
+  offset: 2, 3
+  index: -1
+hy6
+  rotate: false
+  xy: 358, 17
+  size: 156, 72
+  orig: 160, 78
+  offset: 2, 4
+  index: -1
+hy7
+  rotate: false
+  xy: 851, 10
+  size: 159, 75
+  orig: 163, 79
+  offset: 2, 2
+  index: -1
+hy8
+  rotate: false
+  xy: 526, 92
+  size: 162, 82
+  orig: 167, 87
+  offset: 2, 2
+  index: -1
+hy9
+  rotate: false
+  xy: 690, 94
+  size: 162, 80
+  orig: 167, 84
+  offset: 2, 2
+  index: -1

@@ -1,0 +1,76 @@
+
+skill2_2.png
+size: 364,280
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+images/effect/dg4
+  rotate: false
+  xy: 2, 178
+  size: 358, 99
+  orig: 358, 99
+  offset: 0, 0
+  index: -1
+images/effect/fx1
+  rotate: true
+  xy: 2, 2
+  size: 174, 143
+  orig: 208, 147
+  offset: 19, 0
+  index: -1
+images/effect/fx20000
+  rotate: true
+  xy: 313, 62
+  size: 52, 44
+  orig: 88, 61
+  offset: 4, 14
+  index: -1
+images/effect/fx20001
+  rotate: true
+  xy: 205, 97
+  size: 79, 53
+  orig: 88, 61
+  offset: 6, 7
+  index: -1
+images/effect/fx20002
+  rotate: true
+  xy: 256, 19
+  size: 76, 55
+  orig: 88, 61
+  offset: 10, 2
+  index: -1
+images/effect/fx20003
+  rotate: true
+  xy: 147, 92
+  size: 84, 56
+  orig: 88, 61
+  offset: 2, 2
+  index: -1
+images/effect/fx20004
+  rotate: true
+  xy: 147, 6
+  size: 84, 54
+  orig: 88, 61
+  offset: 2, 3
+  index: -1
+images/effect/fx20005
+  rotate: true
+  xy: 203, 7
+  size: 83, 51
+  orig: 88, 61
+  offset: 3, 2
+  index: -1
+images/effect/fx20006
+  rotate: true
+  xy: 260, 98
+  size: 78, 49
+  orig: 88, 61
+  offset: 7, 3
+  index: -1
+images/effect/fx20007
+  rotate: true
+  xy: 311, 116
+  size: 60, 45
+  orig: 88, 61
+  offset: 20, 2
+  index: -1

@@ -1,0 +1,27 @@
+
+skill2_4.png
+size: 232,96
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+fx_beijingse
+  rotate: false
+  xy: 183, 37
+  size: 7, 7
+  orig: 7, 7
+  offset: 0, 0
+  index: -1
+fx_clsdx
+  rotate: false
+  xy: 2, 2
+  size: 179, 90
+  orig: 184, 104
+  offset: 2, 1
+  index: -1
+fx_guanban1
+  rotate: false
+  xy: 183, 46
+  size: 46, 46
+  orig: 46, 46
+  offset: 0, 0
+  index: -1

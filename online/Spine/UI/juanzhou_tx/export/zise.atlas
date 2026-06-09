@@ -1,0 +1,90 @@
+
+zise.png
+size: 984,376
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+zise/00000
+  rotate: false
+  xy: 828, 195
+  size: 151, 177
+  orig: 300, 300
+  offset: 63, 63
+  index: -1
+zise/00001
+  rotate: false
+  xy: 499, 5
+  size: 156, 180
+  orig: 300, 300
+  offset: 63, 63
+  index: -1
+zise/00002
+  rotate: false
+  xy: 667, 192
+  size: 159, 180
+  orig: 300, 300
+  offset: 63, 63
+  index: -1
+zise/00003
+  rotate: false
+  xy: 171, 2
+  size: 162, 183
+  orig: 300, 300
+  offset: 63, 60
+  index: -1
+zise/00004
+  rotate: false
+  xy: 504, 189
+  size: 161, 183
+  orig: 300, 300
+  offset: 66, 60
+  index: -1
+zise/00005
+  rotate: false
+  xy: 335, 3
+  size: 162, 182
+  orig: 300, 300
+  offset: 69, 61
+  index: -1
+zise/00006
+  rotate: false
+  xy: 2, 2
+  size: 167, 183
+  orig: 300, 300
+  offset: 69, 60
+  index: -1
+zise/00007
+  rotate: false
+  xy: 2, 187
+  size: 171, 185
+  orig: 300, 300
+  offset: 69, 58
+  index: -1
+zise/00008
+  rotate: false
+  xy: 175, 187
+  size: 164, 185
+  orig: 300, 300
+  offset: 72, 58
+  index: -1
+zise/00009
+  rotate: false
+  xy: 341, 187
+  size: 161, 185
+  orig: 300, 300
+  offset: 70, 58
+  index: -1
+zise/00010
+  rotate: false
+  xy: 657, 8
+  size: 157, 179
+  orig: 300, 300
+  offset: 67, 61
+  index: -1
+zise/00011
+  rotate: false
+  xy: 816, 18
+  size: 151, 172
+  orig: 300, 300
+  offset: 65, 63
+  index: -1

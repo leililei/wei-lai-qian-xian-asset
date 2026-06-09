@@ -1,0 +1,76 @@
+
+dafuweng.png
+size: 1136,216
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+dafuweng/dafuweng_00000
+  rotate: false
+  xy: 935, 2
+  size: 198, 105
+  orig: 275, 245
+  offset: 35, 73
+  index: -1
+dafuweng/dafuweng_00001
+  rotate: true
+  xy: 719, 16
+  size: 198, 106
+  orig: 275, 245
+  offset: 35, 73
+  index: -1
+dafuweng/dafuweng_00002
+  rotate: true
+  xy: 827, 16
+  size: 198, 106
+  orig: 275, 245
+  offset: 35, 74
+  index: -1
+dafuweng/dafuweng_00003
+  rotate: true
+  xy: 508, 13
+  size: 201, 105
+  orig: 275, 245
+  offset: 35, 75
+  index: -1
+dafuweng/dafuweng_00004
+  rotate: false
+  xy: 935, 109
+  size: 199, 105
+  orig: 275, 245
+  offset: 35, 74
+  index: -1
+dafuweng/dafuweng_00005
+  rotate: true
+  xy: 395, 11
+  size: 203, 111
+  orig: 275, 245
+  offset: 35, 72
+  index: -1
+dafuweng/dafuweng_00006
+  rotate: true
+  xy: 164, 10
+  size: 204, 113
+  orig: 275, 245
+  offset: 35, 74
+  index: -1
+dafuweng/dafuweng_00007
+  rotate: true
+  xy: 615, 8
+  size: 206, 102
+  orig: 275, 245
+  offset: 35, 76
+  index: -1
+dafuweng/dafuweng_00008
+  rotate: true
+  xy: 2, 4
+  size: 210, 160
+  orig: 275, 245
+  offset: 33, 72
+  index: -1
+dafuweng/dafuweng_00009
+  rotate: true
+  xy: 279, 16
+  size: 198, 114
+  orig: 275, 245
+  offset: 35, 73
+  index: -1

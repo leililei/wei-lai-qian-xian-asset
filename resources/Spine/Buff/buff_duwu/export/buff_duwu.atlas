@@ -1,0 +1,90 @@
+
+buff_duwu.png
+size: 532,276
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+00000
+  rotate: true
+  xy: 2, 185
+  size: 87, 124
+  orig: 106, 144
+  offset: 9, 10
+  index: -1
+00001
+  rotate: true
+  xy: 128, 185
+  size: 87, 126
+  orig: 106, 144
+  offset: 8, 10
+  index: -1
+00002
+  rotate: true
+  xy: 2, 4
+  size: 89, 127
+  orig: 106, 144
+  offset: 8, 9
+  index: -1
+00003
+  rotate: true
+  xy: 2, 95
+  size: 88, 127
+  orig: 106, 144
+  offset: 9, 10
+  index: -1
+00004
+  rotate: true
+  xy: 131, 4
+  size: 89, 129
+  orig: 106, 144
+  offset: 9, 10
+  index: -1
+00005
+  rotate: true
+  xy: 262, 3
+  size: 90, 131
+  orig: 106, 144
+  offset: 9, 10
+  index: -1
+00006
+  rotate: true
+  xy: 395, 2
+  size: 91, 132
+  orig: 106, 144
+  offset: 9, 10
+  index: -1
+00007
+  rotate: true
+  xy: 131, 95
+  size: 88, 127
+  orig: 106, 144
+  offset: 10, 10
+  index: -1
+00008
+  rotate: true
+  xy: 260, 95
+  size: 88, 127
+  orig: 106, 144
+  offset: 10, 10
+  index: -1
+00009
+  rotate: true
+  xy: 256, 185
+  size: 87, 127
+  orig: 106, 144
+  offset: 10, 10
+  index: -1
+00010
+  rotate: true
+  xy: 385, 185
+  size: 87, 127
+  orig: 106, 144
+  offset: 10, 11
+  index: -1
+00011
+  rotate: true
+  xy: 389, 95
+  size: 88, 125
+  orig: 106, 144
+  offset: 9, 10
+  index: -1

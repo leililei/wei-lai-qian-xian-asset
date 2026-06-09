@@ -1,0 +1,13 @@
+
+shengzi.png
+size: 140,80
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+4
+  rotate: false
+  xy: 2, 2
+  size: 136, 76
+  orig: 136, 76
+  offset: 0, 0
+  index: -1

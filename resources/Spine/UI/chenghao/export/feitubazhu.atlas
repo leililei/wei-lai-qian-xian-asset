@@ -1,0 +1,76 @@
+
+feitubazhu.png
+size: 916,184
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+feitubazhu/feitubazhu_00000
+  rotate: false
+  xy: 549, 3
+  size: 179, 87
+  orig: 275, 245
+  offset: 50, 100
+  index: -1
+feitubazhu/feitubazhu_00001
+  rotate: false
+  xy: 185, 2
+  size: 180, 89
+  orig: 275, 245
+  offset: 51, 100
+  index: -1
+feitubazhu/feitubazhu_00002
+  rotate: false
+  xy: 372, 92
+  size: 179, 89
+  orig: 275, 245
+  offset: 50, 98
+  index: -1
+feitubazhu/feitubazhu_00003
+  rotate: false
+  xy: 367, 3
+  size: 180, 87
+  orig: 275, 245
+  offset: 51, 99
+  index: -1
+feitubazhu/feitubazhu_00004
+  rotate: false
+  xy: 553, 92
+  size: 179, 89
+  orig: 275, 245
+  offset: 51, 99
+  index: -1
+feitubazhu/feitubazhu_00005
+  rotate: false
+  xy: 2, 2
+  size: 181, 89
+  orig: 275, 245
+  offset: 50, 101
+  index: -1
+feitubazhu/feitubazhu_00006
+  rotate: false
+  xy: 734, 92
+  size: 179, 89
+  orig: 275, 245
+  offset: 50, 100
+  index: -1
+feitubazhu/feitubazhu_00007
+  rotate: false
+  xy: 188, 93
+  size: 182, 88
+  orig: 275, 245
+  offset: 49, 99
+  index: -1
+feitubazhu/feitubazhu_00008
+  rotate: false
+  xy: 730, 3
+  size: 179, 87
+  orig: 275, 245
+  offset: 51, 99
+  index: -1
+feitubazhu/feitubazhu_00009
+  rotate: false
+  xy: 2, 93
+  size: 184, 88
+  orig: 275, 245
+  offset: 47, 99
+  index: -1

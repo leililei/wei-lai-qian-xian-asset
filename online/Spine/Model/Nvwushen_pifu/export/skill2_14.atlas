@@ -1,0 +1,20 @@
+
+skill2_14.png
+size: 492,268
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+TX/dian2_010
+  rotate: true
+  xy: 269, 45
+  size: 221, 220
+  orig: 458, 407
+  offset: 108, 87
+  index: -1
+TX/guangyun
+  rotate: false
+  xy: 2, 2
+  size: 265, 264
+  orig: 265, 264
+  offset: 0, 0
+  index: -1

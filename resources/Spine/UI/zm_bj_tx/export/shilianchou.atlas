@@ -1,0 +1,41 @@
+
+shilianchou.png
+size: 116,256
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+gaojizm/shilian/00000
+  rotate: true
+  xy: 60, 65
+  size: 80, 52
+  orig: 246, 78
+  offset: 25, 14
+  index: -1
+gaojizm/shilian/00001
+  rotate: true
+  xy: 2, 2
+  size: 118, 56
+  orig: 246, 78
+  offset: 33, 11
+  index: -1
+gaojizm/shilian/00002
+  rotate: true
+  xy: 2, 122
+  size: 129, 50
+  orig: 246, 78
+  offset: 71, 16
+  index: -1
+gaojizm/shilian/00003
+  rotate: true
+  xy: 54, 147
+  size: 104, 51
+  orig: 246, 78
+  offset: 112, 15
+  index: -1
+gaojizm/shilian/00004
+  rotate: true
+  xy: 60, 6
+  size: 57, 47
+  orig: 246, 78
+  offset: 160, 19
+  index: -1

@@ -1,0 +1,300 @@
+
+skill1_1.png
+size: 1732,396
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+effect/daz/00000dq
+  rotate: true
+  xy: 2, 141
+  size: 253, 251
+  orig: 400, 400
+  offset: 73, 75
+  index: -1
+effect/daz/cb/00000
+  rotate: true
+  xy: 611, 3
+  size: 75, 96
+  orig: 360, 320
+  offset: 106, 113
+  index: -1
+effect/daz/cb/00001
+  rotate: true
+  xy: 1386, 254
+  size: 140, 134
+  orig: 360, 320
+  offset: 41, 88
+  index: -1
+effect/daz/cb/00002
+  rotate: true
+  xy: 459, 26
+  size: 162, 150
+  orig: 360, 320
+  offset: 19, 83
+  index: -1
+effect/daz/cb/00003
+  rotate: false
+  xy: 763, 84
+  size: 150, 154
+  orig: 360, 320
+  offset: 31, 79
+  index: -1
+effect/daz/cb/00004
+  rotate: true
+  xy: 2, 2
+  size: 137, 154
+  orig: 360, 320
+  offset: 44, 79
+  index: -1
+effect/daz/cb/00005
+  rotate: false
+  xy: 915, 85
+  size: 128, 153
+  orig: 360, 320
+  offset: 53, 80
+  index: -1
+effect/daz/cb/00006
+  rotate: false
+  xy: 1135, 242
+  size: 127, 152
+  orig: 360, 320
+  offset: 54, 81
+  index: -1
+effect/daz/cb/00007
+  rotate: false
+  xy: 1011, 241
+  size: 122, 153
+  orig: 360, 320
+  offset: 59, 83
+  index: -1
+effect/daz/cb/00008
+  rotate: false
+  xy: 583, 237
+  size: 123, 157
+  orig: 360, 320
+  offset: 58, 80
+  index: -1
+effect/daz/cb/00009
+  rotate: false
+  xy: 461, 235
+  size: 120, 159
+  orig: 360, 320
+  offset: 61, 80
+  index: -1
+effect/daz/cb/00010
+  rotate: false
+  xy: 1087, 4
+  size: 96, 81
+  orig: 360, 320
+  offset: 85, 101
+  index: -1
+effect/daz/cb/00011
+  rotate: false
+  xy: 709, 3
+  size: 92, 75
+  orig: 360, 320
+  offset: 88, 103
+  index: -1
+effect/daz/fz2_00000
+  rotate: false
+  xy: 255, 190
+  size: 204, 204
+  orig: 400, 400
+  offset: 98, 98
+  index: -1
+effect/daz/g_00000
+  rotate: false
+  xy: 1480, 27
+  size: 108, 109
+  orig: 400, 400
+  offset: 146, 145
+  index: -1
+effect/daz/lizi/00000lz
+  rotate: false
+  xy: 894, 4
+  size: 75, 78
+  orig: 400, 400
+  offset: 165, 160
+  index: -1
+effect/daz/lizi/00002lz
+  rotate: false
+  xy: 1631, 296
+  size: 98, 98
+  orig: 400, 400
+  offset: 151, 151
+  index: -1
+effect/daz/lizi/00004lz
+  rotate: true
+  xy: 1522, 285
+  size: 109, 107
+  orig: 400, 400
+  offset: 144, 148
+  index: -1
+effect/daz/lizi/00006lz
+  rotate: false
+  xy: 1370, 2
+  size: 108, 100
+  orig: 400, 400
+  offset: 146, 152
+  index: -1
+effect/daz/lizi/00008lz
+  rotate: false
+  xy: 1590, 98
+  size: 107, 90
+  orig: 400, 400
+  offset: 145, 157
+  index: -1
+effect/daz/lizi/00010lz
+  rotate: true
+  xy: 1631, 190
+  size: 104, 93
+  orig: 400, 400
+  offset: 146, 155
+  index: -1
+effect/daz/lizi/00012lz
+  rotate: false
+  xy: 1275, 3
+  size: 93, 88
+  orig: 400, 400
+  offset: 149, 162
+  index: -1
+effect/daz/lizi/00014lz
+  rotate: true
+  xy: 1590, 5
+  size: 91, 88
+  orig: 400, 400
+  offset: 151, 164
+  index: -1
+effect/daz/lizi/00016lz
+  rotate: false
+  xy: 803, 4
+  size: 89, 78
+  orig: 400, 400
+  offset: 152, 167
+  index: -1
+effect/daz/lizi/00018lz
+  rotate: false
+  xy: 1185, 16
+  size: 88, 69
+  orig: 400, 400
+  offset: 153, 169
+  index: -1
+effect/daz/lizi/00020lz
+  rotate: true
+  xy: 1558, 219
+  size: 64, 65
+  orig: 400, 400
+  offset: 154, 175
+  index: -1
+effect/daz/lizi/00022lz
+  rotate: false
+  xy: 255, 149
+  size: 62, 39
+  orig: 400, 400
+  offset: 155, 177
+  index: -1
+effect/daz/lizi/00024lz
+  rotate: false
+  xy: 319, 151
+  size: 61, 37
+  orig: 400, 400
+  offset: 156, 179
+  index: -1
+effect/daz/lizi/00026lz
+  rotate: false
+  xy: 255, 141
+  size: 39, 6
+  orig: 400, 400
+  offset: 177, 181
+  index: -1
+effect/daz/lizi/00028lz
+  rotate: false
+  xy: 305, 145
+  size: 2, 2
+  orig: 400, 400
+  offset: 179, 184
+  index: -1
+effect/daz/sh/00000shh
+  rotate: true
+  xy: 1326, 104
+  size: 142, 141
+  orig: 400, 400
+  offset: 124, 129
+  index: -1
+effect/daz/sh/00001shh
+  rotate: false
+  xy: 311, 2
+  size: 146, 145
+  orig: 400, 400
+  offset: 123, 130
+  index: -1
+effect/daz/sh/00002shh
+  rotate: true
+  xy: 861, 240
+  size: 154, 148
+  orig: 400, 400
+  offset: 120, 129
+  index: -1
+effect/daz/sh/00003shh
+  rotate: true
+  xy: 611, 80
+  size: 155, 150
+  orig: 400, 400
+  offset: 119, 128
+  index: -1
+effect/daz/sh/00004shh
+  rotate: true
+  xy: 708, 240
+  size: 154, 151
+  orig: 400, 400
+  offset: 120, 129
+  index: -1
+effect/daz/sh/00005shh
+  rotate: false
+  xy: 1045, 87
+  size: 152, 152
+  orig: 400, 400
+  offset: 120, 130
+  index: -1
+effect/daz/sh/00006shh
+  rotate: true
+  xy: 158, 2
+  size: 137, 151
+  orig: 400, 400
+  offset: 128, 132
+  index: -1
+effect/daz/sh/00007shh
+  rotate: false
+  xy: 1199, 93
+  size: 125, 147
+  orig: 400, 400
+  offset: 138, 133
+  index: -1
+effect/daz/sh/00008shh
+  rotate: false
+  xy: 1264, 248
+  size: 120, 146
+  orig: 400, 400
+  offset: 139, 134
+  index: -1
+effect/daz/sh/00009shh
+  rotate: false
+  xy: 1469, 138
+  size: 87, 114
+  orig: 400, 400
+  offset: 164, 166
+  index: -1
+effect/daz/sh/00010shh
+  rotate: true
+  xy: 971, 2
+  size: 81, 114
+  orig: 400, 400
+  offset: 163, 166
+  index: -1
+effect/daz/sh/00011shh
+  rotate: false
+  xy: 296, 141
+  size: 7, 6
+  orig: 400, 400
+  offset: 235, 236
+  index: -1

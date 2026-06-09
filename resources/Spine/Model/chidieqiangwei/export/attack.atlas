@@ -1,0 +1,244 @@
+
+attack.png
+size: 1524,520
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+attack/010003
+  rotate: true
+  xy: 646, 2
+  size: 139, 159
+  orig: 736, 736
+  offset: 277, 233
+  index: -1
+attack/010021
+  rotate: true
+  xy: 1027, 11
+  size: 118, 135
+  orig: 736, 736
+  offset: 299, 233
+  index: -1
+attack/010030
+  rotate: true
+  xy: 1148, 410
+  size: 108, 155
+  orig: 736, 736
+  offset: 312, 237
+  index: -1
+attack/010033
+  rotate: false
+  xy: 887, 215
+  size: 132, 144
+  orig: 736, 736
+  offset: 323, 256
+  index: -1
+attack/010036
+  rotate: false
+  xy: 1153, 253
+  size: 107, 155
+  orig: 736, 736
+  offset: 333, 244
+  index: -1
+attack/010042
+  rotate: true
+  xy: 1152, 149
+  size: 102, 150
+  orig: 736, 736
+  offset: 314, 234
+  index: -1
+attack/010045
+  rotate: false
+  xy: 746, 210
+  size: 139, 146
+  orig: 736, 736
+  offset: 288, 234
+  index: -1
+attack/010051
+  rotate: true
+  xy: 402, 283
+  size: 235, 158
+  orig: 736, 736
+  offset: 291, 234
+  index: -1
+attack/010054
+  rotate: false
+  xy: 857, 361
+  size: 127, 157
+  orig: 736, 736
+  offset: 300, 234
+  index: -1
+attack/010057
+  rotate: false
+  xy: 905, 59
+  size: 120, 154
+  orig: 736, 736
+  offset: 308, 234
+  index: -1
+attack/010060
+  rotate: true
+  xy: 562, 361
+  size: 157, 153
+  orig: 736, 736
+  offset: 297, 234
+  index: -1
+attack/010063
+  rotate: true
+  xy: 292, 8
+  size: 247, 157
+  orig: 736, 736
+  offset: 295, 234
+  index: -1
+attack/010066
+  rotate: false
+  xy: 604, 143
+  size: 140, 158
+  orig: 736, 736
+  offset: 296, 234
+  index: -1
+attack/010102
+  rotate: true
+  xy: 1021, 266
+  size: 134, 130
+  orig: 736, 736
+  offset: 293, 234
+  index: -1
+attack/010108
+  rotate: false
+  xy: 1027, 131
+  size: 123, 133
+  orig: 736, 736
+  offset: 304, 234
+  index: -1
+attack/010120
+  rotate: false
+  xy: 1304, 146
+  size: 101, 143
+  orig: 736, 736
+  offset: 320, 233
+  index: -1
+attack/010123
+  rotate: false
+  xy: 1407, 104
+  size: 98, 146
+  orig: 736, 736
+  offset: 320, 233
+  index: -1
+attack/010129
+  rotate: true
+  xy: 1262, 291
+  size: 100, 151
+  orig: 736, 736
+  offset: 316, 233
+  index: -1
+attack/010135
+  rotate: true
+  xy: 986, 402
+  size: 116, 160
+  orig: 736, 736
+  offset: 300, 233
+  index: -1
+attack/010141
+  rotate: false
+  xy: 717, 358
+  size: 138, 160
+  orig: 736, 736
+  offset: 278, 233
+  index: -1
+dibuyinying
+  rotate: false
+  xy: 562, 303
+  size: 122, 56
+  orig: 126, 58
+  offset: 3, 2
+  index: -1
+effect/skill1/daoguangnor/00001
+  rotate: true
+  xy: 1305, 393
+  size: 125, 133
+  orig: 582, 581
+  offset: 237, 216
+  index: -1
+effect/skill1/daoguangnor/00002
+  rotate: true
+  xy: 1415, 252
+  size: 139, 105
+  orig: 582, 581
+  offset: 219, 219
+  index: -1
+effect/skill1/daoguangnor/00003
+  rotate: false
+  xy: 1164, 46
+  size: 133, 101
+  orig: 582, 581
+  offset: 217, 218
+  index: -1
+effect/skill1/daoguangnor/00004
+  rotate: true
+  xy: 1299, 14
+  size: 130, 96
+  orig: 582, 581
+  offset: 217, 225
+  index: -1
+effect/skill1/daoguangnor/00005
+  rotate: true
+  xy: 1397, 5
+  size: 97, 89
+  orig: 582, 581
+  offset: 223, 234
+  index: -1
+effect/skill1/daoguangnor/00006
+  rotate: false
+  xy: 2, 7
+  size: 1, 1
+  orig: 1, 1
+  offset: 0, 0
+  index: -1
+effect/skill2/00002
+  rotate: false
+  xy: 202, 220
+  size: 35, 35
+  orig: 44, 44
+  offset: 5, 4
+  index: -1
+effect/skill2/baodianadd/sj_00036
+  rotate: true
+  xy: 451, 79
+  size: 202, 151
+  orig: 337, 202
+  offset: 62, 26
+  index: -1
+effect/skill2/baodianadd/sj_00037
+  rotate: true
+  xy: 202, 257
+  size: 261, 198
+  orig: 337, 202
+  offset: 38, 3
+  index: -1
+effect/skill2/baodianadd/sj_00038
+  rotate: true
+  xy: 2, 208
+  size: 310, 198
+  orig: 337, 202
+  offset: 20, 3
+  index: -1
+effect/skill2/baodianadd/sj_00039
+  rotate: false
+  xy: 2, 10
+  size: 288, 196
+  orig: 337, 202
+  offset: 30, 4
+  index: -1
+effect/skill2/baodianadd/sj_00040
+  rotate: true
+  xy: 807, 2
+  size: 206, 96
+  orig: 337, 202
+  offset: 65, 47
+  index: -1
+effect/skill2/baodianadd/sj_00041
+  rotate: false
+  xy: 451, 22
+  size: 193, 55
+  orig: 337, 202
+  offset: 80, 79
+  index: -1

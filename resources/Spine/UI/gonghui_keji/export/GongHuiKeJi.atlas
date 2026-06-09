@@ -1,0 +1,34 @@
+
+GongHuiKeJi.png
+size: 412,108
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+gh_icon_zy01
+  rotate: false
+  xy: 2, 2
+  size: 100, 101
+  orig: 102, 102
+  offset: 2, 0
+  index: -1
+gh_icon_zy02
+  rotate: false
+  xy: 104, 2
+  size: 100, 101
+  orig: 102, 102
+  offset: 2, 0
+  index: -1
+gh_icon_zy03
+  rotate: false
+  xy: 206, 2
+  size: 100, 101
+  orig: 102, 102
+  offset: 2, 0
+  index: -1
+gh_icon_zy04
+  rotate: false
+  xy: 308, 2
+  size: 100, 101
+  orig: 102, 102
+  offset: 2, 0
+  index: -1

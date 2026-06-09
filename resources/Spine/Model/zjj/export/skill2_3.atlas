@@ -1,0 +1,48 @@
+
+skill2_3.png
+size: 968,176
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+TX/daoguang_1
+  rotate: true
+  xy: 836, 83
+  size: 35, 130
+  orig: 35, 130
+  offset: 0, 0
+  index: -1
+TX/gb
+  rotate: false
+  xy: 348, 2
+  size: 172, 172
+  orig: 172, 172
+  offset: 0, 0
+  index: -1
+TX/guangshu
+  rotate: true
+  xy: 696, 8
+  size: 110, 138
+  orig: 110, 138
+  offset: 0, 0
+  index: -1
+TX/guangxian
+  rotate: false
+  xy: 696, 120
+  size: 238, 54
+  orig: 238, 54
+  offset: 0, 0
+  index: -1
+TX/guangyun
+  rotate: true
+  xy: 2, 2
+  size: 172, 344
+  orig: 172, 344
+  offset: 0, 0
+  index: -1
+TX/quan
+  rotate: false
+  xy: 522, 2
+  size: 172, 172
+  orig: 172, 172
+  offset: 0, 0
+  index: -1

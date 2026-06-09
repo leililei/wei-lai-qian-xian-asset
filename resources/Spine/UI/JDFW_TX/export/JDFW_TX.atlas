@@ -1,0 +1,41 @@
+
+JDFW_TX.png
+size: 104,228
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+texiao/1
+  rotate: false
+  xy: 2, 53
+  size: 70, 70
+  orig: 84, 75
+  offset: 7, 4
+  index: -1
+texiao/2
+  rotate: false
+  xy: 61, 15
+  size: 36, 36
+  orig: 36, 36
+  offset: 0, 0
+  index: -1
+texiao/3
+  rotate: true
+  xy: 74, 61
+  size: 62, 24
+  orig: 66, 28
+  offset: 2, 2
+  index: -1
+texiao/fx_zhao
+  rotate: false
+  xy: 2, 2
+  size: 57, 49
+  orig: 64, 64
+  offset: 6, 13
+  index: -1
+texiao/gdb_00000
+  rotate: false
+  xy: 2, 125
+  size: 99, 100
+  orig: 128, 128
+  offset: 15, 14
+  index: -1

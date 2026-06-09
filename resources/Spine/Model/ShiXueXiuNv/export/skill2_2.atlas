@@ -1,0 +1,160 @@
+
+skill2_2.png
+size: 388,532
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+fx_banquan
+  rotate: true
+  xy: 303, 255
+  size: 93, 82
+  orig: 93, 82
+  offset: 0, 0
+  index: -1
+fx_csx
+  rotate: false
+  xy: 209, 350
+  size: 102, 46
+  orig: 102, 46
+  offset: 0, 0
+  index: -1
+fx_dg_a
+  rotate: false
+  xy: 2, 360
+  size: 205, 69
+  orig: 205, 69
+  offset: 0, 0
+  index: -1
+fx_fan
+  rotate: false
+  xy: 199, 193
+  size: 102, 51
+  orig: 102, 51
+  offset: 0, 0
+  index: -1
+fx_flare
+  rotate: false
+  xy: 2, 431
+  size: 205, 98
+  orig: 205, 98
+  offset: 0, 0
+  index: -1
+fx_guanban1
+  rotate: false
+  xy: 278, 36
+  size: 51, 51
+  orig: 51, 51
+  offset: 0, 0
+  index: -1
+fx_guang
+  rotate: false
+  xy: 2, 73
+  size: 102, 102
+  orig: 102, 102
+  offset: 0, 0
+  index: -1
+fx_guangci1
+  rotate: false
+  xy: 209, 398
+  size: 131, 131
+  orig: 131, 131
+  offset: 0, 0
+  index: -1
+fx_hb
+  rotate: true
+  xy: 210, 89
+  size: 102, 82
+  orig: 102, 82
+  offset: 0, 0
+  index: -1
+fx_huoxi_a
+  rotate: false
+  xy: 342, 481
+  size: 42, 48
+  orig: 42, 48
+  offset: 0, 0
+  index: -1
+fx_huoxi_b
+  rotate: true
+  xy: 303, 192
+  size: 61, 78
+  orig: 61, 78
+  offset: 0, 0
+  index: -1
+fx_huoxi_c
+  rotate: true
+  xy: 120, 2
+  size: 69, 82
+  orig: 69, 82
+  offset: 0, 0
+  index: -1
+fx_lizi
+  rotate: false
+  xy: 210, 21
+  size: 66, 66
+  orig: 70, 72
+  offset: 2, 2
+  index: -1
+fx_lizi_a1
+  rotate: false
+  xy: 106, 73
+  size: 102, 102
+  orig: 102, 102
+  offset: 0, 0
+  index: -1
+fx_lizijianse_a1
+  rotate: true
+  xy: 342, 428
+  size: 51, 34
+  orig: 51, 38
+  offset: 0, 1
+  index: -1
+fx_quanwl_a1
+  rotate: true
+  xy: 294, 100
+  size: 90, 88
+  orig: 90, 88
+  offset: 0, 0
+  index: -1
+fx_quanyun
+  rotate: false
+  xy: 331, 50
+  size: 48, 48
+  orig: 48, 48
+  offset: 0, 0
+  index: -1
+fx_sting1
+  rotate: false
+  xy: 2, 299
+  size: 195, 59
+  orig: 195, 59
+  offset: 0, 0
+  index: -1
+fx_sting2
+  rotate: false
+  xy: 2, 238
+  size: 195, 59
+  orig: 195, 59
+  offset: 0, 0
+  index: -1
+fx_sting3
+  rotate: false
+  xy: 2, 177
+  size: 195, 59
+  orig: 195, 59
+  offset: 0, 0
+  index: -1
+fx_yc_1
+  rotate: false
+  xy: 2, 13
+  size: 116, 58
+  orig: 116, 58
+  offset: 0, 0
+  index: -1
+fx_yl
+  rotate: false
+  xy: 199, 246
+  size: 102, 102
+  orig: 102, 102
+  offset: 0, 0
+  index: -1

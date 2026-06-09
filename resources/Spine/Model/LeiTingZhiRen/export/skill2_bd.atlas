@@ -1,0 +1,97 @@
+
+skill2_bd.png
+size: 1680,192
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+effect1/lighting_baodian1/00000
+  rotate: false
+  xy: 444, 2
+  size: 248, 28
+  orig: 363, 214
+  offset: 65, 101
+  index: -1
+effect1/lighting_baodian1/lighting_explore add/00000
+  rotate: false
+  xy: 881, 12
+  size: 176, 176
+  orig: 283, 197
+  offset: 42, 2
+  index: -1
+effect1/lighting_baodian1/lighting_explore add/00001
+  rotate: false
+  xy: 218, 15
+  size: 224, 173
+  orig: 283, 197
+  offset: 42, 3
+  index: -1
+effect1/lighting_baodian1/lighting_explore add/00002
+  rotate: false
+  xy: 2, 3
+  size: 214, 185
+  orig: 283, 197
+  offset: 43, 6
+  index: -1
+effect1/lighting_baodian1/lighting_explore add/00003
+  rotate: false
+  xy: 444, 32
+  size: 213, 156
+  orig: 283, 197
+  offset: 43, 9
+  index: -1
+effect1/lighting_baodian1/lighting_explore add/00004
+  rotate: false
+  xy: 659, 45
+  size: 220, 143
+  orig: 283, 197
+  offset: 54, 15
+  index: -1
+effect1/lighting_baodian1/lighting_explore add/00005
+  rotate: true
+  xy: 1425, 35
+  size: 153, 85
+  orig: 283, 197
+  offset: 84, 26
+  index: -1
+effect1/lighting_baodian1/lighting_explore add/00006
+  rotate: false
+  xy: 1512, 23
+  size: 138, 57
+  orig: 283, 197
+  offset: 101, 43
+  index: -1
+effect1/lighting_baodian1/lighting_explore add/00007
+  rotate: false
+  xy: 1512, 82
+  size: 101, 106
+  orig: 283, 197
+  offset: 74, 50
+  index: -1
+effect1/lighting_baodian1/lighting_explore nor/00000
+  rotate: true
+  xy: 1615, 120
+  size: 68, 61
+  orig: 283, 197
+  offset: 97, 61
+  index: -1
+effect1/lighting_baodian1/lighting_explore nor/00001
+  rotate: true
+  xy: 1059, 27
+  size: 161, 134
+  orig: 283, 197
+  offset: 45, 26
+  index: -1
+effect1/lighting_baodian1/lighting_explore nor/00002
+  rotate: true
+  xy: 1195, 12
+  size: 176, 113
+  orig: 283, 197
+  offset: 42, 41
+  index: -1
+effect1/lighting_baodian1/lighting_explore nor/00003
+  rotate: true
+  xy: 1310, 25
+  size: 163, 113
+  orig: 283, 197
+  offset: 43, 40
+  index: -1

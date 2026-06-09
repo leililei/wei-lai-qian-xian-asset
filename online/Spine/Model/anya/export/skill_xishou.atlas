@@ -1,0 +1,27 @@
+
+skill_xishou.png
+size: 184,128
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+fx_fangshe
+  rotate: true
+  xy: 106, 55
+  size: 71, 76
+  orig: 71, 76
+  offset: 0, 0
+  index: -1
+fx_guanban1
+  rotate: false
+  xy: 106, 2
+  size: 51, 51
+  orig: 51, 51
+  offset: 0, 0
+  index: -1
+fx_ksf
+  rotate: false
+  xy: 2, 24
+  size: 102, 102
+  orig: 102, 102
+  offset: 0, 0
+  index: -1

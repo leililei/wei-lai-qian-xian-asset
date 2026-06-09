@@ -1,0 +1,41 @@
+
+skill2_10.png
+size: 236,484
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+tx/sd_h1
+  rotate: true
+  xy: 2, 403
+  size: 77, 162
+  orig: 77, 162
+  offset: 0, 0
+  index: -1
+tx/sd_l1
+  rotate: false
+  xy: 182, 2
+  size: 50, 282
+  orig: 50, 282
+  offset: 0, 0
+  index: -1
+tx/sparks_2
+  rotate: false
+  xy: 2, 150
+  size: 158, 134
+  orig: 158, 134
+  offset: 0, 0
+  index: -1
+tx/sparks_3
+  rotate: false
+  xy: 2, 9
+  size: 178, 139
+  orig: 178, 139
+  offset: 0, 0
+  index: -1
+tx/yc_1
+  rotate: false
+  xy: 2, 286
+  size: 231, 115
+  orig: 231, 115
+  offset: 0, 0
+  index: -1

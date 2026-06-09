@@ -1,0 +1,34 @@
+
+zhanche14_show.png
+size: 1260,356
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+1
+  rotate: true
+  xy: 1102, 139
+  size: 214, 155
+  orig: 216, 157
+  offset: 1, 1
+  index: -1
+2
+  rotate: false
+  xy: 2, 48
+  size: 494, 305
+  orig: 497, 307
+  offset: 2, 1
+  index: -1
+3
+  rotate: false
+  xy: 498, 170
+  size: 602, 183
+  orig: 604, 185
+  offset: 1, 1
+  index: -1
+4
+  rotate: false
+  xy: 498, 2
+  size: 591, 166
+  orig: 600, 174
+  offset: 3, 5
+  index: -1

@@ -1,0 +1,27 @@
+
+tiankong.png
+size: 1756,2044
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+tower/1
+  rotate: true
+  xy: 760, 84
+  size: 750, 993
+  orig: 750, 993
+  offset: 0, 0
+  index: -1
+tower/3
+  rotate: false
+  xy: 760, 836
+  size: 750, 1206
+  orig: 750, 1206
+  offset: 0, 0
+  index: -1
+tower/4
+  rotate: false
+  xy: 2, 2
+  size: 756, 2040
+  orig: 756, 2040
+  offset: 0, 0
+  index: -1

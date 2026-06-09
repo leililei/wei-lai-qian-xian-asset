@@ -1,0 +1,69 @@
+
+skill1_3.png
+size: 1296,508
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+skill/tyls_skill_hit/tyls_skill_hit_38
+  rotate: false
+  xy: 975, 2
+  size: 258, 184
+  orig: 373, 272
+  offset: 54, 11
+  index: -1
+skill/tyls_skill_hit/tyls_skill_hit_40
+  rotate: false
+  xy: 2, 18
+  size: 356, 244
+  orig: 373, 272
+  offset: 10, 0
+  index: -1
+skill/tyls_skill_hit/tyls_skill_hit_42
+  rotate: false
+  xy: 2, 264
+  size: 363, 242
+  orig: 373, 272
+  offset: 10, 3
+  index: -1
+skill/tyls_skill_hit/tyls_skill_hit_44
+  rotate: false
+  xy: 708, 261
+  size: 331, 245
+  orig: 373, 272
+  offset: 25, 7
+  index: -1
+skill/tyls_skill_hit/tyls_skill_hit_46
+  rotate: false
+  xy: 367, 17
+  size: 321, 250
+  orig: 373, 272
+  offset: 33, 6
+  index: -1
+skill/tyls_skill_hit/tyls_skill_hit_50
+  rotate: true
+  xy: 1041, 188
+  size: 318, 251
+  orig: 373, 272
+  offset: 30, 5
+  index: -1
+skill/tyls_skill_hit/tyls_skill_hit_54
+  rotate: false
+  xy: 367, 269
+  size: 339, 237
+  orig: 373, 272
+  offset: 19, 8
+  index: -1
+skill/tyls_skill_hit/tyls_skill_hit_58
+  rotate: false
+  xy: 690, 75
+  size: 283, 184
+  orig: 373, 272
+  offset: 51, 22
+  index: -1
+skill/tyls_skill_hit/tyls_skill_hit_62
+  rotate: false
+  xy: 690, 25
+  size: 224, 48
+  orig: 373, 272
+  offset: 84, 95
+  index: -1

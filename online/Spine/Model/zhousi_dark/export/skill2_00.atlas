@@ -1,0 +1,48 @@
+
+skill2_00.png
+size: 688,140
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+images/glow
+  rotate: false
+  xy: 604, 4
+  size: 49, 49
+  orig: 58, 50
+  offset: 5, 0
+  index: -1
+images/landi
+  rotate: false
+  xy: 655, 5
+  size: 24, 48
+  orig: 24, 55
+  offset: 0, 0
+  index: -1
+images/tex_5
+  rotate: false
+  xy: 604, 55
+  size: 80, 80
+  orig: 80, 80
+  offset: 0, 0
+  index: -1
+images/yun
+  rotate: false
+  xy: 428, 5
+  size: 174, 130
+  orig: 194, 165
+  offset: 8, 17
+  index: -1
+images/yun2
+  rotate: false
+  xy: 214, 10
+  size: 212, 125
+  orig: 216, 134
+  offset: 0, 0
+  index: -1
+images/yun3
+  rotate: false
+  xy: 2, 2
+  size: 210, 133
+  orig: 227, 143
+  offset: 9, 2
+  index: -1

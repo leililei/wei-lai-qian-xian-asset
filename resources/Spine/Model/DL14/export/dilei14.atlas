@@ -1,0 +1,249 @@
+
+dilei14.png
+size: 2020,968
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+14/14
+  rotate: false
+  xy: 697, 38
+  size: 399, 333
+  orig: 720, 720
+  offset: 146, 102
+  index: -1
+14/14_00
+  rotate: true
+  xy: 1334, 680
+  size: 287, 327
+  orig: 1800, 1000
+  offset: 980, 380
+  index: -1
+14/14_01
+  rotate: true
+  xy: 0, 163
+  size: 327, 335
+  orig: 1800, 1000
+  offset: 951, 372
+  index: -1
+14/14_02
+  rotate: false
+  xy: 337, 103
+  size: 358, 331
+  orig: 1800, 1000
+  offset: 940, 376
+  index: -1
+14/14_08
+  rotate: false
+  xy: 1663, 674
+  size: 356, 293
+  orig: 1800, 1000
+  offset: 946, 385
+  index: -1
+14/14_09
+  rotate: false
+  xy: 0, 492
+  size: 354, 295
+  orig: 1800, 1000
+  offset: 948, 388
+  index: -1
+14/14_10
+  rotate: false
+  xy: 996, 737
+  size: 336, 230
+  orig: 1800, 1000
+  offset: 946, 383
+  index: -1
+14/14_11
+  rotate: false
+  xy: 503, 759
+  size: 242, 208
+  orig: 1800, 1000
+  offset: 1010, 387
+  index: -1
+14/14_12
+  rotate: false
+  xy: 258, 789
+  size: 243, 178
+  orig: 1800, 1000
+  offset: 1010, 414
+  index: -1
+14/47
+  rotate: false
+  xy: 52, 904
+  size: 102, 63
+  orig: 256, 88
+  offset: 77, 12
+  index: -1
+14/48
+  rotate: false
+  xy: 747, 741
+  size: 247, 226
+  orig: 256, 231
+  offset: 4, 0
+  index: -1
+14/d08_00
+  rotate: false
+  xy: 156, 873
+  size: 100, 94
+  orig: 128, 128
+  offset: 14, 17
+  index: -1
+14/lvse_00009
+  rotate: true
+  xy: 1508, 0
+  size: 349, 415
+  orig: 1440, 943
+  offset: 789, 249
+  index: -1
+14/lvse_00010
+  rotate: true
+  xy: 1098, 10
+  size: 339, 408
+  orig: 1440, 943
+  offset: 795, 258
+  index: -1
+14/lvse_00011
+  rotate: true
+  xy: 1407, 351
+  size: 321, 402
+  orig: 1440, 943
+  offset: 802, 265
+  index: -1
+14/lvse_00012
+  rotate: true
+  xy: 1022, 373
+  size: 305, 383
+  orig: 1440, 943
+  offset: 814, 287
+  index: -1
+14/lvse_00013
+  rotate: true
+  xy: 356, 459
+  size: 298, 330
+  orig: 1440, 943
+  offset: 822, 284
+  index: -1
+14/lvse_00014
+  rotate: true
+  xy: 688, 436
+  size: 299, 332
+  orig: 1440, 943
+  offset: 821, 282
+  index: -1
+fx_guanban1
+  rotate: false
+  xy: 0, 917
+  size: 50, 50
+  orig: 64, 64
+  offset: 7, 7
+  index: -1
+
+dilei142.png
+size: 1884,780
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+14/14_03
+  rotate: true
+  xy: 0, 428
+  size: 352, 464
+  orig: 1800, 1000
+  offset: 944, 367
+  index: -1
+14/14_04
+  rotate: true
+  xy: 1411, 418
+  size: 362, 472
+  orig: 1800, 1000
+  offset: 941, 372
+  index: -1
+14/14_05
+  rotate: true
+  xy: 0, 59
+  size: 363, 487
+  orig: 1800, 1000
+  offset: 941, 364
+  index: -1
+14/14_06
+  rotate: true
+  xy: 928, 423
+  size: 357, 481
+  orig: 1800, 1000
+  offset: 943, 363
+  index: -1
+14/14_07
+  rotate: true
+  xy: 466, 424
+  size: 356, 460
+  orig: 1800, 1000
+  offset: 944, 370
+  index: -1
+14/lvse_00006
+  rotate: true
+  xy: 1355, 0
+  size: 416, 468
+  orig: 1440, 943
+  offset: 767, 214
+  index: -1
+14/lvse_00007
+  rotate: true
+  xy: 913, 35
+  size: 386, 440
+  orig: 1440, 943
+  offset: 777, 229
+  index: -1
+14/lvse_00008
+  rotate: true
+  xy: 489, 46
+  size: 376, 422
+  orig: 1440, 943
+  offset: 783, 239
+  index: -1
+
+dilei143.png
+size: 1800,1008
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+14/lvse_00000
+  rotate: false
+  xy: 0, 16
+  size: 584, 472
+  orig: 1440, 943
+  offset: 667, 156
+  index: -1
+14/lvse_00001
+  rotate: false
+  xy: 0, 490
+  size: 636, 516
+  orig: 1440, 943
+  offset: 641, 155
+  index: -1
+14/lvse_00002
+  rotate: false
+  xy: 1228, 8
+  size: 572, 496
+  orig: 1440, 943
+  offset: 663, 175
+  index: -1
+14/lvse_00003
+  rotate: false
+  xy: 638, 0
+  size: 588, 504
+  orig: 1440, 943
+  offset: 658, 174
+  index: -1
+14/lvse_00004
+  rotate: false
+  xy: 638, 506
+  size: 604, 500
+  orig: 1440, 943
+  offset: 649, 184
+  index: -1
+14/lvse_00005
+  rotate: false
+  xy: 1244, 514
+  size: 556, 492
+  orig: 1440, 943
+  offset: 680, 199
+  index: -1

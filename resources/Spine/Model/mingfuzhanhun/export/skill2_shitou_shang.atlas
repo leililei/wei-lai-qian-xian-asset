@@ -1,0 +1,97 @@
+
+skill2_shitou_shang.png
+size: 412,136
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+fx_ciyan
+  rotate: true
+  xy: 183, 16
+  size: 50, 39
+  orig: 50, 39
+  offset: 0, 0
+  index: -1
+fx_dust1
+  rotate: false
+  xy: 90, 68
+  size: 123, 11
+  orig: 123, 11
+  offset: 0, 0
+  index: -1
+fx_dust2
+  rotate: false
+  xy: 95, 3
+  size: 123, 11
+  orig: 123, 11
+  offset: 0, 0
+  index: -1
+fx_dust3
+  rotate: false
+  xy: 283, 64
+  size: 123, 11
+  orig: 123, 11
+  offset: 0, 0
+  index: -1
+fx_shikuai_a1
+  rotate: false
+  xy: 283, 25
+  size: 66, 37
+  orig: 66, 37
+  offset: 0, 0
+  index: -1
+fx_shitou_00000
+  rotate: false
+  xy: 2, 57
+  size: 86, 77
+  orig: 86, 77
+  offset: 0, 0
+  index: -1
+fx_smoke_01
+  rotate: false
+  xy: 194, 84
+  size: 101, 50
+  orig: 101, 50
+  offset: 0, 0
+  index: -1
+fx_smoke_02
+  rotate: false
+  xy: 90, 81
+  size: 102, 53
+  orig: 102, 53
+  offset: 0, 0
+  index: -1
+fx_smoke_03
+  rotate: false
+  xy: 2, 2
+  size: 91, 53
+  orig: 91, 53
+  offset: 0, 0
+  index: -1
+fx_smoke_04
+  rotate: false
+  xy: 95, 16
+  size: 86, 50
+  orig: 86, 50
+  offset: 0, 0
+  index: -1
+fx_smokedust1
+  rotate: false
+  xy: 224, 26
+  size: 57, 56
+  orig: 62, 62
+  offset: 2, 4
+  index: -1
+fx_smokedust2
+  rotate: false
+  xy: 351, 7
+  size: 56, 55
+  orig: 62, 62
+  offset: 2, 4
+  index: -1
+fx_zhouyujia01
+  rotate: false
+  xy: 297, 77
+  size: 96, 57
+  orig: 96, 57
+  offset: 0, 0
+  index: -1

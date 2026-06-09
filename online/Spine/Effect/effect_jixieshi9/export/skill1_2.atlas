@@ -1,0 +1,55 @@
+
+skill1_2.png
+size: 480,268
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+images/ef_glow
+  rotate: false
+  xy: 2, 158
+  size: 108, 108
+  orig: 128, 128
+  offset: 9, 11
+  index: -1
+images/huan/huan_00
+  rotate: true
+  xy: 66, 60
+  size: 96, 38
+  orig: 300, 150
+  offset: 102, 56
+  index: -1
+images/huan/huan_02
+  rotate: true
+  xy: 2, 2
+  size: 154, 62
+  orig: 300, 150
+  offset: 73, 44
+  index: -1
+images/huan/huan_04
+  rotate: false
+  xy: 106, 8
+  size: 212, 86
+  orig: 300, 150
+  offset: 44, 32
+  index: -1
+images/huan/huan_06
+  rotate: false
+  xy: 112, 96
+  size: 246, 98
+  orig: 300, 150
+  offset: 27, 26
+  index: -1
+images/huan/huan_08
+  rotate: true
+  xy: 380, 10
+  size: 256, 96
+  orig: 300, 150
+  offset: 22, 30
+  index: -1
+images/huan/huan_10
+  rotate: false
+  xy: 112, 196
+  size: 266, 70
+  orig: 300, 150
+  offset: 17, 56
+  index: -1

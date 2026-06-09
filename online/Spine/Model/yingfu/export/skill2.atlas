@@ -1,0 +1,55 @@
+
+skill2.png
+size: 480,284
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+dibuyinying
+  rotate: true
+  xy: 444, 210
+  size: 72, 33
+  orig: 76, 34
+  offset: 2, 1
+  index: -1
+skill02/0000
+  rotate: true
+  xy: 2, 120
+  size: 162, 171
+  orig: 736, 736
+  offset: 267, 232
+  index: -1
+skill02/0050
+  rotate: true
+  xy: 297, 20
+  size: 117, 169
+  orig: 736, 736
+  offset: 328, 217
+  index: -1
+skill02/0051
+  rotate: true
+  xy: 2, 4
+  size: 114, 151
+  orig: 736, 736
+  offset: 326, 229
+  index: -1
+skill02/0052
+  rotate: false
+  xy: 175, 2
+  size: 120, 146
+  orig: 736, 736
+  offset: 324, 231
+  index: -1
+skill02/0053
+  rotate: false
+  xy: 316, 139
+  size: 126, 143
+  orig: 736, 736
+  offset: 317, 231
+  index: -1
+skill02/0054
+  rotate: true
+  xy: 175, 150
+  size: 132, 139
+  orig: 736, 736
+  offset: 308, 231
+  index: -1

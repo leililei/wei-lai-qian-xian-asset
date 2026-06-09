@@ -1,0 +1,41 @@
+
+skill1_5xishou.png
+size: 228,292
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+skill1/gl
+  rotate: false
+  xy: 2, 131
+  size: 156, 158
+  orig: 156, 158
+  offset: 0, 0
+  index: -1
+skill1/guangyun
+  rotate: false
+  xy: 160, 116
+  size: 66, 66
+  orig: 66, 66
+  offset: 0, 0
+  index: -1
+skill1/xishou1
+  rotate: false
+  xy: 2, 2
+  size: 149, 127
+  orig: 149, 127
+  offset: 0, 0
+  index: -1
+skill1/xishou1_2
+  rotate: false
+  xy: 160, 184
+  size: 63, 105
+  orig: 63, 105
+  offset: 0, 0
+  index: -1
+skill1/xishou2
+  rotate: true
+  xy: 153, 30
+  size: 84, 55
+  orig: 84, 55
+  offset: 0, 0
+  index: -1

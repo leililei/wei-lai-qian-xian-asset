@@ -1,0 +1,13 @@
+
+skill2_daguang.png
+size: 68,68
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+fx_ksquan_a1
+  rotate: false
+  xy: 2, 2
+  size: 62, 62
+  orig: 62, 62
+  offset: 0, 0
+  index: -1

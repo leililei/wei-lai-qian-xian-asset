@@ -1,0 +1,48 @@
+
+attack_daoguang.png
+size: 728,200
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+daoguang/194/suoxiao/00000
+  rotate: false
+  xy: 2, 3
+  size: 187, 195
+  orig: 197, 205
+  offset: 3, 4
+  index: -1
+daoguang/194/suoxiao/00001
+  rotate: false
+  xy: 191, 2
+  size: 185, 196
+  orig: 197, 205
+  offset: 4, 3
+  index: -1
+daoguang/194/suoxiao/00002
+  rotate: false
+  xy: 378, 11
+  size: 165, 187
+  orig: 197, 205
+  offset: 5, 13
+  index: -1
+daoguang/194/suoxiao/00003
+  rotate: true
+  xy: 545, 100
+  size: 98, 180
+  orig: 197, 205
+  offset: 6, 20
+  index: -1
+daoguang/194/suoxiao/00004
+  rotate: true
+  xy: 545, 2
+  size: 96, 145
+  orig: 197, 205
+  offset: 8, 55
+  index: -1
+daoguang/194/suoxiao/00005
+  rotate: false
+  xy: 692, 21
+  size: 34, 77
+  orig: 197, 205
+  offset: 19, 94
+  index: -1

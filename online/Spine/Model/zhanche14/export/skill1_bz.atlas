@@ -1,0 +1,104 @@
+
+skill1_bz.png
+size: 1632,604
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+zadidabaodian_000
+  rotate: false
+  xy: 1185, 145
+  size: 218, 178
+  orig: 401, 282
+  offset: 100, 39
+  index: -1
+zadidabaodian_002
+  rotate: true
+  xy: 475, 294
+  size: 308, 211
+  orig: 401, 282
+  offset: 64, 45
+  index: -1
+zadidabaodian_004
+  rotate: true
+  xy: 240, 287
+  size: 315, 233
+  orig: 401, 282
+  offset: 59, 41
+  index: -1
+zadidabaodian_006
+  rotate: true
+  xy: 2, 272
+  size: 330, 236
+  orig: 401, 282
+  offset: 48, 44
+  index: -1
+zadidabaodian_008
+  rotate: true
+  xy: 688, 303
+  size: 299, 242
+  orig: 401, 282
+  offset: 55, 38
+  index: -1
+zadidabaodian_010
+  rotate: true
+  xy: 471, 6
+  size: 279, 239
+  orig: 401, 282
+  offset: 77, 41
+  index: -1
+zadidabaodian_012
+  rotate: true
+  xy: 932, 314
+  size: 288, 240
+  orig: 401, 282
+  offset: 75, 40
+  index: -1
+zadidabaodian_014
+  rotate: true
+  xy: 950, 24
+  size: 288, 233
+  orig: 401, 282
+  offset: 73, 47
+  index: -1
+zadidabaodian_016
+  rotate: true
+  xy: 712, 8
+  size: 293, 236
+  orig: 401, 282
+  offset: 66, 45
+  index: -1
+zadidabaodian_018
+  rotate: true
+  xy: 1405, 50
+  size: 274, 220
+  orig: 401, 282
+  offset: 72, 46
+  index: -1
+zadidabaodian_020
+  rotate: true
+  xy: 1405, 326
+  size: 276, 222
+  orig: 401, 282
+  offset: 72, 48
+  index: -1
+zadidabaodian_022
+  rotate: true
+  xy: 1174, 325
+  size: 277, 229
+  orig: 401, 282
+  offset: 71, 43
+  index: -1
+zadidabaodian_024
+  rotate: true
+  xy: 2, 2
+  size: 268, 233
+  orig: 401, 282
+  offset: 69, 42
+  index: -1
+zadidabaodian_026
+  rotate: true
+  xy: 237, 13
+  size: 257, 232
+  orig: 401, 282
+  offset: 82, 46
+  index: -1

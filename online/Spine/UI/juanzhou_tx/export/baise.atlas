@@ -1,0 +1,90 @@
+
+baise.png
+size: 884,348
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+baise/00000
+  rotate: false
+  xy: 742, 191
+  size: 137, 152
+  orig: 300, 300
+  offset: 71, 74
+  index: -1
+baise/00001
+  rotate: false
+  xy: 597, 187
+  size: 143, 156
+  orig: 300, 300
+  offset: 70, 74
+  index: -1
+baise/00002
+  rotate: false
+  xy: 451, 184
+  size: 144, 159
+  orig: 300, 300
+  offset: 72, 73
+  index: -1
+baise/00003
+  rotate: false
+  xy: 305, 182
+  size: 144, 161
+  orig: 300, 300
+  offset: 75, 73
+  index: -1
+baise/00004
+  rotate: false
+  xy: 449, 16
+  size: 141, 164
+  orig: 300, 300
+  offset: 80, 72
+  index: -1
+baise/00005
+  rotate: false
+  xy: 304, 8
+  size: 143, 168
+  orig: 300, 300
+  offset: 81, 68
+  index: -1
+baise/00006
+  rotate: false
+  xy: 2, 2
+  size: 149, 170
+  orig: 300, 300
+  offset: 80, 66
+  index: -1
+baise/00007
+  rotate: false
+  xy: 2, 174
+  size: 152, 169
+  orig: 300, 300
+  offset: 81, 67
+  index: -1
+baise/00008
+  rotate: false
+  xy: 153, 3
+  size: 149, 169
+  orig: 300, 300
+  offset: 82, 66
+  index: -1
+baise/00009
+  rotate: false
+  xy: 156, 178
+  size: 147, 165
+  orig: 300, 300
+  offset: 79, 67
+  index: -1
+baise/00010
+  rotate: false
+  xy: 592, 24
+  size: 144, 158
+  orig: 300, 300
+  offset: 75, 69
+  index: -1
+baise/00011
+  rotate: false
+  xy: 738, 34
+  size: 138, 151
+  orig: 300, 300
+  offset: 73, 74
+  index: -1

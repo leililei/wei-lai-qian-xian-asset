@@ -1,0 +1,27 @@
+
+skill2_2.png
+size: 480,316
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+Lengxing
+  rotate: false
+  xy: 317, 132
+  size: 70, 14
+  orig: 76, 15
+  offset: 3, 1
+  index: -1
+Quan1
+  rotate: false
+  xy: 317, 148
+  size: 161, 163
+  orig: 512, 512
+  offset: 175, 175
+  index: -1
+Quan2
+  rotate: false
+  xy: 2, 2
+  size: 313, 309
+  orig: 342, 339
+  offset: 15, 17
+  index: -1

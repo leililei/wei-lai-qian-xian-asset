@@ -1,0 +1,188 @@
+
+skill1_1.png
+size: 1008,532
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+1attack/1yan/yan_22
+  rotate: true
+  xy: 792, 114
+  size: 168, 61
+  orig: 256, 256
+  offset: 42, 125
+  index: -1
+1attack/1yan/yan_23
+  rotate: true
+  xy: 76, 46
+  size: 181, 97
+  orig: 256, 256
+  offset: 28, 126
+  index: -1
+1attack/1yan/yan_24
+  rotate: true
+  xy: 691, 100
+  size: 179, 99
+  orig: 256, 256
+  offset: 32, 125
+  index: -1
+1attack/1yan/yan_25
+  rotate: true
+  xy: 175, 59
+  size: 180, 99
+  orig: 256, 256
+  offset: 31, 125
+  index: -1
+1attack/1yan/yan_26
+  rotate: false
+  xy: 691, 2
+  size: 167, 96
+  orig: 256, 256
+  offset: 44, 126
+  index: -1
+1attack/1yan/yan_27
+  rotate: true
+  xy: 911, 264
+  size: 164, 94
+  orig: 256, 256
+  offset: 43, 126
+  index: -1
+1attack/1yan/yan_28
+  rotate: false
+  xy: 860, 430
+  size: 142, 100
+  orig: 256, 256
+  offset: 59, 126
+  index: -1
+1attack/1yan/yan_29
+  rotate: false
+  xy: 860, 169
+  size: 126, 93
+  orig: 256, 256
+  offset: 64, 126
+  index: -1
+1attack/1yan/yan_30
+  rotate: false
+  xy: 707, 438
+  size: 80, 92
+  orig: 256, 256
+  offset: 65, 126
+  index: -1
+1attack/1yan/yan_31
+  rotate: false
+  xy: 860, 19
+  size: 75, 88
+  orig: 256, 256
+  offset: 67, 126
+  index: -1
+1attack/1yan/yan_32
+  rotate: false
+  xy: 76, 9
+  size: 55, 35
+  orig: 256, 256
+  offset: 72, 126
+  index: -1
+1attack/2xiangjia/xj_18
+  rotate: true
+  xy: 2, 21
+  size: 206, 72
+  orig: 360, 360
+  offset: 79, 144
+  index: -1
+1attack/2xiangjia/xj_19
+  rotate: true
+  xy: 647, 281
+  size: 249, 58
+  orig: 360, 360
+  offset: 58, 151
+  index: -1
+1attack/2xiangjia/xj_20
+  rotate: true
+  xy: 2, 229
+  size: 301, 103
+  orig: 360, 360
+  offset: 35, 128
+  index: -1
+1attack/2xiangjia/xj_21
+  rotate: true
+  xy: 276, 7
+  size: 252, 144
+  orig: 360, 360
+  offset: 56, 107
+  index: -1
+1attack/2xiangjia/xj_22
+  rotate: true
+  xy: 107, 241
+  size: 289, 148
+  orig: 360, 360
+  offset: 0, 107
+  index: -1
+1attack/2xiangjia/xj_23
+  rotate: true
+  xy: 498, 266
+  size: 264, 147
+  orig: 360, 360
+  offset: 0, 107
+  index: -1
+1attack/2xiangjia/xj_24
+  rotate: true
+  xy: 257, 261
+  size: 269, 147
+  orig: 360, 360
+  offset: 0, 107
+  index: -1
+1attack/2xiangjia/xj_25
+  rotate: true
+  xy: 549, 2
+  size: 262, 140
+  orig: 360, 360
+  offset: 12, 109
+  index: -1
+1attack/2xiangjia/xj_26
+  rotate: true
+  xy: 422, 5
+  size: 258, 125
+  orig: 360, 360
+  offset: 20, 117
+  index: -1
+1attack/2xiangjia/xj_27
+  rotate: true
+  xy: 406, 265
+  size: 265, 90
+  orig: 360, 360
+  offset: 15, 143
+  index: -1
+1attack/2xiangjia/xj_28
+  rotate: true
+  xy: 707, 284
+  size: 122, 70
+  orig: 360, 360
+  offset: 161, 151
+  index: -1
+1attack/2xiangjia/xj_29
+  rotate: true
+  xy: 779, 284
+  size: 122, 68
+  orig: 360, 360
+  offset: 163, 153
+  index: -1
+1attack/2xiangjia/xj_30
+  rotate: true
+  xy: 792, 408
+  size: 122, 65
+  orig: 360, 360
+  offset: 164, 155
+  index: -1
+1attack/2xiangjia/xj_31
+  rotate: true
+  xy: 849, 285
+  size: 121, 60
+  orig: 360, 360
+  offset: 167, 159
+  index: -1
+1attack/2xiangjia/xj_32
+  rotate: false
+  xy: 855, 109
+  size: 119, 58
+  orig: 360, 360
+  offset: 169, 160
+  index: -1

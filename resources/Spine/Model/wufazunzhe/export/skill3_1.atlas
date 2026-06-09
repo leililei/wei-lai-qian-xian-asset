@@ -1,0 +1,41 @@
+
+skill3_1.png
+size: 396,148
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+bianshen/00001
+  rotate: false
+  xy: 2, 2
+  size: 260, 143
+  orig: 400, 400
+  offset: 74, 130
+  index: -1
+bianshen/qxman/qxman_00000
+  rotate: true
+  xy: 322, 13
+  size: 76, 49
+  orig: 108, 63
+  offset: 8, 7
+  index: -1
+bianshen/qxman/qxman_00001
+  rotate: true
+  xy: 264, 65
+  size: 80, 52
+  orig: 108, 63
+  offset: 15, 6
+  index: -1
+bianshen/qxman/qxman_00002
+  rotate: false
+  xy: 318, 91
+  size: 74, 54
+  orig: 108, 63
+  offset: 24, 5
+  index: -1
+bianshen/qxman/qxman_00004
+  rotate: false
+  xy: 264, 8
+  size: 56, 55
+  orig: 108, 63
+  offset: 44, 5
+  index: -1

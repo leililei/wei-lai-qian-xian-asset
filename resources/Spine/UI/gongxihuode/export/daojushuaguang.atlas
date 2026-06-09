@@ -1,0 +1,62 @@
+
+daojushuaguang.png
+size: 436,116
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+daoju/00000
+  rotate: false
+  xy: 291, 14
+  size: 61, 100
+  orig: 114, 114
+  offset: 8, 7
+  index: -1
+daoju/00001
+  rotate: false
+  xy: 2, 14
+  size: 100, 100
+  orig: 114, 114
+  offset: 8, 7
+  index: -1
+daoju/00002
+  rotate: false
+  xy: 205, 14
+  size: 84, 100
+  orig: 114, 114
+  offset: 24, 7
+  index: -1
+daoju/00003
+  rotate: false
+  xy: 104, 14
+  size: 99, 100
+  orig: 114, 114
+  offset: 9, 7
+  index: -1
+daoju/00004
+  rotate: false
+  xy: 354, 55
+  size: 77, 59
+  orig: 114, 114
+  offset: 9, 7
+  index: -1
+daoju/00005
+  rotate: true
+  xy: 2, 3
+  size: 9, 97
+  orig: 114, 114
+  offset: 9, 8
+  index: -1
+daoju/00006
+  rotate: false
+  xy: 354, 2
+  size: 54, 51
+  orig: 114, 114
+  offset: 9, 54
+  index: -1
+daoju/00007
+  rotate: false
+  xy: 101, 8
+  size: 98, 4
+  orig: 114, 114
+  offset: 9, 101
+  index: -1

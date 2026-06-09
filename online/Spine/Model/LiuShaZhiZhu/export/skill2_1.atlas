@@ -1,0 +1,118 @@
+
+skill2_1.png
+size: 324,268
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+shitou/1
+  rotate: false
+  xy: 2, 2
+  size: 10, 6
+  orig: 10, 6
+  offset: 0, 0
+  index: -1
+shitou/2
+  rotate: true
+  xy: 14, 7
+  size: 5, 4
+  orig: 5, 4
+  offset: 0, 0
+  index: -1
+shitou/3
+  rotate: true
+  xy: 14, 14
+  size: 6, 5
+  orig: 6, 5
+  offset: 0, 0
+  index: -1
+shitou/4
+  rotate: false
+  xy: 2, 10
+  size: 10, 10
+  orig: 10, 10
+  offset: 0, 0
+  index: -1
+texiao/11lizi
+  rotate: true
+  xy: 170, 16
+  size: 40, 28
+  orig: 40, 28
+  offset: 0, 0
+  index: -1
+texiao/TX_S1_yan_0024
+  rotate: true
+  xy: 116, 3
+  size: 53, 52
+  orig: 53, 52
+  offset: 0, 0
+  index: -1
+texiao/TX_S1_yan_0027
+  rotate: false
+  xy: 260, 22
+  size: 58, 58
+  orig: 58, 58
+  offset: 0, 0
+  index: -1
+texiao/TX_S1_yan_0029
+  rotate: false
+  xy: 245, 82
+  size: 64, 62
+  orig: 64, 62
+  offset: 0, 0
+  index: -1
+texiao/attack_6_0001
+  rotate: true
+  xy: 200, 105
+  size: 83, 43
+  orig: 83, 43
+  offset: 0, 0
+  index: -1
+texiao/attack_6_0002
+  rotate: false
+  xy: 116, 58
+  size: 82, 56
+  orig: 82, 56
+  offset: 0, 0
+  index: -1
+texiao/attack_6_0004
+  rotate: true
+  xy: 245, 146
+  size: 118, 77
+  orig: 118, 77
+  offset: 0, 0
+  index: -1
+texiao/attack_6_0005
+  rotate: true
+  xy: 2, 138
+  size: 126, 112
+  orig: 126, 112
+  offset: 0, 0
+  index: -1
+texiao/attack_6_0007
+  rotate: true
+  xy: 2, 22
+  size: 114, 112
+  orig: 114, 112
+  offset: 0, 0
+  index: -1
+texiao/attack_6_0008
+  rotate: false
+  xy: 116, 190
+  size: 127, 74
+  orig: 127, 74
+  offset: 0, 0
+  index: -1
+texiao/attack_6_0010
+  rotate: false
+  xy: 116, 116
+  size: 82, 72
+  orig: 82, 72
+  offset: 0, 0
+  index: -1
+texiao/lizi6_3
+  rotate: false
+  xy: 200, 16
+  size: 58, 64
+  orig: 58, 64
+  offset: 0, 0
+  index: -1

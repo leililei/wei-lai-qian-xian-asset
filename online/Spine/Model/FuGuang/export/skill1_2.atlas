@@ -1,0 +1,83 @@
+
+skill1_2.png
+size: 1024,104
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+effect_hundun_chuxian/00000
+  rotate: true
+  xy: 976, 11
+  size: 89, 46
+  orig: 240, 240
+  offset: 75, 56
+  index: -1
+effect_hundun_chuxian/00001
+  rotate: true
+  xy: 901, 3
+  size: 97, 73
+  orig: 240, 240
+  offset: 72, 56
+  index: -1
+effect_hundun_chuxian/00002
+  rotate: true
+  xy: 807, 3
+  size: 97, 92
+  orig: 240, 240
+  offset: 72, 56
+  index: -1
+effect_hundun_chuxian/00003
+  rotate: false
+  xy: 506, 2
+  size: 98, 98
+  orig: 240, 240
+  offset: 72, 56
+  index: -1
+effect_hundun_chuxian/00004
+  rotate: true
+  xy: 707, 3
+  size: 97, 98
+  orig: 240, 240
+  offset: 72, 56
+  index: -1
+effect_hundun_xunhuan/00000
+  rotate: false
+  xy: 205, 2
+  size: 99, 98
+  orig: 240, 240
+  offset: 71, 56
+  index: -1
+effect_hundun_xunhuan/00001
+  rotate: false
+  xy: 2, 2
+  size: 100, 98
+  orig: 240, 240
+  offset: 71, 56
+  index: -1
+effect_hundun_xunhuan/00002
+  rotate: true
+  xy: 606, 3
+  size: 97, 99
+  orig: 240, 240
+  offset: 72, 56
+  index: -1
+effect_hundun_xunhuan/00003
+  rotate: false
+  xy: 306, 2
+  size: 98, 98
+  orig: 240, 240
+  offset: 72, 56
+  index: -1
+effect_hundun_xunhuan/00004
+  rotate: false
+  xy: 406, 2
+  size: 98, 98
+  orig: 240, 240
+  offset: 72, 56
+  index: -1
+effect_hundun_xunhuan/00005
+  rotate: true
+  xy: 104, 2
+  size: 98, 99
+  orig: 240, 240
+  offset: 72, 56
+  index: -1

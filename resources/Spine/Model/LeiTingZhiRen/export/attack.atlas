@@ -1,0 +1,342 @@
+
+attack.png
+size: 1988,852
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+attack/010000
+  rotate: false
+  xy: 1548, 679
+  size: 139, 171
+  orig: 856, 856
+  offset: 373, 273
+  index: -1
+attack/010003
+  rotate: false
+  xy: 1844, 355
+  size: 135, 162
+  orig: 856, 856
+  offset: 373, 273
+  index: -1
+attack/010006
+  rotate: true
+  xy: 1796, 60
+  size: 133, 159
+  orig: 856, 856
+  offset: 371, 273
+  index: -1
+attack/010009
+  rotate: false
+  xy: 1846, 519
+  size: 137, 163
+  orig: 856, 856
+  offset: 367, 273
+  index: -1
+attack/010012
+  rotate: true
+  xy: 1260, 3
+  size: 140, 176
+  orig: 856, 856
+  offset: 364, 273
+  index: -1
+attack/010015
+  rotate: false
+  xy: 1392, 421
+  size: 138, 201
+  orig: 856, 856
+  offset: 366, 273
+  index: -1
+attack/010018
+  rotate: false
+  xy: 1041, 617
+  size: 131, 233
+  orig: 856, 856
+  offset: 373, 273
+  index: -1
+attack/010021
+  rotate: true
+  xy: 1059, 3
+  size: 140, 199
+  orig: 856, 856
+  offset: 365, 273
+  index: -1
+attack/010024
+  rotate: true
+  xy: 1660, 195
+  size: 149, 162
+  orig: 856, 856
+  offset: 370, 273
+  index: -1
+attack/010033
+  rotate: false
+  xy: 1660, 34
+  size: 134, 159
+  orig: 856, 856
+  offset: 407, 273
+  index: -1
+attack/010036
+  rotate: true
+  xy: 1381, 624
+  size: 226, 165
+  orig: 856, 856
+  offset: 417, 272
+  index: -1
+attack/010075
+  rotate: false
+  xy: 1059, 145
+  size: 209, 226
+  orig: 856, 856
+  offset: 456, 269
+  index: -1
+attack/010078
+  rotate: false
+  xy: 1270, 168
+  size: 211, 225
+  orig: 856, 856
+  offset: 456, 269
+  index: -1
+attack/010081
+  rotate: true
+  xy: 231, 3
+  size: 209, 228
+  orig: 856, 856
+  offset: 456, 269
+  index: -1
+attack/010084
+  rotate: false
+  xy: 1181, 395
+  size: 209, 226
+  orig: 856, 856
+  offset: 456, 269
+  index: -1
+attack/010087
+  rotate: false
+  xy: 577, 7
+  size: 208, 227
+  orig: 856, 856
+  offset: 456, 269
+  index: -1
+attack/010096
+  rotate: false
+  xy: 1174, 623
+  size: 205, 227
+  orig: 856, 856
+  offset: 455, 269
+  index: -1
+attack/010099
+  rotate: true
+  xy: 2, 2
+  size: 202, 227
+  orig: 856, 856
+  offset: 455, 269
+  index: -1
+attack/010114
+  rotate: false
+  xy: 996, 373
+  size: 183, 233
+  orig: 856, 856
+  offset: 455, 269
+  index: -1
+attack/010117
+  rotate: false
+  xy: 808, 354
+  size: 186, 246
+  orig: 856, 856
+  offset: 436, 272
+  index: -1
+attack/010120
+  rotate: false
+  xy: 858, 608
+  size: 181, 242
+  orig: 856, 856
+  offset: 404, 272
+  index: -1
+attack/010123
+  rotate: false
+  xy: 909, 114
+  size: 148, 238
+  orig: 856, 856
+  offset: 392, 273
+  index: -1
+attack/010126
+  rotate: true
+  xy: 1483, 242
+  size: 177, 167
+  orig: 856, 856
+  offset: 375, 273
+  index: -1
+attack/010129
+  rotate: true
+  xy: 1532, 448
+  size: 174, 162
+  orig: 856, 856
+  offset: 375, 273
+  index: -1
+attack/010132
+  rotate: false
+  xy: 1832, 195
+  size: 153, 158
+  orig: 856, 856
+  offset: 374, 273
+  index: -1
+attack/010135
+  rotate: false
+  xy: 1696, 512
+  size: 146, 168
+  orig: 856, 856
+  offset: 374, 273
+  index: -1
+attack/010138
+  rotate: false
+  xy: 1846, 684
+  size: 138, 166
+  orig: 856, 856
+  offset: 374, 273
+  index: -1
+attack/010141
+  rotate: false
+  xy: 1696, 346
+  size: 134, 164
+  orig: 856, 856
+  offset: 374, 273
+  index: -1
+attack_effect/attack_baodian/baodianadd/00000
+  rotate: true
+  xy: 909, 2
+  size: 110, 129
+  orig: 363, 214
+  offset: 133, 50
+  index: -1
+attack_effect/attack_baodian/baodianadd/00001
+  rotate: true
+  xy: 423, 236
+  size: 287, 211
+  orig: 363, 214
+  offset: 42, 3
+  index: -1
+attack_effect/attack_baodian/baodianadd/00002
+  rotate: true
+  xy: 2, 525
+  size: 325, 204
+  orig: 363, 214
+  offset: 19, 10
+  index: -1
+attack_effect/attack_baodian/baodianadd/00003
+  rotate: true
+  xy: 311, 555
+  size: 295, 170
+  orig: 363, 214
+  offset: 24, 26
+  index: -1
+attack_effect/attack_baodian/baodianadd/00004
+  rotate: true
+  xy: 107, 214
+  size: 309, 166
+  orig: 363, 214
+  offset: 16, 22
+  index: -1
+attack_effect/attack_baodian/baodianadd/00005
+  rotate: true
+  xy: 586, 564
+  size: 286, 170
+  orig: 363, 214
+  offset: 44, 20
+  index: -1
+attack_effect/attack_baodian/baodianadd/00006
+  rotate: true
+  xy: 483, 561
+  size: 289, 101
+  orig: 363, 214
+  offset: 43, 89
+  index: -1
+attack_effect/attack_baodian/baodianadd/00007
+  rotate: true
+  xy: 758, 602
+  size: 248, 98
+  orig: 363, 214
+  offset: 84, 91
+  index: -1
+attack_effect/attack_baodian/baodiannor/00000
+  rotate: false
+  xy: 636, 239
+  size: 112, 45
+  orig: 363, 214
+  offset: 133, 96
+  index: -1
+attack_effect/attack_baodian/baodiannor/00001
+  rotate: true
+  xy: 461, 4
+  size: 230, 114
+  orig: 363, 214
+  offset: 74, 63
+  index: -1
+attack_effect/attack_baodian/baodiannor/00002
+  rotate: true
+  xy: 787, 18
+  size: 266, 120
+  orig: 363, 214
+  offset: 56, 60
+  index: -1
+attack_effect/attack_baodian/baodiannor/00003
+  rotate: true
+  xy: 208, 550
+  size: 300, 101
+  orig: 363, 214
+  offset: 39, 61
+  index: -1
+attack_effect/attack_baodian/baodiannor/00004
+  rotate: true
+  xy: 2, 206
+  size: 317, 103
+  orig: 363, 214
+  offset: 31, 60
+  index: -1
+attack_effect/attack_baodian/heitiao/00000
+  rotate: false
+  xy: 311, 525
+  size: 248, 28
+  orig: 363, 214
+  offset: 65, 101
+  index: -1
+attack_effect/daoguang1/00000
+  rotate: true
+  xy: 275, 226
+  size: 297, 146
+  orig: 323, 197
+  offset: 15, 11
+  index: -1
+attack_effect/daoguang1/00001
+  rotate: true
+  xy: 636, 286
+  size: 276, 170
+  orig: 323, 197
+  offset: 33, 14
+  index: -1
+attack_effect/daoguang1/00002
+  rotate: false
+  xy: 1438, 2
+  size: 220, 164
+  orig: 323, 197
+  offset: 82, 23
+  index: -1
+attack_effect/daoguang1/00003
+  rotate: true
+  xy: 1689, 682
+  size: 168, 155
+  orig: 323, 197
+  offset: 120, 30
+  index: -1
+attack_effect/daoguang1/00004
+  rotate: false
+  xy: 208, 525
+  size: 87, 23
+  orig: 323, 197
+  offset: 158, 153
+  index: -1
+dibuyinying
+  rotate: false
+  xy: 561, 526
+  size: 72, 33
+  orig: 76, 34
+  offset: 2, 1
+  index: -1

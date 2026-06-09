@@ -1,0 +1,20 @@
+
+skill1_dl.png
+size: 252,256
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+dikeng1
+  rotate: true
+  xy: 169, 2
+  size: 249, 79
+  orig: 249, 80
+  offset: 0, 0
+  index: -1
+glow1
+  rotate: false
+  xy: 2, 85
+  size: 165, 166
+  orig: 173, 173
+  offset: 4, 2
+  index: -1

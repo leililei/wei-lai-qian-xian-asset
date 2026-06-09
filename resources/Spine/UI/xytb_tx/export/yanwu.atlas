@@ -1,0 +1,69 @@
+
+yanwu.png
+size: 796,128
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+img/00000
+  rotate: false
+  xy: 694, 3
+  size: 50, 50
+  orig: 190, 164
+  offset: 70, 52
+  index: -1
+img/00001
+  rotate: false
+  xy: 600, 31
+  size: 92, 94
+  orig: 190, 164
+  offset: 46, 31
+  index: -1
+img/00002
+  rotate: false
+  xy: 262, 2
+  size: 121, 123
+  orig: 190, 164
+  offset: 38, 23
+  index: -1
+img/00003
+  rotate: false
+  xy: 2, 3
+  size: 128, 122
+  orig: 190, 164
+  offset: 32, 23
+  index: -1
+img/00004
+  rotate: false
+  xy: 132, 4
+  size: 128, 121
+  orig: 190, 164
+  offset: 32, 24
+  index: -1
+img/00005
+  rotate: true
+  xy: 385, 9
+  size: 116, 109
+  orig: 190, 164
+  offset: 42, 28
+  index: -1
+img/00006
+  rotate: true
+  xy: 496, 15
+  size: 110, 102
+  orig: 190, 164
+  offset: 44, 32
+  index: -1
+img/00007
+  rotate: true
+  xy: 694, 55
+  size: 70, 97
+  orig: 190, 164
+  offset: 47, 34
+  index: -1
+img/00008
+  rotate: true
+  xy: 600, 13
+  size: 16, 15
+  orig: 190, 164
+  offset: 93, 112
+  index: -1

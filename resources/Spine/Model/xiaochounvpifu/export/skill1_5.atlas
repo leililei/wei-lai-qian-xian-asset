@@ -1,0 +1,608 @@
+
+skill1_5.png
+size: 1924,624
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+chutu/skill/ci/ci_000
+  rotate: true
+  xy: 1513, 471
+  size: 151, 202
+  orig: 151, 227
+  offset: 0, 2
+  index: -1
+chutu/skill/ci/ci_002
+  rotate: true
+  xy: 1717, 471
+  size: 151, 181
+  orig: 151, 227
+  offset: 0, 10
+  index: -1
+chutu/skill/ci/ci_004
+  rotate: true
+  xy: 898, 291
+  size: 148, 176
+  orig: 151, 227
+  offset: 3, 13
+  index: -1
+chutu/skill/ci/ci_006
+  rotate: false
+  xy: 242, 72
+  size: 144, 167
+  orig: 151, 227
+  offset: 7, 18
+  index: -1
+chutu/skill/ci/ci_008
+  rotate: false
+  xy: 397, 236
+  size: 141, 160
+  orig: 151, 227
+  offset: 10, 23
+  index: -1
+chutu/skill/ci/ci_010
+  rotate: false
+  xy: 667, 85
+  size: 128, 150
+  orig: 151, 227
+  offset: 17, 28
+  index: -1
+chutu/skill/ci/ci_012
+  rotate: false
+  xy: 941, 77
+  size: 114, 141
+  orig: 151, 227
+  offset: 25, 33
+  index: -1
+chutu/skill/ci/ci_014
+  rotate: true
+  xy: 1612, 255
+  size: 101, 130
+  orig: 151, 227
+  offset: 28, 41
+  index: -1
+chutu/skill/ci1_000
+  rotate: true
+  xy: 679, 320
+  size: 124, 217
+  orig: 126, 225
+  offset: 0, 5
+  index: -1
+chutu/skill/ci2/ci2_000
+  rotate: false
+  xy: 1561, 186
+  size: 49, 95
+  orig: 78, 147
+  offset: 15, 9
+  index: -1
+chutu/skill/ci2/ci2_001
+  rotate: true
+  xy: 1351, 309
+  size: 62, 102
+  orig: 78, 147
+  offset: 9, 15
+  index: -1
+chutu/skill/ci2/ci2_002
+  rotate: true
+  xy: 1249, 231
+  size: 67, 106
+  orig: 78, 147
+  offset: 6, 18
+  index: -1
+chutu/skill/ci2/ci2_003
+  rotate: true
+  xy: 1244, 300
+  size: 71, 105
+  orig: 78, 147
+  offset: 3, 26
+  index: -1
+chutu/skill/ci2/ci2_004
+  rotate: false
+  xy: 1486, 35
+  size: 73, 83
+  orig: 78, 147
+  offset: 2, 52
+  index: -1
+chutu/skill/ci2/ci2_005
+  rotate: true
+  xy: 1007, 220
+  size: 69, 72
+  orig: 78, 147
+  offset: 1, 67
+  index: -1
+chutu/skill/ci3/ci3_000
+  rotate: true
+  xy: 388, 60
+  size: 174, 135
+  orig: 282, 236
+  offset: 10, 6
+  index: -1
+chutu/skill/ci3/ci3_001
+  rotate: false
+  xy: 1115, 455
+  size: 201, 167
+  orig: 282, 236
+  offset: 11, 11
+  index: -1
+chutu/skill/ci3/ci3_002
+  rotate: false
+  xy: 460, 436
+  size: 217, 186
+  orig: 282, 236
+  offset: 15, 16
+  index: -1
+chutu/skill/ci3/ci3_003
+  rotate: false
+  xy: 2, 241
+  size: 218, 190
+  orig: 282, 236
+  offset: 30, 22
+  index: -1
+chutu/skill/ci3/ci3_004
+  rotate: false
+  xy: 2, 433
+  size: 232, 189
+  orig: 282, 236
+  offset: 36, 34
+  index: -1
+chutu/skill/glow6_000
+  rotate: false
+  xy: 1451, 205
+  size: 108, 76
+  orig: 115, 83
+  offset: 4, 4
+  index: -1
+chutu/skill/huo/huo_001
+  rotate: false
+  xy: 242, 2
+  size: 68, 68
+  orig: 112, 112
+  offset: 18, 13
+  index: -1
+chutu/skill/huo/huo_002
+  rotate: false
+  xy: 1408, 3
+  size: 76, 78
+  orig: 112, 112
+  offset: 14, 12
+  index: -1
+chutu/skill/huo/huo_003
+  rotate: true
+  xy: 1793, 166
+  size: 84, 81
+  orig: 112, 112
+  offset: 12, 13
+  index: -1
+chutu/skill/huo/huo_004
+  rotate: false
+  xy: 1704, 166
+  size: 87, 84
+  orig: 112, 112
+  offset: 11, 13
+  index: -1
+chutu/skill/huo/huo_005
+  rotate: false
+  xy: 1307, 83
+  size: 88, 86
+  orig: 112, 112
+  offset: 12, 13
+  index: -1
+chutu/skill/huo/huo_006
+  rotate: false
+  xy: 1612, 171
+  size: 90, 82
+  orig: 112, 112
+  offset: 11, 18
+  index: -1
+chutu/skill/huo/huo_007
+  rotate: false
+  xy: 1357, 229
+  size: 92, 78
+  orig: 112, 112
+  offset: 10, 23
+  index: -1
+chutu/skill/huo/huo_008
+  rotate: false
+  xy: 767, 2
+  size: 89, 80
+  orig: 112, 112
+  offset: 10, 21
+  index: -1
+chutu/skill/huo/huo_009
+  rotate: true
+  xy: 1397, 83
+  size: 86, 78
+  orig: 112, 112
+  offset: 11, 20
+  index: -1
+chutu/skill/huo/huo_010
+  rotate: false
+  xy: 1703, 8
+  size: 76, 76
+  orig: 112, 112
+  offset: 14, 19
+  index: -1
+chutu/skill/huo/huo_011
+  rotate: false
+  xy: 312, 2
+  size: 65, 68
+  orig: 112, 112
+  offset: 21, 19
+  index: -1
+chutu/skill/huo/huo_012
+  rotate: true
+  xy: 1615, 12
+  size: 57, 59
+  orig: 112, 112
+  offset: 29, 22
+  index: -1
+chutu/skill/huo2/huo2_002
+  rotate: true
+  xy: 797, 84
+  size: 134, 142
+  orig: 203, 238
+  offset: 30, 0
+  index: -1
+chutu/skill/huo2/huo2_003
+  rotate: true
+  xy: 797, 84
+  size: 134, 142
+  orig: 203, 238
+  offset: 30, 0
+  index: -1
+chutu/skill/huo2/huo2_004
+  rotate: true
+  xy: 679, 446
+  size: 176, 222
+  orig: 203, 238
+  offset: 17, 0
+  index: -1
+chutu/skill/huo2/huo2_005
+  rotate: true
+  xy: 236, 438
+  size: 184, 222
+  orig: 203, 238
+  offset: 11, 6
+  index: -1
+chutu/skill/huo2/huo2_006
+  rotate: false
+  xy: 2, 21
+  size: 187, 218
+  orig: 203, 238
+  offset: 6, 6
+  index: -1
+chutu/skill/huo2/huo2_007
+  rotate: true
+  xy: 903, 441
+  size: 181, 210
+  orig: 203, 238
+  offset: 8, 14
+  index: -1
+chutu/skill/huo2/huo2_008
+  rotate: true
+  xy: 1318, 453
+  size: 169, 193
+  orig: 203, 238
+  offset: 12, 19
+  index: -1
+chutu/skill/huo2/huo2_009
+  rotate: true
+  xy: 222, 241
+  size: 155, 173
+  orig: 203, 238
+  offset: 24, 39
+  index: -1
+chutu/skill/huo2/huo2_010
+  rotate: false
+  xy: 525, 76
+  size: 140, 157
+  orig: 203, 238
+  offset: 30, 49
+  index: -1
+chutu/skill/huo2/huo2_011
+  rotate: false
+  xy: 1100, 83
+  size: 109, 138
+  orig: 203, 238
+  offset: 48, 58
+  index: -1
+chutu/skill/ks3_000
+  rotate: false
+  xy: 656, 237
+  size: 179, 52
+  orig: 185, 62
+  offset: 3, 5
+  index: -1
+chutu/skill/ks4_000
+  rotate: true
+  xy: 1057, 77
+  size: 141, 41
+  orig: 148, 45
+  offset: 3, 2
+  index: -1
+chutu/skill/ks5_000
+  rotate: true
+  xy: 1744, 252
+  size: 95, 116
+  orig: 115, 130
+  offset: 10, 7
+  index: -1
+chutu/skill/lz3_000
+  rotate: true
+  xy: 1211, 83
+  size: 138, 94
+  orig: 162, 119
+  offset: 8, 11
+  index: -1
+chutu/skill/lz4_000
+  rotate: true
+  xy: 540, 235
+  size: 168, 114
+  orig: 177, 126
+  offset: 4, 6
+  index: -1
+chutu/skill/st/st_000
+  rotate: false
+  xy: 667, 2
+  size: 98, 81
+  orig: 131, 119
+  offset: 27, 16
+  index: -1
+chutu/skill/st/st_001
+  rotate: false
+  xy: 1848, 28
+  size: 53, 61
+  orig: 131, 119
+  offset: 56, 33
+  index: -1
+chutu/skill/st/st_002
+  rotate: false
+  xy: 1787, 91
+  size: 83, 73
+  orig: 131, 119
+  offset: 34, 22
+  index: -1
+chutu/skill/st/st_003
+  rotate: true
+  xy: 1780, 349
+  size: 120, 108
+  orig: 131, 119
+  offset: 8, 5
+  index: -1
+chutu/skill/sx1/sx1_000
+  rotate: false
+  xy: 1900, 437
+  size: 22, 185
+  orig: 47, 272
+  offset: 13, 29
+  index: -1
+chutu/skill/sx1/sx1_001
+  rotate: true
+  xy: 236, 398
+  size: 38, 214
+  orig: 47, 272
+  offset: 6, 18
+  index: -1
+chutu/skill/sx1/sx1_002
+  rotate: true
+  xy: 1513, 433
+  size: 36, 261
+  orig: 47, 272
+  offset: 4, 7
+  index: -1
+chutu/skill/sx1/sx1_003
+  rotate: true
+  xy: 656, 291
+  size: 27, 226
+  orig: 47, 272
+  offset: 12, 15
+  index: -1
+chutu/skill/sx1/sx1_004
+  rotate: true
+  xy: 452, 405
+  size: 29, 199
+  orig: 47, 272
+  offset: 11, 25
+  index: -1
+chutu/skill/sx1/sx1_005
+  rotate: true
+  xy: 379, 33
+  size: 25, 159
+  orig: 47, 272
+  offset: 12, 41
+  index: -1
+chutu/skill/sx2_000
+  rotate: false
+  xy: 191, 8
+  size: 49, 231
+  orig: 71, 281
+  offset: 14, 17
+  index: -1
+chutu/skill/td2/td2_000
+  rotate: false
+  xy: 837, 220
+  size: 168, 69
+  orig: 174, 85
+  offset: 3, 9
+  index: -1
+chutu/skill/td2/td2_001
+  rotate: false
+  xy: 858, 2
+  size: 168, 73
+  orig: 174, 85
+  offset: 3, 4
+  index: -1
+chutu/skill/td2/td2_002
+  rotate: false
+  xy: 1115, 378
+  size: 168, 75
+  orig: 174, 85
+  offset: 3, 3
+  index: -1
+chutu/skill/td2/td2_003
+  rotate: false
+  xy: 1285, 373
+  size: 168, 78
+  orig: 174, 85
+  offset: 3, 2
+  index: -1
+chutu/skill/td2/td2_004
+  rotate: false
+  xy: 1076, 299
+  size: 166, 77
+  orig: 174, 85
+  offset: 5, 4
+  index: -1
+chutu/skill/td2/td2_005
+  rotate: false
+  xy: 1081, 223
+  size: 166, 74
+  orig: 174, 85
+  offset: 5, 7
+  index: -1
+chutu/skill/td2/td2_006
+  rotate: false
+  xy: 1028, 2
+  size: 165, 73
+  orig: 174, 85
+  offset: 6, 8
+  index: -1
+chutu/skill/td2/td2_007
+  rotate: false
+  xy: 1455, 358
+  size: 163, 73
+  orig: 174, 85
+  offset: 8, 8
+  index: -1
+chutu/skill/td2/td2_008
+  rotate: false
+  xy: 1620, 358
+  size: 158, 73
+  orig: 174, 85
+  offset: 13, 8
+  index: -1
+chutu/skill/td2/td2_009
+  rotate: false
+  xy: 1455, 283
+  size: 155, 73
+  orig: 174, 85
+  offset: 16, 8
+  index: -1
+chutu/skill/wu/wu_001
+  rotate: true
+  xy: 1890, 395
+  size: 40, 32
+  orig: 102, 56
+  offset: 37, 1
+  index: -1
+chutu/skill/wu/wu_002
+  rotate: true
+  xy: 1862, 261
+  size: 86, 49
+  orig: 102, 56
+  offset: 13, 1
+  index: -1
+chutu/skill/wu/wu_004
+  rotate: true
+  xy: 1646, 71
+  size: 98, 55
+  orig: 102, 56
+  offset: 4, 1
+  index: -1
+chutu/skill/wu/wu_006
+  rotate: false
+  xy: 1307, 173
+  size: 100, 54
+  orig: 102, 56
+  offset: 2, 1
+  index: -1
+chutu/skill/wu/wu_008
+  rotate: false
+  xy: 540, 20
+  size: 102, 54
+  orig: 102, 56
+  offset: 0, 1
+  index: -1
+chutu/skill/wu/wu_010
+  rotate: true
+  xy: 1876, 159
+  size: 100, 43
+  orig: 102, 56
+  offset: 0, 1
+  index: -1
+chutu/skill/wu/wu_012
+  rotate: false
+  xy: 1486, 2
+  size: 96, 31
+  orig: 102, 56
+  offset: 2, 4
+  index: -1
+chutu/skill/yan/yan_000
+  rotate: false
+  xy: 379, 2
+  size: 27, 29
+  orig: 83, 83
+  offset: 42, 23
+  index: -1
+chutu/skill/yan/yan_002
+  rotate: true
+  xy: 1561, 45
+  size: 41, 52
+  orig: 83, 83
+  offset: 30, 14
+  index: -1
+chutu/skill/yan/yan_004
+  rotate: false
+  xy: 1781, 16
+  size: 65, 68
+  orig: 83, 83
+  offset: 11, 9
+  index: -1
+chutu/skill/yan/yan_006
+  rotate: false
+  xy: 1703, 86
+  size: 82, 78
+  orig: 83, 83
+  offset: 1, 5
+  index: -1
+chutu/skill/yan/yan_008
+  rotate: false
+  xy: 1280, 2
+  size: 82, 79
+  orig: 83, 83
+  offset: 1, 4
+  index: -1
+chutu/skill/yan/yan_010
+  rotate: false
+  xy: 1561, 88
+  size: 83, 81
+  orig: 83, 83
+  offset: 0, 2
+  index: -1
+chutu/skill/yan/yan_012
+  rotate: true
+  xy: 1477, 120
+  size: 83, 82
+  orig: 83, 83
+  offset: 0, 0
+  index: -1
+chutu/skill/yan/yan_014
+  rotate: false
+  xy: 1195, 2
+  size: 83, 79
+  orig: 83, 83
+  offset: 0, 0
+  index: -1
+chutu/skill/yan/yan_016
+  rotate: false
+  xy: 1364, 2
+  size: 42, 79
+  orig: 83, 83
+  offset: 32, 0
+  index: -1
+chutu/skill/yan/yan_018
+  rotate: false
+  xy: 1076, 381
+  size: 37, 58
+  orig: 83, 83
+  offset: 32, 18
+  index: -1

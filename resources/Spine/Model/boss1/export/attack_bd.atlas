@@ -1,0 +1,125 @@
+
+attack_bd.png
+size: 424,268
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+effect/attack_effect/effect_baodian_add/00005
+  rotate: false
+  xy: 72, 11
+  size: 148, 102
+  orig: 163, 110
+  offset: 6, 4
+  index: -1
+effect/attack_effect/effect_baodian_add/00006
+  rotate: true
+  xy: 2, 115
+  size: 151, 86
+  orig: 163, 110
+  offset: 8, 13
+  index: -1
+effect/attack_effect/effect_baodian_add/00007
+  rotate: true
+  xy: 90, 115
+  size: 151, 78
+  orig: 163, 110
+  offset: 8, 17
+  index: -1
+effect/attack_effect/effect_baodian_add/00008
+  rotate: true
+  xy: 170, 115
+  size: 151, 76
+  orig: 163, 110
+  offset: 8, 17
+  index: -1
+effect/attack_effect/effect_baodian_add/00009
+  rotate: true
+  xy: 248, 115
+  size: 151, 73
+  orig: 163, 110
+  offset: 8, 19
+  index: -1
+effect/attack_effect/effect_baodian_add/00010
+  rotate: true
+  xy: 2, 10
+  size: 103, 68
+  orig: 163, 110
+  offset: 48, 22
+  index: -1
+effect/attack_effect/effect_baodian_xue/00006
+  rotate: false
+  xy: 247, 6
+  size: 51, 22
+  orig: 135, 66
+  offset: 1, 23
+  index: -1
+effect/attack_effect/effect_baodian_xue/00007
+  rotate: false
+  xy: 341, 3
+  size: 72, 35
+  orig: 135, 66
+  offset: 19, 15
+  index: -1
+effect/attack_effect/effect_baodian_xue/00008
+  rotate: true
+  xy: 222, 30
+  size: 83, 52
+  orig: 135, 66
+  offset: 32, 7
+  index: -1
+effect/attack_effect/effect_baodian_xue/00009
+  rotate: true
+  xy: 341, 40
+  size: 75, 60
+  orig: 135, 66
+  offset: 44, 4
+  index: -1
+effect/attack_effect/effect_baodian_xue/00010
+  rotate: true
+  xy: 323, 188
+  size: 78, 62
+  orig: 135, 66
+  offset: 49, 2
+  index: -1
+effect/attack_effect/effect_baodian_xue/00011
+  rotate: true
+  xy: 276, 34
+  size: 79, 63
+  orig: 135, 66
+  offset: 52, 1
+  index: -1
+effect/attack_effect/effect_baodian_xue/00012
+  rotate: true
+  xy: 323, 117
+  size: 69, 47
+  orig: 135, 66
+  offset: 64, 10
+  index: -1
+effect/attack_effect/effect_baodian_xue/00013
+  rotate: true
+  xy: 372, 121
+  size: 65, 35
+  orig: 135, 66
+  offset: 68, 9
+  index: -1
+effect/attack_effect/effect_baodian_xue/00014
+  rotate: true
+  xy: 387, 202
+  size: 64, 33
+  orig: 135, 66
+  offset: 70, 8
+  index: -1
+effect/attack_effect/effect_baodian_xue/00015
+  rotate: true
+  xy: 222, 2
+  size: 26, 23
+  orig: 135, 66
+  offset: 75, 8
+  index: -1
+effect/attack_effect/effect_baodian_xue/00016
+  rotate: true
+  xy: 300, 18
+  size: 14, 11
+  orig: 135, 66
+  offset: 87, 8
+  index: -1

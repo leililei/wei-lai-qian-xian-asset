@@ -1,0 +1,20 @@
+
+skill2_4.png
+size: 84,88
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+fx_ksquan
+  rotate: false
+  xy: 2, 6
+  size: 80, 80
+  orig: 80, 80
+  offset: 0, 0
+  index: -1
+fx_sample1
+  rotate: true
+  xy: 2, 2
+  size: 2, 3
+  orig: 84, 61
+  offset: 43, 27
+  index: -1

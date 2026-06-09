@@ -1,0 +1,62 @@
+
+skill1_3.png
+size: 488,108
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+texiao/s_cai
+  rotate: true
+  xy: 331, 4
+  size: 102, 45
+  orig: 102, 45
+  offset: 0, 0
+  index: -1
+texiao/s_gz_00
+  rotate: true
+  xy: 278, 4
+  size: 102, 51
+  orig: 102, 51
+  offset: 0, 0
+  index: -1
+texiao/s_halos
+  rotate: false
+  xy: 433, 55
+  size: 51, 51
+  orig: 51, 51
+  offset: 0, 0
+  index: -1
+texiao/s_particle
+  rotate: false
+  xy: 2, 4
+  size: 102, 102
+  orig: 102, 102
+  offset: 0, 0
+  index: -1
+texiao/s_shguang
+  rotate: false
+  xy: 378, 32
+  size: 53, 74
+  orig: 53, 74
+  offset: 0, 0
+  index: -1
+texiao/s_shizi
+  rotate: false
+  xy: 433, 2
+  size: 51, 51
+  orig: 51, 51
+  offset: 0, 0
+  index: -1
+texiao/s_sy
+  rotate: true
+  xy: 210, 4
+  size: 102, 66
+  orig: 102, 66
+  offset: 0, 0
+  index: -1
+texiao/s_yuan
+  rotate: false
+  xy: 106, 4
+  size: 102, 102
+  orig: 102, 102
+  offset: 0, 0
+  index: -1

@@ -1,0 +1,90 @@
+
+fire.png
+size: 412,244
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+05_fire_dodge.img/0
+  rotate: true
+  xy: 2, 198
+  size: 41, 60
+  orig: 41, 60
+  offset: 0, 0
+  index: -1
+05_fire_dodge.img/1
+  rotate: true
+  xy: 64, 198
+  size: 41, 59
+  orig: 41, 59
+  offset: 0, 0
+  index: -1
+05_fire_dodge.img/2
+  rotate: true
+  xy: 125, 198
+  size: 41, 59
+  orig: 42, 59
+  offset: 0, 0
+  index: -1
+05_fire_dodge.img/3
+  rotate: true
+  xy: 186, 198
+  size: 41, 59
+  orig: 42, 59
+  offset: 1, 0
+  index: -1
+05_fire_dodge.img/4
+  rotate: true
+  xy: 247, 198
+  size: 41, 59
+  orig: 41, 59
+  offset: 0, 0
+  index: -1
+05_fire_dodge.img/5
+  rotate: true
+  xy: 308, 198
+  size: 41, 58
+  orig: 42, 59
+  offset: 1, 1
+  index: -1
+napalmbombareafire1.img/0
+  rotate: true
+  xy: 139, 111
+  size: 85, 135
+  orig: 85, 141
+  offset: 0, 0
+  index: -1
+napalmbombareafire1.img/1
+  rotate: true
+  xy: 2, 112
+  size: 84, 135
+  orig: 84, 140
+  offset: 0, 0
+  index: -1
+napalmbombareafire1.img/2
+  rotate: true
+  xy: 276, 106
+  size: 90, 134
+  orig: 90, 140
+  offset: 0, 0
+  index: -1
+napalmbombareafire1.img/3
+  rotate: true
+  xy: 275, 2
+  size: 102, 134
+  orig: 102, 140
+  offset: 0, 0
+  index: -1
+napalmbombareafire1.img/4
+  rotate: true
+  xy: 139, 10
+  size: 99, 134
+  orig: 100, 140
+  offset: 1, 0
+  index: -1
+napalmbombareafire1.img/5
+  rotate: true
+  xy: 2, 24
+  size: 86, 135
+  orig: 86, 140
+  offset: 0, 0
+  index: -1

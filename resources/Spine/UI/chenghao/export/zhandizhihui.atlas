@@ -1,0 +1,76 @@
+
+zhandizhihui.png
+size: 1172,272
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+zhandizhihui/zhandizhihui_00000
+  rotate: false
+  xy: 236, 2
+  size: 231, 132
+  orig: 275, 245
+  offset: 21, 73
+  index: -1
+zhandizhihui/zhandizhihui_00001
+  rotate: false
+  xy: 470, 136
+  size: 231, 132
+  orig: 275, 245
+  offset: 21, 73
+  index: -1
+zhandizhihui/zhandizhihui_00002
+  rotate: false
+  xy: 469, 2
+  size: 231, 132
+  orig: 275, 245
+  offset: 21, 73
+  index: -1
+zhandizhihui/zhandizhihui_00003
+  rotate: false
+  xy: 703, 136
+  size: 231, 132
+  orig: 275, 245
+  offset: 21, 73
+  index: -1
+zhandizhihui/zhandizhihui_00004
+  rotate: false
+  xy: 702, 2
+  size: 231, 132
+  orig: 275, 245
+  offset: 21, 73
+  index: -1
+zhandizhihui/zhandizhihui_00005
+  rotate: false
+  xy: 2, 136
+  size: 232, 132
+  orig: 275, 245
+  offset: 20, 73
+  index: -1
+zhandizhihui/zhandizhihui_00006
+  rotate: false
+  xy: 2, 2
+  size: 232, 132
+  orig: 275, 245
+  offset: 20, 73
+  index: -1
+zhandizhihui/zhandizhihui_00007
+  rotate: false
+  xy: 236, 136
+  size: 232, 132
+  orig: 275, 245
+  offset: 20, 73
+  index: -1
+zhandizhihui/zhandizhihui_00008
+  rotate: false
+  xy: 936, 136
+  size: 231, 132
+  orig: 275, 245
+  offset: 21, 73
+  index: -1
+zhandizhihui/zhandizhihui_00009
+  rotate: false
+  xy: 935, 2
+  size: 231, 132
+  orig: 275, 245
+  offset: 21, 73
+  index: -1

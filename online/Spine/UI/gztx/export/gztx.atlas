@@ -1,0 +1,90 @@
+
+gztx.png
+size: 184,516
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+effect/00000
+  rotate: false
+  xy: 96, 432
+  size: 83, 81
+  orig: 140, 140
+  offset: 34, 29
+  index: -1
+effect/00001
+  rotate: true
+  xy: 2, 275
+  size: 81, 92
+  orig: 140, 140
+  offset: 35, 31
+  index: -1
+effect/00002
+  rotate: false
+  xy: 2, 8
+  size: 78, 93
+  orig: 140, 140
+  offset: 37, 32
+  index: -1
+effect/00003
+  rotate: true
+  xy: 2, 358
+  size: 80, 92
+  orig: 140, 140
+  offset: 35, 33
+  index: -1
+effect/00004
+  rotate: true
+  xy: 91, 83
+  size: 89, 90
+  orig: 140, 140
+  offset: 24, 34
+  index: -1
+effect/00005
+  rotate: false
+  xy: 2, 103
+  size: 87, 87
+  orig: 140, 140
+  offset: 22, 36
+  index: -1
+effect/00006
+  rotate: false
+  xy: 96, 348
+  size: 83, 82
+  orig: 140, 140
+  offset: 24, 40
+  index: -1
+effect/00007
+  rotate: true
+  xy: 2, 192
+  size: 81, 89
+  orig: 140, 140
+  offset: 25, 31
+  index: -1
+effect/00008
+  rotate: true
+  xy: 82, 2
+  size: 79, 95
+  orig: 140, 140
+  offset: 26, 23
+  index: -1
+effect/00009
+  rotate: true
+  xy: 2, 440
+  size: 73, 92
+  orig: 140, 140
+  offset: 28, 24
+  index: -1
+effect/00010
+  rotate: true
+  xy: 93, 174
+  size: 83, 89
+  orig: 140, 140
+  offset: 30, 26
+  index: -1
+effect/00011
+  rotate: false
+  xy: 96, 259
+  size: 83, 87
+  orig: 140, 140
+  offset: 33, 27
+  index: -1

@@ -1,0 +1,13 @@
+
+Green.png
+size: 40,39
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+png/lvzhu
+  rotate: false
+  xy: 2, 2
+  size: 36, 35
+  orig: 40, 40
+  offset: 2, 2
+  index: -1

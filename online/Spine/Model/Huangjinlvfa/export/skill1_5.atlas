@@ -1,0 +1,27 @@
+
+skill1_5.png
+size: 248,228
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+effect/canyingshu
+  rotate: false
+  xy: 2, 2
+  size: 94, 221
+  orig: 285, 490
+  offset: 96, 138
+  index: -1
+effect/smoke
+  rotate: false
+  xy: 98, 14
+  size: 119, 115
+  orig: 119, 115
+  offset: 0, 0
+  index: -1
+effect/xingyun1
+  rotate: false
+  xy: 98, 131
+  size: 147, 92
+  orig: 147, 92
+  offset: 0, 0
+  index: -1

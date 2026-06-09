@@ -1,0 +1,111 @@
+
+renjiedazhan_tsk.png
+size: 916,176
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+pic/00000
+  rotate: true
+  xy: 255, 5
+  size: 168, 59
+  orig: 190, 74
+  offset: 6, 9
+  index: -1
+pic/00001
+  rotate: true
+  xy: 193, 6
+  size: 167, 60
+  orig: 190, 74
+  offset: 6, 6
+  index: -1
+pic/00002
+  rotate: true
+  xy: 66, 8
+  size: 165, 61
+  orig: 190, 74
+  offset: 7, 4
+  index: -1
+pic/00003
+  rotate: true
+  xy: 738, 10
+  size: 163, 58
+  orig: 190, 74
+  offset: 9, 5
+  index: -1
+pic/00004
+  rotate: true
+  xy: 798, 8
+  size: 165, 57
+  orig: 190, 74
+  offset: 10, 5
+  index: -1
+pic/00005
+  rotate: true
+  xy: 857, 8
+  size: 165, 56
+  orig: 190, 74
+  offset: 12, 6
+  index: -1
+pic/00006
+  rotate: true
+  xy: 679, 7
+  size: 166, 57
+  orig: 190, 74
+  offset: 13, 7
+  index: -1
+pic/00007
+  rotate: true
+  xy: 499, 7
+  size: 166, 59
+  orig: 190, 74
+  offset: 14, 7
+  index: -1
+pic/00008
+  rotate: true
+  xy: 2, 8
+  size: 165, 62
+  orig: 190, 74
+  offset: 16, 8
+  index: -1
+pic/00009
+  rotate: true
+  xy: 129, 11
+  size: 162, 62
+  orig: 190, 74
+  offset: 18, 10
+  index: -1
+pic/00010
+  rotate: true
+  xy: 316, 11
+  size: 162, 61
+  orig: 190, 74
+  offset: 16, 11
+  index: -1
+pic/00011
+  rotate: true
+  xy: 619, 7
+  size: 166, 58
+  orig: 190, 74
+  offset: 11, 14
+  index: -1
+pic/00012
+  rotate: true
+  xy: 439, 3
+  size: 170, 58
+  orig: 190, 74
+  offset: 7, 14
+  index: -1
+pic/00013
+  rotate: true
+  xy: 560, 2
+  size: 171, 57
+  orig: 190, 74
+  offset: 5, 13
+  index: -1
+pic/00014
+  rotate: true
+  xy: 379, 3
+  size: 170, 58
+  orig: 190, 74
+  offset: 5, 11
+  index: -1

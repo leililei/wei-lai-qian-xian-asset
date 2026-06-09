@@ -1,0 +1,40 @@
+
+guaji_mo.png
+size: 1760,756
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+tower/11
+  rotate: true
+  xy: 754, 2
+  size: 750, 1003
+  orig: 750, 1004
+  offset: 0, 0
+  index: -1
+tower/33
+  rotate: false
+  xy: 2, 145
+  size: 750, 607
+  orig: 750, 607
+  offset: 0, 0
+  index: -1
+
+guaji_mo2.png
+size: 1584,756
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+tower/22
+  rotate: true
+  xy: 2, 2
+  size: 750, 810
+  orig: 750, 810
+  offset: 0, 0
+  index: -1
+tower/44
+  rotate: true
+  xy: 814, 2
+  size: 750, 765
+  orig: 750, 765
+  offset: 0, 0
+  index: -1

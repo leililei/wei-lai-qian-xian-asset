@@ -1,0 +1,215 @@
+
+skill1.png
+size: 2032,1012
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+0000
+  rotate: false
+  xy: 812, 125
+  size: 72, 33
+  orig: 76, 34
+  offset: 2, 1
+  index: -1
+skill1/0000
+  rotate: false
+  xy: 1451, 428
+  size: 289, 286
+  orig: 712, 712
+  offset: 124, 226
+  index: -1
+skill1/0006
+  rotate: false
+  xy: 1279, 160
+  size: 277, 266
+  orig: 712, 712
+  offset: 135, 260
+  index: -1
+skill1/0008
+  rotate: false
+  xy: 563, 66
+  size: 247, 288
+  orig: 712, 712
+  offset: 147, 255
+  index: -1
+skill1/0012
+  rotate: false
+  xy: 1835, 150
+  size: 176, 276
+  orig: 712, 712
+  offset: 191, 262
+  index: -1
+skill1/0014
+  rotate: false
+  xy: 1742, 428
+  size: 156, 286
+  orig: 712, 712
+  offset: 220, 267
+  index: -1
+skill1/0016
+  rotate: false
+  xy: 1095, 159
+  size: 182, 283
+  orig: 712, 712
+  offset: 206, 274
+  index: -1
+skill1/0019
+  rotate: false
+  xy: 1488, 716
+  size: 347, 291
+  orig: 712, 712
+  offset: 187, 255
+  index: -1
+skill1/0022
+  rotate: false
+  xy: 1134, 722
+  size: 352, 285
+  orig: 712, 712
+  offset: 162, 259
+  index: -1
+skill1/0027
+  rotate: true
+  xy: 2, 302
+  size: 408, 267
+  orig: 712, 712
+  offset: 144, 261
+  index: -1
+skill1/0030
+  rotate: false
+  xy: 756, 731
+  size: 376, 276
+  orig: 712, 712
+  offset: 88, 255
+  index: -1
+skill1/0031
+  rotate: false
+  xy: 812, 160
+  size: 281, 282
+  orig: 712, 712
+  offset: 137, 255
+  index: -1
+skill1/0033
+  rotate: true
+  xy: 527, 356
+  size: 361, 258
+  orig: 712, 712
+  offset: 129, 259
+  index: -1
+skill1/0035
+  rotate: true
+  xy: 271, 338
+  size: 372, 254
+  orig: 712, 712
+  offset: 160, 268
+  index: -1
+skill1/0037
+  rotate: false
+  xy: 1122, 450
+  size: 327, 270
+  orig: 712, 712
+  offset: 188, 257
+  index: -1
+skill2/0038
+  rotate: true
+  xy: 1558, 156
+  size: 270, 275
+  orig: 712, 712
+  offset: 380, 370
+  index: -1
+skill2/0041
+  rotate: false
+  xy: 787, 444
+  size: 333, 285
+  orig: 712, 712
+  offset: 369, 318
+  index: -1
+skill2/0051
+  rotate: false
+  xy: 387, 719
+  size: 367, 288
+  orig: 712, 712
+  offset: 337, 318
+  index: -1
+skill2/0055
+  rotate: false
+  xy: 2, 712
+  size: 383, 295
+  orig: 712, 712
+  offset: 319, 317
+  index: -1
+skill2/0059
+  rotate: false
+  xy: 2, 2
+  size: 339, 298
+  orig: 712, 712
+  offset: 317, 308
+  index: -1
+skill2/0077
+  rotate: false
+  xy: 1837, 728
+  size: 192, 279
+  orig: 712, 712
+  offset: 332, 226
+  index: -1
+skill2/0081
+  rotate: false
+  xy: 343, 35
+  size: 218, 301
+  orig: 712, 712
+  offset: 324, 217
+  index: -1
+
+skill12.png
+size: 1724,292
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+skill1/0002
+  rotate: true
+  xy: 534, 21
+  size: 268, 267
+  orig: 712, 712
+  offset: 127, 251
+  index: -1
+skill1/0004
+  rotate: true
+  xy: 2, 16
+  size: 273, 268
+  orig: 712, 712
+  offset: 129, 256
+  index: -1
+skill1/0025
+  rotate: false
+  xy: 1305, 4
+  size: 238, 285
+  orig: 712, 712
+  offset: 150, 257
+  index: -1
+skill2/0063
+  rotate: false
+  xy: 1058, 2
+  size: 245, 287
+  orig: 712, 712
+  offset: 356, 296
+  index: -1
+skill2/0067
+  rotate: false
+  xy: 803, 7
+  size: 253, 282
+  orig: 712, 712
+  offset: 341, 276
+  index: -1
+skill2/0071
+  rotate: true
+  xy: 272, 8
+  size: 281, 260
+  orig: 712, 712
+  offset: 351, 260
+  index: -1
+skill2/0075
+  rotate: false
+  xy: 1545, 44
+  size: 175, 245
+  orig: 712, 712
+  offset: 345, 256
+  index: -1

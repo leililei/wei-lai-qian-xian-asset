@@ -1,0 +1,20 @@
+
+skill1_2.png
+size: 140,180
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+SK2/suduxian_mi1
+  rotate: false
+  xy: 2, 2
+  size: 66, 175
+  orig: 66, 175
+  offset: 0, 0
+  index: -1
+SK2/suduxian_mi1_2
+  rotate: false
+  xy: 70, 2
+  size: 66, 175
+  orig: 66, 175
+  offset: 0, 0
+  index: -1

@@ -1,0 +1,153 @@
+
+taitan3.png
+size: 836,408
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+img_1
+  rotate: true
+  xy: 308, 41
+  size: 28, 49
+  orig: 30, 51
+  offset: 1, 1
+  index: -1
+img_10
+  rotate: false
+  xy: 702, 2
+  size: 83, 58
+  orig: 85, 60
+  offset: 1, 1
+  index: -1
+img_11
+  rotate: false
+  xy: 86, 31
+  size: 96, 77
+  orig: 98, 79
+  offset: 1, 1
+  index: -1
+img_12
+  rotate: true
+  xy: 412, 34
+  size: 73, 112
+  orig: 75, 114
+  offset: 1, 1
+  index: -1
+img_13
+  rotate: false
+  xy: 527, 231
+  size: 165, 175
+  orig: 167, 177
+  offset: 1, 1
+  index: -1
+img_14
+  rotate: true
+  xy: 527, 77
+  size: 152, 192
+  orig: 156, 194
+  offset: 3, 1
+  index: -1
+img_15
+  rotate: true
+  xy: 412, 109
+  size: 104, 85
+  orig: 107, 87
+  offset: 2, 1
+  index: -1
+img_16
+  rotate: false
+  xy: 327, 215
+  size: 198, 191
+  orig: 198, 191
+  offset: 0, 0
+  index: -1
+img_17
+  rotate: false
+  xy: 499, 126
+  size: 16, 39
+  orig: 18, 41
+  offset: 1, 1
+  index: -1
+img_18
+  rotate: false
+  xy: 327, 71
+  size: 83, 142
+  orig: 85, 144
+  offset: 1, 1
+  index: -1
+img_19
+  rotate: true
+  xy: 2, 27
+  size: 81, 82
+  orig: 83, 84
+  offset: 1, 1
+  index: -1
+img_2
+  rotate: true
+  xy: 621, 13
+  size: 62, 79
+  orig: 64, 81
+  offset: 1, 1
+  index: -1
+img_20
+  rotate: false
+  xy: 184, 2
+  size: 62, 50
+  orig: 64, 52
+  offset: 1, 1
+  index: -1
+img_21
+  rotate: false
+  xy: 256, 24
+  size: 50, 84
+  orig: 52, 86
+  offset: 1, 1
+  index: -1
+img_3
+  rotate: false
+  xy: 694, 247
+  size: 137, 159
+  orig: 139, 161
+  offset: 1, 1
+  index: -1
+img_4
+  rotate: false
+  xy: 184, 54
+  size: 70, 54
+  orig: 72, 56
+  offset: 1, 1
+  index: -1
+img_5
+  rotate: true
+  xy: 526, 3
+  size: 72, 93
+  orig: 74, 95
+  offset: 1, 1
+  index: -1
+img_6
+  rotate: false
+  xy: 787, 9
+  size: 38, 51
+  orig: 40, 53
+  offset: 1, 1
+  index: -1
+img_7
+  rotate: false
+  xy: 2, 110
+  size: 323, 296
+  orig: 325, 298
+  offset: 1, 1
+  index: -1
+img_8
+  rotate: false
+  xy: 721, 62
+  size: 110, 183
+  orig: 112, 186
+  offset: 1, 2
+  index: -1
+img_9
+  rotate: false
+  xy: 499, 167
+  size: 23, 46
+  orig: 25, 48
+  offset: 1, 1
+  index: -1

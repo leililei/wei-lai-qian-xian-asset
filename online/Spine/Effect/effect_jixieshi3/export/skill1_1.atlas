@@ -1,0 +1,97 @@
+
+skill1_1.png
+size: 868,284
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+images/ef_glow
+  rotate: false
+  xy: 756, 22
+  size: 108, 108
+  orig: 128, 128
+  offset: 9, 11
+  index: -1
+images/huan/huan_00
+  rotate: false
+  xy: 530, 2
+  size: 96, 38
+  orig: 300, 150
+  offset: 102, 56
+  index: -1
+images/huan/huan_01
+  rotate: true
+  xy: 704, 4
+  size: 126, 50
+  orig: 300, 150
+  offset: 87, 50
+  index: -1
+images/huan/huan_02
+  rotate: false
+  xy: 704, 132
+  size: 154, 62
+  orig: 300, 150
+  offset: 73, 44
+  index: -1
+images/huan/huan_03
+  rotate: true
+  xy: 628, 12
+  size: 182, 74
+  orig: 300, 150
+  offset: 59, 38
+  index: -1
+images/huan/huan_04
+  rotate: false
+  xy: 628, 196
+  size: 212, 86
+  orig: 300, 150
+  offset: 44, 32
+  index: -1
+images/huan/huan_05
+  rotate: true
+  xy: 530, 42
+  size: 240, 96
+  orig: 300, 150
+  offset: 30, 27
+  index: -1
+images/huan/huan_06
+  rotate: true
+  xy: 430, 36
+  size: 246, 98
+  orig: 300, 150
+  offset: 27, 26
+  index: -1
+images/huan/huan_07
+  rotate: true
+  xy: 329, 30
+  size: 252, 99
+  orig: 300, 150
+  offset: 24, 26
+  index: -1
+images/huan/huan_08
+  rotate: true
+  xy: 231, 26
+  size: 256, 96
+  orig: 300, 150
+  offset: 22, 30
+  index: -1
+images/huan/huan_09
+  rotate: true
+  xy: 134, 20
+  size: 262, 95
+  orig: 300, 150
+  offset: 19, 32
+  index: -1
+images/huan/huan_10
+  rotate: true
+  xy: 62, 16
+  size: 266, 70
+  orig: 300, 150
+  offset: 17, 56
+  index: -1
+images/huan/huan_11
+  rotate: true
+  xy: 2, 14
+  size: 268, 58
+  orig: 300, 150
+  offset: 17, 59
+  index: -1

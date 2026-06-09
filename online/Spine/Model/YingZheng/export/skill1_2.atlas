@@ -1,0 +1,48 @@
+
+skill1_2.png
+size: 456,168
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+dilieaa_0000
+  rotate: false
+  xy: 85, 128
+  size: 363, 36
+  orig: 576, 576
+  offset: 114, 264
+  index: -1
+fx_fxdg
+  rotate: false
+  xy: 277, 2
+  size: 176, 124
+  orig: 176, 124
+  offset: 0, 0
+  index: -1
+fx_guanban1
+  rotate: false
+  xy: 48, 129
+  size: 35, 35
+  orig: 44, 44
+  offset: 5, 4
+  index: -1
+fx_jtw
+  rotate: false
+  xy: 2, 43
+  size: 128, 83
+  orig: 138, 88
+  offset: 5, 4
+  index: -1
+fx_wl1
+  rotate: true
+  xy: 132, 27
+  size: 99, 143
+  orig: 99, 143
+  offset: 0, 0
+  index: -1
+fx_xianguang
+  rotate: false
+  xy: 2, 145
+  size: 44, 19
+  orig: 44, 27
+  offset: 0, 5
+  index: -1

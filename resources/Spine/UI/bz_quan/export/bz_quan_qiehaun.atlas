@@ -1,0 +1,83 @@
+
+bz_quan_qiehaun.png
+size: 544,288
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+0000
+  rotate: false
+  xy: 317, 125
+  size: 104, 63
+  orig: 226, 140
+  offset: 64, 36
+  index: -1
+3000
+  rotate: true
+  xy: 317, 190
+  size: 93, 91
+  orig: 100, 100
+  offset: 1, 2
+  index: -1
+3001
+  rotate: true
+  xy: 2, 109
+  size: 174, 103
+  orig: 226, 140
+  offset: 26, 14
+  index: -1
+4000
+  rotate: true
+  xy: 410, 190
+  size: 93, 91
+  orig: 100, 100
+  offset: 1, 2
+  index: -1
+4001
+  rotate: false
+  xy: 2, 4
+  size: 174, 103
+  orig: 226, 140
+  offset: 26, 14
+  index: -1
+5000
+  rotate: false
+  xy: 423, 97
+  size: 93, 91
+  orig: 100, 100
+  offset: 1, 2
+  index: -1
+5001
+  rotate: true
+  xy: 107, 109
+  size: 174, 103
+  orig: 226, 140
+  offset: 26, 14
+  index: -1
+6000
+  rotate: true
+  xy: 354, 2
+  size: 93, 91
+  orig: 100, 100
+  offset: 1, 2
+  index: -1
+6001
+  rotate: false
+  xy: 178, 4
+  size: 174, 103
+  orig: 226, 140
+  offset: 26, 14
+  index: -1
+7000
+  rotate: false
+  xy: 447, 4
+  size: 93, 91
+  orig: 100, 100
+  offset: 1, 2
+  index: -1
+7001
+  rotate: true
+  xy: 212, 109
+  size: 174, 103
+  orig: 226, 140
+  offset: 26, 14
+  index: -1

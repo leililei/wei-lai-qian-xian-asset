@@ -1,0 +1,104 @@
+
+attack_bd.png
+size: 988,344
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+TX/crack4
+  rotate: false
+  xy: 342, 2
+  size: 114, 114
+  orig: 114, 114
+  offset: 0, 0
+  index: -1
+TX/cx_001
+  rotate: true
+  xy: 860, 178
+  size: 80, 123
+  orig: 80, 123
+  offset: 0, 0
+  index: -1
+TX/cx_002
+  rotate: true
+  xy: 860, 260
+  size: 82, 126
+  orig: 82, 126
+  offset: 0, 0
+  index: -1
+TX/cx_003
+  rotate: false
+  xy: 888, 48
+  size: 84, 128
+  orig: 84, 128
+  offset: 0, 0
+  index: -1
+TX/guangyun
+  rotate: true
+  xy: 2, 3
+  size: 339, 338
+  orig: 339, 338
+  offset: 0, 0
+  index: -1
+TX/l_stone001_emis
+  rotate: false
+  xy: 701, 16
+  size: 94, 103
+  orig: 94, 103
+  offset: 0, 0
+  index: -1
+TX/shitou4
+  rotate: true
+  xy: 458, 6
+  size: 110, 62
+  orig: 110, 62
+  offset: 0, 0
+  index: -1
+TX/shitou7
+  rotate: false
+  xy: 663, 121
+  size: 122, 58
+  orig: 122, 58
+  offset: 0, 0
+  index: -1
+TX/yan0_2
+  rotate: true
+  xy: 342, 118
+  size: 224, 214
+  orig: 224, 214
+  offset: 0, 0
+  index: -1
+TX/yc_001
+  rotate: true
+  xy: 765, 184
+  size: 158, 93
+  orig: 158, 93
+  offset: 0, 0
+  index: -1
+TX/yc_002
+  rotate: true
+  xy: 558, 163
+  size: 179, 103
+  orig: 179, 103
+  offset: 0, 0
+  index: -1
+TX/yc_003
+  rotate: false
+  xy: 522, 12
+  size: 177, 104
+  orig: 177, 104
+  offset: 0, 0
+  index: -1
+TX/yc_004
+  rotate: true
+  xy: 663, 181
+  size: 161, 100
+  orig: 161, 100
+  offset: 0, 0
+  index: -1
+TX/yc_005
+  rotate: true
+  xy: 797, 28
+  size: 148, 89
+  orig: 148, 89
+  offset: 0, 0
+  index: -1

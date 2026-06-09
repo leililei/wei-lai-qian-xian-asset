@@ -1,0 +1,104 @@
+
+skill1_1.png
+size: 572,456
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+effect/skill1/xuli/00000
+  rotate: true
+  xy: 462, 130
+  size: 40, 38
+  orig: 200, 200
+  offset: 80, 82
+  index: -1
+effect/skill1/xuli/00001
+  rotate: false
+  xy: 462, 172
+  size: 74, 75
+  orig: 200, 200
+  offset: 63, 63
+  index: -1
+effect/skill1/xuli/00002
+  rotate: false
+  xy: 462, 249
+  size: 92, 93
+  orig: 200, 200
+  offset: 54, 54
+  index: -1
+effect/skill1/xuli/00003
+  rotate: false
+  xy: 462, 344
+  size: 108, 109
+  orig: 200, 200
+  offset: 46, 46
+  index: -1
+effect/skill1/xuli/00004
+  rotate: false
+  xy: 423, 2
+  size: 126, 126
+  orig: 200, 200
+  offset: 37, 37
+  index: -1
+effect/skill1/xuli/00005
+  rotate: false
+  xy: 146, 11
+  size: 140, 138
+  orig: 200, 200
+  offset: 30, 31
+  index: -1
+effect/skill1/xuli/00006
+  rotate: true
+  xy: 2, 151
+  size: 148, 146
+  orig: 200, 200
+  offset: 26, 27
+  index: -1
+effect/skill1/xuli/00007
+  rotate: false
+  xy: 310, 303
+  size: 150, 150
+  orig: 200, 200
+  offset: 25, 25
+  index: -1
+effect/skill1/xuli/00008
+  rotate: false
+  xy: 2, 301
+  size: 152, 152
+  orig: 200, 200
+  offset: 24, 24
+  index: -1
+effect/skill1/xuli/00009
+  rotate: false
+  xy: 156, 301
+  size: 152, 152
+  orig: 200, 200
+  offset: 24, 24
+  index: -1
+effect/skill1/xuli/00010
+  rotate: false
+  xy: 310, 151
+  size: 150, 150
+  orig: 200, 200
+  offset: 25, 25
+  index: -1
+effect/skill1/xuli/00011
+  rotate: true
+  xy: 150, 151
+  size: 148, 146
+  orig: 200, 200
+  offset: 26, 27
+  index: -1
+effect/skill1/xuli/00012
+  rotate: false
+  xy: 2, 8
+  size: 142, 141
+  orig: 200, 200
+  offset: 29, 30
+  index: -1
+effect/skill1/xuli/00013
+  rotate: false
+  xy: 288, 15
+  size: 133, 134
+  orig: 200, 200
+  offset: 34, 34
+  index: -1

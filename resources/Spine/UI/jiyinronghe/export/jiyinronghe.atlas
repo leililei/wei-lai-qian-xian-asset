@@ -1,0 +1,153 @@
+
+jiyinronghe.png
+size: 2024,376
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+011_00
+  rotate: false
+  xy: 2, 2
+  size: 200, 100
+  orig: 200, 100
+  offset: 0, 0
+  index: -1
+011_01
+  rotate: false
+  xy: 204, 2
+  size: 200, 100
+  orig: 200, 100
+  offset: 0, 0
+  index: -1
+011_02
+  rotate: false
+  xy: 406, 2
+  size: 200, 100
+  orig: 200, 100
+  offset: 0, 0
+  index: -1
+011_03
+  rotate: false
+  xy: 608, 2
+  size: 200, 100
+  orig: 200, 100
+  offset: 0, 0
+  index: -1
+011_04
+  rotate: false
+  xy: 810, 2
+  size: 200, 100
+  orig: 200, 100
+  offset: 0, 0
+  index: -1
+011_05
+  rotate: false
+  xy: 1012, 2
+  size: 200, 100
+  orig: 200, 100
+  offset: 0, 0
+  index: -1
+011_06
+  rotate: false
+  xy: 1214, 2
+  size: 200, 100
+  orig: 200, 100
+  offset: 0, 0
+  index: -1
+011_07
+  rotate: false
+  xy: 1416, 2
+  size: 200, 100
+  orig: 200, 100
+  offset: 0, 0
+  index: -1
+011_08
+  rotate: false
+  xy: 1618, 2
+  size: 200, 100
+  orig: 200, 100
+  offset: 0, 0
+  index: -1
+011_09
+  rotate: false
+  xy: 1820, 12
+  size: 200, 100
+  orig: 200, 100
+  offset: 0, 0
+  index: -1
+fxshui_00
+  rotate: false
+  xy: 2, 104
+  size: 176, 269
+  orig: 176, 269
+  offset: 0, 0
+  index: -1
+fxshui_01
+  rotate: false
+  xy: 180, 104
+  size: 176, 269
+  orig: 176, 269
+  offset: 0, 0
+  index: -1
+fxshui_02
+  rotate: false
+  xy: 358, 104
+  size: 176, 269
+  orig: 176, 269
+  offset: 0, 0
+  index: -1
+fxshui_03
+  rotate: false
+  xy: 536, 104
+  size: 176, 269
+  orig: 176, 269
+  offset: 0, 0
+  index: -1
+fxshui_04
+  rotate: false
+  xy: 714, 104
+  size: 176, 269
+  orig: 176, 269
+  offset: 0, 0
+  index: -1
+fxshui_05
+  rotate: false
+  xy: 892, 104
+  size: 176, 269
+  orig: 176, 269
+  offset: 0, 0
+  index: -1
+fxshui_06
+  rotate: false
+  xy: 1070, 104
+  size: 176, 269
+  orig: 176, 269
+  offset: 0, 0
+  index: -1
+fxshui_07
+  rotate: false
+  xy: 1248, 104
+  size: 176, 269
+  orig: 176, 269
+  offset: 0, 0
+  index: -1
+fxshui_08
+  rotate: false
+  xy: 1426, 104
+  size: 176, 269
+  orig: 176, 269
+  offset: 0, 0
+  index: -1
+fxshui_09
+  rotate: false
+  xy: 1604, 104
+  size: 176, 269
+  orig: 176, 269
+  offset: 0, 0
+  index: -1
+guang
+  rotate: false
+  xy: 1782, 114
+  size: 175, 259
+  orig: 175, 263
+  offset: 0, 4
+  index: -1

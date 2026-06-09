@@ -1,0 +1,62 @@
+
+skill2_4.png
+size: 772,160
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+TX/Air_24_00000
+  rotate: true
+  xy: 168, 15
+  size: 143, 84
+  orig: 143, 84
+  offset: 0, 0
+  index: -1
+TX/Air_24_00001
+  rotate: true
+  xy: 254, 15
+  size: 143, 84
+  orig: 143, 84
+  offset: 0, 0
+  index: -1
+TX/Air_24_00002
+  rotate: true
+  xy: 340, 15
+  size: 143, 84
+  orig: 143, 84
+  offset: 0, 0
+  index: -1
+TX/Air_24_00004
+  rotate: true
+  xy: 426, 15
+  size: 143, 84
+  orig: 143, 84
+  offset: 0, 0
+  index: -1
+TX/Air_24_00005
+  rotate: true
+  xy: 512, 15
+  size: 143, 84
+  orig: 143, 84
+  offset: 0, 0
+  index: -1
+TX/Air_24_00006
+  rotate: true
+  xy: 598, 15
+  size: 143, 84
+  orig: 143, 84
+  offset: 0, 0
+  index: -1
+TX/Air_24_00007
+  rotate: true
+  xy: 684, 15
+  size: 143, 84
+  orig: 143, 84
+  offset: 0, 0
+  index: -1
+TX/TX_a_yan_0015
+  rotate: false
+  xy: 2, 2
+  size: 164, 156
+  orig: 164, 156
+  offset: 0, 0
+  index: -1

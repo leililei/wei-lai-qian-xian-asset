@@ -1,0 +1,48 @@
+
+skill2_1.png
+size: 1208,156
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+xuqia_0001
+  rotate: true
+  xy: 532, 25
+  size: 128, 251
+  orig: 576, 1024
+  offset: 339, 433
+  index: -1
+xuqia_0003
+  rotate: true
+  xy: 2, 5
+  size: 148, 285
+  orig: 576, 1024
+  offset: 316, 390
+  index: -1
+xuqia_0005
+  rotate: true
+  xy: 289, 2
+  size: 151, 241
+  orig: 576, 1024
+  offset: 311, 388
+  index: -1
+xuqia_0007
+  rotate: true
+  xy: 785, 4
+  size: 149, 195
+  orig: 576, 1024
+  offset: 300, 379
+  index: -1
+xuqia_0009
+  rotate: true
+  xy: 982, 15
+  size: 138, 134
+  orig: 576, 1024
+  offset: 296, 378
+  index: -1
+xuqia_0011
+  rotate: true
+  xy: 1118, 63
+  size: 90, 85
+  orig: 576, 1024
+  offset: 302, 383
+  index: -1

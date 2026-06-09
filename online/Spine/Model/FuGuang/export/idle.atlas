@@ -1,0 +1,76 @@
+
+idle.png
+size: 1312,216
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+00000
+  rotate: false
+  xy: 285, 2
+  size: 135, 210
+  orig: 900, 900
+  offset: 372, 291
+  index: -1
+00002
+  rotate: false
+  xy: 2, 2
+  size: 142, 210
+  orig: 900, 900
+  offset: 367, 292
+  index: -1
+00004
+  rotate: false
+  xy: 146, 3
+  size: 137, 209
+  orig: 900, 900
+  offset: 375, 295
+  index: -1
+00006
+  rotate: false
+  xy: 934, 2
+  size: 124, 210
+  orig: 900, 900
+  offset: 383, 298
+  index: -1
+00008
+  rotate: false
+  xy: 1186, 3
+  size: 122, 209
+  orig: 900, 900
+  offset: 385, 301
+  index: -1
+00010
+  rotate: false
+  xy: 1060, 3
+  size: 124, 209
+  orig: 900, 900
+  offset: 384, 302
+  index: -1
+00012
+  rotate: false
+  xy: 680, 2
+  size: 125, 210
+  orig: 900, 900
+  offset: 383, 301
+  index: -1
+00014
+  rotate: false
+  xy: 422, 2
+  size: 128, 210
+  orig: 900, 900
+  offset: 380, 298
+  index: -1
+00016
+  rotate: false
+  xy: 552, 2
+  size: 126, 210
+  orig: 900, 900
+  offset: 382, 295
+  index: -1
+00018
+  rotate: false
+  xy: 807, 2
+  size: 125, 210
+  orig: 900, 900
+  offset: 382, 292
+  index: -1

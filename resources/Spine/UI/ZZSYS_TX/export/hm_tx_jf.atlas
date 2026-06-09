@@ -1,0 +1,160 @@
+
+hm_tx_jf.png
+size: 1360,1860
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+00000
+  rotate: false
+  xy: 979, 512
+  size: 311, 304
+  orig: 400, 400
+  offset: 45, 56
+  index: -1
+00001
+  rotate: false
+  xy: 928, 1074
+  size: 341, 334
+  orig: 400, 400
+  offset: 30, 41
+  index: -1
+00002
+  rotate: false
+  xy: 577, 1064
+  size: 349, 344
+  orig: 400, 400
+  offset: 26, 36
+  index: -1
+00003
+  rotate: false
+  xy: 994, 1410
+  size: 328, 276
+  orig: 400, 400
+  offset: 33, 47
+  index: -1
+00004
+  rotate: true
+  xy: 1022, 818
+  size: 168, 268
+  orig: 400, 400
+  offset: 121, 49
+  index: -1
+00005
+  rotate: false
+  xy: 994, 1688
+  size: 132, 153
+  orig: 400, 400
+  offset: 137, 132
+  index: -1
+00013
+  rotate: false
+  xy: 978, 132
+  size: 378, 378
+  orig: 720, 646
+  offset: 170, 153
+  index: -1
+00014
+  rotate: false
+  xy: 544, 1410
+  size: 448, 448
+  orig: 720, 646
+  offset: 128, 106
+  index: -1
+00015
+  rotate: false
+  xy: 2, 31
+  size: 502, 479
+  orig: 720, 646
+  offset: 118, 91
+  index: -1
+00016
+  rotate: true
+  xy: 506, 9
+  size: 501, 470
+  orig: 720, 646
+  offset: 114, 93
+  index: -1
+00017
+  rotate: false
+  xy: 2, 512
+  size: 520, 463
+  orig: 720, 646
+  offset: 89, 88
+  index: -1
+00018
+  rotate: false
+  xy: 2, 1402
+  size: 540, 456
+  orig: 720, 646
+  offset: 71, 77
+  index: -1
+00019
+  rotate: true
+  xy: 577, 512
+  size: 550, 400
+  orig: 720, 646
+  offset: 53, 130
+  index: -1
+00020
+  rotate: false
+  xy: 2, 977
+  size: 573, 423
+  orig: 720, 646
+  offset: 39, 117
+  index: -1
+eff_glow_a
+  rotate: false
+  xy: 1234, 39
+  size: 117, 91
+  orig: 117, 91
+  offset: 0, 0
+  index: -1
+eff_glow_b
+  rotate: false
+  xy: 1128, 1689
+  size: 128, 128
+  orig: 128, 128
+  offset: 0, 0
+  index: -1
+eff_halos
+  rotate: false
+  xy: 1292, 512
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+eff_ksquan_a2
+  rotate: false
+  xy: 978, 6
+  size: 124, 124
+  orig: 124, 124
+  offset: 0, 0
+  index: -1
+eff_particle_c
+  rotate: false
+  xy: 1292, 578
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+eff_radial
+  rotate: false
+  xy: 1104, 2
+  size: 128, 128
+  orig: 128, 128
+  offset: 0, 0
+  index: -1
+eff_wl_a
+  rotate: false
+  xy: 1292, 707
+  size: 64, 40
+  orig: 64, 40
+  offset: 0, 0
+  index: -1
+eff_xingguang
+  rotate: false
+  xy: 1293, 644
+  size: 57, 61
+  orig: 57, 61
+  offset: 0, 0
+  index: -1

@@ -1,0 +1,139 @@
+
+ZW_longnv.png
+size: 1304,424
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+a2_00000
+  rotate: true
+  xy: 2, 6
+  size: 416, 440
+  orig: 720, 720
+  offset: 116, 77
+  index: -1
+huo-1/fire_00003
+  rotate: true
+  xy: 1261, 16
+  size: 57, 14
+  orig: 512, 512
+  offset: 194, 239
+  index: -1
+huo-1/fire_00005
+  rotate: false
+  xy: 1201, 269
+  size: 92, 64
+  orig: 512, 512
+  offset: 194, 215
+  index: -1
+huo-1/fire_00007
+  rotate: true
+  xy: 743, 12
+  size: 112, 85
+  orig: 512, 512
+  offset: 199, 208
+  index: -1
+huo-1/fire_00011
+  rotate: true
+  xy: 1201, 75
+  size: 105, 88
+  orig: 512, 512
+  offset: 217, 209
+  index: -1
+huo-1/fire_00013
+  rotate: false
+  xy: 1201, 335
+  size: 99, 87
+  orig: 512, 512
+  offset: 228, 212
+  index: -1
+huo-1/fire_00015
+  rotate: false
+  xy: 1201, 182
+  size: 91, 85
+  orig: 512, 512
+  offset: 241, 217
+  index: -1
+huo-1/fire_00018
+  rotate: true
+  xy: 1117, 55
+  size: 76, 79
+  orig: 512, 512
+  offset: 258, 225
+  index: -1
+huo-1/fire_00020
+  rotate: true
+  xy: 1198, 9
+  size: 64, 61
+  orig: 512, 512
+  offset: 265, 239
+  index: -1
+huo-1/fire_00022
+  rotate: false
+  xy: 1117, 11
+  size: 24, 42
+  orig: 512, 512
+  offset: 290, 251
+  index: -1
+huo/00000
+  rotate: true
+  xy: 817, 129
+  size: 293, 128
+  orig: 580, 580
+  offset: 134, 198
+  index: -1
+huo/00001
+  rotate: false
+  xy: 830, 2
+  size: 285, 125
+  orig: 580, 580
+  offset: 131, 195
+  index: -1
+huo/00002
+  rotate: true
+  xy: 1075, 133
+  size: 289, 124
+  orig: 580, 580
+  offset: 131, 196
+  index: -1
+huo/00003
+  rotate: true
+  xy: 947, 132
+  size: 290, 126
+  orig: 580, 580
+  offset: 132, 198
+  index: -1
+huo/00004
+  rotate: true
+  xy: 444, 125
+  size: 297, 122
+  orig: 580, 580
+  offset: 133, 196
+  index: -1
+huo/00005
+  rotate: false
+  xy: 444, 2
+  size: 297, 121
+  orig: 580, 580
+  offset: 132, 197
+  index: -1
+huo/00006
+  rotate: true
+  xy: 568, 126
+  size: 296, 123
+  orig: 580, 580
+  offset: 133, 195
+  index: -1
+huo/00007
+  rotate: true
+  xy: 693, 126
+  size: 296, 122
+  orig: 580, 580
+  offset: 134, 196
+  index: -1
+lizi
+  rotate: false
+  xy: 1261, 2
+  size: 12, 12
+  orig: 16, 16
+  offset: 2, 2
+  index: -1

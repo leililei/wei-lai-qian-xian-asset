@@ -1,0 +1,20 @@
+
+zzmj_xt.png
+size: 288,136
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+00001
+  rotate: false
+  xy: 2, 2
+  size: 264, 56
+  orig: 270, 62
+  offset: 3, 3
+  index: -1
+00008
+  rotate: false
+  xy: 2, 60
+  size: 282, 74
+  orig: 300, 100
+  offset: 9, 13
+  index: -1

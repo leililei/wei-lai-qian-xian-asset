@@ -1,0 +1,20 @@
+
+skill2_1.png
+size: 588,340
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+effect/guangyun
+  rotate: false
+  xy: 2, 2
+  size: 334, 334
+  orig: 334, 334
+  offset: 0, 0
+  index: -1
+effect/luoxuan045
+  rotate: true
+  xy: 338, 70
+  size: 266, 248
+  orig: 266, 248
+  offset: 0, 0
+  index: -1

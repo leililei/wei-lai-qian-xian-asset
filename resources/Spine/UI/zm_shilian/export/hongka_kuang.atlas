@@ -1,0 +1,76 @@
+
+hongka_kuang.png
+size: 936,1280
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+hongse/hongse_00000
+  rotate: false
+  xy: 2, 640
+  size: 189, 636
+  orig: 512, 1024
+  offset: 161, 194
+  index: -1
+hongse/hongse_00001
+  rotate: false
+  xy: 381, 18
+  size: 188, 620
+  orig: 512, 1024
+  offset: 162, 202
+  index: -1
+hongse/hongse_00002
+  rotate: false
+  xy: 191, 12
+  size: 188, 626
+  orig: 512, 1024
+  offset: 162, 199
+  index: -1
+hongse/hongse_00003
+  rotate: false
+  xy: 2, 4
+  size: 187, 634
+  orig: 512, 1024
+  offset: 162, 195
+  index: -1
+hongse/hongse_00004
+  rotate: false
+  xy: 193, 640
+  size: 185, 636
+  orig: 512, 1024
+  offset: 163, 194
+  index: -1
+hongse/hongse_00005
+  rotate: false
+  xy: 567, 640
+  size: 181, 636
+  orig: 512, 1024
+  offset: 165, 194
+  index: -1
+hongse/hongse_00006
+  rotate: false
+  xy: 571, 2
+  size: 169, 636
+  orig: 512, 1024
+  offset: 171, 194
+  index: -1
+hongse/hongse_00007
+  rotate: false
+  xy: 742, 2
+  size: 169, 636
+  orig: 512, 1024
+  offset: 171, 194
+  index: -1
+hongse/hongse_00008
+  rotate: false
+  xy: 750, 640
+  size: 181, 636
+  orig: 512, 1024
+  offset: 165, 194
+  index: -1
+hongse/hongse_00009
+  rotate: false
+  xy: 380, 640
+  size: 185, 636
+  orig: 512, 1024
+  offset: 163, 194
+  index: -1

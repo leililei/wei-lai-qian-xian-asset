@@ -1,0 +1,146 @@
+
+skill2_effect.png
+size: 1912,444
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+skill2_effect/futouzadi_bigbd/down/add/00000
+  rotate: true
+  xy: 1334, 232
+  size: 209, 102
+  orig: 476, 218
+  offset: 134, 68
+  index: -1
+skill2_effect/futouzadi_bigbd/down/add/00001
+  rotate: true
+  xy: 2, 7
+  size: 434, 198
+  orig: 476, 218
+  offset: 21, 9
+  index: -1
+skill2_effect/futouzadi_bigbd/down/add/00002
+  rotate: false
+  xy: 1455, 42
+  size: 448, 199
+  orig: 476, 218
+  offset: 14, 7
+  index: -1
+skill2_effect/futouzadi_bigbd/down/add/00003
+  rotate: false
+  xy: 1455, 243
+  size: 455, 198
+  orig: 476, 218
+  offset: 10, 6
+  index: -1
+skill2_effect/futouzadi_bigbd/down/add/00004
+  rotate: true
+  xy: 790, 120
+  size: 321, 143
+  orig: 476, 218
+  offset: 83, 43
+  index: -1
+skill2_effect/futouzadi_bigbd/down/add/00005
+  rotate: true
+  xy: 500, 108
+  size: 333, 146
+  orig: 476, 218
+  offset: 77, 41
+  index: -1
+skill2_effect/futouzadi_bigbd/down/add/00006
+  rotate: true
+  xy: 202, 98
+  size: 343, 147
+  orig: 476, 218
+  offset: 72, 39
+  index: -1
+skill2_effect/futouzadi_bigbd/down/add/00007
+  rotate: true
+  xy: 351, 102
+  size: 339, 147
+  orig: 476, 218
+  offset: 74, 39
+  index: -1
+skill2_effect/futouzadi_bigbd/down/add/00008
+  rotate: true
+  xy: 648, 116
+  size: 325, 140
+  orig: 476, 218
+  offset: 79, 42
+  index: -1
+skill2_effect/futouzadi_bigbd/down/add/00009
+  rotate: true
+  xy: 935, 167
+  size: 274, 144
+  orig: 476, 218
+  offset: 94, 41
+  index: -1
+skill2_effect/futouzadi_bigbd/down/nor/00000
+  rotate: false
+  xy: 953, 30
+  size: 249, 135
+  orig: 476, 218
+  offset: 109, 70
+  index: -1
+skill2_effect/futouzadi_bigbd/down/nor/00001
+  rotate: false
+  xy: 953, 30
+  size: 249, 135
+  orig: 476, 218
+  offset: 109, 70
+  index: -1
+skill2_effect/futouzadi_bigbd/down/nor/00002
+  rotate: false
+  xy: 953, 30
+  size: 249, 135
+  orig: 476, 218
+  offset: 109, 70
+  index: -1
+skill2_effect/futouzadi_bigbd/down/nor/00003
+  rotate: false
+  xy: 953, 30
+  size: 249, 135
+  orig: 476, 218
+  offset: 109, 70
+  index: -1
+skill2_effect/futouzadi_bigbd/down/nor/00011
+  rotate: true
+  xy: 1081, 192
+  size: 249, 133
+  orig: 476, 218
+  offset: 109, 70
+  index: -1
+skill2_effect/futouzadi_bigbd/down/nor/00014
+  rotate: false
+  xy: 1204, 64
+  size: 249, 126
+  orig: 476, 218
+  offset: 109, 70
+  index: -1
+skill2_effect/futouzadi_bigbd/down/nor/00016
+  rotate: true
+  xy: 1216, 192
+  size: 249, 116
+  orig: 476, 218
+  offset: 109, 70
+  index: -1
+skill2_effect/futouzadi_bigbd/down/nor/00017
+  rotate: false
+  xy: 702, 7
+  size: 249, 107
+  orig: 476, 218
+  offset: 109, 70
+  index: -1
+skill2_effect/futouzadi_bigbd/down/nor/00018
+  rotate: false
+  xy: 202, 2
+  size: 248, 94
+  orig: 476, 218
+  offset: 110, 71
+  index: -1
+skill2_effect/futouzadi_bigbd/down/nor/00019
+  rotate: false
+  xy: 452, 6
+  size: 248, 94
+  orig: 476, 218
+  offset: 110, 71
+  index: -1

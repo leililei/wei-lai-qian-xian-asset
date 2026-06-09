@@ -1,0 +1,20 @@
+
+skill2_5.png
+size: 328,200
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+TX/huoxin
+  rotate: true
+  xy: 209, 54
+  size: 143, 115
+  orig: 143, 115
+  offset: 0, 0
+  index: -1
+TX/wuyan
+  rotate: false
+  xy: 2, 2
+  size: 205, 195
+  orig: 209, 198
+  offset: 1, 2
+  index: -1

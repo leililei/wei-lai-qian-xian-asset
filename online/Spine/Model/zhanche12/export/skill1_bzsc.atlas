@@ -1,0 +1,97 @@
+
+skill1_bzsc.png
+size: 1512,440
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+b'z's'c_000
+  rotate: true
+  xy: 1420, 148
+  size: 102, 89
+  orig: 280, 226
+  offset: 81, 26
+  index: -1
+b'z's'c_002
+  rotate: true
+  xy: 1338, 252
+  size: 186, 172
+  orig: 280, 226
+  offset: 42, 6
+  index: -1
+b'z's'c_004
+  rotate: true
+  xy: 1215, 18
+  size: 216, 203
+  orig: 280, 226
+  offset: 25, 10
+  index: -1
+b'z's'c_006
+  rotate: false
+  xy: 525, 22
+  size: 235, 219
+  orig: 280, 226
+  offset: 12, 7
+  index: -1
+b'z's'c_008
+  rotate: false
+  xy: 282, 25
+  size: 241, 217
+  orig: 280, 226
+  offset: 10, 9
+  index: -1
+b'z's'c_010
+  rotate: true
+  xy: 762, 2
+  size: 239, 208
+  orig: 280, 226
+  offset: 19, 9
+  index: -1
+b'z's'c_012
+  rotate: false
+  xy: 972, 28
+  size: 241, 206
+  orig: 280, 226
+  offset: 21, 14
+  index: -1
+b'z's'c_014
+  rotate: false
+  xy: 1084, 236
+  size: 252, 202
+  orig: 280, 226
+  offset: 17, 20
+  index: -1
+b'z's'c_016
+  rotate: false
+  xy: 822, 245
+  size: 260, 193
+  orig: 280, 226
+  offset: 13, 20
+  index: -1
+b'z's'c_018
+  rotate: false
+  xy: 555, 243
+  size: 265, 195
+  orig: 280, 226
+  offset: 12, 18
+  index: -1
+b'z's'c_020
+  rotate: false
+  xy: 282, 244
+  size: 271, 194
+  orig: 280, 226
+  offset: 8, 17
+  index: -1
+b'z's'c_022
+  rotate: false
+  xy: 2, 23
+  size: 273, 202
+  orig: 280, 226
+  offset: 6, 16
+  index: -1
+b'z's'c_024
+  rotate: false
+  xy: 2, 227
+  size: 278, 211
+  orig: 280, 226
+  offset: 2, 14
+  index: -1

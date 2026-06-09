@@ -1,0 +1,69 @@
+
+skill1_2.png
+size: 492,352
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+effect/daoguang_2
+  rotate: true
+  xy: 2, 6
+  size: 51, 194
+  orig: 51, 194
+  offset: 0, 0
+  index: -1
+effect/guangyun
+  rotate: false
+  xy: 2, 59
+  size: 291, 291
+  orig: 291, 291
+  offset: 0, 0
+  index: -1
+effect/hei
+  rotate: false
+  xy: 483, 158
+  size: 7, 4
+  orig: 7, 4
+  offset: 0, 0
+  index: -1
+effect/lizi
+  rotate: false
+  xy: 295, 164
+  size: 192, 186
+  orig: 192, 186
+  offset: 0, 0
+  index: -1
+effect/shouji001
+  rotate: true
+  xy: 295, 19
+  size: 67, 110
+  orig: 67, 110
+  offset: 0, 0
+  index: -1
+effect/shouji003
+  rotate: true
+  xy: 295, 88
+  size: 74, 110
+  orig: 74, 110
+  offset: 0, 0
+  index: -1
+effect/shouji005
+  rotate: false
+  xy: 407, 76
+  size: 74, 86
+  orig: 74, 86
+  offset: 0, 0
+  index: -1
+effect/shouji006
+  rotate: false
+  xy: 407, 7
+  size: 74, 67
+  orig: 74, 67
+  offset: 0, 0
+  index: -1
+effect/shouji007
+  rotate: false
+  xy: 198, 2
+  size: 70, 55
+  orig: 70, 55
+  offset: 0, 0
+  index: -1

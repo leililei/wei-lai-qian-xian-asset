@@ -1,0 +1,48 @@
+
+skill2_bd.png
+size: 1308,228
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+skill2_bd/00000
+  rotate: true
+  xy: 894, 2
+  size: 224, 207
+  orig: 224, 224
+  offset: 0, 0
+  index: -1
+skill2_bd/00001
+  rotate: true
+  xy: 453, 2
+  size: 224, 220
+  orig: 224, 224
+  offset: 0, 0
+  index: -1
+skill2_bd/00002
+  rotate: true
+  xy: 675, 8
+  size: 218, 217
+  orig: 224, 224
+  offset: 6, 0
+  index: -1
+skill2_bd/00003
+  rotate: false
+  xy: 2, 2
+  size: 224, 224
+  orig: 224, 224
+  offset: 0, 0
+  index: -1
+skill2_bd/00004
+  rotate: false
+  xy: 228, 2
+  size: 223, 224
+  orig: 224, 224
+  offset: 0, 0
+  index: -1
+skill2_bd/00005
+  rotate: true
+  xy: 1103, 14
+  size: 212, 201
+  orig: 224, 224
+  offset: 0, 0
+  index: -1

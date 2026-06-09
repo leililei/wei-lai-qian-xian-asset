@@ -1,0 +1,90 @@
+
+skill2_9_attack.png
+size: 388,988
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+images/effect/dg/3_00018
+  rotate: false
+  xy: 0, 758
+  size: 299, 227
+  orig: 350, 320
+  offset: 43, 35
+  index: -1
+images/effect/dg/3_00019
+  rotate: false
+  xy: 0, 577
+  size: 257, 179
+  orig: 350, 320
+  offset: 53, 62
+  index: -1
+images/effect/dg/3_00020
+  rotate: false
+  xy: 0, 406
+  size: 244, 169
+  orig: 350, 320
+  offset: 58, 68
+  index: -1
+images/effect/dg/3_00021
+  rotate: false
+  xy: 0, 241
+  size: 238, 163
+  orig: 350, 320
+  offset: 63, 70
+  index: -1
+images/effect/glow_00000
+  rotate: false
+  xy: 301, 946
+  size: 83, 39
+  orig: 90, 49
+  offset: 4, 5
+  index: -1
+images/effect/lz2_00045
+  rotate: true
+  xy: 301, 902
+  size: 42, 43
+  orig: 48, 50
+  offset: 3, 4
+  index: -1
+images/effect/sj_00014
+  rotate: false
+  xy: 240, 214
+  size: 143, 143
+  orig: 263, 177
+  offset: 48, 20
+  index: -1
+images/effect/sj_00015
+  rotate: true
+  xy: 246, 359
+  size: 209, 141
+  orig: 263, 177
+  offset: 14, 21
+  index: -1
+images/effect/sj_00016
+  rotate: true
+  xy: 259, 570
+  size: 186, 129
+  orig: 263, 177
+  offset: 37, 27
+  index: -1
+images/effect/sj_00017
+  rotate: false
+  xy: 0, 0
+  size: 183, 118
+  orig: 263, 177
+  offset: 42, 33
+  index: -1
+images/effect/sj_00018
+  rotate: false
+  xy: 197, 92
+  size: 189, 120
+  orig: 263, 177
+  offset: 39, 39
+  index: -1
+images/effect/sj_00019
+  rotate: false
+  xy: 0, 120
+  size: 195, 119
+  orig: 263, 177
+  offset: 36, 40
+  index: -1

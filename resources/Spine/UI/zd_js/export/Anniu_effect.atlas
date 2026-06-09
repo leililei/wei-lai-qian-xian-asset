@@ -1,0 +1,111 @@
+
+Anniu_effect.png
+size: 1040,56
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+effect/annniu/00000
+  rotate: false
+  xy: 1014, 8
+  size: 24, 44
+  orig: 150, 60
+  offset: 6, 7
+  index: -1
+effect/annniu/00001
+  rotate: false
+  xy: 936, 5
+  size: 38, 47
+  orig: 150, 60
+  offset: 4, 5
+  index: -1
+effect/annniu/00002
+  rotate: false
+  xy: 832, 2
+  size: 51, 50
+  orig: 150, 60
+  offset: 4, 4
+  index: -1
+effect/annniu/00003
+  rotate: false
+  xy: 704, 2
+  size: 63, 50
+  orig: 150, 60
+  offset: 5, 4
+  index: -1
+effect/annniu/00004
+  rotate: false
+  xy: 555, 2
+  size: 74, 50
+  orig: 150, 60
+  offset: 6, 4
+  index: -1
+effect/annniu/00005
+  rotate: false
+  xy: 385, 2
+  size: 84, 50
+  orig: 150, 60
+  offset: 8, 4
+  index: -1
+effect/annniu/00006
+  rotate: false
+  xy: 99, 2
+  size: 94, 50
+  orig: 150, 60
+  offset: 11, 4
+  index: -1
+effect/annniu/00007
+  rotate: false
+  xy: 195, 2
+  size: 94, 50
+  orig: 150, 60
+  offset: 23, 4
+  index: -1
+effect/annniu/00008
+  rotate: false
+  xy: 2, 2
+  size: 95, 50
+  orig: 150, 60
+  offset: 35, 4
+  index: -1
+effect/annniu/00009
+  rotate: false
+  xy: 291, 2
+  size: 92, 50
+  orig: 150, 60
+  offset: 48, 4
+  index: -1
+effect/annniu/00010
+  rotate: false
+  xy: 471, 2
+  size: 82, 50
+  orig: 150, 60
+  offset: 60, 4
+  index: -1
+effect/annniu/00011
+  rotate: false
+  xy: 631, 2
+  size: 71, 50
+  orig: 150, 60
+  offset: 73, 4
+  index: -1
+effect/annniu/00012
+  rotate: false
+  xy: 769, 2
+  size: 61, 50
+  orig: 150, 60
+  offset: 85, 4
+  index: -1
+effect/annniu/00013
+  rotate: false
+  xy: 885, 2
+  size: 49, 50
+  orig: 150, 60
+  offset: 97, 4
+  index: -1
+effect/annniu/00014
+  rotate: false
+  xy: 976, 5
+  size: 36, 47
+  orig: 150, 60
+  offset: 110, 5
+  index: -1

@@ -1,0 +1,111 @@
+
+buff_hunmi.png
+size: 104,324
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+effect/00000
+  rotate: true
+  xy: 60, 37
+  size: 57, 38
+  orig: 71, 48
+  offset: 7, 1
+  index: -1
+effect/00001
+  rotate: true
+  xy: 65, 96
+  size: 56, 36
+  orig: 71, 48
+  offset: 8, 3
+  index: -1
+effect/00002
+  rotate: true
+  xy: 65, 211
+  size: 54, 33
+  orig: 71, 48
+  offset: 9, 5
+  index: -1
+effect/00003
+  rotate: true
+  xy: 63, 267
+  size: 52, 37
+  orig: 71, 48
+  offset: 10, 7
+  index: -1
+effect/00004
+  rotate: true
+  xy: 65, 154
+  size: 55, 35
+  orig: 71, 48
+  offset: 8, 7
+  index: -1
+effect/00005
+  rotate: true
+  xy: 2, 6
+  size: 58, 33
+  orig: 71, 48
+  offset: 6, 7
+  index: -1
+effect/00006
+  rotate: false
+  xy: 2, 261
+  size: 59, 29
+  orig: 71, 48
+  offset: 5, 8
+  index: -1
+effect/00007
+  rotate: false
+  xy: 2, 292
+  size: 59, 27
+  orig: 71, 48
+  offset: 5, 8
+  index: -1
+effect/00008
+  rotate: false
+  xy: 2, 100
+  size: 61, 32
+  orig: 71, 48
+  offset: 2, 8
+  index: -1
+effect/00009
+  rotate: false
+  xy: 37, 2
+  size: 59, 33
+  orig: 71, 48
+  offset: 3, 8
+  index: -1
+effect/00010
+  rotate: false
+  xy: 2, 66
+  size: 56, 32
+  orig: 71, 48
+  offset: 5, 8
+  index: -1
+effect/00011
+  rotate: false
+  xy: 2, 134
+  size: 61, 31
+  orig: 71, 48
+  offset: 7, 8
+  index: -1
+effect/00012
+  rotate: false
+  xy: 2, 231
+  size: 61, 28
+  orig: 71, 48
+  offset: 6, 8
+  index: -1
+effect/00013
+  rotate: false
+  xy: 2, 200
+  size: 58, 29
+  orig: 71, 48
+  offset: 5, 8
+  index: -1
+effect/00014
+  rotate: false
+  xy: 2, 167
+  size: 61, 31
+  orig: 71, 48
+  offset: 3, 8
+  index: -1

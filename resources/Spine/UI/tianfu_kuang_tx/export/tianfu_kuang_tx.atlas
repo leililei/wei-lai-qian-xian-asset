@@ -1,0 +1,13 @@
+
+tianfu_kuang_tx.png
+size: 224,228
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+images/quanquan_00024
+  rotate: false
+  xy: 2, 2
+  size: 220, 224
+  orig: 300, 300
+  offset: 40, 37
+  index: -1

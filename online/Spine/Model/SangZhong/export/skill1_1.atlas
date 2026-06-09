@@ -1,0 +1,27 @@
+
+skill1_1.png
+size: 116,100
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+fx_fangshe
+  rotate: false
+  xy: 2, 27
+  size: 64, 69
+  orig: 64, 69
+  offset: 0, 0
+  index: -1
+fx_guanban1
+  rotate: false
+  xy: 68, 50
+  size: 46, 46
+  orig: 46, 46
+  offset: 0, 0
+  index: -1
+fx_wl
+  rotate: false
+  xy: 68, 2
+  size: 46, 46
+  orig: 46, 46
+  offset: 0, 0
+  index: -1

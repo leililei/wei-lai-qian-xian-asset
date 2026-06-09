@@ -1,0 +1,139 @@
+
+qianneng_baoshi.png
+size: 1792,264
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+eff_caiguang_b
+  rotate: false
+  xy: 1287, 133
+  size: 135, 129
+  orig: 135, 129
+  offset: 0, 0
+  index: -1
+eff_caiguang_b_an
+  rotate: false
+  xy: 1424, 133
+  size: 135, 129
+  orig: 135, 129
+  offset: 0, 0
+  index: -1
+eff_caiguang_b_blue
+  rotate: false
+  xy: 1561, 133
+  size: 135, 129
+  orig: 135, 129
+  offset: 0, 0
+  index: -1
+eff_caiguang_b_green
+  rotate: false
+  xy: 1287, 2
+  size: 135, 129
+  orig: 135, 129
+  offset: 0, 0
+  index: -1
+eff_caiguang_b_huo
+  rotate: false
+  xy: 1424, 2
+  size: 135, 129
+  orig: 135, 129
+  offset: 0, 0
+  index: -1
+eff_glow_b
+  rotate: false
+  xy: 1698, 134
+  size: 54, 56
+  orig: 64, 64
+  offset: 7, 4
+  index: -1
+eff_glow_b_an
+  rotate: false
+  xy: 1561, 15
+  size: 54, 56
+  orig: 64, 64
+  offset: 7, 4
+  index: -1
+eff_glow_b_blue
+  rotate: false
+  xy: 1621, 75
+  size: 54, 56
+  orig: 64, 64
+  offset: 7, 4
+  index: -1
+eff_glow_b_green
+  rotate: false
+  xy: 1677, 75
+  size: 54, 56
+  orig: 64, 64
+  offset: 7, 4
+  index: -1
+eff_glow_b_huo
+  rotate: false
+  xy: 1733, 76
+  size: 54, 56
+  orig: 64, 64
+  offset: 7, 4
+  index: -1
+eff_halos
+  rotate: false
+  xy: 1670, 23
+  size: 50, 50
+  orig: 58, 58
+  offset: 4, 4
+  index: -1
+eff_particle_bb
+  rotate: false
+  xy: 1561, 73
+  size: 58, 58
+  orig: 58, 58
+  offset: 0, 0
+  index: -1
+eff_xingguang
+  rotate: false
+  xy: 1617, 16
+  size: 51, 55
+  orig: 51, 55
+  offset: 0, 0
+  index: -1
+fx_quanwl_a1
+  rotate: false
+  xy: 1698, 192
+  size: 64, 70
+  orig: 74, 73
+  offset: 6, 2
+  index: -1
+gs_00031
+  rotate: false
+  xy: 259, 7
+  size: 255, 255
+  orig: 268, 268
+  offset: 5, 6
+  index: -1
+gs_00031_an
+  rotate: false
+  xy: 2, 7
+  size: 255, 255
+  orig: 268, 268
+  offset: 5, 6
+  index: -1
+gs_00031_blue
+  rotate: false
+  xy: 516, 7
+  size: 255, 255
+  orig: 268, 268
+  offset: 5, 6
+  index: -1
+gs_00031_green
+  rotate: false
+  xy: 773, 7
+  size: 255, 255
+  orig: 268, 268
+  offset: 5, 6
+  index: -1
+gs_00031_huo
+  rotate: false
+  xy: 1030, 7
+  size: 255, 255
+  orig: 268, 268
+  offset: 5, 6
+  index: -1

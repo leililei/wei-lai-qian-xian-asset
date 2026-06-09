@@ -1,0 +1,125 @@
+
+richang.png
+size: 496,268
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+001
+  rotate: false
+  xy: 139, 120
+  size: 14, 16
+  orig: 24, 28
+  offset: 5, 5
+  index: -1
+EF/dianji/00012
+  rotate: false
+  xy: 139, 138
+  size: 125, 127
+  orig: 194, 292
+  offset: 38, 30
+  index: -1
+EF/dianji/00013
+  rotate: false
+  xy: 161, 9
+  size: 55, 127
+  orig: 194, 292
+  offset: 70, 72
+  index: -1
+EF/dianji/00014
+  rotate: false
+  xy: 2, 82
+  size: 64, 183
+  orig: 194, 292
+  offset: 66, 86
+  index: -1
+EF/dianji/00015
+  rotate: false
+  xy: 68, 114
+  size: 69, 151
+  orig: 194, 292
+  offset: 64, 111
+  index: -1
+EF/dianji/00016
+  rotate: false
+  xy: 344, 173
+  size: 72, 92
+  orig: 194, 292
+  offset: 62, 113
+  index: -1
+EF/dianji/00017
+  rotate: false
+  xy: 296, 64
+  size: 75, 99
+  orig: 194, 292
+  offset: 60, 109
+  index: -1
+EF/dianji/00018
+  rotate: false
+  xy: 266, 165
+  size: 76, 100
+  orig: 194, 292
+  offset: 59, 110
+  index: -1
+EF/dianji/00019
+  rotate: false
+  xy: 82, 5
+  size: 77, 107
+  orig: 194, 292
+  offset: 58, 103
+  index: -1
+EF/dianji/00020
+  rotate: false
+  xy: 218, 24
+  size: 76, 112
+  orig: 194, 292
+  offset: 58, 96
+  index: -1
+EF/dianji/00021
+  rotate: false
+  xy: 418, 178
+  size: 74, 87
+  orig: 194, 292
+  offset: 59, 117
+  index: -1
+EF/dianji/00022
+  rotate: true
+  xy: 401, 7
+  size: 74, 87
+  orig: 194, 292
+  offset: 59, 112
+  index: -1
+EF/dianji/00023
+  rotate: false
+  xy: 373, 83
+  size: 76, 88
+  orig: 194, 292
+  offset: 58, 107
+  index: -1
+EF/dianji/00024
+  rotate: false
+  xy: 2, 2
+  size: 78, 78
+  orig: 194, 292
+  offset: 57, 107
+  index: -1
+rw_icon_bx01
+  rotate: false
+  xy: 296, 6
+  size: 65, 56
+  orig: 68, 62
+  offset: 1, 5
+  index: -1
+rw_icon_bx02
+  rotate: true
+  xy: 363, 21
+  size: 41, 36
+  orig: 42, 36
+  offset: 0, 0
+  index: -1
+rw_icon_bx03
+  rotate: true
+  xy: 451, 135
+  size: 41, 36
+  orig: 42, 36
+  offset: 0, 0
+  index: -1

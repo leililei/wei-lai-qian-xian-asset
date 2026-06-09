@@ -1,0 +1,118 @@
+
+chuansong.png
+size: 1420,808
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+img/00000
+  rotate: false
+  xy: 539, 272
+  size: 264, 268
+  orig: 264, 322
+  offset: 0, 18
+  index: -1
+img/00001
+  rotate: true
+  xy: 2, 542
+  size: 264, 270
+  orig: 264, 322
+  offset: 0, 18
+  index: -1
+img/00002
+  rotate: true
+  xy: 2, 276
+  size: 264, 269
+  orig: 264, 322
+  offset: 0, 18
+  index: -1
+img/00003
+  rotate: false
+  xy: 273, 271
+  size: 264, 269
+  orig: 264, 322
+  offset: 0, 18
+  index: -1
+img/00004
+  rotate: false
+  xy: 539, 3
+  size: 264, 267
+  orig: 264, 322
+  offset: 0, 18
+  index: -1
+img/00005
+  rotate: true
+  xy: 805, 271
+  size: 264, 268
+  orig: 264, 322
+  offset: 0, 18
+  index: -1
+img/00006
+  rotate: false
+  xy: 268, 2
+  size: 264, 267
+  orig: 264, 322
+  offset: 0, 18
+  index: -1
+img/00007
+  rotate: false
+  xy: 805, 4
+  size: 264, 265
+  orig: 264, 322
+  offset: 0, 18
+  index: -1
+img/00008
+  rotate: true
+  xy: 1084, 542
+  size: 264, 265
+  orig: 264, 322
+  offset: 0, 18
+  index: -1
+img/00009
+  rotate: false
+  xy: 1075, 268
+  size: 264, 267
+  orig: 264, 322
+  offset: 0, 18
+  index: -1
+img/00010
+  rotate: true
+  xy: 1071, 2
+  size: 264, 265
+  orig: 264, 322
+  offset: 0, 18
+  index: -1
+img/00011
+  rotate: true
+  xy: 274, 542
+  size: 264, 270
+  orig: 264, 322
+  offset: 0, 18
+  index: -1
+img/00012
+  rotate: true
+  xy: 546, 542
+  size: 264, 270
+  orig: 264, 322
+  offset: 0, 18
+  index: -1
+img/00013
+  rotate: false
+  xy: 2, 5
+  size: 264, 269
+  orig: 264, 322
+  offset: 0, 18
+  index: -1
+img/00014
+  rotate: false
+  xy: 818, 537
+  size: 264, 269
+  orig: 264, 322
+  offset: 0, 18
+  index: -1
+yuansu/b6
+  rotate: true
+  xy: 1338, 112
+  size: 154, 80
+  orig: 256, 256
+  offset: 48, 88
+  index: -1

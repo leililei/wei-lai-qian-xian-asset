@@ -1,0 +1,118 @@
+
+skill1_bd.png
+size: 676,80
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+attack_effect/attack_bd1_1/0000
+  rotate: true
+  xy: 7, 37
+  size: 41, 114
+  orig: 80, 200
+  offset: 19, 36
+  index: -1
+attack_effect/attack_bd1_1/0001
+  rotate: true
+  xy: 123, 41
+  size: 37, 133
+  orig: 80, 200
+  offset: 21, 42
+  index: -1
+attack_effect/attack_bd1_1/0002
+  rotate: true
+  xy: 7, 4
+  size: 31, 136
+  orig: 80, 200
+  offset: 24, 43
+  index: -1
+attack_effect/attack_bd1_1/0003
+  rotate: true
+  xy: 409, 51
+  size: 27, 136
+  orig: 80, 200
+  offset: 26, 45
+  index: -1
+attack_effect/attack_bd1_1/0004
+  rotate: true
+  xy: 401, 18
+  size: 22, 128
+  orig: 80, 200
+  offset: 28, 54
+  index: -1
+attack_effect/attack_bd1_1/0005
+  rotate: true
+  xy: 531, 29
+  size: 20, 124
+  orig: 80, 200
+  offset: 28, 57
+  index: -1
+attack_effect/attack_bd1_1/0006
+  rotate: true
+  xy: 547, 58
+  size: 20, 124
+  orig: 80, 200
+  offset: 28, 57
+  index: -1
+attack_effect/attack_bd1_1/0007
+  rotate: true
+  xy: 531, 10
+  size: 17, 124
+  orig: 80, 200
+  offset: 28, 58
+  index: -1
+attack_effect/attack_bd1_2/0000
+  rotate: true
+  xy: 258, 51
+  size: 27, 149
+  orig: 240, 400
+  offset: 107, 138
+  index: -1
+attack_effect/attack_bd1_2/0001
+  rotate: true
+  xy: 145, 10
+  size: 29, 254
+  orig: 240, 400
+  offset: 105, 86
+  index: -1
+attack_effect/attack_bd1_2/0002
+  rotate: true
+  xy: 258, 42
+  size: 7, 245
+  orig: 240, 400
+  offset: 116, 90
+  index: -1
+attack_effect/attack_bd1_2/0003
+  rotate: true
+  xy: 145, 2
+  size: 6, 238
+  orig: 240, 400
+  offset: 116, 94
+  index: -1
+attack_effect/attack_bd1_2/0004
+  rotate: true
+  xy: 385, 3
+  size: 5, 172
+  orig: 240, 400
+  offset: 117, 137
+  index: -1
+attack_effect/attack_bd1_2/0005
+  rotate: false
+  xy: 2, 3
+  size: 3, 75
+  orig: 240, 400
+  offset: 117, 137
+  index: -1
+attack_effect/attack_bd1_2/0006
+  rotate: false
+  xy: 123, 38
+  size: 1, 1
+  orig: 1, 1
+  offset: 0, 0
+  index: -1
+attack_effect/attack_bd1_2/0007
+  rotate: false
+  xy: 123, 38
+  size: 1, 1
+  orig: 1, 1
+  offset: 0, 0
+  index: -1

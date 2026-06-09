@@ -1,0 +1,153 @@
+
+attack_1.png
+size: 216,516
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+fx_dgtw_00000
+  rotate: false
+  xy: 2, 462
+  size: 160, 51
+  orig: 160, 51
+  offset: 0, 0
+  index: -1
+fx_dgtw_00001
+  rotate: false
+  xy: 2, 409
+  size: 160, 51
+  orig: 160, 51
+  offset: 0, 0
+  index: -1
+fx_dgtw_00002
+  rotate: false
+  xy: 2, 356
+  size: 160, 51
+  orig: 160, 51
+  offset: 0, 0
+  index: -1
+fx_dgtw_00003
+  rotate: false
+  xy: 2, 303
+  size: 160, 51
+  orig: 160, 51
+  offset: 0, 0
+  index: -1
+fx_dgtw_00004
+  rotate: false
+  xy: 2, 250
+  size: 160, 51
+  orig: 160, 51
+  offset: 0, 0
+  index: -1
+fx_dgtw_00005
+  rotate: false
+  xy: 2, 197
+  size: 160, 51
+  orig: 160, 51
+  offset: 0, 0
+  index: -1
+fx_dgtw_00006
+  rotate: false
+  xy: 2, 144
+  size: 160, 51
+  orig: 160, 51
+  offset: 0, 0
+  index: -1
+fx_dgtw_00007
+  rotate: false
+  xy: 2, 91
+  size: 160, 51
+  orig: 160, 51
+  offset: 0, 0
+  index: -1
+fx_guanban1
+  rotate: false
+  xy: 115, 10
+  size: 26, 26
+  orig: 26, 26
+  offset: 0, 0
+  index: -1
+fx_qq_00000
+  rotate: false
+  xy: 56, 6
+  size: 57, 83
+  orig: 57, 85
+  offset: 0, 0
+  index: -1
+fx_qq_00001
+  rotate: false
+  xy: 2, 2
+  size: 52, 87
+  orig: 54, 91
+  offset: 2, 2
+  index: -1
+fx_qq_00002
+  rotate: false
+  xy: 164, 427
+  size: 50, 86
+  orig: 51, 90
+  offset: 1, 2
+  index: -1
+fx_qq_00003
+  rotate: false
+  xy: 164, 263
+  size: 48, 82
+  orig: 50, 86
+  offset: 2, 2
+  index: -1
+fx_qq_00004
+  rotate: false
+  xy: 164, 347
+  size: 50, 78
+  orig: 50, 78
+  offset: 0, 0
+  index: -1
+fx_twb_00000
+  rotate: true
+  xy: 164, 60
+  size: 51, 32
+  orig: 51, 32
+  offset: 0, 0
+  index: -1
+fx_ya_00000
+  rotate: false
+  xy: 164, 113
+  size: 44, 26
+  orig: 51, 30
+  offset: 1, 0
+  index: -1
+fx_ya_00001
+  rotate: false
+  xy: 164, 233
+  size: 47, 28
+  orig: 51, 30
+  offset: 2, 0
+  index: -1
+fx_ya_00002
+  rotate: false
+  xy: 164, 172
+  size: 46, 28
+  orig: 51, 30
+  offset: 4, 0
+  index: -1
+fx_ya_00003
+  rotate: false
+  xy: 164, 202
+  size: 46, 29
+  orig: 51, 30
+  offset: 4, 0
+  index: -1
+fx_ya_00004
+  rotate: false
+  xy: 164, 141
+  size: 45, 29
+  orig: 51, 30
+  offset: 5, 0
+  index: -1
+fx_ya_00005
+  rotate: true
+  xy: 115, 38
+  size: 51, 30
+  orig: 51, 30
+  offset: 0, 0
+  index: -1

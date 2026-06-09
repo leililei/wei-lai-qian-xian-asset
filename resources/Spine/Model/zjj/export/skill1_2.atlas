@@ -1,0 +1,41 @@
+
+skill1_2.png
+size: 1572,948
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+skill/lianpo_skill_bzs/lianpo_skill_bzs_00066
+  rotate: false
+  xy: 2, 474
+  size: 546, 470
+  orig: 546, 470
+  offset: 0, 0
+  index: -1
+skill/lianpo_skill_bzs/lianpo_skill_bzs_00068
+  rotate: false
+  xy: 2, 2
+  size: 546, 470
+  orig: 546, 470
+  offset: 0, 0
+  index: -1
+skill/lianpo_skill_bzs/lianpo_skill_bzs_00070
+  rotate: false
+  xy: 550, 474
+  size: 546, 470
+  orig: 546, 470
+  offset: 0, 0
+  index: -1
+skill/lianpo_skill_bzs/lianpo_skill_bzs_00072
+  rotate: false
+  xy: 550, 2
+  size: 546, 470
+  orig: 546, 470
+  offset: 0, 0
+  index: -1
+skill/lianpo_skill_bzs/lianpo_skill_bzs_00074
+  rotate: true
+  xy: 1098, 398
+  size: 546, 470
+  orig: 546, 470
+  offset: 0, 0
+  index: -1

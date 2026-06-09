@@ -1,0 +1,62 @@
+
+attack_1.png
+size: 1516,228
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+skill2_3/qin_skill2_3_bo1/qin_skill2_3_bo1_51
+  rotate: true
+  xy: 1445, 156
+  size: 68, 69
+  orig: 240, 240
+  offset: 86, 86
+  index: -1
+skill2_3/qin_skill2_3_bo1/qin_skill2_3_bo1_54
+  rotate: true
+  xy: 1067, 24
+  size: 200, 199
+  orig: 240, 240
+  offset: 20, 21
+  index: -1
+skill2_3/qin_skill2_3_bo1/qin_skill2_3_bo1_58
+  rotate: false
+  xy: 443, 11
+  size: 212, 213
+  orig: 240, 240
+  offset: 14, 14
+  index: -1
+skill2_3/qin_skill2_3_bo1/qin_skill2_3_bo1_62
+  rotate: true
+  xy: 223, 5
+  size: 219, 218
+  orig: 240, 240
+  offset: 10, 11
+  index: -1
+skill2_3/qin_skill2_3_bo1/qin_skill2_3_bo1_66
+  rotate: true
+  xy: 2, 2
+  size: 222, 219
+  orig: 240, 240
+  offset: 8, 10
+  index: -1
+skill2_3/qin_skill2_3_bo1/qin_skill2_3_bo1_70
+  rotate: true
+  xy: 657, 11
+  size: 213, 210
+  orig: 240, 240
+  offset: 9, 12
+  index: -1
+skill2_3/qin_skill2_3_bo1/qin_skill2_3_bo1_74
+  rotate: true
+  xy: 869, 16
+  size: 208, 196
+  orig: 240, 240
+  offset: 10, 22
+  index: -1
+skill2_3/qin_skill2_3_bo1/qin_skill2_3_bo1_76
+  rotate: true
+  xy: 1268, 40
+  size: 184, 175
+  orig: 240, 240
+  offset: 26, 33
+  index: -1

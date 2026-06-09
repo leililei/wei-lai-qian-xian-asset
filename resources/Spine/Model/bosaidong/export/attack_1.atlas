@@ -1,0 +1,188 @@
+
+attack_1.png
+size: 744,544
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+TX/guangyun
+  rotate: false
+  xy: 2, 329
+  size: 212, 211
+  orig: 212, 211
+  offset: 0, 0
+  index: -1
+TX/p_lx0101
+  rotate: false
+  xy: 547, 147
+  size: 86, 86
+  orig: 86, 86
+  offset: 0, 0
+  index: -1
+TX/shouji1_000
+  rotate: true
+  xy: 2, 96
+  size: 231, 154
+  orig: 231, 154
+  offset: 0, 0
+  index: -1
+TX/shouji1_002
+  rotate: false
+  xy: 216, 386
+  size: 231, 154
+  orig: 231, 154
+  offset: 0, 0
+  index: -1
+TX/shouji1_004
+  rotate: false
+  xy: 449, 386
+  size: 231, 154
+  orig: 231, 154
+  offset: 0, 0
+  index: -1
+TX/shouji1_006
+  rotate: true
+  xy: 158, 96
+  size: 231, 154
+  orig: 231, 154
+  offset: 0, 0
+  index: -1
+TX/shouji1_008
+  rotate: false
+  xy: 314, 230
+  size: 231, 154
+  orig: 231, 154
+  offset: 0, 0
+  index: -1
+TX/shouji1_010
+  rotate: false
+  xy: 314, 74
+  size: 231, 154
+  orig: 231, 154
+  offset: 0, 0
+  index: -1
+TX/shouji4_000
+  rotate: false
+  xy: 115, 17
+  size: 70, 77
+  orig: 70, 77
+  offset: 0, 0
+  index: -1
+TX/shouji4_001
+  rotate: true
+  xy: 547, 75
+  size: 70, 77
+  orig: 70, 77
+  offset: 0, 0
+  index: -1
+TX/shouji4_002
+  rotate: false
+  xy: 187, 17
+  size: 70, 77
+  orig: 70, 77
+  offset: 0, 0
+  index: -1
+TX/shouji4_003
+  rotate: false
+  xy: 635, 156
+  size: 70, 77
+  orig: 70, 77
+  offset: 0, 0
+  index: -1
+TX/shouji4_004
+  rotate: true
+  xy: 304, 2
+  size: 70, 77
+  orig: 70, 77
+  offset: 0, 0
+  index: -1
+TX/shouji4_005
+  rotate: true
+  xy: 383, 2
+  size: 70, 77
+  orig: 70, 77
+  offset: 0, 0
+  index: -1
+TX/shouji4_006
+  rotate: true
+  xy: 462, 2
+  size: 70, 77
+  orig: 70, 77
+  offset: 0, 0
+  index: -1
+TX/shouji4_007
+  rotate: false
+  xy: 626, 68
+  size: 70, 77
+  orig: 70, 77
+  offset: 0, 0
+  index: -1
+TX/shuidi1
+  rotate: true
+  xy: 2, 6
+  size: 88, 111
+  orig: 88, 111
+  offset: 0, 0
+  index: -1
+TX/shuidi2
+  rotate: true
+  xy: 216, 334
+  size: 50, 82
+  orig: 50, 82
+  offset: 0, 0
+  index: -1
+TX/shuiquan1_004
+  rotate: false
+  xy: 547, 235
+  size: 144, 149
+  orig: 154, 151
+  offset: 4, 2
+  index: -1
+TX/wargolem_cannon_impact_a_sheet_blue_bright_001
+  rotate: false
+  xy: 682, 454
+  size: 43, 86
+  orig: 43, 86
+  offset: 0, 0
+  index: -1
+TX/wargolem_cannon_impact_a_sheet_blue_bright_002
+  rotate: false
+  xy: 259, 8
+  size: 43, 86
+  orig: 43, 86
+  offset: 0, 0
+  index: -1
+TX/wargolem_cannon_impact_a_sheet_blue_bright_003
+  rotate: false
+  xy: 698, 68
+  size: 43, 86
+  orig: 43, 86
+  offset: 0, 0
+  index: -1
+TX/wargolem_cannon_impact_a_sheet_blue_bright_004
+  rotate: false
+  xy: 693, 366
+  size: 43, 86
+  orig: 43, 86
+  offset: 0, 0
+  index: -1
+TX/wargolem_cannon_impact_a_sheet_blue_bright_005
+  rotate: false
+  xy: 693, 278
+  size: 43, 86
+  orig: 43, 86
+  offset: 0, 0
+  index: -1
+TX/wargolem_cannon_impact_a_sheet_blue_bright_006
+  rotate: true
+  xy: 541, 23
+  size: 43, 86
+  orig: 43, 86
+  offset: 0, 0
+  index: -1
+TX/wargolem_cannon_impact_a_sheet_blue_bright_007
+  rotate: true
+  xy: 629, 23
+  size: 43, 86
+  orig: 43, 86
+  offset: 0, 0
+  index: -1

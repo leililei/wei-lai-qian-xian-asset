@@ -1,0 +1,118 @@
+
+skill1_1.png
+size: 1620,176
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+effect/skill/xfr_skill_hit1/xfr_skill_hit1_101
+  rotate: false
+  xy: 1517, 2
+  size: 99, 170
+  orig: 99, 170
+  offset: 0, 0
+  index: -1
+effect/skill/xfr_skill_hit1/xfr_skill_hit1_71
+  rotate: false
+  xy: 2, 2
+  size: 99, 170
+  orig: 99, 170
+  offset: 0, 0
+  index: -1
+effect/skill/xfr_skill_hit1/xfr_skill_hit1_73
+  rotate: false
+  xy: 103, 2
+  size: 99, 170
+  orig: 99, 170
+  offset: 0, 0
+  index: -1
+effect/skill/xfr_skill_hit1/xfr_skill_hit1_75
+  rotate: false
+  xy: 204, 2
+  size: 99, 170
+  orig: 99, 170
+  offset: 0, 0
+  index: -1
+effect/skill/xfr_skill_hit1/xfr_skill_hit1_77
+  rotate: false
+  xy: 305, 2
+  size: 99, 170
+  orig: 99, 170
+  offset: 0, 0
+  index: -1
+effect/skill/xfr_skill_hit1/xfr_skill_hit1_79
+  rotate: false
+  xy: 406, 2
+  size: 99, 170
+  orig: 99, 170
+  offset: 0, 0
+  index: -1
+effect/skill/xfr_skill_hit1/xfr_skill_hit1_81
+  rotate: false
+  xy: 507, 2
+  size: 99, 170
+  orig: 99, 170
+  offset: 0, 0
+  index: -1
+effect/skill/xfr_skill_hit1/xfr_skill_hit1_83
+  rotate: false
+  xy: 608, 2
+  size: 99, 170
+  orig: 99, 170
+  offset: 0, 0
+  index: -1
+effect/skill/xfr_skill_hit1/xfr_skill_hit1_85
+  rotate: false
+  xy: 709, 2
+  size: 99, 170
+  orig: 99, 170
+  offset: 0, 0
+  index: -1
+effect/skill/xfr_skill_hit1/xfr_skill_hit1_87
+  rotate: false
+  xy: 810, 2
+  size: 99, 170
+  orig: 99, 170
+  offset: 0, 0
+  index: -1
+effect/skill/xfr_skill_hit1/xfr_skill_hit1_89
+  rotate: false
+  xy: 911, 2
+  size: 99, 170
+  orig: 99, 170
+  offset: 0, 0
+  index: -1
+effect/skill/xfr_skill_hit1/xfr_skill_hit1_91
+  rotate: false
+  xy: 1012, 2
+  size: 99, 170
+  orig: 99, 170
+  offset: 0, 0
+  index: -1
+effect/skill/xfr_skill_hit1/xfr_skill_hit1_93
+  rotate: false
+  xy: 1113, 2
+  size: 99, 170
+  orig: 99, 170
+  offset: 0, 0
+  index: -1
+effect/skill/xfr_skill_hit1/xfr_skill_hit1_95
+  rotate: false
+  xy: 1214, 2
+  size: 99, 170
+  orig: 99, 170
+  offset: 0, 0
+  index: -1
+effect/skill/xfr_skill_hit1/xfr_skill_hit1_97
+  rotate: false
+  xy: 1315, 2
+  size: 99, 170
+  orig: 99, 170
+  offset: 0, 0
+  index: -1
+effect/skill/xfr_skill_hit1/xfr_skill_hit1_99
+  rotate: false
+  xy: 1416, 2
+  size: 99, 170
+  orig: 99, 170
+  offset: 0, 0
+  index: -1

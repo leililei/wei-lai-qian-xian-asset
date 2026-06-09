@@ -1,0 +1,118 @@
+
+attack.png
+size: 1280,192
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+images/effect/dg10000
+  rotate: true
+  xy: 878, 38
+  size: 150, 113
+  orig: 193, 204
+  offset: 4, 81
+  index: -1
+images/effect/dg10001
+  rotate: true
+  xy: 2, 2
+  size: 186, 197
+  orig: 193, 204
+  offset: 3, 3
+  index: -1
+images/effect/dg10002
+  rotate: true
+  xy: 201, 3
+  size: 185, 197
+  orig: 193, 204
+  offset: 5, 3
+  index: -1
+images/effect/dg10003
+  rotate: true
+  xy: 400, 13
+  size: 175, 194
+  orig: 193, 204
+  offset: 15, 3
+  index: -1
+images/effect/dg10004
+  rotate: false
+  xy: 596, 10
+  size: 159, 178
+  orig: 193, 204
+  offset: 30, 12
+  index: -1
+images/effect/dg10005
+  rotate: false
+  xy: 757, 7
+  size: 119, 181
+  orig: 193, 204
+  offset: 59, 10
+  index: -1
+images/effect/hy20000
+  rotate: false
+  xy: 878, 3
+  size: 56, 33
+  orig: 106, 77
+  offset: 25, 3
+  index: -1
+images/effect/hy20001
+  rotate: true
+  xy: 1213, 60
+  size: 76, 44
+  orig: 106, 77
+  offset: 16, 3
+  index: -1
+images/effect/hy20002
+  rotate: true
+  xy: 1155, 24
+  size: 81, 56
+  orig: 106, 77
+  offset: 13, 3
+  index: -1
+images/effect/hy20003
+  rotate: true
+  xy: 1133, 107
+  size: 81, 63
+  orig: 106, 77
+  offset: 16, 3
+  index: -1
+images/effect/hy20004
+  rotate: true
+  xy: 1065, 95
+  size: 93, 66
+  orig: 106, 77
+  offset: 7, 4
+  index: -1
+images/effect/hy20005
+  rotate: true
+  xy: 993, 90
+  size: 98, 70
+  orig: 106, 77
+  offset: 4, 3
+  index: -1
+images/effect/hy20006
+  rotate: false
+  xy: 993, 20
+  size: 92, 68
+  orig: 106, 77
+  offset: 6, 4
+  index: -1
+images/effect/hy20007
+  rotate: true
+  xy: 1087, 11
+  size: 82, 66
+  orig: 106, 77
+  offset: 12, 4
+  index: -1
+images/effect/hy20008
+  rotate: true
+  xy: 1213, 14
+  size: 44, 64
+  orig: 106, 77
+  offset: 19, 4
+  index: -1
+images/effect/lz1
+  rotate: false
+  xy: 1198, 138
+  size: 69, 50
+  orig: 78, 57
+  offset: 5, 4
+  index: -1

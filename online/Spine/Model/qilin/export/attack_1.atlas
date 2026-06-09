@@ -1,0 +1,20 @@
+
+attack_1.png
+size: 416,116
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+tx/sd_l1
+  rotate: true
+  xy: 2, 64
+  size: 50, 282
+  orig: 50, 282
+  offset: 0, 0
+  index: -1
+tx/ssg
+  rotate: false
+  xy: 286, 2
+  size: 126, 112
+  orig: 126, 112
+  offset: 0, 0
+  index: -1

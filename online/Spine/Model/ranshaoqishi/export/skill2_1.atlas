@@ -1,0 +1,153 @@
+
+skill2_1.png
+size: 716,420
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+effect/ayan_2
+  rotate: true
+  xy: 330, 5
+  size: 114, 76
+  orig: 114, 76
+  offset: 0, 0
+  index: -1
+effect/bz_6
+  rotate: true
+  xy: 408, 2
+  size: 142, 152
+  orig: 142, 152
+  offset: 0, 0
+  index: -1
+effect/f1
+  rotate: true
+  xy: 2, 9
+  size: 98, 80
+  orig: 98, 80
+  offset: 0, 0
+  index: -1
+effect/f2
+  rotate: true
+  xy: 84, 9
+  size: 98, 80
+  orig: 98, 80
+  offset: 0, 0
+  index: -1
+effect/f3
+  rotate: true
+  xy: 166, 9
+  size: 98, 80
+  orig: 98, 80
+  offset: 0, 0
+  index: -1
+effect/f4
+  rotate: true
+  xy: 248, 9
+  size: 98, 80
+  orig: 98, 80
+  offset: 0, 0
+  index: -1
+effect/f5
+  rotate: true
+  xy: 374, 146
+  size: 98, 80
+  orig: 98, 80
+  offset: 0, 0
+  index: -1
+effect/f6
+  rotate: true
+  xy: 456, 146
+  size: 98, 80
+  orig: 98, 80
+  offset: 0, 0
+  index: -1
+effect/f7
+  rotate: false
+  xy: 562, 335
+  size: 98, 80
+  orig: 98, 80
+  offset: 0, 0
+  index: -1
+effect/f8
+  rotate: true
+  xy: 538, 147
+  size: 98, 80
+  orig: 98, 80
+  offset: 0, 0
+  index: -1
+effect/guangyun
+  rotate: false
+  xy: 2, 109
+  size: 306, 306
+  orig: 306, 306
+  offset: 0, 0
+  index: -1
+effect/h001
+  rotate: false
+  xy: 552, 264
+  size: 63, 69
+  orig: 63, 69
+  offset: 0, 0
+  index: -1
+effect/h002
+  rotate: true
+  xy: 476, 335
+  size: 80, 70
+  orig: 80, 70
+  offset: 0, 0
+  index: -1
+effect/h003
+  rotate: false
+  xy: 620, 262
+  size: 92, 71
+  orig: 92, 71
+  offset: 0, 0
+  index: -1
+effect/h004
+  rotate: false
+  xy: 620, 186
+  size: 90, 74
+  orig: 90, 74
+  offset: 0, 0
+  index: -1
+effect/h005
+  rotate: false
+  xy: 620, 110
+  size: 90, 74
+  orig: 90, 74
+  offset: 0, 0
+  index: -1
+effect/h006
+  rotate: true
+  xy: 562, 20
+  size: 88, 74
+  orig: 88, 74
+  offset: 0, 0
+  index: -1
+effect/h007
+  rotate: true
+  xy: 476, 247
+  size: 86, 74
+  orig: 86, 74
+  offset: 0, 0
+  index: -1
+effect/h008
+  rotate: true
+  xy: 638, 26
+  size: 82, 70
+  orig: 82, 70
+  offset: 0, 0
+  index: -1
+effect/lizi
+  rotate: true
+  xy: 310, 246
+  size: 169, 164
+  orig: 169, 164
+  offset: 0, 0
+  index: -1
+effect/yc_1
+  rotate: true
+  xy: 310, 121
+  size: 123, 62
+  orig: 123, 62
+  offset: 0, 0
+  index: -1

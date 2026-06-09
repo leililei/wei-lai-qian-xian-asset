@@ -1,0 +1,125 @@
+
+lueshi.png
+size: 1536,448
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+00
+  rotate: true
+  xy: 610, 22
+  size: 114, 191
+  orig: 114, 191
+  offset: 0, 0
+  index: -1
+01
+  rotate: true
+  xy: 2, 105
+  size: 340, 264
+  orig: 340, 264
+  offset: 0, 0
+  index: -1
+010
+  rotate: true
+  xy: 1142, 32
+  size: 40, 166
+  orig: 40, 167
+  offset: 0, 1
+  index: -1
+011
+  rotate: true
+  xy: 803, 11
+  size: 54, 169
+  orig: 54, 169
+  offset: 0, 0
+  index: -1
+012
+  rotate: false
+  xy: 422, 9
+  size: 85, 101
+  orig: 86, 101
+  offset: 0, 0
+  index: -1
+013
+  rotate: true
+  xy: 2, 2
+  size: 101, 273
+  orig: 101, 273
+  offset: 0, 0
+  index: -1
+014
+  rotate: true
+  xy: 277, 4
+  size: 106, 143
+  orig: 106, 143
+  offset: 0, 0
+  index: -1
+015
+  rotate: true
+  xy: 803, 67
+  size: 77, 197
+  orig: 78, 197
+  offset: 1, 0
+  index: -1
+016
+  rotate: true
+  xy: 974, 24
+  size: 41, 166
+  orig: 41, 167
+  offset: 0, 0
+  index: -1
+02
+  rotate: false
+  xy: 1310, 2
+  size: 223, 153
+  orig: 224, 153
+  offset: 1, 0
+  index: -1
+03
+  rotate: false
+  xy: 509, 10
+  size: 99, 100
+  orig: 100, 100
+  offset: 1, 0
+  index: -1
+04
+  rotate: false
+  xy: 1231, 157
+  size: 279, 288
+  orig: 279, 288
+  offset: 0, 0
+  index: -1
+05
+  rotate: true
+  xy: 776, 146
+  size: 299, 160
+  orig: 299, 160
+  offset: 0, 0
+  index: -1
+06
+  rotate: false
+  xy: 268, 112
+  size: 317, 333
+  orig: 317, 333
+  offset: 0, 0
+  index: -1
+07
+  rotate: true
+  xy: 1002, 74
+  size: 74, 185
+  orig: 74, 187
+  offset: 0, 1
+  index: -1
+08
+  rotate: true
+  xy: 938, 150
+  size: 295, 291
+  orig: 295, 291
+  offset: 0, 0
+  index: -1
+09
+  rotate: true
+  xy: 587, 138
+  size: 307, 187
+  orig: 307, 187
+  offset: 0, 0
+  index: -1

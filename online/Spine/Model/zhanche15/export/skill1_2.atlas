@@ -1,0 +1,125 @@
+
+skill1_2.png
+size: 1940,388
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+eft/lh_skill/lh_skill_bz/lh_skill_bz_00
+  rotate: false
+  xy: 2, 86
+  size: 240, 300
+  orig: 240, 300
+  offset: 0, 0
+  index: -1
+eft/lh_skill/lh_skill_bz/lh_skill_bz_02
+  rotate: false
+  xy: 244, 86
+  size: 240, 300
+  orig: 240, 300
+  offset: 0, 0
+  index: -1
+eft/lh_skill/lh_skill_bz/lh_skill_bz_04
+  rotate: false
+  xy: 486, 86
+  size: 240, 300
+  orig: 240, 300
+  offset: 0, 0
+  index: -1
+eft/lh_skill/lh_skill_bz/lh_skill_bz_06
+  rotate: false
+  xy: 728, 86
+  size: 240, 300
+  orig: 240, 300
+  offset: 0, 0
+  index: -1
+eft/lh_skill/lh_skill_bz/lh_skill_bz_08
+  rotate: false
+  xy: 970, 86
+  size: 240, 300
+  orig: 240, 300
+  offset: 0, 0
+  index: -1
+eft/lh_skill/lh_skill_bz/lh_skill_bz_10
+  rotate: false
+  xy: 1212, 86
+  size: 240, 300
+  orig: 240, 300
+  offset: 0, 0
+  index: -1
+eft/lh_skill/lh_skill_bz/lh_skill_bz_12
+  rotate: false
+  xy: 1454, 86
+  size: 240, 300
+  orig: 240, 300
+  offset: 0, 0
+  index: -1
+eft/lh_skill/lh_skill_bz/lh_skill_bz_14
+  rotate: false
+  xy: 1696, 86
+  size: 240, 300
+  orig: 240, 300
+  offset: 0, 0
+  index: -1
+eft/lh_skill/lh_skill_jg/lh_skill_jg_38
+  rotate: false
+  xy: 2, 44
+  size: 334, 40
+  orig: 334, 40
+  offset: 0, 0
+  index: -1
+eft/lh_skill/lh_skill_jg/lh_skill_jg_39
+  rotate: false
+  xy: 2, 2
+  size: 334, 40
+  orig: 334, 40
+  offset: 0, 0
+  index: -1
+eft/lh_skill/lh_skill_jg/lh_skill_jg_40
+  rotate: false
+  xy: 338, 44
+  size: 334, 40
+  orig: 334, 40
+  offset: 0, 0
+  index: -1
+eft/lh_skill/lh_skill_jg/lh_skill_jg_42
+  rotate: false
+  xy: 338, 2
+  size: 334, 40
+  orig: 334, 40
+  offset: 0, 0
+  index: -1
+eft/lh_skill/lh_skill_jg/lh_skill_jg_44
+  rotate: false
+  xy: 674, 44
+  size: 334, 40
+  orig: 334, 40
+  offset: 0, 0
+  index: -1
+eft/lh_skill/lh_skill_jg/lh_skill_jg_46
+  rotate: false
+  xy: 674, 2
+  size: 334, 40
+  orig: 334, 40
+  offset: 0, 0
+  index: -1
+eft/lh_skill/lh_skill_jg/lh_skill_jg_48
+  rotate: false
+  xy: 1010, 44
+  size: 334, 40
+  orig: 334, 40
+  offset: 0, 0
+  index: -1
+eft/lh_skill/lh_skill_jg/lh_skill_jg_50
+  rotate: false
+  xy: 1010, 2
+  size: 334, 40
+  orig: 334, 40
+  offset: 0, 0
+  index: -1
+eft/lh_skill/lh_skill_jg/lh_skill_jg_52
+  rotate: false
+  xy: 1346, 44
+  size: 334, 40
+  orig: 334, 40
+  offset: 0, 0
+  index: -1

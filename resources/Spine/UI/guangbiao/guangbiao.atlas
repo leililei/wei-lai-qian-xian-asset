@@ -1,0 +1,111 @@
+
+guangbiao.png
+size: 296,48
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+guang/00000
+  rotate: false
+  xy: 258, 2
+  size: 16, 44
+  orig: 30, 66
+  offset: 5, 12
+  index: -1
+guang/00001
+  rotate: false
+  xy: 276, 2
+  size: 16, 44
+  orig: 30, 66
+  offset: 5, 12
+  index: -1
+guang/00002
+  rotate: false
+  xy: 183, 2
+  size: 17, 44
+  orig: 30, 66
+  offset: 4, 12
+  index: -1
+guang/00003
+  rotate: false
+  xy: 23, 2
+  size: 18, 44
+  orig: 30, 66
+  offset: 4, 12
+  index: -1
+guang/00004
+  rotate: false
+  xy: 43, 2
+  size: 18, 44
+  orig: 30, 66
+  offset: 4, 12
+  index: -1
+guang/00005
+  rotate: false
+  xy: 2, 2
+  size: 19, 44
+  orig: 30, 66
+  offset: 3, 12
+  index: -1
+guang/00006
+  rotate: false
+  xy: 63, 2
+  size: 18, 44
+  orig: 30, 66
+  offset: 4, 12
+  index: -1
+guang/00007
+  rotate: false
+  xy: 83, 2
+  size: 18, 44
+  orig: 30, 66
+  offset: 4, 12
+  index: -1
+guang/00008
+  rotate: false
+  xy: 202, 2
+  size: 17, 44
+  orig: 30, 66
+  offset: 5, 12
+  index: -1
+guang/00009
+  rotate: false
+  xy: 221, 2
+  size: 17, 44
+  orig: 30, 66
+  offset: 5, 12
+  index: -1
+guang/00010
+  rotate: false
+  xy: 103, 2
+  size: 18, 44
+  orig: 30, 66
+  offset: 4, 12
+  index: -1
+guang/00011
+  rotate: false
+  xy: 123, 2
+  size: 18, 44
+  orig: 30, 66
+  offset: 4, 12
+  index: -1
+guang/00012
+  rotate: false
+  xy: 143, 2
+  size: 18, 44
+  orig: 30, 66
+  offset: 4, 12
+  index: -1
+guang/00013
+  rotate: false
+  xy: 163, 2
+  size: 18, 44
+  orig: 30, 66
+  offset: 3, 12
+  index: -1
+guang/00014
+  rotate: false
+  xy: 240, 2
+  size: 16, 44
+  orig: 30, 66
+  offset: 5, 12
+  index: -1

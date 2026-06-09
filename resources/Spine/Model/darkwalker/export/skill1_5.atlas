@@ -1,0 +1,146 @@
+
+skill1_5.png
+size: 976,144
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+TX/skill1_3_1
+  rotate: false
+  xy: 469, 7
+  size: 142, 14
+  orig: 142, 14
+  offset: 0, 0
+  index: -1
+TX/skill1_4_0001
+  rotate: true
+  xy: 226, 11
+  size: 52, 84
+  orig: 52, 84
+  offset: 0, 0
+  index: -1
+TX/skill1_4_0003
+  rotate: false
+  xy: 893, 6
+  size: 52, 97
+  orig: 52, 97
+  offset: 0, 0
+  index: -1
+TX/skill1_4_0005
+  rotate: true
+  xy: 203, 65
+  size: 77, 107
+  orig: 77, 107
+  offset: 0, 0
+  index: -1
+TX/skill1_4_0007
+  rotate: true
+  xy: 547, 68
+  size: 74, 112
+  orig: 74, 112
+  offset: 0, 0
+  index: -1
+TX/skill1_4_0009
+  rotate: true
+  xy: 430, 68
+  size: 74, 115
+  orig: 74, 115
+  offset: 0, 0
+  index: -1
+TX/skill1_4_0011
+  rotate: true
+  xy: 312, 68
+  size: 74, 116
+  orig: 74, 116
+  offset: 0, 0
+  index: -1
+TX/skill1_4_0013
+  rotate: true
+  xy: 778, 34
+  size: 69, 113
+  orig: 69, 113
+  offset: 0, 0
+  index: -1
+TX/skill1_4_0015
+  rotate: true
+  xy: 2, 2
+  size: 34, 90
+  orig: 34, 90
+  offset: 0, 0
+  index: -1
+TX/skill1_4_0017
+  rotate: false
+  xy: 947, 16
+  size: 26, 87
+  orig: 26, 87
+  offset: 0, 0
+  index: -1
+TX/skill1_8_1
+  rotate: false
+  xy: 778, 105
+  size: 190, 37
+  orig: 190, 37
+  offset: 0, 0
+  index: -1
+TX/skill2_6_0001
+  rotate: false
+  xy: 110, 5
+  size: 114, 54
+  orig: 114, 54
+  offset: 0, 0
+  index: -1
+TX/skill2_6_0003
+  rotate: false
+  xy: 469, 23
+  size: 113, 43
+  orig: 113, 43
+  offset: 0, 0
+  index: -1
+TX/skill2_6_0005
+  rotate: false
+  xy: 661, 5
+  size: 114, 64
+  orig: 114, 64
+  offset: 0, 0
+  index: -1
+TX/skill2_6_0007
+  rotate: false
+  xy: 661, 71
+  size: 115, 71
+  orig: 115, 71
+  offset: 0, 0
+  index: -1
+TX2/baoci0010003
+  rotate: false
+  xy: 110, 61
+  size: 91, 81
+  orig: 94, 90
+  offset: 0, 4
+  index: -1
+TX2/ksq_1
+  rotate: false
+  xy: 777, 3
+  size: 54, 29
+  orig: 54, 29
+  offset: 0, 0
+  index: -1
+TX2/ksq_2
+  rotate: false
+  xy: 381, 21
+  size: 86, 45
+  orig: 86, 45
+  offset: 0, 0
+  index: -1
+TX2/mobile_effect_tn098
+  rotate: false
+  xy: 312, 3
+  size: 67, 63
+  orig: 67, 66
+  offset: 0, 3
+  index: -1
+TX2/vzs_sk2_bz0005_2
+  rotate: true
+  xy: 2, 38
+  size: 104, 106
+  orig: 104, 106
+  offset: 0, 0
+  index: -1

@@ -1,0 +1,111 @@
+
+skill2_6.png
+size: 552,556
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+TX/guangyun
+  rotate: false
+  xy: 380, 384
+  size: 170, 169
+  orig: 170, 169
+  offset: 0, 0
+  index: -1
+TX/shui_shouji1_2
+  rotate: true
+  xy: 423, 14
+  size: 96, 82
+  orig: 96, 82
+  offset: 0, 0
+  index: -1
+TX/shui_shouji1_3
+  rotate: false
+  xy: 423, 112
+  size: 118, 90
+  orig: 118, 90
+  offset: 0, 0
+  index: -1
+TX/shui_shouji1_4
+  rotate: false
+  xy: 423, 204
+  size: 119, 90
+  orig: 119, 90
+  offset: 0, 0
+  index: -1
+TX/shui_shouji1_5
+  rotate: false
+  xy: 2, 2
+  size: 142, 103
+  orig: 142, 103
+  offset: 0, 0
+  index: -1
+TX/shui_shouji1_6
+  rotate: true
+  xy: 328, 2
+  size: 148, 93
+  orig: 148, 93
+  offset: 0, 0
+  index: -1
+TX/shui_shouji1_7
+  rotate: false
+  xy: 380, 296
+  size: 150, 86
+  orig: 150, 86
+  offset: 0, 0
+  index: -1
+TX/water_14_00001
+  rotate: true
+  xy: 136, 340
+  size: 213, 102
+  orig: 213, 102
+  offset: 0, 0
+  index: -1
+TX/water_14_00002
+  rotate: true
+  xy: 2, 327
+  size: 226, 132
+  orig: 226, 132
+  offset: 0, 0
+  index: -1
+TX/water_14_00003
+  rotate: true
+  xy: 2, 107
+  size: 218, 138
+  orig: 218, 138
+  offset: 0, 0
+  index: -1
+TX/water_14_00004
+  rotate: true
+  xy: 142, 149
+  size: 189, 142
+  orig: 189, 142
+  offset: 0, 0
+  index: -1
+TX/water_14_00005
+  rotate: false
+  xy: 146, 5
+  size: 180, 142
+  orig: 180, 142
+  offset: 0, 0
+  index: -1
+TX/water_14_00006
+  rotate: true
+  xy: 240, 380
+  size: 173, 138
+  orig: 173, 138
+  offset: 0, 0
+  index: -1
+TX/water_14_00007
+  rotate: false
+  xy: 286, 152
+  size: 131, 132
+  orig: 131, 132
+  offset: 0, 0
+  index: -1
+TX/yuan
+  rotate: false
+  xy: 286, 286
+  size: 92, 92
+  orig: 114, 114
+  offset: 11, 11
+  index: -1

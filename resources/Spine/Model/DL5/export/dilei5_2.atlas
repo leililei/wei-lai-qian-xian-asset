@@ -1,0 +1,83 @@
+
+dilei5_2.png
+size: 1544,788
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+5/0000
+  rotate: true
+  xy: 1381, 511
+  size: 274, 134
+  orig: 576, 576
+  offset: 171, 191
+  index: -1
+5/0001
+  rotate: false
+  xy: 895, 34
+  size: 411, 244
+  orig: 576, 576
+  offset: 83, 150
+  index: -1
+5/0002
+  rotate: false
+  xy: 932, 280
+  size: 435, 251
+  orig: 576, 576
+  offset: 84, 150
+  index: -1
+5/0003
+  rotate: false
+  xy: 0, 0
+  size: 454, 262
+  orig: 576, 576
+  offset: 73, 145
+  index: -1
+5/0004
+  rotate: false
+  xy: 932, 533
+  size: 447, 252
+  orig: 576, 576
+  offset: 62, 158
+  index: -1
+5/0005
+  rotate: false
+  xy: 0, 264
+  size: 460, 259
+  orig: 576, 576
+  offset: 56, 158
+  index: -1
+5/0006
+  rotate: false
+  xy: 0, 525
+  size: 469, 260
+  orig: 576, 576
+  offset: 54, 161
+  index: -1
+5/0007
+  rotate: false
+  xy: 471, 526
+  size: 459, 259
+  orig: 576, 576
+  offset: 69, 163
+  index: -1
+5/0008
+  rotate: false
+  xy: 462, 28
+  size: 418, 249
+  orig: 576, 576
+  offset: 58, 164
+  index: -1
+5/0009
+  rotate: false
+  xy: 471, 279
+  size: 422, 245
+  orig: 576, 576
+  offset: 54, 163
+  index: -1
+5/0010
+  rotate: true
+  xy: 1369, 119
+  size: 390, 172
+  orig: 576, 576
+  offset: 85, 164
+  index: -1

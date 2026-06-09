@@ -1,0 +1,370 @@
+
+attack.png
+size: 1988,852
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+0000
+  rotate: false
+  xy: 1182, 2
+  size: 72, 33
+  orig: 76, 34
+  offset: 2, 1
+  index: -1
+skill2/010000
+  rotate: false
+  xy: 860, 473
+  size: 111, 177
+  orig: 744, 744
+  offset: 335, 232
+  index: -1
+skill2/010003
+  rotate: false
+  xy: 1164, 468
+  size: 117, 183
+  orig: 744, 744
+  offset: 332, 228
+  index: -1
+skill2/010006
+  rotate: false
+  xy: 1351, 287
+  size: 111, 185
+  orig: 744, 744
+  offset: 338, 226
+  index: -1
+skill2/010009
+  rotate: true
+  xy: 1802, 50
+  size: 108, 177
+  orig: 744, 744
+  offset: 350, 231
+  index: -1
+skill2/010012
+  rotate: true
+  xy: 674, 3
+  size: 153, 171
+  orig: 744, 744
+  offset: 363, 232
+  index: -1
+skill2/010015
+  rotate: true
+  xy: 649, 158
+  size: 145, 195
+  orig: 744, 744
+  offset: 367, 231
+  index: -1
+skill2/010018
+  rotate: true
+  xy: 651, 305
+  size: 173, 202
+  orig: 744, 744
+  offset: 370, 231
+  index: -1
+skill2/010021
+  rotate: false
+  xy: 973, 470
+  size: 189, 181
+  orig: 744, 744
+  offset: 372, 231
+  index: -1
+skill2/010024
+  rotate: false
+  xy: 972, 287
+  size: 188, 181
+  orig: 744, 744
+  offset: 372, 231
+  index: -1
+skill2/010027
+  rotate: false
+  xy: 1162, 285
+  size: 187, 181
+  orig: 744, 744
+  offset: 373, 231
+  index: -1
+skill2/010030
+  rotate: false
+  xy: 1464, 265
+  size: 184, 182
+  orig: 744, 744
+  offset: 374, 231
+  index: -1
+skill2/010033
+  rotate: true
+  xy: 1283, 474
+  size: 182, 183
+  orig: 744, 744
+  offset: 375, 231
+  index: -1
+skill2/010036
+  rotate: true
+  xy: 1665, 371
+  size: 181, 184
+  orig: 744, 744
+  offset: 375, 231
+  index: -1
+skill2/010039
+  rotate: false
+  xy: 655, 480
+  size: 203, 170
+  orig: 744, 744
+  offset: 376, 231
+  index: -1
+skill2/010042
+  rotate: true
+  xy: 1630, 69
+  size: 162, 170
+  orig: 744, 744
+  offset: 381, 231
+  index: -1
+skill2/010045
+  rotate: true
+  xy: 1345, 48
+  size: 114, 171
+  orig: 744, 744
+  offset: 392, 231
+  index: -1
+skill2/010048
+  rotate: false
+  xy: 1882, 508
+  size: 104, 173
+  orig: 744, 744
+  offset: 404, 231
+  index: -1
+skill2/010051
+  rotate: false
+  xy: 1833, 160
+  size: 146, 177
+  orig: 744, 744
+  offset: 367, 231
+  index: -1
+skill2/010054
+  rotate: false
+  xy: 470, 130
+  size: 177, 190
+  orig: 744, 744
+  offset: 352, 231
+  index: -1
+skill2/010057
+  rotate: false
+  xy: 275, 116
+  size: 193, 201
+  orig: 744, 744
+  offset: 347, 231
+  index: -1
+skill2/010060
+  rotate: false
+  xy: 316, 361
+  size: 200, 201
+  orig: 744, 744
+  offset: 348, 231
+  index: -1
+skill2/010063
+  rotate: true
+  xy: 1729, 683
+  size: 167, 208
+  orig: 744, 744
+  offset: 417, 232
+  index: -1
+skill2/010066
+  rotate: false
+  xy: 1468, 704
+  size: 259, 146
+  orig: 744, 744
+  offset: 459, 232
+  index: -1
+skill2/010069
+  rotate: true
+  xy: 1851, 339
+  size: 167, 130
+  orig: 744, 744
+  offset: 438, 232
+  index: -1
+skill2/010072
+  rotate: false
+  xy: 1468, 449
+  size: 195, 127
+  orig: 744, 744
+  offset: 414, 232
+  index: -1
+skill2/010075
+  rotate: false
+  xy: 470, 2
+  size: 202, 126
+  orig: 744, 744
+  offset: 411, 232
+  index: -1
+skill2/010078
+  rotate: false
+  xy: 1468, 578
+  size: 206, 124
+  orig: 744, 744
+  offset: 412, 232
+  index: -1
+skill2/010081
+  rotate: false
+  xy: 325, 564
+  size: 210, 124
+  orig: 744, 744
+  offset: 413, 232
+  index: -1
+skill2/010084
+  rotate: false
+  xy: 1676, 554
+  size: 204, 127
+  orig: 744, 744
+  offset: 424, 232
+  index: -1
+skill2/010087
+  rotate: false
+  xy: 1022, 2
+  size: 158, 139
+  orig: 744, 744
+  offset: 454, 232
+  index: -1
+skill2/010171
+  rotate: false
+  xy: 1029, 143
+  size: 124, 142
+  orig: 744, 744
+  offset: 412, 230
+  index: -1
+skill2/010174
+  rotate: true
+  xy: 1182, 37
+  size: 122, 161
+  orig: 744, 744
+  offset: 415, 230
+  index: -1
+skill2/010177
+  rotate: true
+  xy: 847, 29
+  size: 130, 173
+  orig: 744, 744
+  offset: 432, 230
+  index: -1
+skill2/010180
+  rotate: false
+  xy: 518, 322
+  size: 131, 179
+  orig: 744, 744
+  offset: 444, 230
+  index: -1
+skill2/010183
+  rotate: true
+  xy: 183, 4
+  size: 110, 193
+  orig: 744, 744
+  offset: 468, 230
+  index: -1
+skill2/010186
+  rotate: true
+  xy: 1650, 233
+  size: 136, 181
+  orig: 744, 744
+  offset: 481, 230
+  index: -1
+skill2/010189
+  rotate: true
+  xy: 1336, 164
+  size: 99, 180
+  orig: 744, 744
+  offset: 485, 230
+  index: -1
+skill2/010192
+  rotate: false
+  xy: 537, 503
+  size: 116, 185
+  orig: 744, 744
+  offset: 490, 224
+  index: -1
+skill2/010195
+  rotate: true
+  xy: 846, 161
+  size: 124, 181
+  orig: 744, 744
+  offset: 492, 228
+  index: -1
+skill2/010198
+  rotate: true
+  xy: 1155, 161
+  size: 122, 179
+  orig: 744, 744
+  offset: 494, 230
+  index: -1
+skill2/010201
+  rotate: false
+  xy: 855, 292
+  size: 115, 179
+  orig: 744, 744
+  offset: 496, 230
+  index: -1
+skill2/010204
+  rotate: true
+  xy: 2, 2
+  size: 112, 179
+  orig: 744, 744
+  offset: 497, 230
+  index: -1
+skill2/010207
+  rotate: false
+  xy: 1518, 84
+  size: 110, 179
+  orig: 744, 744
+  offset: 498, 230
+  index: -1
+skill2_effect/daoguang1/00006
+  rotate: false
+  xy: 325, 690
+  size: 328, 160
+  orig: 458, 318
+  offset: 39, 103
+  index: -1
+skill2_effect/daoguang1/00007
+  rotate: false
+  xy: 2, 577
+  size: 321, 273
+  orig: 458, 318
+  offset: 86, 21
+  index: -1
+skill2_effect/daoguang1/00008
+  rotate: false
+  xy: 2, 319
+  size: 312, 256
+  orig: 458, 318
+  offset: 90, 25
+  index: -1
+skill2_effect/daoguang1/00009
+  rotate: false
+  xy: 2, 116
+  size: 271, 201
+  orig: 458, 318
+  offset: 97, 61
+  index: -1
+skill2_effect/daoguang1/00010
+  rotate: false
+  xy: 655, 652
+  size: 272, 198
+  orig: 458, 318
+  offset: 96, 61
+  index: -1
+skill2_effect/daoguang1/00011
+  rotate: false
+  xy: 929, 653
+  size: 272, 197
+  orig: 458, 318
+  offset: 96, 61
+  index: -1
+skill2_effect/daoguang1/00012
+  rotate: false
+  xy: 1203, 658
+  size: 263, 192
+  orig: 458, 318
+  offset: 105, 61
+  index: -1
+skill2_effect/daoguang1/00013
+  rotate: false
+  xy: 1336, 161
+  size: 1, 1
+  orig: 1, 1
+  offset: 0, 0
+  index: -1

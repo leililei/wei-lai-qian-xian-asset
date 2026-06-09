@@ -1,0 +1,153 @@
+
+chongneng.png
+size: 124,520
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+pic/baoqief/00000
+  rotate: true
+  xy: 85, 463
+  size: 55, 7
+  orig: 56, 8
+  offset: 0, 1
+  index: -1
+pic/baoqief/00001
+  rotate: true
+  xy: 85, 406
+  size: 55, 7
+  orig: 56, 8
+  offset: 0, 1
+  index: -1
+pic/baoqief/00002
+  rotate: true
+  xy: 85, 349
+  size: 55, 7
+  orig: 56, 8
+  offset: 0, 1
+  index: -1
+pic/baoqief/00003
+  rotate: true
+  xy: 112, 407
+  size: 54, 7
+  orig: 56, 8
+  offset: 1, 1
+  index: -1
+pic/baoqief/00004
+  rotate: true
+  xy: 94, 463
+  size: 55, 7
+  orig: 56, 8
+  offset: 0, 1
+  index: -1
+pic/baoqief/00005
+  rotate: true
+  xy: 94, 406
+  size: 55, 7
+  orig: 56, 8
+  offset: 0, 1
+  index: -1
+pic/baoqief/00006
+  rotate: true
+  xy: 112, 352
+  size: 53, 7
+  orig: 56, 8
+  offset: 0, 1
+  index: -1
+pic/baoqief/00007
+  rotate: true
+  xy: 94, 349
+  size: 55, 7
+  orig: 56, 8
+  offset: 0, 1
+  index: -1
+pic/baoqief/00008
+  rotate: true
+  xy: 103, 463
+  size: 55, 7
+  orig: 56, 8
+  offset: 0, 1
+  index: -1
+pic/baoqief/00009
+  rotate: true
+  xy: 103, 406
+  size: 55, 7
+  orig: 56, 8
+  offset: 0, 1
+  index: -1
+pic/baoqief/00010
+  rotate: true
+  xy: 103, 349
+  size: 55, 7
+  orig: 56, 8
+  offset: 0, 1
+  index: -1
+pic/baoqief/00011
+  rotate: true
+  xy: 112, 463
+  size: 55, 7
+  orig: 56, 8
+  offset: 0, 1
+  index: -1
+pic/chongneng/zd_pr_zc01
+  rotate: false
+  xy: 42, 3
+  size: 51, 15
+  orig: 52, 16
+  offset: 1, 1
+  index: -1
+pic/xiaoshi/00004
+  rotate: true
+  xy: 84, 164
+  size: 182, 38
+  orig: 228, 72
+  offset: 32, 16
+  index: -1
+pic/xiaoshi/00005
+  rotate: true
+  xy: 2, 170
+  size: 174, 40
+  orig: 228, 72
+  offset: 33, 15
+  index: -1
+pic/xiaoshi/00006
+  rotate: true
+  xy: 2, 346
+  size: 172, 41
+  orig: 228, 72
+  offset: 36, 15
+  index: -1
+pic/xiaoshi/00007
+  rotate: true
+  xy: 44, 173
+  size: 171, 38
+  orig: 228, 72
+  offset: 38, 18
+  index: -1
+pic/xiaoshi/00008
+  rotate: true
+  xy: 45, 348
+  size: 170, 38
+  orig: 228, 72
+  offset: 40, 18
+  index: -1
+pic/xiaoshi/00009
+  rotate: true
+  xy: 2, 2
+  size: 166, 38
+  orig: 228, 72
+  offset: 45, 18
+  index: -1
+pic/xiaoshi/00010
+  rotate: true
+  xy: 42, 26
+  size: 142, 38
+  orig: 228, 72
+  offset: 70, 18
+  index: -1
+pic/xiaoshi/00011
+  rotate: true
+  xy: 82, 20
+  size: 142, 37
+  orig: 228, 72
+  offset: 71, 19
+  index: -1

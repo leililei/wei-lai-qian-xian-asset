@@ -1,0 +1,97 @@
+
+skill1_3.png
+size: 1240,108
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+tx/TX_a_yan_0017
+  rotate: false
+  xy: 2, 2
+  size: 140, 102
+  orig: 140, 102
+  offset: 0, 0
+  index: -1
+tx/guang
+  rotate: true
+  xy: 1181, 40
+  size: 64, 54
+  orig: 64, 54
+  offset: 0, 0
+  index: -1
+tx/kuosan1
+  rotate: false
+  xy: 984, 30
+  size: 74, 74
+  orig: 74, 74
+  offset: 0, 0
+  index: -1
+tx/nianchou
+  rotate: false
+  xy: 984, 8
+  size: 65, 20
+  orig: 65, 20
+  offset: 0, 0
+  index: -1
+tx/nij1
+  rotate: false
+  xy: 144, 2
+  size: 118, 102
+  orig: 118, 102
+  offset: 0, 0
+  index: -1
+tx/nij2
+  rotate: false
+  xy: 264, 2
+  size: 118, 102
+  orig: 118, 102
+  offset: 0, 0
+  index: -1
+tx/nij3
+  rotate: false
+  xy: 384, 2
+  size: 118, 102
+  orig: 118, 102
+  offset: 0, 0
+  index: -1
+tx/nij4
+  rotate: false
+  xy: 504, 2
+  size: 118, 102
+  orig: 118, 102
+  offset: 0, 0
+  index: -1
+tx/nij5
+  rotate: false
+  xy: 624, 2
+  size: 118, 102
+  orig: 118, 102
+  offset: 0, 0
+  index: -1
+tx/nij6
+  rotate: false
+  xy: 744, 2
+  size: 118, 102
+  orig: 118, 102
+  offset: 0, 0
+  index: -1
+tx/nij7
+  rotate: false
+  xy: 864, 2
+  size: 118, 102
+  orig: 118, 102
+  offset: 0, 0
+  index: -1
+tx/yanwubaozha
+  rotate: true
+  xy: 1060, 37
+  size: 67, 61
+  orig: 67, 61
+  offset: 0, 0
+  index: -1
+tx/yeti007
+  rotate: true
+  xy: 1123, 39
+  size: 65, 56
+  orig: 65, 56
+  offset: 0, 0
+  index: -1

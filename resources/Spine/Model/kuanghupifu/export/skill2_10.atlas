@@ -1,0 +1,20 @@
+
+skill2_10.png
+size: 844,584
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+effect/qiliu
+  rotate: true
+  xy: 2, 3
+  size: 424, 447
+  orig: 424, 447
+  offset: 0, 0
+  index: -1
+effect/yanl_1
+  rotate: false
+  xy: 2, 364
+  size: 838, 217
+  orig: 838, 221
+  offset: 0, 2
+  index: -1

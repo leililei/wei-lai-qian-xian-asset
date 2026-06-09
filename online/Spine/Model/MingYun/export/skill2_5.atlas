@@ -1,0 +1,174 @@
+
+skill2_5.png
+size: 448,532
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+fx_fan
+  rotate: false
+  xy: 239, 264
+  size: 102, 51
+  orig: 102, 51
+  offset: 0, 0
+  index: -1
+fx_fangshe
+  rotate: false
+  xy: 314, 181
+  size: 71, 76
+  orig: 71, 76
+  offset: 0, 0
+  index: -1
+fx_flare
+  rotate: false
+  xy: 2, 437
+  size: 205, 93
+  orig: 205, 93
+  offset: 0, 0
+  index: -1
+fx_guanban1
+  rotate: false
+  xy: 355, 79
+  size: 40, 40
+  orig: 51, 51
+  offset: 6, 5
+  index: -1
+fx_guang
+  rotate: false
+  xy: 2, 38
+  size: 102, 102
+  orig: 102, 102
+  offset: 0, 0
+  index: -1
+fx_guangci
+  rotate: false
+  xy: 106, 9
+  size: 102, 102
+  orig: 102, 102
+  offset: 0, 0
+  index: -1
+fx_guangci1
+  rotate: false
+  xy: 2, 304
+  size: 131, 131
+  orig: 131, 131
+  offset: 0, 0
+  index: -1
+fx_huozhu
+  rotate: false
+  xy: 383, 121
+  size: 51, 51
+  orig: 51, 51
+  offset: 0, 0
+  index: -1
+fx_jianse_a1
+  rotate: false
+  xy: 302, 70
+  size: 51, 51
+  orig: 51, 51
+  offset: 0, 0
+  index: -1
+fx_kxg
+  rotate: false
+  xy: 210, 160
+  size: 102, 102
+  orig: 102, 102
+  offset: 0, 0
+  index: -1
+fx_lizi
+  rotate: false
+  xy: 210, 2
+  size: 66, 66
+  orig: 70, 72
+  offset: 2, 2
+  index: -1
+fx_lizijianse_a1
+  rotate: false
+  xy: 2, 2
+  size: 51, 34
+  orig: 51, 38
+  offset: 0, 1
+  index: -1
+fx_quanwl_a1
+  rotate: false
+  xy: 210, 70
+  size: 90, 88
+  orig: 90, 88
+  offset: 0, 0
+  index: -1
+fx_saber_ring1
+  rotate: false
+  xy: 343, 259
+  size: 99, 56
+  orig: 99, 56
+  offset: 0, 0
+  index: -1
+fx_saber_ring2
+  rotate: true
+  xy: 387, 174
+  size: 83, 56
+  orig: 83, 56
+  offset: 0, 0
+  index: -1
+fx_saber_ring3
+  rotate: false
+  xy: 314, 123
+  size: 67, 56
+  orig: 67, 56
+  offset: 0, 0
+  index: -1
+fx_wl
+  rotate: false
+  xy: 278, 17
+  size: 51, 51
+  orig: 51, 51
+  offset: 0, 0
+  index: -1
+fx_xuanfan1
+  rotate: false
+  xy: 209, 479
+  size: 205, 51
+  orig: 205, 51
+  offset: 0, 0
+  index: -1
+fx_xzxiantiao_00000
+  rotate: false
+  xy: 2, 142
+  size: 102, 160
+  orig: 102, 160
+  offset: 0, 0
+  index: -1
+fx_xzxiantiao_00001
+  rotate: false
+  xy: 135, 275
+  size: 102, 160
+  orig: 102, 160
+  offset: 0, 0
+  index: -1
+fx_xzxiantiao_00003
+  rotate: false
+  xy: 106, 113
+  size: 102, 160
+  orig: 102, 160
+  offset: 0, 0
+  index: -1
+fx_xzxiantiao_00005
+  rotate: false
+  xy: 239, 317
+  size: 102, 160
+  orig: 102, 160
+  offset: 0, 0
+  index: -1
+fx_xzxiantiao_00007
+  rotate: false
+  xy: 343, 317
+  size: 102, 160
+  orig: 102, 160
+  offset: 0, 0
+  index: -1
+fx_yw
+  rotate: false
+  xy: 331, 17
+  size: 51, 51
+  orig: 51, 51
+  offset: 0, 0
+  index: -1

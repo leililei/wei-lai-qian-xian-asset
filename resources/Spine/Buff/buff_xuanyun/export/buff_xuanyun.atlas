@@ -1,0 +1,111 @@
+
+buff_xuanyun.png
+size: 304,292
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+effect/00000
+  rotate: false
+  xy: 2, 225
+  size: 95, 63
+  orig: 118, 80
+  offset: 12, 2
+  index: -1
+effect/00001
+  rotate: false
+  xy: 105, 174
+  size: 93, 59
+  orig: 118, 80
+  offset: 13, 5
+  index: -1
+effect/00002
+  rotate: false
+  xy: 103, 2
+  size: 89, 55
+  orig: 118, 80
+  offset: 15, 8
+  index: -1
+effect/00003
+  rotate: false
+  xy: 103, 59
+  size: 87, 62
+  orig: 118, 80
+  offset: 17, 11
+  index: -1
+effect/00004
+  rotate: false
+  xy: 192, 61
+  size: 91, 58
+  orig: 118, 80
+  offset: 14, 12
+  index: -1
+effect/00005
+  rotate: false
+  xy: 200, 177
+  size: 96, 55
+  orig: 118, 80
+  offset: 10, 12
+  index: -1
+effect/00006
+  rotate: false
+  xy: 105, 123
+  size: 97, 49
+  orig: 118, 80
+  offset: 9, 13
+  index: -1
+effect/00007
+  rotate: true
+  xy: 55, 22
+  size: 97, 46
+  orig: 118, 80
+  offset: 9, 13
+  index: -1
+effect/00008
+  rotate: true
+  xy: 2, 121
+  size: 102, 53
+  orig: 118, 80
+  offset: 3, 14
+  index: -1
+effect/00009
+  rotate: false
+  xy: 201, 234
+  size: 98, 54
+  orig: 118, 80
+  offset: 5, 14
+  index: -1
+effect/00010
+  rotate: false
+  xy: 204, 121
+  size: 92, 54
+  orig: 118, 80
+  offset: 8, 13
+  index: -1
+effect/00011
+  rotate: false
+  xy: 99, 235
+  size: 100, 53
+  orig: 118, 80
+  offset: 12, 13
+  index: -1
+effect/00012
+  rotate: true
+  xy: 57, 123
+  size: 100, 46
+  orig: 118, 80
+  offset: 11, 14
+  index: -1
+effect/00013
+  rotate: false
+  xy: 194, 11
+  size: 97, 48
+  orig: 118, 80
+  offset: 8, 13
+  index: -1
+effect/00014
+  rotate: true
+  xy: 2, 19
+  size: 100, 51
+  orig: 118, 80
+  offset: 6, 13
+  index: -1

@@ -1,0 +1,257 @@
+
+dilei2.png
+size: 2048,980
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+1/1
+  rotate: false
+  xy: 650, 831
+  size: 314, 147
+  orig: 720, 720
+  offset: 193, 111
+  index: -1
+1/dilie/dilie_114
+  rotate: false
+  xy: 1653, 627
+  size: 392, 169
+  orig: 411, 236
+  offset: 10, 30
+  index: -1
+1/dilie/dilie_120
+  rotate: false
+  xy: 0, 502
+  size: 391, 169
+  orig: 411, 236
+  offset: 9, 31
+  index: -1
+1/dilie/dilie_126
+  rotate: false
+  xy: 393, 494
+  size: 387, 169
+  orig: 411, 236
+  offset: 14, 33
+  index: -1
+1/dilie/dilie_132
+  rotate: false
+  xy: 1219, 262
+  size: 396, 182
+  orig: 411, 236
+  offset: 15, 16
+  index: -1
+1/dilie/dilie_138
+  rotate: false
+  xy: 1172, 472
+  size: 396, 178
+  orig: 411, 236
+  offset: 15, 28
+  index: -1
+1/dilie/dilie_144
+  rotate: false
+  xy: 782, 483
+  size: 388, 172
+  orig: 411, 236
+  offset: 11, 33
+  index: -1
+1/dilie/dilie_150
+  rotate: false
+  xy: 0, 312
+  size: 392, 180
+  orig: 411, 236
+  offset: 10, 36
+  index: -1
+1/dilie/dilie_156
+  rotate: false
+  xy: 1617, 238
+  size: 388, 206
+  orig: 411, 236
+  offset: 15, 30
+  index: -1
+1/dilie/dilie_162
+  rotate: false
+  xy: 432, 665
+  size: 392, 164
+  orig: 411, 236
+  offset: 13, 35
+  index: -1
+1/dilie/dilie_168
+  rotate: false
+  xy: 1259, 652
+  size: 392, 168
+  orig: 411, 236
+  offset: 15, 34
+  index: -1
+1/dilie/dilie_174
+  rotate: false
+  xy: 1570, 446
+  size: 388, 179
+  orig: 411, 236
+  offset: 15, 34
+  index: -1
+1/dilie/dilie_180
+  rotate: false
+  xy: 394, 304
+  size: 384, 188
+  orig: 411, 236
+  offset: 15, 35
+  index: -1
+1/dilie/dilie_186
+  rotate: false
+  xy: 966, 826
+  size: 372, 152
+  orig: 411, 236
+  offset: 23, 35
+  index: -1
+1/dilie/dilie_192
+  rotate: false
+  xy: 1340, 822
+  size: 352, 156
+  orig: 411, 236
+  offset: 32, 33
+  index: -1
+1/glow
+  rotate: false
+  xy: 52, 871
+  size: 108, 107
+  orig: 128, 128
+  offset: 9, 10
+  index: -1
+1/rao
+  rotate: false
+  xy: 891, 47
+  size: 242, 240
+  orig: 256, 256
+  offset: 4, 8
+  index: -1
+1/xulixian/xulixian_01
+  rotate: false
+  xy: 162, 854
+  size: 216, 124
+  orig: 500, 400
+  offset: 129, 115
+  index: -1
+1/xulixian/xulixian_02
+  rotate: false
+  xy: 380, 838
+  size: 268, 140
+  orig: 500, 400
+  offset: 110, 112
+  index: -1
+1/xulixian/xulixian_03
+  rotate: false
+  xy: 1694, 798
+  size: 316, 180
+  orig: 500, 400
+  offset: 94, 110
+  index: -1
+1/xulixian/xulixian_11
+  rotate: false
+  xy: 1585, 0
+  size: 444, 236
+  orig: 500, 400
+  offset: 38, 103
+  index: -1
+1/xulixian/xulixian_14
+  rotate: false
+  xy: 1135, 36
+  size: 448, 224
+  orig: 500, 400
+  offset: 38, 106
+  index: -1
+1/xulixian/xulixian_15
+  rotate: false
+  xy: 441, 67
+  size: 448, 220
+  orig: 500, 400
+  offset: 36, 109
+  index: -1
+1/xulixian/xulixian_17
+  rotate: false
+  xy: 0, 110
+  size: 439, 192
+  orig: 500, 400
+  offset: 44, 127
+  index: -1
+1/xulixian/xulixian_18
+  rotate: false
+  xy: 780, 289
+  size: 437, 181
+  orig: 500, 400
+  offset: 45, 136
+  index: -1
+1/xulixian/xulixian_19
+  rotate: false
+  xy: 826, 657
+  size: 431, 167
+  orig: 500, 400
+  offset: 49, 148
+  index: -1
+1/xulixian/xulixian_20
+  rotate: false
+  xy: 0, 673
+  size: 430, 163
+  orig: 500, 400
+  offset: 46, 152
+  index: -1
+fx_guanban1
+  rotate: false
+  xy: 0, 928
+  size: 50, 50
+  orig: 64, 64
+  offset: 7, 7
+  index: -1
+
+dilei22.png
+size: 1472,500
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+1/xian
+  rotate: false
+  xy: 1204, 0
+  size: 267, 245
+  orig: 512, 512
+  offset: 144, 187
+  index: -1
+1/xulixian/xulixian_05
+  rotate: false
+  xy: 838, 1
+  size: 364, 244
+  orig: 500, 400
+  offset: 69, 106
+  index: -1
+1/xulixian/xulixian_06
+  rotate: false
+  xy: 442, 9
+  size: 394, 252
+  orig: 500, 400
+  offset: 66, 99
+  index: -1
+1/xulixian/xulixian_07
+  rotate: false
+  xy: 888, 247
+  size: 400, 252
+  orig: 500, 400
+  offset: 67, 96
+  index: -1
+1/xulixian/xulixian_09
+  rotate: false
+  xy: 0, 5
+  size: 420, 248
+  orig: 500, 400
+  offset: 54, 95
+  index: -1
+1/xulixian/xulixian_10
+  rotate: false
+  xy: 0, 255
+  size: 440, 244
+  orig: 500, 400
+  offset: 43, 97
+  index: -1
+1/xulixian/xulixian_12
+  rotate: false
+  xy: 442, 263
+  size: 444, 236
+  orig: 500, 400
+  offset: 38, 102
+  index: -1

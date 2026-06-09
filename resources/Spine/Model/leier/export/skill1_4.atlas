@@ -1,0 +1,125 @@
+
+skill1_4.png
+size: 368,528
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+effect/3chen
+  rotate: false
+  xy: 2, 21
+  size: 123, 68
+  orig: 123, 68
+  offset: 0, 0
+  index: -1
+effect/diguang
+  rotate: true
+  xy: 2, 94
+  size: 241, 57
+  orig: 241, 57
+  offset: 0, 0
+  index: -1
+effect/gqq_1
+  rotate: false
+  xy: 261, 301
+  size: 103, 102
+  orig: 103, 102
+  offset: 0, 0
+  index: -1
+effect/guang
+  rotate: false
+  xy: 2, 337
+  size: 186, 186
+  orig: 186, 186
+  offset: 0, 0
+  index: -1
+effect/heiyan
+  rotate: true
+  xy: 261, 405
+  size: 118, 98
+  orig: 118, 98
+  offset: 0, 0
+  index: -1
+effect/leiming_0001
+  rotate: true
+  xy: 292, 2
+  size: 51, 28
+  orig: 51, 28
+  offset: 0, 0
+  index: -1
+effect/leiming_0002
+  rotate: true
+  xy: 127, 13
+  size: 76, 52
+  orig: 76, 52
+  offset: 0, 0
+  index: -1
+effect/leiming_0003
+  rotate: true
+  xy: 190, 304
+  size: 39, 46
+  orig: 39, 46
+  offset: 0, 0
+  index: -1
+effect/leiming_0004
+  rotate: false
+  xy: 242, 7
+  size: 48, 46
+  orig: 48, 46
+  offset: 0, 0
+  index: -1
+effect/leiming_0005
+  rotate: true
+  xy: 313, 83
+  size: 60, 36
+  orig: 60, 36
+  offset: 0, 0
+  index: -1
+effect/leiming_0006
+  rotate: false
+  xy: 181, 20
+  size: 59, 33
+  orig: 59, 33
+  offset: 0, 0
+  index: -1
+effect/q2c1
+  rotate: false
+  xy: 61, 214
+  size: 124, 121
+  orig: 124, 121
+  offset: 0, 0
+  index: -1
+effect/q2c2
+  rotate: false
+  xy: 61, 91
+  size: 124, 121
+  orig: 124, 121
+  offset: 0, 0
+  index: -1
+effect/q2c3
+  rotate: false
+  xy: 187, 178
+  size: 124, 121
+  orig: 124, 121
+  offset: 0, 0
+  index: -1
+effect/q2c4
+  rotate: false
+  xy: 187, 55
+  size: 124, 121
+  orig: 124, 121
+  offset: 0, 0
+  index: -1
+effect/quantou
+  rotate: true
+  xy: 313, 145
+  size: 154, 42
+  orig: 154, 42
+  offset: 0, 0
+  index: -1
+effect/zbt_d1
+  rotate: false
+  xy: 190, 345
+  size: 69, 178
+  orig: 69, 178
+  offset: 0, 0
+  index: -1

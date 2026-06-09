@@ -1,0 +1,139 @@
+
+skill2_3.png
+size: 764,284
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+effects/fx/00000
+  rotate: false
+  xy: 145, 228
+  size: 111, 55
+  orig: 174, 99
+  offset: 27, 14
+  index: -1
+effects/fx/00001
+  rotate: false
+  xy: 119, 166
+  size: 144, 60
+  orig: 174, 99
+  offset: 6, 13
+  index: -1
+effects/fx/00002
+  rotate: false
+  xy: 119, 93
+  size: 149, 71
+  orig: 174, 99
+  offset: 12, 6
+  index: -1
+effects/fx/00003
+  rotate: false
+  xy: 0, 174
+  size: 117, 63
+  orig: 174, 99
+  offset: 25, 14
+  index: -1
+effects/fx/00004
+  rotate: false
+  xy: 0, 103
+  size: 117, 69
+  orig: 174, 99
+  offset: 28, 11
+  index: -1
+effects/fx/00005
+  rotate: false
+  xy: 614, 81
+  size: 149, 78
+  orig: 174, 99
+  offset: 12, 6
+  index: -1
+effects/skill/heidihuan_009
+  rotate: false
+  xy: 0, 239
+  size: 143, 44
+  orig: 300, 100
+  offset: 79, 28
+  index: -1
+effects/skill/yan/yan_000
+  rotate: false
+  xy: 270, 86
+  size: 167, 74
+  orig: 210, 104
+  offset: 24, 8
+  index: -1
+effects/skill/yan/yan_001
+  rotate: false
+  xy: 439, 83
+  size: 173, 76
+  orig: 210, 104
+  offset: 20, 8
+  index: -1
+effects/skill/yan/yan_002
+  rotate: false
+  xy: 552, 0
+  size: 182, 79
+  orig: 210, 104
+  offset: 12, 9
+  index: -1
+effects/skill/yan/yan_003
+  rotate: false
+  xy: 364, 4
+  size: 186, 77
+  orig: 210, 104
+  offset: 9, 10
+  index: -1
+effects/skill/yan/yan_004
+  rotate: false
+  xy: 0, 15
+  size: 184, 76
+  orig: 210, 104
+  offset: 10, 10
+  index: -1
+effects/skill/yan/yan_005
+  rotate: false
+  xy: 186, 8
+  size: 176, 76
+  orig: 210, 104
+  offset: 16, 9
+  index: -1
+effects/xuli/00000
+  rotate: false
+  xy: 265, 166
+  size: 147, 60
+  orig: 200, 100
+  offset: 22, 28
+  index: -1
+effects/xuli/00001
+  rotate: false
+  xy: 421, 226
+  size: 158, 57
+  orig: 200, 100
+  offset: 17, 29
+  index: -1
+effects/xuli/00002
+  rotate: false
+  xy: 581, 225
+  size: 162, 58
+  orig: 200, 100
+  offset: 15, 28
+  index: -1
+effects/xuli/00003
+  rotate: false
+  xy: 414, 162
+  size: 151, 62
+  orig: 200, 100
+  offset: 22, 28
+  index: -1
+effects/xuli/00004
+  rotate: false
+  xy: 567, 161
+  size: 158, 62
+  orig: 200, 100
+  offset: 19, 29
+  index: -1
+effects/xuli/00005
+  rotate: false
+  xy: 258, 228
+  size: 161, 55
+  orig: 200, 100
+  offset: 17, 28
+  index: -1

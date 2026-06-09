@@ -1,0 +1,69 @@
+
+luba_GJ.png
+size: 396,284
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+lizi00
+  rotate: true
+  xy: 311, 17
+  size: 108, 82
+  orig: 193, 120
+  offset: 11, 29
+  index: -1
+lizi01
+  rotate: false
+  xy: 2, 81
+  size: 155, 94
+  orig: 193, 120
+  offset: 7, 13
+  index: -1
+lizi02
+  rotate: false
+  xy: 2, 177
+  size: 178, 105
+  orig: 193, 120
+  offset: 6, 3
+  index: -1
+lizi03
+  rotate: false
+  xy: 2, 2
+  size: 153, 77
+  orig: 193, 120
+  offset: 40, 8
+  index: -1
+lizi04
+  rotate: true
+  xy: 311, 127
+  size: 155, 83
+  orig: 193, 120
+  offset: 38, 3
+  index: -1
+lizi05
+  rotate: false
+  xy: 159, 80
+  size: 150, 90
+  orig: 193, 120
+  offset: 33, 0
+  index: -1
+qiang
+  rotate: false
+  xy: 182, 172
+  size: 100, 110
+  orig: 303, 191
+  offset: 113, 48
+  index: -1
+qiangdan
+  rotate: true
+  xy: 157, 17
+  size: 61, 77
+  orig: 303, 191
+  offset: 101, 56
+  index: -1
+zidan
+  rotate: true
+  xy: 236, 29
+  size: 49, 43
+  orig: 64, 64
+  offset: 7, 7
+  index: -1

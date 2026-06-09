@@ -1,0 +1,41 @@
+
+skill2_bd.png
+size: 752,144
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+effect/shouji/shouji20_1
+  rotate: false
+  xy: 677, 42
+  size: 73, 98
+  orig: 194, 169
+  offset: 53, 24
+  index: -1
+effect/shouji/shouji20_2
+  rotate: true
+  xy: 513, 24
+  size: 116, 162
+  orig: 194, 178
+  offset: 25, 6
+  index: -1
+effect/shouji/shouji20_3
+  rotate: true
+  xy: 177, 6
+  size: 134, 169
+  orig: 194, 178
+  offset: 22, 3
+  index: -1
+effect/shouji/shouji20_4
+  rotate: true
+  xy: 2, 5
+  size: 135, 173
+  orig: 194, 178
+  offset: 20, 1
+  index: -1
+effect/shouji/shouji20_5
+  rotate: true
+  xy: 348, 2
+  size: 138, 163
+  orig: 194, 178
+  offset: 20, 11
+  index: -1

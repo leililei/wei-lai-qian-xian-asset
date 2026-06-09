@@ -1,0 +1,13 @@
+
+duihuazhiyin.png
+size: 16,16
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+sanjiaoxing
+  rotate: false
+  xy: 2, 2
+  size: 10, 7
+  orig: 10, 7
+  offset: 0, 0
+  index: -1

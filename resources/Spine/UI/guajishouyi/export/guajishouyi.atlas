@@ -1,0 +1,90 @@
+
+guajishouyi.png
+size: 296,728
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+jianti/00000
+  rotate: true
+  xy: 93, 2
+  size: 60, 83
+  orig: 370, 114
+  offset: 16, 14
+  index: -1
+jianti/00001
+  rotate: false
+  xy: 185, 51
+  size: 107, 89
+  orig: 370, 114
+  offset: 16, 13
+  index: -1
+jianti/00002
+  rotate: true
+  xy: 2, 30
+  size: 146, 89
+  orig: 370, 114
+  offset: 16, 13
+  index: -1
+jianti/00003
+  rotate: true
+  xy: 2, 178
+  size: 196, 90
+  orig: 370, 114
+  offset: 17, 12
+  index: -1
+jianti/00004
+  rotate: true
+  xy: 198, 267
+  size: 228, 90
+  orig: 370, 114
+  offset: 26, 12
+  index: -1
+jianti/00005
+  rotate: true
+  xy: 106, 491
+  size: 235, 90
+  orig: 370, 114
+  offset: 63, 12
+  index: -1
+jianti/00006
+  rotate: true
+  xy: 198, 497
+  size: 229, 90
+  orig: 370, 114
+  offset: 111, 12
+  index: -1
+jianti/00007
+  rotate: true
+  xy: 106, 289
+  size: 200, 89
+  orig: 370, 114
+  offset: 152, 13
+  index: -1
+jianti/00008
+  rotate: true
+  xy: 94, 133
+  size: 154, 89
+  orig: 370, 114
+  offset: 199, 13
+  index: -1
+jianti/00009
+  rotate: true
+  xy: 185, 142
+  size: 123, 86
+  orig: 370, 114
+  offset: 230, 16
+  index: -1
+jianti/00010
+  rotate: true
+  xy: 93, 64
+  size: 67, 81
+  orig: 370, 114
+  offset: 285, 21
+  index: -1
+jianti/cz_text_xxsy
+  rotate: true
+  xy: 2, 376
+  size: 350, 102
+  orig: 356, 108
+  offset: 3, 3
+  index: -1

@@ -1,0 +1,118 @@
+
+touxiang_yang.png
+size: 304,856
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+images/touxiang/1/00000
+  rotate: true
+  xy: 156, 342
+  size: 166, 143
+  orig: 240, 240
+  offset: 39, 78
+  index: -1
+images/touxiang/1/00001
+  rotate: true
+  xy: 2, 39
+  size: 167, 146
+  orig: 240, 240
+  offset: 38, 78
+  index: -1
+images/touxiang/1/00002
+  rotate: false
+  xy: 2, 372
+  size: 152, 149
+  orig: 240, 240
+  offset: 45, 78
+  index: -1
+images/touxiang/1/00003
+  rotate: false
+  xy: 2, 523
+  size: 157, 138
+  orig: 240, 240
+  offset: 44, 78
+  index: -1
+images/touxiang/1/00004
+  rotate: true
+  xy: 151, 174
+  size: 166, 142
+  orig: 240, 240
+  offset: 39, 78
+  index: -1
+images/touxiang/1/00005
+  rotate: true
+  xy: 150, 2
+  size: 170, 144
+  orig: 240, 240
+  offset: 37, 78
+  index: -1
+images/touxiang/1/00006
+  rotate: true
+  xy: 161, 510
+  size: 151, 139
+  orig: 240, 240
+  offset: 47, 78
+  index: -1
+images/touxiang/1/00007
+  rotate: true
+  xy: 2, 208
+  size: 162, 147
+  orig: 240, 240
+  offset: 41, 78
+  index: -1
+images/touxiang/2/00000
+  rotate: false
+  xy: 210, 720
+  size: 92, 71
+  orig: 240, 240
+  offset: 72, 84
+  index: -1
+images/touxiang/2/00001
+  rotate: false
+  xy: 212, 793
+  size: 90, 58
+  orig: 240, 240
+  offset: 73, 83
+  index: -1
+images/touxiang/2/00002
+  rotate: false
+  xy: 107, 663
+  size: 97, 68
+  orig: 240, 240
+  offset: 73, 84
+  index: -1
+images/touxiang/2/00003
+  rotate: false
+  xy: 2, 733
+  size: 100, 62
+  orig: 240, 240
+  offset: 72, 82
+  index: -1
+images/touxiang/2/00004
+  rotate: false
+  xy: 2, 664
+  size: 103, 67
+  orig: 240, 240
+  offset: 70, 83
+  index: -1
+images/touxiang/2/00005
+  rotate: false
+  xy: 106, 795
+  size: 104, 56
+  orig: 240, 240
+  offset: 70, 84
+  index: -1
+images/touxiang/2/00006
+  rotate: false
+  xy: 104, 733
+  size: 104, 60
+  orig: 240, 240
+  offset: 71, 89
+  index: -1
+images/touxiang/2/00007
+  rotate: false
+  xy: 2, 797
+  size: 102, 54
+  orig: 240, 240
+  offset: 71, 85
+  index: -1

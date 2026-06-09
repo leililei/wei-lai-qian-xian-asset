@@ -1,0 +1,111 @@
+
+ty_daoju.png
+size: 656,392
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+effect/00000
+  rotate: false
+  xy: 2, 261
+  size: 129, 126
+  orig: 166, 156
+  offset: 20, 16
+  index: -1
+effect/00001
+  rotate: false
+  xy: 133, 261
+  size: 129, 126
+  orig: 166, 156
+  offset: 20, 16
+  index: -1
+effect/00002
+  rotate: false
+  xy: 264, 261
+  size: 129, 126
+  orig: 166, 156
+  offset: 20, 16
+  index: -1
+effect/00003
+  rotate: false
+  xy: 395, 261
+  size: 129, 126
+  orig: 166, 156
+  offset: 20, 16
+  index: -1
+effect/00004
+  rotate: false
+  xy: 2, 3
+  size: 128, 128
+  orig: 166, 156
+  offset: 20, 15
+  index: -1
+effect/00005
+  rotate: false
+  xy: 394, 2
+  size: 128, 128
+  orig: 166, 156
+  offset: 20, 15
+  index: -1
+effect/00006
+  rotate: true
+  xy: 132, 132
+  size: 127, 128
+  orig: 166, 156
+  offset: 21, 15
+  index: -1
+effect/00007
+  rotate: true
+  xy: 262, 132
+  size: 127, 128
+  orig: 166, 156
+  offset: 21, 15
+  index: -1
+effect/00008
+  rotate: true
+  xy: 392, 132
+  size: 127, 128
+  orig: 166, 156
+  offset: 21, 15
+  index: -1
+effect/00009
+  rotate: true
+  xy: 526, 261
+  size: 126, 128
+  orig: 166, 156
+  offset: 21, 15
+  index: -1
+effect/00010
+  rotate: true
+  xy: 2, 133
+  size: 126, 128
+  orig: 166, 156
+  offset: 21, 15
+  index: -1
+effect/00011
+  rotate: true
+  xy: 522, 132
+  size: 127, 128
+  orig: 166, 156
+  offset: 21, 15
+  index: -1
+effect/00012
+  rotate: false
+  xy: 524, 2
+  size: 129, 128
+  orig: 166, 156
+  offset: 20, 15
+  index: -1
+effect/00013
+  rotate: false
+  xy: 132, 3
+  size: 129, 127
+  orig: 166, 156
+  offset: 20, 16
+  index: -1
+effect/00014
+  rotate: false
+  xy: 263, 3
+  size: 129, 127
+  orig: 166, 156
+  offset: 20, 16
+  index: -1

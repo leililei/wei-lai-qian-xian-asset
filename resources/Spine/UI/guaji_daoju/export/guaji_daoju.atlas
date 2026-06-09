@@ -1,0 +1,76 @@
+
+guaji_daoju.png
+size: 464,176
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+img/00004
+  rotate: false
+  xy: 0, 31
+  size: 143, 142
+  orig: 248, 214
+  offset: 50, 41
+  index: -1
+img/00005
+  rotate: false
+  xy: 145, 80
+  size: 93, 93
+  orig: 248, 214
+  offset: 74, 68
+  index: -1
+img/00006
+  rotate: false
+  xy: 240, 92
+  size: 81, 81
+  orig: 248, 214
+  offset: 80, 74
+  index: -1
+img/00007
+  rotate: false
+  xy: 145, 6
+  size: 75, 72
+  orig: 248, 214
+  offset: 84, 77
+  index: -1
+img/00008
+  rotate: true
+  xy: 240, 13
+  size: 77, 74
+  orig: 248, 214
+  offset: 83, 76
+  index: -1
+img/00009
+  rotate: false
+  xy: 323, 93
+  size: 80, 80
+  orig: 248, 214
+  offset: 81, 73
+  index: -1
+img/00010
+  rotate: true
+  xy: 323, 12
+  size: 79, 80
+  orig: 248, 214
+  offset: 80, 73
+  index: -1
+img/00011
+  rotate: false
+  xy: 405, 112
+  size: 56, 61
+  orig: 248, 214
+  offset: 91, 86
+  index: -1
+img/00012
+  rotate: false
+  xy: 405, 53
+  size: 54, 57
+  orig: 248, 214
+  offset: 92, 88
+  index: -1
+img/00013
+  rotate: true
+  xy: 405, 0
+  size: 51, 55
+  orig: 248, 214
+  offset: 94, 90
+  index: -1

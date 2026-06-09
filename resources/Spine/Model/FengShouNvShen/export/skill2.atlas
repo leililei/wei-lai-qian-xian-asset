@@ -1,0 +1,146 @@
+
+skill2.png
+size: 2012,500
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+0000
+  rotate: false
+  xy: 1105, 225
+  size: 72, 33
+  orig: 76, 34
+  offset: 2, 1
+  index: -1
+skill2(51-69loop)/010000
+  rotate: false
+  xy: 1643, 278
+  size: 181, 220
+  orig: 720, 720
+  offset: 232, 227
+  index: -1
+skill2(51-69loop)/010003
+  rotate: false
+  xy: 1461, 270
+  size: 180, 228
+  orig: 720, 720
+  offset: 232, 227
+  index: -1
+skill2(51-69loop)/010006
+  rotate: false
+  xy: 1288, 27
+  size: 174, 231
+  orig: 720, 720
+  offset: 236, 229
+  index: -1
+skill2(51-69loop)/010015
+  rotate: false
+  xy: 1294, 267
+  size: 165, 231
+  orig: 720, 720
+  offset: 235, 229
+  index: -1
+skill2(51-69loop)/010024
+  rotate: false
+  xy: 1105, 260
+  size: 187, 238
+  orig: 720, 720
+  offset: 229, 235
+  index: -1
+skill2(51-69loop)/010030
+  rotate: true
+  xy: 801, 24
+  size: 191, 252
+  orig: 720, 720
+  offset: 232, 239
+  index: -1
+skill2(51-69loop)/010036
+  rotate: false
+  xy: 225, 214
+  size: 214, 284
+  orig: 720, 720
+  offset: 229, 235
+  index: -1
+skill2(51-69loop)/010042
+  rotate: true
+  xy: 269, 4
+  size: 208, 283
+  orig: 720, 720
+  offset: 235, 237
+  index: -1
+skill2(51-69loop)/010048
+  rotate: false
+  xy: 669, 217
+  size: 217, 281
+  orig: 720, 720
+  offset: 225, 237
+  index: -1
+skill2(51-69loop)/010051
+  rotate: false
+  xy: 2, 214
+  size: 221, 284
+  orig: 720, 720
+  offset: 222, 235
+  index: -1
+skill2(51-69loop)/010057
+  rotate: false
+  xy: 441, 215
+  size: 226, 283
+  orig: 720, 720
+  offset: 217, 236
+  index: -1
+skill2(51-69loop)/010063
+  rotate: false
+  xy: 888, 219
+  size: 215, 279
+  orig: 720, 720
+  offset: 227, 238
+  index: -1
+skill2(51-69loop)/010093
+  rotate: true
+  xy: 2, 2
+  size: 210, 265
+  orig: 720, 720
+  offset: 229, 233
+  index: -1
+skill2(51-69loop)/010096
+  rotate: true
+  xy: 554, 17
+  size: 196, 245
+  orig: 720, 720
+  offset: 250, 232
+  index: -1
+skill2(51-69loop)/010099
+  rotate: true
+  xy: 1055, 26
+  size: 191, 231
+  orig: 720, 720
+  offset: 245, 231
+  index: -1
+skill2(51-69loop)/010102
+  rotate: false
+  xy: 1464, 42
+  size: 170, 226
+  orig: 720, 720
+  offset: 239, 228
+  index: -1
+skill2(51-69loop)/010105
+  rotate: false
+  xy: 1636, 47
+  size: 179, 221
+  orig: 720, 720
+  offset: 232, 228
+  index: -1
+skill2(51-69loop)/010108
+  rotate: false
+  xy: 1817, 56
+  size: 180, 220
+  orig: 720, 720
+  offset: 230, 227
+  index: -1
+skill2(51-69loop)/010111
+  rotate: false
+  xy: 1826, 278
+  size: 181, 220
+  orig: 720, 720
+  offset: 232, 227
+  index: -1

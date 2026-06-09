@@ -1,0 +1,13 @@
+
+hongse.png
+size: 104,104
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+img/hong
+  rotate: false
+  xy: 2, 2
+  size: 99, 99
+  orig: 200, 200
+  offset: 51, 50
+  index: -1

@@ -1,0 +1,167 @@
+
+skill1_7.png
+size: 1800,276
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+jianbian
+  rotate: true
+  xy: 577, 58
+  size: 26, 21
+  orig: 26, 26
+  offset: 0, 0
+  index: -1
+uniqueskill/BOSS_zzbq_dz_gz/BOSS_zzbq_dz_gz_00
+  rotate: true
+  xy: 1332, 65
+  size: 102, 463
+  orig: 135, 475
+  offset: 18, 4
+  index: -1
+uniqueskill/BOSS_zzbq_dz_gz/BOSS_zzbq_dz_gz_01
+  rotate: true
+  xy: 1332, 169
+  size: 104, 463
+  orig: 135, 475
+  offset: 17, 4
+  index: -1
+uniqueskill/BOSS_zzbq_dz_gz/BOSS_zzbq_dz_gz_02
+  rotate: true
+  xy: 867, 2
+  size: 105, 463
+  orig: 135, 475
+  offset: 16, 4
+  index: -1
+uniqueskill/BOSS_zzbq_dz_ksyw/BOSS_zzbq_dz_ksyw_00
+  rotate: false
+  xy: 2, 7
+  size: 191, 67
+  orig: 422, 164
+  offset: 115, 48
+  index: -1
+uniqueskill/BOSS_zzbq_dz_ksyw/BOSS_zzbq_dz_ksyw_02
+  rotate: true
+  xy: 132, 76
+  size: 197, 61
+  orig: 422, 164
+  offset: 112, 50
+  index: -1
+uniqueskill/BOSS_zzbq_dz_ksyw/BOSS_zzbq_dz_ksyw_04
+  rotate: true
+  xy: 2, 76
+  size: 197, 63
+  orig: 422, 164
+  offset: 112, 50
+  index: -1
+uniqueskill/BOSS_zzbq_dz_ksyw/BOSS_zzbq_dz_ksyw_06
+  rotate: true
+  xy: 258, 82
+  size: 191, 65
+  orig: 422, 164
+  offset: 115, 48
+  index: -1
+uniqueskill/BOSS_zzbq_dz_ksyw/BOSS_zzbq_dz_ksyw_08
+  rotate: false
+  xy: 388, 13
+  size: 187, 67
+  orig: 422, 164
+  offset: 117, 48
+  index: -1
+uniqueskill/BOSS_zzbq_dz_ksyw/BOSS_zzbq_dz_ksyw_10
+  rotate: false
+  xy: 195, 7
+  size: 191, 67
+  orig: 422, 164
+  offset: 115, 48
+  index: -1
+uniqueskill/BOSS_zzbq_dz_ksyw/BOSS_zzbq_dz_ksyw_12
+  rotate: true
+  xy: 195, 76
+  size: 197, 61
+  orig: 422, 164
+  offset: 112, 50
+  index: -1
+uniqueskill/BOSS_zzbq_dz_ksyw/BOSS_zzbq_dz_ksyw_14
+  rotate: true
+  xy: 67, 76
+  size: 197, 63
+  orig: 422, 164
+  offset: 112, 50
+  index: -1
+uniqueskill/BOSS_zzbq_dz_ksyw/BOSS_zzbq_dz_ksyw_16
+  rotate: true
+  xy: 325, 82
+  size: 191, 65
+  orig: 422, 164
+  offset: 115, 48
+  index: -1
+uniqueskill/BOSS_zzbq_dz_ksyw/BOSS_zzbq_dz_ksyw_18
+  rotate: true
+  xy: 525, 86
+  size: 187, 67
+  orig: 422, 164
+  offset: 117, 48
+  index: -1
+uniqueskill/BOSS_zzbq_dz_qlxh/BOSS_zzbq_dz_qlxh_00
+  rotate: false
+  xy: 736, 2
+  size: 129, 100
+  orig: 333, 241
+  offset: 100, 65
+  index: -1
+uniqueskill/BOSS_zzbq_dz_qlxh/BOSS_zzbq_dz_qlxh_02
+  rotate: true
+  xy: 1095, 135
+  size: 138, 102
+  orig: 333, 241
+  offset: 93, 65
+  index: -1
+uniqueskill/BOSS_zzbq_dz_qlxh/BOSS_zzbq_dz_qlxh_04
+  rotate: false
+  xy: 1199, 170
+  size: 131, 103
+  orig: 333, 241
+  offset: 101, 66
+  index: -1
+uniqueskill/BOSS_zzbq_dz_qlxh/BOSS_zzbq_dz_qlxh_06
+  rotate: false
+  xy: 600, 2
+  size: 134, 93
+  orig: 333, 241
+  offset: 100, 65
+  index: -1
+uniqueskill/BOSS_zzbq_dz_qlxh/BOSS_zzbq_dz_qlxh_08
+  rotate: true
+  xy: 997, 134
+  size: 139, 96
+  orig: 333, 241
+  offset: 97, 66
+  index: -1
+up_E/up_E_00
+  rotate: true
+  xy: 733, 104
+  size: 169, 129
+  orig: 241, 190
+  offset: 39, 25
+  index: -1
+up_E/up_E_02
+  rotate: true
+  xy: 864, 109
+  size: 164, 131
+  orig: 241, 190
+  offset: 38, 24
+  index: -1
+up_E/up_E_04
+  rotate: true
+  xy: 392, 84
+  size: 189, 131
+  orig: 241, 190
+  offset: 29, 25
+  index: -1
+up_E/up_E_06
+  rotate: true
+  xy: 594, 97
+  size: 176, 137
+  orig: 241, 190
+  offset: 42, 20
+  index: -1

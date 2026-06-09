@@ -1,0 +1,13 @@
+
+shenhai.png
+size: 244,240
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+img/000000
+  rotate: false
+  xy: 2, 2
+  size: 238, 236
+  orig: 1000, 1000
+  offset: 381, 342
+  index: -1

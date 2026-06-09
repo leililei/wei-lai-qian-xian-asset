@@ -1,0 +1,97 @@
+
+skill1.png
+size: 264,528
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+effect/dian01
+  rotate: true
+  xy: 174, 123
+  size: 38, 37
+  orig: 48, 48
+  offset: 5, 6
+  index: -1
+effect/guang
+  rotate: false
+  xy: 120, 7
+  size: 95, 111
+  orig: 95, 111
+  offset: 0, 0
+  index: -1
+effect/kuai
+  rotate: false
+  xy: 174, 163
+  size: 32, 91
+  orig: 48, 95
+  offset: 9, 1
+  index: -1
+effect/pian
+  rotate: true
+  xy: 208, 204
+  size: 50, 49
+  orig: 57, 57
+  offset: 4, 4
+  index: -1
+effect/yuan
+  rotate: false
+  xy: 2, 2
+  size: 116, 116
+  orig: 122, 122
+  offset: 3, 3
+  index: -1
+effect/zhuan01
+  rotate: true
+  xy: 91, 255
+  size: 133, 81
+  orig: 159, 95
+  offset: 11, 7
+  index: -1
+effect/zhuan02
+  rotate: true
+  xy: 180, 392
+  size: 131, 81
+  orig: 159, 95
+  offset: 12, 7
+  index: -1
+effect/zhuan03
+  rotate: true
+  xy: 174, 256
+  size: 132, 81
+  orig: 159, 95
+  offset: 12, 7
+  index: -1
+effect/zhuan04
+  rotate: true
+  xy: 91, 120
+  size: 133, 81
+  orig: 159, 95
+  offset: 11, 7
+  index: -1
+effect/zhuan1
+  rotate: true
+  xy: 2, 390
+  size: 133, 87
+  orig: 159, 95
+  offset: 14, 4
+  index: -1
+effect/zhuan2
+  rotate: true
+  xy: 2, 255
+  size: 133, 87
+  orig: 159, 95
+  offset: 14, 4
+  index: -1
+effect/zhuan3
+  rotate: true
+  xy: 2, 120
+  size: 133, 87
+  orig: 159, 95
+  offset: 14, 4
+  index: -1
+effect/zhuan4
+  rotate: true
+  xy: 91, 390
+  size: 133, 87
+  orig: 159, 95
+  offset: 14, 4
+  index: -1

@@ -1,0 +1,132 @@
+
+skill_baozha_S.png
+size: 176,520
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+fx_di
+  rotate: false
+  xy: 2, 369
+  size: 102, 70
+  orig: 102, 70
+  offset: 0, 0
+  index: -1
+fx_dundiyan
+  rotate: false
+  xy: 2, 311
+  size: 102, 56
+  orig: 102, 56
+  offset: 0, 0
+  index: -1
+fx_dust1
+  rotate: true
+  xy: 2, 2
+  size: 205, 19
+  orig: 205, 19
+  offset: 0, 0
+  index: -1
+fx_guanban1
+  rotate: false
+  xy: 132, 476
+  size: 40, 40
+  orig: 51, 51
+  offset: 6, 5
+  index: -1
+fx_guangdian_a1
+  rotate: false
+  xy: 110, 7
+  size: 48, 48
+  orig: 48, 48
+  offset: 0, 0
+  index: -1
+fx_heidong
+  rotate: false
+  xy: 23, 71
+  size: 51, 51
+  orig: 51, 51
+  offset: 0, 0
+  index: -1
+fx_jianse_a1
+  rotate: false
+  xy: 23, 18
+  size: 51, 51
+  orig: 51, 51
+  offset: 0, 0
+  index: -1
+fx_ksquan
+  rotate: false
+  xy: 2, 209
+  size: 100, 100
+  orig: 102, 102
+  offset: 1, 1
+  index: -1
+fx_lizi
+  rotate: false
+  xy: 106, 248
+  size: 66, 66
+  orig: 70, 72
+  offset: 2, 2
+  index: -1
+fx_lizijianse_a1
+  rotate: true
+  xy: 131, 384
+  size: 51, 34
+  orig: 51, 38
+  offset: 0, 1
+  index: -1
+fx_quanwl_a1
+  rotate: false
+  xy: 81, 57
+  size: 90, 88
+  orig: 90, 88
+  offset: 0, 0
+  index: -1
+fx_saber_ring1
+  rotate: true
+  xy: 104, 147
+  size: 99, 56
+  orig: 99, 56
+  offset: 0, 0
+  index: -1
+fx_saber_ring2
+  rotate: true
+  xy: 23, 124
+  size: 83, 56
+  orig: 83, 56
+  offset: 0, 0
+  index: -1
+fx_saber_ring3
+  rotate: false
+  xy: 106, 316
+  size: 67, 56
+  orig: 67, 56
+  offset: 0, 0
+  index: -1
+fx_suishi1
+  rotate: false
+  xy: 132, 437
+  size: 37, 37
+  orig: 37, 37
+  offset: 0, 0
+  index: -1
+fx_xianguang
+  rotate: true
+  xy: 76, 4
+  size: 51, 32
+  orig: 51, 32
+  offset: 0, 0
+  index: -1
+fx_yw1
+  rotate: true
+  xy: 106, 374
+  size: 65, 23
+  orig: 65, 23
+  offset: 0, 0
+  index: -1
+qiu_00000
+  rotate: false
+  xy: 2, 441
+  size: 128, 75
+  orig: 160, 160
+  offset: 16, 69
+  index: -1

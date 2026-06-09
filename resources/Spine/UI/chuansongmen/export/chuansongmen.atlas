@@ -1,0 +1,96 @@
+
+chuansongmen.png
+size: 2008,808
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+images/00000
+  rotate: false
+  xy: 2, 2
+  size: 399, 400
+  orig: 400, 400
+  offset: 1, 0
+  index: -1
+images/00001
+  rotate: false
+  xy: 403, 404
+  size: 399, 400
+  orig: 400, 400
+  offset: 1, 0
+  index: -1
+images/00002
+  rotate: false
+  xy: 403, 2
+  size: 399, 400
+  orig: 400, 400
+  offset: 1, 0
+  index: -1
+images/00003
+  rotate: false
+  xy: 804, 404
+  size: 399, 400
+  orig: 400, 400
+  offset: 1, 0
+  index: -1
+images/00004
+  rotate: false
+  xy: 804, 2
+  size: 399, 400
+  orig: 400, 400
+  offset: 1, 0
+  index: -1
+images/00005
+  rotate: false
+  xy: 1205, 404
+  size: 399, 400
+  orig: 400, 400
+  offset: 1, 0
+  index: -1
+images/00006
+  rotate: false
+  xy: 1205, 2
+  size: 399, 400
+  orig: 400, 400
+  offset: 1, 0
+  index: -1
+images/00007
+  rotate: false
+  xy: 1606, 404
+  size: 399, 400
+  orig: 400, 400
+  offset: 1, 0
+  index: -1
+images/00008
+  rotate: false
+  xy: 1606, 2
+  size: 399, 400
+  orig: 400, 400
+  offset: 1, 0
+  index: -1
+images/00011
+  rotate: false
+  xy: 2, 404
+  size: 399, 400
+  orig: 400, 400
+  offset: 1, 0
+  index: -1
+
+chuansongmen2.png
+size: 804,404
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+images/00009
+  rotate: false
+  xy: 2, 2
+  size: 399, 400
+  orig: 400, 400
+  offset: 1, 0
+  index: -1
+images/00010
+  rotate: false
+  xy: 403, 2
+  size: 399, 400
+  orig: 400, 400
+  offset: 1, 0
+  index: -1

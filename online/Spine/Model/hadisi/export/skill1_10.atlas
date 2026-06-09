@@ -1,0 +1,258 @@
+
+skill1_10.png
+size: 1864,716
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+images/002
+  rotate: true
+  xy: 1719, 627
+  size: 87, 34
+  orig: 104, 37
+  offset: 7, 0
+  index: -1
+images/bd/01
+  rotate: false
+  xy: 2, 118
+  size: 377, 257
+  orig: 441, 298
+  offset: 30, 19
+  index: -1
+images/cici6/00
+  rotate: true
+  xy: 1412, 418
+  size: 90, 131
+  orig: 105, 192
+  offset: 10, 0
+  index: -1
+images/cici6/01
+  rotate: false
+  xy: 1612, 194
+  size: 102, 148
+  orig: 105, 192
+  offset: 2, 0
+  index: -1
+images/cici6/02
+  rotate: true
+  xy: 1719, 104
+  size: 104, 143
+  orig: 105, 192
+  offset: 1, 17
+  index: -1
+images/cici6/03
+  rotate: false
+  xy: 1595, 590
+  size: 100, 124
+  orig: 105, 192
+  offset: 5, 44
+  index: -1
+images/cici6/04
+  rotate: false
+  xy: 1412, 307
+  size: 99, 109
+  orig: 105, 192
+  offset: 6, 63
+  index: -1
+images/cici6/05
+  rotate: true
+  xy: 1513, 313
+  size: 103, 87
+  orig: 105, 192
+  offset: 2, 90
+  index: -1
+images/cici6/06
+  rotate: false
+  xy: 1664, 5
+  size: 99, 77
+  orig: 105, 192
+  offset: 6, 104
+  index: -1
+images/dian_a/00
+  rotate: false
+  xy: 1012, 7
+  size: 278, 137
+  orig: 576, 205
+  offset: 49, 30
+  index: -1
+images/dian_a/01
+  rotate: false
+  xy: 706, 266
+  size: 466, 133
+  orig: 576, 205
+  offset: 50, 39
+  index: -1
+images/dian_a/02
+  rotate: false
+  xy: 594, 563
+  size: 461, 151
+  orig: 576, 205
+  offset: 47, 24
+  index: -1
+images/dian_a/03
+  rotate: false
+  xy: 594, 401
+  size: 434, 160
+  orig: 576, 205
+  offset: 57, 19
+  index: -1
+images/dian_a/04
+  rotate: false
+  xy: 2, 19
+  size: 481, 97
+  orig: 576, 205
+  offset: 46, 48
+  index: -1
+images/dian_a/05
+  rotate: false
+  xy: 1531, 2
+  size: 131, 80
+  orig: 576, 205
+  offset: 114, 51
+  index: -1
+images/glow
+  rotate: false
+  xy: 1330, 652
+  size: 62, 62
+  orig: 73, 63
+  offset: 6, 0
+  index: -1
+images/glow2
+  rotate: false
+  xy: 1404, 181
+  size: 206, 101
+  orig: 206, 107
+  offset: 0, 0
+  index: -1
+images/guangshu
+  rotate: true
+  xy: 1765, 25
+  size: 77, 95
+  orig: 78, 98
+  offset: 0, 0
+  index: -1
+images/sd/00
+  rotate: false
+  xy: 2, 377
+  size: 306, 337
+  orig: 344, 363
+  offset: 25, 18
+  index: -1
+images/sd/01
+  rotate: false
+  xy: 381, 131
+  size: 323, 265
+  orig: 344, 363
+  offset: 14, 31
+  index: -1
+images/sd/02
+  rotate: true
+  xy: 310, 398
+  size: 316, 282
+  orig: 344, 363
+  offset: 18, 9
+  index: -1
+images/sd/03
+  rotate: false
+  xy: 1612, 344
+  size: 250, 230
+  orig: 344, 363
+  offset: 30, 27
+  index: -1
+images/sd/05
+  rotate: false
+  xy: 1408, 510
+  size: 185, 204
+  orig: 344, 363
+  offset: 55, 64
+  index: -1
+images/sd2/sd2_08
+  rotate: false
+  xy: 1174, 284
+  size: 236, 138
+  orig: 255, 166
+  offset: 12, 13
+  index: -1
+images/sd2/sd2_10
+  rotate: false
+  xy: 934, 146
+  size: 234, 118
+  orig: 255, 166
+  offset: 13, 30
+  index: -1
+images/sd2/sd2_12
+  rotate: false
+  xy: 1170, 151
+  size: 232, 113
+  orig: 255, 166
+  offset: 10, 28
+  index: -1
+images/sd2/sd2_13
+  rotate: false
+  xy: 706, 137
+  size: 226, 127
+  orig: 255, 166
+  offset: 17, 17
+  index: -1
+images/sd2/sd2_18
+  rotate: false
+  xy: 1531, 84
+  size: 186, 95
+  orig: 255, 166
+  offset: 14, 30
+  index: -1
+images/sd2/sd2_20
+  rotate: true
+  xy: 1765, 576
+  size: 138, 93
+  orig: 255, 166
+  offset: 14, 32
+  index: -1
+images/sd5/00
+  rotate: false
+  xy: 780, 12
+  size: 230, 123
+  orig: 306, 142
+  offset: 50, 19
+  index: -1
+images/sd5/01
+  rotate: false
+  xy: 1030, 424
+  size: 281, 137
+  orig: 306, 142
+  offset: 11, 0
+  index: -1
+images/sd5/02
+  rotate: false
+  xy: 485, 2
+  size: 293, 127
+  orig: 306, 142
+  offset: 10, 15
+  index: -1
+images/sd5/03
+  rotate: false
+  xy: 1057, 572
+  size: 271, 142
+  orig: 306, 142
+  offset: 22, 0
+  index: -1
+images/sd5/04
+  rotate: false
+  xy: 1292, 7
+  size: 237, 142
+  orig: 306, 142
+  offset: 35, 0
+  index: -1
+images/sd5/05
+  rotate: false
+  xy: 1719, 210
+  size: 133, 132
+  orig: 306, 142
+  offset: 120, 10
+  index: -1
+images/sd5/06
+  rotate: false
+  xy: 1313, 434
+  size: 93, 136
+  orig: 306, 142
+  offset: 147, 6
+  index: -1

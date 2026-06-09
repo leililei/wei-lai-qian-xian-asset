@@ -1,0 +1,76 @@
+
+skill1.png
+size: 1512,508
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+images/qf_ui_04_gwcx/qf_ui_04_gwcx_00
+  rotate: true
+  xy: 2, 254
+  size: 250, 300
+  orig: 250, 300
+  offset: 0, 0
+  index: -1
+images/qf_ui_04_gwcx/qf_ui_04_gwcx_02
+  rotate: true
+  xy: 304, 254
+  size: 250, 300
+  orig: 250, 300
+  offset: 0, 0
+  index: -1
+images/qf_ui_04_gwcx/qf_ui_04_gwcx_04
+  rotate: true
+  xy: 606, 254
+  size: 250, 300
+  orig: 250, 300
+  offset: 0, 0
+  index: -1
+images/qf_ui_04_gwcx/qf_ui_04_gwcx_06
+  rotate: true
+  xy: 908, 254
+  size: 250, 300
+  orig: 250, 300
+  offset: 0, 0
+  index: -1
+images/qf_ui_04_gwcx/qf_ui_04_gwcx_08
+  rotate: true
+  xy: 1210, 254
+  size: 250, 300
+  orig: 250, 300
+  offset: 0, 0
+  index: -1
+images/qf_ui_04_gwcx/qf_ui_04_gwcx_10
+  rotate: true
+  xy: 2, 2
+  size: 250, 300
+  orig: 250, 300
+  offset: 0, 0
+  index: -1
+images/qf_ui_04_gwcx/qf_ui_04_gwcx_12
+  rotate: true
+  xy: 304, 2
+  size: 250, 300
+  orig: 250, 300
+  offset: 0, 0
+  index: -1
+images/qf_ui_04_gwcx/qf_ui_04_gwcx_14
+  rotate: true
+  xy: 606, 2
+  size: 250, 300
+  orig: 250, 300
+  offset: 0, 0
+  index: -1
+images/qf_ui_04_gwcx/qf_ui_04_gwcx_16
+  rotate: true
+  xy: 908, 2
+  size: 250, 300
+  orig: 250, 300
+  offset: 0, 0
+  index: -1
+images/qf_ui_04_gwcx/qf_ui_04_gwcx_18
+  rotate: true
+  xy: 1210, 2
+  size: 250, 300
+  orig: 250, 300
+  offset: 0, 0
+  index: -1

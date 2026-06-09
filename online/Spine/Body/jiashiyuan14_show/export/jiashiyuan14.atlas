@@ -1,0 +1,111 @@
+
+jiashiyuan14.png
+size: 1156,268
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+000
+  rotate: true
+  xy: 817, 77
+  size: 91, 210
+  orig: 91, 210
+  offset: 0, 0
+  index: -1
+001
+  rotate: false
+  xy: 628, 32
+  size: 106, 234
+  orig: 106, 236
+  offset: 0, 0
+  index: -1
+0010
+  rotate: true
+  xy: 2, 7
+  size: 259, 624
+  orig: 259, 624
+  offset: 0, 0
+  index: -1
+0011
+  rotate: true
+  xy: 817, 15
+  size: 60, 242
+  orig: 60, 242
+  offset: 0, 0
+  index: -1
+0012
+  rotate: true
+  xy: 1029, 91
+  size: 70, 114
+  orig: 70, 114
+  offset: 0, 0
+  index: -1
+0013
+  rotate: true
+  xy: 628, 2
+  size: 28, 24
+  orig: 28, 24
+  offset: 0, 0
+  index: -1
+0014
+  rotate: false
+  xy: 736, 34
+  size: 79, 232
+  orig: 81, 234
+  offset: 1, 1
+  index: -1
+002
+  rotate: true
+  xy: 1061, 39
+  size: 50, 92
+  orig: 50, 92
+  offset: 0, 0
+  index: -1
+003
+  rotate: true
+  xy: 654, 9
+  size: 21, 42
+  orig: 21, 42
+  offset: 0, 0
+  index: -1
+004
+  rotate: true
+  xy: 1061, 15
+  size: 22, 48
+  orig: 22, 48
+  offset: 0, 0
+  index: -1
+006
+  rotate: false
+  xy: 1029, 78
+  size: 22, 11
+  orig: 22, 12
+  offset: 0, 1
+  index: -1
+007
+  rotate: false
+  xy: 1111, 26
+  size: 18, 11
+  orig: 19, 11
+  offset: 0, 0
+  index: -1
+008
+  rotate: false
+  xy: 1029, 163
+  size: 91, 103
+  orig: 91, 103
+  offset: 0, 0
+  index: -1
+009
+  rotate: false
+  xy: 1122, 170
+  size: 32, 96
+  orig: 32, 96
+  offset: 0, 0
+  index: -1
+jiashiyuan14_Shadow
+  rotate: false
+  xy: 817, 170
+  size: 210, 96
+  orig: 210, 96
+  offset: 0, 0
+  index: -1

@@ -1,0 +1,76 @@
+
+zhaomu_xuanzhong.png
+size: 1152,288
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+anniu/xuanzhong00
+  rotate: true
+  xy: 2, 146
+  size: 140, 227
+  orig: 301, 512
+  offset: 81, 143
+  index: -1
+anniu/xuanzhong01
+  rotate: true
+  xy: 231, 146
+  size: 140, 227
+  orig: 301, 512
+  offset: 81, 143
+  index: -1
+anniu/xuanzhong02
+  rotate: true
+  xy: 689, 145
+  size: 141, 227
+  orig: 301, 512
+  offset: 80, 143
+  index: -1
+anniu/xuanzhong03
+  rotate: true
+  xy: 918, 145
+  size: 141, 227
+  orig: 301, 512
+  offset: 80, 143
+  index: -1
+anniu/xuanzhong04
+  rotate: true
+  xy: 2, 3
+  size: 141, 228
+  orig: 301, 512
+  offset: 80, 142
+  index: -1
+anniu/xuanzhong05
+  rotate: true
+  xy: 232, 2
+  size: 141, 228
+  orig: 301, 512
+  offset: 80, 142
+  index: -1
+anniu/xuanzhong06
+  rotate: true
+  xy: 462, 2
+  size: 141, 228
+  orig: 301, 512
+  offset: 80, 142
+  index: -1
+anniu/xuanzhong07
+  rotate: true
+  xy: 692, 2
+  size: 141, 227
+  orig: 301, 512
+  offset: 80, 143
+  index: -1
+anniu/xuanzhong08
+  rotate: true
+  xy: 921, 2
+  size: 141, 227
+  orig: 301, 512
+  offset: 80, 143
+  index: -1
+anniu/xuanzhong09
+  rotate: true
+  xy: 460, 145
+  size: 141, 227
+  orig: 301, 512
+  offset: 80, 143
+  index: -1

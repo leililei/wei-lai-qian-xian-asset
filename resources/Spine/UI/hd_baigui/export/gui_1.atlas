@@ -1,0 +1,160 @@
+
+gui_1.png
+size: 1316,244
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+shui/attack/0000
+  rotate: true
+  xy: 182, 2
+  size: 81, 147
+  orig: 800, 800
+  offset: 363, 252
+  index: -1
+shui/attack/0006
+  rotate: false
+  xy: 753, 95
+  size: 85, 147
+  orig: 800, 800
+  offset: 358, 252
+  index: -1
+shui/attack/0010
+  rotate: false
+  xy: 583, 94
+  size: 93, 148
+  orig: 800, 800
+  offset: 350, 252
+  index: -1
+shui/attack/0014
+  rotate: false
+  xy: 2, 62
+  size: 81, 180
+  orig: 800, 800
+  offset: 363, 252
+  index: -1
+shui/attack/0016
+  rotate: false
+  xy: 85, 75
+  size: 95, 167
+  orig: 800, 800
+  offset: 365, 253
+  index: -1
+shui/attack/0018
+  rotate: false
+  xy: 1002, 102
+  size: 104, 140
+  orig: 800, 800
+  offset: 365, 250
+  index: -1
+shui/attack/0021
+  rotate: false
+  xy: 1108, 105
+  size: 112, 137
+  orig: 800, 800
+  offset: 365, 250
+  index: -1
+shui/attack/0025
+  rotate: true
+  xy: 925, 3
+  size: 95, 135
+  orig: 800, 800
+  offset: 365, 250
+  index: -1
+shui/attack/0028
+  rotate: true
+  xy: 1062, 6
+  size: 94, 133
+  orig: 800, 800
+  offset: 365, 250
+  index: -1
+shui/attack/0031
+  rotate: false
+  xy: 1222, 110
+  size: 92, 132
+  orig: 800, 800
+  offset: 365, 250
+  index: -1
+shui/attack/0034
+  rotate: true
+  xy: 331, 5
+  size: 81, 138
+  orig: 800, 800
+  offset: 365, 250
+  index: -1
+shui/attack/0037
+  rotate: false
+  xy: 921, 100
+  size: 79, 142
+  orig: 800, 800
+  offset: 365, 252
+  index: -1
+shui/attack/0040
+  rotate: false
+  xy: 840, 97
+  size: 79, 145
+  orig: 800, 800
+  offset: 365, 252
+  index: -1
+shui/attack/0043
+  rotate: true
+  xy: 776, 13
+  size: 80, 147
+  orig: 800, 800
+  offset: 364, 252
+  index: -1
+shui/idle/0000
+  rotate: true
+  xy: 626, 7
+  size: 85, 148
+  orig: 800, 800
+  offset: 369, 256
+  index: -1
+shui/idle/0003
+  rotate: false
+  xy: 415, 89
+  size: 89, 153
+  orig: 800, 800
+  offset: 369, 254
+  index: -1
+shui/idle/0006
+  rotate: true
+  xy: 471, 2
+  size: 85, 153
+  orig: 800, 800
+  offset: 370, 255
+  index: -1
+shui/idle/0009
+  rotate: false
+  xy: 257, 88
+  size: 78, 154
+  orig: 800, 800
+  offset: 370, 256
+  index: -1
+shui/idle/0012
+  rotate: false
+  xy: 182, 85
+  size: 73, 157
+  orig: 800, 800
+  offset: 369, 252
+  index: -1
+shui/idle/0015
+  rotate: false
+  xy: 337, 88
+  size: 76, 154
+  orig: 800, 800
+  offset: 368, 250
+  index: -1
+shui/idle/0018
+  rotate: false
+  xy: 506, 92
+  size: 75, 150
+  orig: 800, 800
+  offset: 368, 251
+  index: -1
+shui/idle/0021
+  rotate: false
+  xy: 678, 94
+  size: 73, 148
+  orig: 800, 800
+  offset: 369, 254
+  index: -1

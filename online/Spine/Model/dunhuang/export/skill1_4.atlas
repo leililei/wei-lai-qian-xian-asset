@@ -1,0 +1,13 @@
+
+skill1_4.png
+size: 240,240
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+da_glow
+  rotate: false
+  xy: 2, 2
+  size: 234, 236
+  orig: 576, 1024
+  offset: 169, 405
+  index: -1

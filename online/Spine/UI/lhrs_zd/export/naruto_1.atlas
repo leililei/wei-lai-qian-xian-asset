@@ -1,0 +1,27 @@
+
+naruto_1.png
+size: 292,112
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+lhrs/ren/ws_db_lhrs1
+  rotate: true
+  xy: 2, 2
+  size: 107, 250
+  orig: 107, 251
+  offset: 0, 0
+  index: -1
+lhrs/ws_sheet_f
+  rotate: true
+  xy: 254, 73
+  size: 36, 34
+  orig: 38, 35
+  offset: 1, 1
+  index: -1
+lhrs/ws_sheet_z
+  rotate: true
+  xy: 254, 35
+  size: 36, 34
+  orig: 38, 35
+  offset: 1, 1
+  index: -1

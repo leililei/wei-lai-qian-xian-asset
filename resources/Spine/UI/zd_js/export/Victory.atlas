@@ -1,0 +1,237 @@
+
+Victory.png
+size: 1868,112
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+effect/db/00000
+  rotate: false
+  xy: 1363, 30
+  size: 66, 11
+  orig: 438, 18
+  offset: 3, 3
+  index: -1
+effect/db/00001
+  rotate: false
+  xy: 1320, 11
+  size: 128, 11
+  orig: 438, 18
+  offset: 3, 3
+  index: -1
+effect/db/00002
+  rotate: false
+  xy: 1047, 24
+  size: 194, 12
+  orig: 438, 18
+  offset: 3, 3
+  index: -1
+effect/db/00003
+  rotate: false
+  xy: 789, 23
+  size: 256, 12
+  orig: 438, 18
+  offset: 3, 3
+  index: -1
+effect/db/00004
+  rotate: false
+  xy: 471, 23
+  size: 316, 12
+  orig: 438, 18
+  offset: 7, 3
+  index: -1
+effect/db/00005
+  rotate: false
+  xy: 152, 14
+  size: 317, 12
+  orig: 438, 18
+  offset: 68, 3
+  index: -1
+effect/db/00006
+  rotate: false
+  xy: 586, 9
+  size: 303, 12
+  orig: 438, 18
+  offset: 132, 3
+  index: -1
+effect/db/00007
+  rotate: false
+  xy: 891, 9
+  size: 244, 12
+  orig: 438, 18
+  offset: 191, 3
+  index: -1
+effect/db/00008
+  rotate: false
+  xy: 1137, 10
+  size: 181, 12
+  orig: 438, 18
+  offset: 254, 3
+  index: -1
+effect/db/00009
+  rotate: false
+  xy: 1243, 24
+  size: 118, 12
+  orig: 438, 18
+  offset: 317, 3
+  index: -1
+effect/shengli/00000
+  rotate: false
+  xy: 1378, 45
+  size: 54, 65
+  orig: 240, 84
+  offset: 2, 9
+  index: -1
+effect/shengli/00001
+  rotate: false
+  xy: 1253, 39
+  size: 71, 71
+  orig: 240, 84
+  offset: 2, 7
+  index: -1
+effect/shengli/00002
+  rotate: true
+  xy: 2, 8
+  size: 102, 73
+  orig: 240, 84
+  offset: 2, 5
+  index: -1
+effect/shengli/00003
+  rotate: false
+  xy: 741, 37
+  size: 121, 73
+  orig: 240, 84
+  offset: 6, 5
+  index: -1
+effect/shengli/00004
+  rotate: false
+  xy: 460, 37
+  size: 139, 73
+  orig: 240, 84
+  offset: 15, 5
+  index: -1
+effect/shengli/00005
+  rotate: false
+  xy: 601, 37
+  size: 138, 73
+  orig: 240, 84
+  offset: 39, 6
+  index: -1
+effect/shengli/00006
+  rotate: false
+  xy: 1003, 38
+  size: 128, 72
+  orig: 240, 84
+  offset: 72, 6
+  index: -1
+effect/shengli/00007
+  rotate: false
+  xy: 864, 38
+  size: 137, 72
+  orig: 240, 84
+  offset: 90, 6
+  index: -1
+effect/shengli/00008
+  rotate: false
+  xy: 1133, 38
+  size: 118, 72
+  orig: 240, 84
+  offset: 119, 6
+  index: -1
+effect/shengli/00009
+  rotate: true
+  xy: 77, 10
+  size: 100, 73
+  orig: 240, 84
+  offset: 138, 5
+  index: -1
+effect/shengli/00010
+  rotate: true
+  xy: 387, 33
+  size: 77, 71
+  orig: 240, 84
+  offset: 161, 7
+  index: -1
+effect/shengli/00011
+  rotate: false
+  xy: 1326, 43
+  size: 50, 67
+  orig: 240, 84
+  offset: 188, 11
+  index: -1
+img/Victory/zdjs_db_tm
+  rotate: false
+  xy: 1434, 58
+  size: 432, 52
+  orig: 432, 52
+  offset: 0, 0
+  index: -1
+img/Victory/zdjs_db_wzzs
+  rotate: false
+  xy: 152, 2
+  size: 432, 10
+  orig: 432, 10
+  offset: 0, 0
+  index: -1
+img/Victory/zdjs_text_mvp
+  rotate: false
+  xy: 1741, 13
+  size: 124, 43
+  orig: 128, 48
+  offset: 2, 2
+  index: -1
+img/Victory/zdjs_text_wb1
+  rotate: false
+  xy: 1594, 9
+  size: 45, 47
+  orig: 45, 47
+  offset: 0, 0
+  index: -1
+img/Victory/zdjs_text_wb2
+  rotate: false
+  xy: 1728, 9
+  size: 11, 47
+  orig: 11, 47
+  offset: 0, 0
+  index: -1
+img/Victory/zdjs_text_wb3
+  rotate: false
+  xy: 1685, 9
+  size: 41, 47
+  orig: 41, 47
+  offset: 0, 0
+  index: -1
+img/Victory/zdjs_text_wb4
+  rotate: false
+  xy: 1450, 9
+  size: 46, 47
+  orig: 46, 47
+  offset: 0, 0
+  index: -1
+img/Victory/zdjs_text_wb5
+  rotate: false
+  xy: 1641, 9
+  size: 42, 47
+  orig: 42, 47
+  offset: 0, 0
+  index: -1
+img/Victory/zdjs_text_wb6
+  rotate: false
+  xy: 1498, 9
+  size: 46, 47
+  orig: 46, 47
+  offset: 0, 0
+  index: -1
+img/Victory/zdjs_text_wb7
+  rotate: false
+  xy: 1546, 9
+  size: 46, 47
+  orig: 46, 47
+  offset: 0, 0
+  index: -1
+img/Victory/zdjs_text_zdsl
+  rotate: false
+  xy: 152, 28
+  size: 233, 82
+  orig: 235, 90
+  offset: 1, 4
+  index: -1

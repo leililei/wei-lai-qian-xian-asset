@@ -1,0 +1,27 @@
+
+skill1_6.png
+size: 224,180
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+di_A/di_A_00
+  rotate: true
+  xy: 2, 3
+  size: 173, 72
+  orig: 399, 163
+  offset: 112, 46
+  index: -1
+di_A/di_A_01
+  rotate: true
+  xy: 149, 4
+  size: 172, 70
+  orig: 399, 163
+  offset: 112, 47
+  index: -1
+di_A/di_A_02
+  rotate: true
+  xy: 76, 2
+  size: 174, 71
+  orig: 399, 163
+  offset: 111, 46
+  index: -1

@@ -1,0 +1,198 @@
+
+gongxishengji.png
+size: 960,840
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+baodian/00004
+  rotate: true
+  xy: 443, 419
+  size: 419, 430
+  orig: 686, 596
+  offset: 128, 79
+  index: -1
+baodian/00005
+  rotate: true
+  xy: 1, 12
+  size: 416, 433
+  orig: 686, 596
+  offset: 132, 74
+  index: -1
+guang/00013
+  rotate: false
+  xy: 1, 429
+  size: 441, 409
+  orig: 686, 596
+  offset: 106, 87
+  index: -1
+guang/00014
+  rotate: false
+  xy: 435, 1
+  size: 431, 417
+  orig: 686, 596
+  offset: 114, 85
+  index: -1
+yaunsu/huode
+  rotate: true
+  xy: 867, 62
+  size: 257, 84
+  orig: 262, 90
+  offset: 3, 4
+  index: -1
+yaunsu/shengji
+  rotate: true
+  xy: 874, 320
+  size: 258, 84
+  orig: 264, 90
+  offset: 3, 4
+  index: -1
+yaunsu/sxcg
+  rotate: true
+  xy: 874, 579
+  size: 259, 84
+  orig: 264, 90
+  offset: 3, 3
+  index: -1
+
+gongxishengji2.png
+size: 776,664
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+baodian/00001
+  rotate: false
+  xy: 1, 76
+  size: 338, 338
+  orig: 686, 596
+  offset: 170, 134
+  index: -1
+baodian/00002
+  rotate: false
+  xy: 455, 406
+  size: 299, 257
+  orig: 686, 596
+  offset: 191, 173
+  index: -1
+guang/00011
+  rotate: false
+  xy: 340, 1
+  size: 435, 404
+  orig: 686, 596
+  offset: 102, 91
+  index: -1
+yaunsu/fazhen
+  rotate: false
+  xy: 1, 459
+  size: 204, 204
+  orig: 280, 280
+  offset: 38, 38
+  index: -1
+yaunsu/heidi
+  rotate: false
+  xy: 206, 415
+  size: 248, 248
+  orig: 280, 280
+  offset: 16, 16
+  index: -1
+
+gongxishengji3.png
+size: 872,820
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+guang/00010
+  rotate: false
+  xy: 1, 411
+  size: 425, 405
+  orig: 686, 596
+  offset: 107, 91
+  index: -1
+guang/00012
+  rotate: false
+  xy: 427, 411
+  size: 441, 405
+  orig: 686, 596
+  offset: 102, 90
+  index: -1
+guang/00017
+  rotate: true
+  xy: 1, 1
+  size: 409, 433
+  orig: 686, 596
+  offset: 132, 74
+  index: -1
+guang/00018
+  rotate: true
+  xy: 435, 1
+  size: 409, 430
+  orig: 686, 596
+  offset: 133, 74
+  index: -1
+
+gongxishengji4.png
+size: 864,828
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+baodian/00006
+  rotate: true
+  xy: 432, 1
+  size: 413, 430
+  orig: 686, 596
+  offset: 133, 74
+  index: -1
+guang/00009
+  rotate: false
+  xy: 423, 415
+  size: 416, 410
+  orig: 686, 596
+  offset: 113, 87
+  index: -1
+guang/00016
+  rotate: true
+  xy: 1, 4
+  size: 410, 430
+  orig: 686, 596
+  offset: 128, 79
+  index: -1
+guang/00019
+  rotate: true
+  xy: 1, 416
+  size: 409, 421
+  orig: 686, 596
+  offset: 129, 79
+  index: -1
+
+gongxishengji5.png
+size: 848,844
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+baodian/00003
+  rotate: false
+  xy: 1, 416
+  size: 421, 424
+  orig: 686, 596
+  offset: 121, 84
+  index: -1
+baodian/00007
+  rotate: true
+  xy: 1, 1
+  size: 414, 421
+  orig: 686, 596
+  offset: 129, 79
+  index: -1
+baodian/00008
+  rotate: false
+  xy: 423, 1
+  size: 414, 414
+  orig: 686, 596
+  offset: 122, 83
+  index: -1
+guang/00015
+  rotate: false
+  xy: 423, 416
+  size: 421, 424
+  orig: 686, 596
+  offset: 121, 84
+  index: -1

@@ -1,0 +1,160 @@
+
+skill2_6.png
+size: 1000,140
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+effect/TX_sgq2_0000
+  rotate: false
+  xy: 751, 3
+  size: 47, 47
+  orig: 47, 47
+  offset: 0, 0
+  index: -1
+effect/anying
+  rotate: false
+  xy: 2, 2
+  size: 146, 136
+  orig: 146, 136
+  offset: 0, 0
+  index: -1
+effect/dianz0001
+  rotate: true
+  xy: 387, 8
+  size: 86, 68
+  orig: 86, 68
+  offset: 0, 0
+  index: -1
+effect/dianz0002
+  rotate: true
+  xy: 457, 8
+  size: 86, 68
+  orig: 86, 68
+  offset: 0, 0
+  index: -1
+effect/dianz0003
+  rotate: true
+  xy: 631, 21
+  size: 86, 68
+  orig: 86, 68
+  offset: 0, 0
+  index: -1
+effect/dianz0004
+  rotate: true
+  xy: 701, 52
+  size: 86, 68
+  orig: 86, 68
+  offset: 0, 0
+  index: -1
+effect/dianz0005
+  rotate: true
+  xy: 771, 52
+  size: 86, 68
+  orig: 86, 68
+  offset: 0, 0
+  index: -1
+effect/dianz0006
+  rotate: true
+  xy: 841, 52
+  size: 86, 68
+  orig: 86, 68
+  offset: 0, 0
+  index: -1
+effect/guangqiu_gaoliang
+  rotate: false
+  xy: 701, 2
+  size: 48, 48
+  orig: 48, 48
+  offset: 0, 0
+  index: -1
+effect/guangyun
+  rotate: false
+  xy: 527, 5
+  size: 102, 102
+  orig: 102, 102
+  offset: 0, 0
+  index: -1
+effect/hei
+  rotate: true
+  xy: 150, 5
+  size: 5, 3
+  orig: 5, 3
+  offset: 0, 0
+  index: -1
+effect/lei
+  rotate: true
+  xy: 150, 12
+  size: 70, 130
+  orig: 70, 130
+  offset: 0, 0
+  index: -1
+effect/lei2
+  rotate: true
+  xy: 501, 109
+  size: 29, 130
+  orig: 29, 130
+  offset: 0, 0
+  index: -1
+effect/leid_1
+  rotate: true
+  xy: 347, 96
+  size: 42, 152
+  orig: 42, 152
+  offset: 0, 0
+  index: -1
+effect/leiming_0001
+  rotate: false
+  xy: 800, 12
+  size: 57, 38
+  orig: 57, 38
+  offset: 0, 0
+  index: -1
+effect/leiming_0002
+  rotate: false
+  xy: 859, 12
+  size: 57, 38
+  orig: 57, 38
+  offset: 0, 0
+  index: -1
+effect/leiming_0003
+  rotate: true
+  xy: 911, 81
+  size: 57, 38
+  orig: 57, 38
+  offset: 0, 0
+  index: -1
+effect/leiming_0004
+  rotate: true
+  xy: 918, 22
+  size: 57, 38
+  orig: 57, 38
+  offset: 0, 0
+  index: -1
+effect/leiming_0005
+  rotate: true
+  xy: 951, 81
+  size: 57, 38
+  orig: 57, 38
+  offset: 0, 0
+  index: -1
+effect/leiming_0006
+  rotate: true
+  xy: 958, 22
+  size: 57, 38
+  orig: 57, 38
+  offset: 0, 0
+  index: -1
+effect/suishi_10
+  rotate: true
+  xy: 282, 7
+  size: 75, 103
+  orig: 75, 103
+  offset: 0, 0
+  index: -1
+effect/yun_6
+  rotate: false
+  xy: 150, 84
+  size: 195, 54
+  orig: 195, 54
+  offset: 0, 0
+  index: -1

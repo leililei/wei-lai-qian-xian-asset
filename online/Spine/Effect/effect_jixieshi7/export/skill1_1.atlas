@@ -1,0 +1,90 @@
+
+skill1_1.png
+size: 1716,544
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+effect/skill/hitshang_add/hitshang_add_00121
+  rotate: true
+  xy: 1556, 354
+  size: 186, 102
+  orig: 321, 356
+  offset: 91, 51
+  index: -1
+effect/skill/hitshang_add/hitshang_add_00123
+  rotate: true
+  xy: 1547, 23
+  size: 247, 167
+  orig: 321, 356
+  offset: 30, 49
+  index: -1
+effect/skill/hitshang_add/hitshang_add_00125
+  rotate: true
+  xy: 608, 260
+  size: 280, 292
+  orig: 321, 356
+  offset: 23, 29
+  index: -1
+effect/skill/hitshang_add/hitshang_add_00127
+  rotate: true
+  xy: 2, 257
+  size: 283, 296
+  orig: 321, 356
+  offset: 23, 24
+  index: -1
+effect/skill/hitshang_add/hitshang_add_00129
+  rotate: true
+  xy: 300, 260
+  size: 280, 306
+  orig: 321, 356
+  offset: 24, 21
+  index: -1
+effect/skill/hitshang_add/hitshang_add_00131
+  rotate: true
+  xy: 300, 2
+  size: 256, 313
+  orig: 321, 356
+  offset: 26, 19
+  index: -1
+effect/skill/hitshang_add/hitshang_add_00133
+  rotate: true
+  xy: 1233, 272
+  size: 268, 321
+  orig: 321, 356
+  offset: 15, 16
+  index: -1
+effect/skill/hitshang_add/hitshang_add_00135
+  rotate: true
+  xy: 902, 268
+  size: 272, 329
+  orig: 321, 356
+  offset: 11, 13
+  index: -1
+effect/skill/hitshang_add/hitshang_add_00137
+  rotate: true
+  xy: 1233, 6
+  size: 264, 312
+  orig: 321, 356
+  offset: 10, 35
+  index: -1
+effect/skill/hitshang_add/hitshang_add_00139
+  rotate: true
+  xy: 902, 4
+  size: 262, 310
+  orig: 321, 356
+  offset: 10, 44
+  index: -1
+effect/skill/hitshang_add/hitshang_add_00141
+  rotate: true
+  xy: 615, 3
+  size: 255, 277
+  orig: 321, 356
+  offset: 20, 50
+  index: -1
+effect/skill/hitshang_add/hitshang_add_00143
+  rotate: true
+  xy: 2, 2
+  size: 253, 277
+  orig: 321, 356
+  offset: 22, 51
+  index: -1

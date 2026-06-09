@@ -1,0 +1,34 @@
+
+skill2_2.png
+size: 512,200
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+tx/sd_h1
+  rotate: true
+  xy: 2, 2
+  size: 77, 162
+  orig: 77, 162
+  offset: 0, 0
+  index: -1
+tx/sparks_2
+  rotate: true
+  xy: 376, 38
+  size: 158, 134
+  orig: 158, 134
+  offset: 0, 0
+  index: -1
+tx/sparks_3
+  rotate: true
+  xy: 235, 18
+  size: 178, 139
+  orig: 178, 139
+  offset: 0, 0
+  index: -1
+tx/yc_1
+  rotate: false
+  xy: 2, 81
+  size: 231, 115
+  orig: 231, 115
+  offset: 0, 0
+  index: -1

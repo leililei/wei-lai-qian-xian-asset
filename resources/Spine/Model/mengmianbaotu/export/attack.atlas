@@ -1,0 +1,265 @@
+
+attack.png
+size: 1772,476
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+0000
+  rotate: false
+  xy: 541, 239
+  size: 72, 33
+  orig: 76, 34
+  offset: 2, 1
+  index: -1
+attack/00000
+  rotate: false
+  xy: 747, 77
+  size: 103, 196
+  orig: 800, 800
+  offset: 336, 248
+  index: -1
+attack/00003
+  rotate: false
+  xy: 451, 24
+  size: 99, 205
+  orig: 800, 800
+  offset: 345, 248
+  index: -1
+attack/00006
+  rotate: false
+  xy: 552, 37
+  size: 89, 200
+  orig: 800, 800
+  offset: 367, 248
+  index: -1
+attack/00009
+  rotate: false
+  xy: 1533, 148
+  size: 89, 162
+  orig: 800, 800
+  offset: 367, 248
+  index: -1
+attack/00012
+  rotate: false
+  xy: 1569, 313
+  size: 102, 161
+  orig: 800, 800
+  offset: 366, 248
+  index: -1
+attack/00015
+  rotate: false
+  xy: 1429, 147
+  size: 102, 162
+  orig: 800, 800
+  offset: 366, 248
+  index: -1
+attack/00018
+  rotate: false
+  xy: 968, 311
+  size: 102, 163
+  orig: 800, 800
+  offset: 366, 248
+  index: -1
+attack/00021
+  rotate: true
+  xy: 852, 2
+  size: 101, 163
+  orig: 800, 800
+  offset: 366, 248
+  index: -1
+attack/00022
+  rotate: false
+  xy: 1072, 311
+  size: 99, 163
+  orig: 800, 800
+  offset: 366, 248
+  index: -1
+attack/00024
+  rotate: true
+  xy: 1017, 3
+  size: 100, 163
+  orig: 800, 800
+  offset: 366, 248
+  index: -1
+attack/00026
+  rotate: false
+  xy: 1025, 146
+  size: 100, 163
+  orig: 800, 800
+  offset: 366, 248
+  index: -1
+attack/00027
+  rotate: false
+  xy: 1127, 146
+  size: 99, 163
+  orig: 800, 800
+  offset: 366, 248
+  index: -1
+attack/00029
+  rotate: false
+  xy: 1173, 311
+  size: 99, 163
+  orig: 800, 800
+  offset: 366, 248
+  index: -1
+attack/00031
+  rotate: false
+  xy: 1228, 146
+  size: 99, 163
+  orig: 800, 800
+  offset: 366, 248
+  index: -1
+attack/00032
+  rotate: false
+  xy: 1329, 146
+  size: 98, 163
+  orig: 800, 800
+  offset: 366, 248
+  index: -1
+attack/00034
+  rotate: false
+  xy: 1274, 311
+  size: 99, 163
+  orig: 800, 800
+  offset: 366, 248
+  index: -1
+attack/00044
+  rotate: false
+  xy: 1468, 312
+  size: 99, 162
+  orig: 800, 800
+  offset: 366, 248
+  index: -1
+attack/00047
+  rotate: false
+  xy: 1375, 311
+  size: 91, 163
+  orig: 800, 800
+  offset: 366, 249
+  index: -1
+attack/00050
+  rotate: false
+  xy: 875, 310
+  size: 91, 164
+  orig: 800, 800
+  offset: 364, 249
+  index: -1
+attack/00053
+  rotate: false
+  xy: 779, 282
+  size: 94, 192
+  orig: 800, 800
+  offset: 352, 248
+  index: -1
+attack/00056
+  rotate: false
+  xy: 541, 274
+  size: 100, 200
+  orig: 800, 800
+  offset: 340, 248
+  index: -1
+attack/00059
+  rotate: false
+  xy: 643, 75
+  size: 102, 198
+  orig: 800, 800
+  offset: 337, 248
+  index: -1
+effect/attack_eff/hit_add/00000
+  rotate: true
+  xy: 643, 275
+  size: 199, 134
+  orig: 403, 254
+  offset: 50, 60
+  index: -1
+effect/attack_eff/hit_add/00001
+  rotate: true
+  xy: 186, 226
+  size: 248, 185
+  orig: 403, 254
+  offset: 42, 30
+  index: -1
+effect/attack_eff/hit_add/00002
+  rotate: true
+  xy: 249, 2
+  size: 222, 200
+  orig: 403, 254
+  offset: 76, 17
+  index: -1
+effect/attack_eff/hit_add/00003
+  rotate: true
+  xy: 373, 231
+  size: 243, 166
+  orig: 403, 254
+  offset: 82, 45
+  index: -1
+effect/attack_eff/hit_add/00004
+  rotate: true
+  xy: 2, 178
+  size: 296, 182
+  orig: 403, 254
+  offset: 32, 30
+  index: -1
+effect/attack_eff/hit_add/00006
+  rotate: true
+  xy: 852, 105
+  size: 175, 171
+  orig: 403, 254
+  offset: 64, 39
+  index: -1
+effect/attack_eff/hit_add/00007
+  rotate: false
+  xy: 2, 3
+  size: 245, 173
+  orig: 403, 254
+  offset: 52, 42
+  index: -1
+effect/attack_eff/hit_add/00009
+  rotate: true
+  xy: 1331, 34
+  size: 110, 161
+  orig: 403, 254
+  offset: 135, 56
+  index: -1
+effect/attack_eff/hit_add/00010
+  rotate: false
+  xy: 1624, 159
+  size: 103, 152
+  orig: 403, 254
+  offset: 139, 61
+  index: -1
+effect/attack_eff/qiangkounor/qkbj01_00019
+  rotate: false
+  xy: 1673, 385
+  size: 97, 89
+  orig: 174, 150
+  offset: 1, 28
+  index: -1
+effect/attack_eff/qiangkounor/qkbj01_00021
+  rotate: false
+  xy: 1494, 35
+  size: 144, 110
+  orig: 174, 150
+  offset: 6, 23
+  index: -1
+effect/attack_eff/qiangkounor/qkbj01_00022
+  rotate: true
+  xy: 1640, 6
+  size: 151, 107
+  orig: 174, 150
+  offset: 23, 22
+  index: -1
+effect/attack_eff/qiangkounor/qkbj01_00024
+  rotate: false
+  xy: 1182, 6
+  size: 147, 138
+  orig: 174, 150
+  offset: 27, 9
+  index: -1
+effect/attack_eff/qiangkounor/qkbj01_00025
+  rotate: true
+  xy: 643, 2
+  size: 71, 55
+  orig: 174, 150
+  offset: 57, 58
+  index: -1

@@ -1,0 +1,20 @@
+
+lingqu.png
+size: 396,92
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+ggbtn_a2
+  rotate: false
+  xy: 2, 2
+  size: 238, 86
+  orig: 248, 94
+  offset: 5, 3
+  index: -1
+ggbtn_a4
+  rotate: false
+  xy: 242, 32
+  size: 150, 56
+  orig: 156, 74
+  offset: 3, 4
+  index: -1

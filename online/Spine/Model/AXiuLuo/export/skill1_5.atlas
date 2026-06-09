@@ -1,0 +1,195 @@
+
+skill1_5.png
+size: 1336,324
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+effect/dan3_1
+  rotate: false
+  xy: 569, 127
+  size: 243, 195
+  orig: 243, 195
+  offset: 0, 0
+  index: -1
+effect/dazi
+  rotate: false
+  xy: 310, 96
+  size: 257, 226
+  orig: 257, 226
+  offset: 0, 0
+  index: -1
+effect/dilie2
+  rotate: false
+  xy: 649, 69
+  size: 154, 56
+  orig: 154, 56
+  offset: 0, 0
+  index: -1
+effect/fq1
+  rotate: false
+  xy: 814, 196
+  size: 131, 126
+  orig: 131, 126
+  offset: 0, 0
+  index: -1
+effect/fq2
+  rotate: false
+  xy: 947, 196
+  size: 131, 126
+  orig: 131, 126
+  offset: 0, 0
+  index: -1
+effect/fq3
+  rotate: true
+  xy: 1080, 191
+  size: 131, 126
+  orig: 131, 126
+  offset: 0, 0
+  index: -1
+effect/fq4
+  rotate: false
+  xy: 814, 68
+  size: 131, 126
+  orig: 131, 126
+  offset: 0, 0
+  index: -1
+effect/fq5
+  rotate: true
+  xy: 947, 63
+  size: 131, 126
+  orig: 131, 126
+  offset: 0, 0
+  index: -1
+effect/fq6
+  rotate: false
+  xy: 1075, 63
+  size: 131, 126
+  orig: 131, 126
+  offset: 0, 0
+  index: -1
+effect/fq7
+  rotate: true
+  xy: 1208, 191
+  size: 131, 126
+  orig: 131, 126
+  offset: 0, 0
+  index: -1
+effect/fq8
+  rotate: true
+  xy: 1208, 58
+  size: 131, 126
+  orig: 131, 126
+  offset: 0, 0
+  index: -1
+effect/guangyun
+  rotate: false
+  xy: 2, 16
+  size: 306, 306
+  orig: 306, 306
+  offset: 0, 0
+  index: -1
+effect/hh_1
+  rotate: true
+  xy: 739, 14
+  size: 53, 67
+  orig: 53, 67
+  offset: 0, 0
+  index: -1
+effect/hh_2
+  rotate: true
+  xy: 808, 13
+  size: 53, 67
+  orig: 53, 67
+  offset: 0, 0
+  index: -1
+effect/hh_3
+  rotate: true
+  xy: 877, 13
+  size: 53, 67
+  orig: 53, 67
+  offset: 0, 0
+  index: -1
+effect/hh_4
+  rotate: true
+  xy: 310, 41
+  size: 53, 67
+  orig: 53, 67
+  offset: 0, 0
+  index: -1
+effect/hh_5
+  rotate: true
+  xy: 379, 41
+  size: 53, 67
+  orig: 53, 67
+  offset: 0, 0
+  index: -1
+effect/hh_6
+  rotate: true
+  xy: 946, 8
+  size: 53, 67
+  orig: 53, 67
+  offset: 0, 0
+  index: -1
+effect/hh_7
+  rotate: true
+  xy: 1015, 8
+  size: 53, 67
+  orig: 53, 67
+  offset: 0, 0
+  index: -1
+effect/hh_8
+  rotate: true
+  xy: 1084, 8
+  size: 53, 67
+  orig: 53, 67
+  offset: 0, 0
+  index: -1
+effect/huoqiu001
+  rotate: false
+  xy: 569, 53
+  size: 78, 72
+  orig: 78, 72
+  offset: 0, 0
+  index: -1
+effect/s1
+  rotate: false
+  xy: 1153, 5
+  size: 93, 51
+  orig: 93, 51
+  offset: 0, 0
+  index: -1
+effect/s2
+  rotate: false
+  xy: 448, 49
+  size: 95, 45
+  orig: 95, 45
+  offset: 0, 0
+  index: -1
+effect/s3
+  rotate: false
+  xy: 1248, 9
+  size: 84, 47
+  orig: 84, 47
+  offset: 0, 0
+  index: -1
+effect/s4
+  rotate: false
+  xy: 545, 2
+  size: 51, 49
+  orig: 51, 49
+  offset: 0, 0
+  index: -1
+effect/s5
+  rotate: false
+  xy: 598, 3
+  size: 41, 48
+  orig: 41, 48
+  offset: 0, 0
+  index: -1
+effect/shq1
+  rotate: true
+  xy: 649, 9
+  size: 58, 88
+  orig: 58, 88
+  offset: 0, 0
+  index: -1

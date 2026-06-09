@@ -1,0 +1,62 @@
+
+Defeat.png
+size: 656,68
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+img/Defeat/zdjs_db_tm
+  rotate: false
+  xy: 2, 14
+  size: 432, 52
+  orig: 432, 52
+  offset: 0, 0
+  index: -1
+img/Defeat/zdjs_db_wzzs
+  rotate: false
+  xy: 2, 2
+  size: 432, 10
+  orig: 432, 10
+  offset: 0, 0
+  index: -1
+img/Defeat/zdjs_text_wb1
+  rotate: false
+  xy: 484, 19
+  size: 41, 47
+  orig: 41, 47
+  offset: 0, 0
+  index: -1
+img/Defeat/zdjs_text_wb2
+  rotate: false
+  xy: 527, 19
+  size: 41, 47
+  orig: 41, 47
+  offset: 0, 0
+  index: -1
+img/Defeat/zdjs_text_wb4
+  rotate: false
+  xy: 527, 19
+  size: 41, 47
+  orig: 41, 47
+  offset: 0, 0
+  index: -1
+img/Defeat/zdjs_text_wb3
+  rotate: false
+  xy: 613, 19
+  size: 40, 47
+  orig: 40, 47
+  offset: 0, 0
+  index: -1
+img/Defeat/zdjs_text_wb5
+  rotate: false
+  xy: 570, 19
+  size: 41, 47
+  orig: 41, 47
+  offset: 0, 0
+  index: -1
+img/Defeat/zdjs_text_wb6
+  rotate: false
+  xy: 436, 19
+  size: 46, 47
+  orig: 46, 47
+  offset: 0, 0
+  index: -1

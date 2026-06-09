@@ -1,0 +1,27 @@
+
+skill1_1.png
+size: 228,116
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+tx/didong2
+  rotate: true
+  xy: 110, 2
+  size: 110, 44
+  orig: 110, 44
+  offset: 0, 0
+  index: -1
+tx/dilie1_2
+  rotate: false
+  xy: 2, 5
+  size: 106, 107
+  orig: 108, 111
+  offset: 0, 0
+  index: -1
+tx/quan
+  rotate: true
+  xy: 156, 44
+  size: 68, 67
+  orig: 75, 76
+  offset: 4, 4
+  index: -1

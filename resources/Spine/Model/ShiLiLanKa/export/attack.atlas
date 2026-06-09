@@ -1,0 +1,370 @@
+
+attack.png
+size: 1336,520
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+0000
+  rotate: false
+  xy: 543, 4
+  size: 72, 33
+  orig: 76, 34
+  offset: 2, 1
+  index: -1
+idle_1/00000
+  rotate: false
+  xy: 219, 183
+  size: 104, 164
+  orig: 688, 688
+  offset: 294, 218
+  index: -1
+idle_1/00003
+  rotate: false
+  xy: 227, 17
+  size: 104, 164
+  orig: 688, 688
+  offset: 294, 218
+  index: -1
+idle_1/00006
+  rotate: false
+  xy: 2, 120
+  size: 104, 165
+  orig: 688, 688
+  offset: 294, 217
+  index: -1
+idle_1/00009
+  rotate: true
+  xy: 347, 294
+  size: 104, 165
+  orig: 688, 688
+  offset: 294, 217
+  index: -1
+idle_1/00012
+  rotate: true
+  xy: 325, 188
+  size: 104, 164
+  orig: 688, 688
+  offset: 294, 217
+  index: -1
+idle_1/00015
+  rotate: false
+  xy: 333, 22
+  size: 103, 164
+  orig: 688, 688
+  offset: 295, 217
+  index: -1
+idle_1/00018
+  rotate: false
+  xy: 438, 22
+  size: 103, 164
+  orig: 688, 688
+  offset: 295, 217
+  index: -1
+idle_1/00021
+  rotate: true
+  xy: 516, 310
+  size: 102, 164
+  orig: 688, 688
+  offset: 296, 217
+  index: -1
+idle_1/00024
+  rotate: true
+  xy: 682, 299
+  size: 102, 164
+  orig: 688, 688
+  offset: 296, 217
+  index: -1
+idle_1/00027
+  rotate: false
+  xy: 123, 16
+  size: 102, 165
+  orig: 688, 688
+  offset: 296, 217
+  index: -1
+idle_1/00030
+  rotate: true
+  xy: 848, 297
+  size: 103, 164
+  orig: 688, 688
+  offset: 295, 217
+  index: -1
+idle_1/00033
+  rotate: true
+  xy: 514, 205
+  size: 103, 164
+  orig: 688, 688
+  offset: 295, 218
+  index: -1
+skill2/10000
+  rotate: true
+  xy: 680, 195
+  size: 102, 164
+  orig: 688, 688
+  offset: 294, 218
+  index: -1
+skill2/10005
+  rotate: true
+  xy: 846, 195
+  size: 100, 164
+  orig: 688, 688
+  offset: 298, 218
+  index: -1
+skill2/10010
+  rotate: true
+  xy: 1031, 300
+  size: 106, 165
+  orig: 688, 688
+  offset: 298, 218
+  index: -1
+skill2/10015
+  rotate: true
+  xy: 1031, 408
+  size: 109, 165
+  orig: 688, 688
+  offset: 299, 218
+  index: -1
+skill2/10020
+  rotate: true
+  xy: 696, 403
+  size: 114, 166
+  orig: 688, 688
+  offset: 300, 218
+  index: -1
+skill2/10025
+  rotate: true
+  xy: 347, 400
+  size: 117, 167
+  orig: 688, 688
+  offset: 303, 218
+  index: -1
+skill2/10030
+  rotate: false
+  xy: 104, 349
+  size: 120, 168
+  orig: 688, 688
+  offset: 302, 218
+  index: -1
+skill2/10035
+  rotate: false
+  xy: 226, 351
+  size: 119, 166
+  orig: 688, 688
+  offset: 302, 218
+  index: -1
+skill2/10042
+  rotate: true
+  xy: 864, 402
+  size: 115, 165
+  orig: 688, 688
+  offset: 300, 218
+  index: -1
+skill2/10046
+  rotate: false
+  xy: 108, 183
+  size: 109, 164
+  orig: 688, 688
+  offset: 299, 218
+  index: -1
+skill2/10050
+  rotate: true
+  xy: 516, 414
+  size: 103, 178
+  orig: 688, 688
+  offset: 297, 218
+  index: -1
+skill2/10055
+  rotate: false
+  xy: 2, 287
+  size: 100, 230
+  orig: 688, 688
+  offset: 296, 218
+  index: -1
+skill2/10060
+  rotate: true
+  xy: 636, 12
+  size: 88, 162
+  orig: 688, 688
+  offset: 295, 218
+  index: -1
+skill2/10067
+  rotate: true
+  xy: 801, 104
+  size: 89, 163
+  orig: 688, 688
+  offset: 294, 218
+  index: -1
+skill2/10075
+  rotate: false
+  xy: 543, 39
+  size: 91, 164
+  orig: 688, 688
+  offset: 292, 218
+  index: -1
+skill2/10080
+  rotate: true
+  xy: 636, 102
+  size: 91, 163
+  orig: 688, 688
+  offset: 292, 218
+  index: -1
+skill2_effect/chuansong_up/0005
+  rotate: true
+  xy: 636, 195
+  size: 8, 5
+  orig: 800, 800
+  offset: 412, 422
+  index: -1
+skill2_effect/chuansong_up/0006
+  rotate: true
+  xy: 617, 5
+  size: 32, 17
+  orig: 800, 800
+  offset: 412, 414
+  index: -1
+skill2_effect/chuansong_up/0007
+  rotate: true
+  xy: 932, 53
+  size: 49, 32
+  orig: 800, 800
+  offset: 411, 404
+  index: -1
+skill2_effect/chuansong_up/0008
+  rotate: true
+  xy: 966, 72
+  size: 121, 69
+  orig: 800, 800
+  offset: 411, 403
+  index: -1
+skill2_effect/chuansong_up/0009
+  rotate: false
+  xy: 1045, 2
+  size: 106, 59
+  orig: 800, 800
+  offset: 414, 413
+  index: -1
+skill2_effect/chuansong_up/0010
+  rotate: false
+  xy: 1037, 63
+  size: 122, 57
+  orig: 800, 800
+  offset: 414, 415
+  index: -1
+skill2_effect/chuansong_up/0011
+  rotate: false
+  xy: 1161, 16
+  size: 115, 47
+  orig: 800, 800
+  offset: 417, 421
+  index: -1
+skill2_effect/chuansong_up/0012
+  rotate: false
+  xy: 1166, 176
+  size: 123, 47
+  orig: 800, 800
+  offset: 417, 421
+  index: -1
+skill2_effect/chuansong_up/0013
+  rotate: false
+  xy: 1153, 127
+  size: 121, 47
+  orig: 800, 800
+  offset: 419, 421
+  index: -1
+skill2_effect/chuansong_up/0014
+  rotate: false
+  xy: 801, 59
+  size: 129, 43
+  orig: 800, 800
+  offset: 419, 421
+  index: -1
+skill2_effect/chuansong_up/0015
+  rotate: true
+  xy: 1291, 113
+  size: 110, 43
+  orig: 800, 800
+  offset: 417, 420
+  index: -1
+skill2_effect/chuansong_up/0016
+  rotate: false
+  xy: 800, 8
+  size: 127, 49
+  orig: 800, 800
+  offset: 417, 419
+  index: -1
+skill2_effect/chuansong_up/0017
+  rotate: false
+  xy: 1166, 225
+  size: 126, 54
+  orig: 800, 800
+  offset: 414, 410
+  index: -1
+skill2_effect/chuansong_up/0018
+  rotate: false
+  xy: 929, 3
+  size: 114, 48
+  orig: 800, 800
+  offset: 414, 402
+  index: -1
+skill2_effect/chuansong_up/0019
+  rotate: false
+  xy: 1037, 122
+  size: 114, 79
+  orig: 800, 800
+  offset: 410, 397
+  index: -1
+skill2_effect/chuansong_up/0020
+  rotate: false
+  xy: 1161, 65
+  size: 118, 60
+  orig: 800, 800
+  offset: 410, 399
+  index: -1
+skill2_effect/chuansong_up/0021
+  rotate: true
+  xy: 2, 4
+  size: 114, 119
+  orig: 800, 800
+  offset: 406, 399
+  index: -1
+skill2_effect/chuansong_up/0022
+  rotate: true
+  xy: 1198, 391
+  size: 126, 132
+  orig: 800, 800
+  offset: 398, 403
+  index: -1
+skill2_effect/chuansong_up/0023
+  rotate: true
+  xy: 1198, 281
+  size: 108, 129
+  orig: 800, 800
+  offset: 396, 417
+  index: -1
+skill2_effect/chuansong_up/0024
+  rotate: true
+  xy: 1037, 203
+  size: 95, 127
+  orig: 800, 800
+  offset: 402, 427
+  index: -1
+skill2_effect/chuansong_up/0025
+  rotate: true
+  xy: 1281, 59
+  size: 52, 53
+  orig: 800, 800
+  offset: 425, 507
+  index: -1
+skill2_effect/chuansong_up/0026
+  rotate: false
+  xy: 1278, 16
+  size: 48, 41
+  orig: 800, 800
+  offset: 426, 522
+  index: -1
+skill2_effect/chuansong_up/0027
+  rotate: false
+  xy: 491, 221
+  size: 21, 71
+  orig: 800, 800
+  offset: 429, 498
+  index: -1

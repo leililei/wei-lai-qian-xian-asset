@@ -1,0 +1,62 @@
+
+dead_hurt.png
+size: 424,312
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+hurt/00000
+  rotate: true
+  xy: 2, 218
+  size: 92, 165
+  orig: 720, 720
+  offset: 307, 228
+  index: -1
+hurt/00003
+  rotate: true
+  xy: 152, 8
+  size: 105, 154
+  orig: 720, 720
+  offset: 286, 227
+  index: -1
+hurt/00005
+  rotate: true
+  xy: 169, 218
+  size: 92, 156
+  orig: 720, 720
+  offset: 300, 227
+  index: -1
+hurt/00008
+  rotate: true
+  xy: 2, 115
+  size: 101, 146
+  orig: 720, 720
+  offset: 290, 227
+  index: -1
+hurt/00011
+  rotate: false
+  xy: 327, 159
+  size: 93, 151
+  orig: 720, 720
+  offset: 295, 227
+  index: -1
+hurt/00015
+  rotate: true
+  xy: 150, 115
+  size: 101, 148
+  orig: 720, 720
+  offset: 291, 227
+  index: -1
+hurt/00018
+  rotate: true
+  xy: 2, 12
+  size: 101, 148
+  orig: 720, 720
+  offset: 292, 227
+  index: -1
+hurt/00021
+  rotate: false
+  xy: 308, 2
+  size: 108, 155
+  orig: 720, 720
+  offset: 289, 228
+  index: -1

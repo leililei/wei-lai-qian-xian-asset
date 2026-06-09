@@ -1,0 +1,244 @@
+
+skill1_10.png
+size: 444,520
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+effect/baozha/bz_normal/bz_0000
+  rotate: false
+  xy: 2, 334
+  size: 110, 92
+  orig: 145, 144
+  offset: 24, 31
+  index: -1
+effect/baozha/bz_normal/bz_0002
+  rotate: false
+  xy: 229, 222
+  size: 104, 85
+  orig: 145, 144
+  offset: 22, 30
+  index: -1
+effect/baozha/bz_normal/bz_0004
+  rotate: false
+  xy: 2, 4
+  size: 101, 82
+  orig: 145, 144
+  offset: 18, 31
+  index: -1
+effect/baozha/bz_normal/bz_0006
+  rotate: true
+  xy: 244, 12
+  size: 100, 72
+  orig: 145, 144
+  offset: 20, 40
+  index: -1
+effect/baozha/bz_normal/bz_0008
+  rotate: false
+  xy: 355, 383
+  size: 81, 73
+  orig: 145, 144
+  offset: 32, 39
+  index: -1
+effect/baozha/bz_normal/bz_0010
+  rotate: true
+  xy: 365, 84
+  size: 49, 47
+  orig: 145, 144
+  offset: 40, 46
+  index: -1
+effect/baozha/bz_normal/bz_0012
+  rotate: false
+  xy: 365, 49
+  size: 36, 33
+  orig: 145, 144
+  offset: 53, 57
+  index: -1
+effect/baozha/bz_normal/bz_0014
+  rotate: false
+  xy: 346, 383
+  size: 6, 5
+  orig: 145, 144
+  offset: 55, 70
+  index: -1
+effect/baozha/hy_2_add/hy_2_0000
+  rotate: true
+  xy: 114, 335
+  size: 67, 119
+  orig: 90, 144
+  offset: 5, 0
+  index: -1
+effect/baozha/hy_2_add/hy_2_0002
+  rotate: false
+  xy: 2, 215
+  size: 73, 117
+  orig: 90, 144
+  offset: 4, 9
+  index: -1
+effect/baozha/hy_2_add/hy_2_0004
+  rotate: true
+  xy: 235, 309
+  size: 79, 109
+  orig: 90, 144
+  offset: 4, 21
+  index: -1
+effect/baozha/hy_2_add/hy_2_0006
+  rotate: false
+  xy: 190, 114
+  size: 81, 105
+  orig: 90, 144
+  offset: 6, 33
+  index: -1
+effect/baozha/hy_2_add/hy_2_0008
+  rotate: true
+  xy: 346, 260
+  size: 61, 76
+  orig: 90, 144
+  offset: 17, 40
+  index: -1
+effect/baozha/hy_2_add/hy_2_0010
+  rotate: false
+  xy: 339, 135
+  size: 63, 47
+  orig: 90, 144
+  offset: 17, 51
+  index: -1
+effect/baozha/hy_2_add/hy_2_0012
+  rotate: true
+  xy: 391, 458
+  size: 60, 50
+  orig: 90, 144
+  offset: 19, 60
+  index: -1
+effect/baozha/hy_2_add/hy_2_0014
+  rotate: true
+  xy: 318, 10
+  size: 24, 34
+  orig: 90, 144
+  offset: 24, 68
+  index: -1
+effect/baozha/hy_2_add/hy_2_0016
+  rotate: false
+  xy: 339, 117
+  size: 16, 16
+  orig: 90, 144
+  offset: 29, 76
+  index: -1
+effect/baozha/js_add/js_0000
+  rotate: true
+  xy: 116, 110
+  size: 106, 72
+  orig: 122, 93
+  offset: 1, 10
+  index: -1
+effect/baozha/js_add/js_0002
+  rotate: true
+  xy: 150, 221
+  size: 112, 77
+  orig: 122, 93
+  offset: 4, 6
+  index: -1
+effect/baozha/js_add/js_0004
+  rotate: false
+  xy: 2, 428
+  size: 116, 90
+  orig: 122, 93
+  offset: 5, 2
+  index: -1
+effect/huoyan_4_add/hy_4_0000
+  rotate: true
+  xy: 116, 2
+  size: 106, 68
+  orig: 142, 74
+  offset: 3, 1
+  index: -1
+effect/huoyan_4_add/hy_4_0006
+  rotate: true
+  xy: 77, 218
+  size: 114, 71
+  orig: 142, 74
+  offset: 10, 3
+  index: -1
+effect/huoyan_4_add/hy_4_0008
+  rotate: false
+  xy: 243, 390
+  size: 110, 70
+  orig: 142, 74
+  offset: 14, 4
+  index: -1
+effect/huoyan_4_add/hy_4_0010
+  rotate: true
+  xy: 273, 117
+  size: 103, 64
+  orig: 142, 74
+  offset: 22, 6
+  index: -1
+effect/huoyan_4_add/hy_4_0012
+  rotate: false
+  xy: 346, 323
+  size: 93, 58
+  orig: 142, 74
+  offset: 38, 8
+  index: -1
+effect/huoyan_4_add/hy_4_0014
+  rotate: true
+  xy: 318, 36
+  size: 79, 45
+  orig: 142, 74
+  offset: 57, 16
+  index: -1
+effect/juqi/skill0_lizi
+  rotate: false
+  xy: 339, 184
+  size: 70, 74
+  orig: 70, 74
+  offset: 0, 0
+  index: -1
+effect/ksfq_add/ksfq_0000
+  rotate: false
+  xy: 266, 462
+  size: 123, 56
+  orig: 154, 80
+  offset: 19, 11
+  index: -1
+effect/ksfq_add/ksfq_0001
+  rotate: false
+  xy: 120, 404
+  size: 121, 60
+  orig: 154, 80
+  offset: 14, 8
+  index: -1
+effect/ksfq_add/ksfq_0002
+  rotate: true
+  xy: 2, 88
+  size: 125, 64
+  orig: 154, 80
+  offset: 10, 6
+  index: -1
+effect/ksfq_add/ksfq_0003
+  rotate: false
+  xy: 120, 466
+  size: 144, 52
+  orig: 154, 80
+  offset: 7, 19
+  index: -1
+effect/ksfq_add/ksfq_0004
+  rotate: true
+  xy: 68, 101
+  size: 112, 46
+  orig: 154, 80
+  offset: 25, 16
+  index: -1
+effect/shangongji/dmks_2_add/dmks_2_01
+  rotate: true
+  xy: 186, 7
+  size: 101, 56
+  orig: 106, 62
+  offset: 2, 3
+  index: -1
+effect/tybg_01
+  rotate: false
+  xy: 411, 228
+  size: 30, 30
+  orig: 32, 32
+  offset: 1, 1
+  index: -1

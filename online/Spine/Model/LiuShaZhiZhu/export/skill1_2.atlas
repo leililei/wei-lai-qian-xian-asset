@@ -1,0 +1,62 @@
+
+skill1_2.png
+size: 1608,280
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+tx/TX_a_yan_0017
+  rotate: false
+  xy: 1450, 141
+  size: 153, 134
+  orig: 153, 134
+  offset: 0, 0
+  index: -1
+tx/TX_gq2_0000
+  rotate: true
+  xy: 1450, 8
+  size: 131, 130
+  orig: 131, 130
+  offset: 0, 0
+  index: -1
+tx/guangyun
+  rotate: false
+  xy: 1247, 74
+  size: 201, 201
+  orig: 201, 201
+  offset: 0, 0
+  index: -1
+tx/shouji20_1
+  rotate: true
+  xy: 1010, 2
+  size: 273, 235
+  orig: 273, 235
+  offset: 0, 0
+  index: -1
+tx/shouji20_2
+  rotate: true
+  xy: 2, 2
+  size: 273, 250
+  orig: 273, 250
+  offset: 0, 0
+  index: -1
+tx/shouji20_3
+  rotate: true
+  xy: 254, 2
+  size: 273, 250
+  orig: 273, 250
+  offset: 0, 0
+  index: -1
+tx/shouji20_4
+  rotate: true
+  xy: 506, 2
+  size: 273, 250
+  orig: 273, 250
+  offset: 0, 0
+  index: -1
+tx/shouji20_5
+  rotate: true
+  xy: 758, 2
+  size: 273, 250
+  orig: 273, 250
+  offset: 0, 0
+  index: -1

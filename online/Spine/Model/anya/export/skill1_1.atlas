@@ -1,0 +1,153 @@
+
+skill1_1.png
+size: 884,164
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+effect/du2
+  rotate: true
+  xy: 240, 5
+  size: 58, 70
+  orig: 58, 70
+  offset: 0, 0
+  index: -1
+effect/du3
+  rotate: true
+  xy: 312, 5
+  size: 58, 70
+  orig: 58, 70
+  offset: 0, 0
+  index: -1
+effect/du4
+  rotate: true
+  xy: 384, 5
+  size: 58, 70
+  orig: 58, 70
+  offset: 0, 0
+  index: -1
+effect/du5
+  rotate: true
+  xy: 456, 5
+  size: 58, 70
+  orig: 58, 70
+  offset: 0, 0
+  index: -1
+effect/du6
+  rotate: true
+  xy: 528, 5
+  size: 58, 70
+  orig: 58, 70
+  offset: 0, 0
+  index: -1
+effect/nianye0001
+  rotate: false
+  xy: 2, 65
+  size: 89, 97
+  orig: 89, 97
+  offset: 0, 0
+  index: -1
+effect/nianye0002
+  rotate: false
+  xy: 93, 65
+  size: 89, 97
+  orig: 89, 97
+  offset: 0, 0
+  index: -1
+effect/nianye0003
+  rotate: false
+  xy: 184, 65
+  size: 89, 97
+  orig: 89, 97
+  offset: 0, 0
+  index: -1
+effect/nianye0004
+  rotate: false
+  xy: 275, 65
+  size: 89, 97
+  orig: 89, 97
+  offset: 0, 0
+  index: -1
+effect/nianye0005
+  rotate: false
+  xy: 366, 65
+  size: 89, 97
+  orig: 89, 97
+  offset: 0, 0
+  index: -1
+effect/nianye0006
+  rotate: false
+  xy: 457, 65
+  size: 89, 97
+  orig: 89, 97
+  offset: 0, 0
+  index: -1
+effect/nianye0007
+  rotate: false
+  xy: 548, 65
+  size: 89, 97
+  orig: 89, 97
+  offset: 0, 0
+  index: -1
+effect/nianye0008
+  rotate: false
+  xy: 639, 65
+  size: 89, 97
+  orig: 89, 97
+  offset: 0, 0
+  index: -1
+effect/nij1
+  rotate: false
+  xy: 818, 24
+  size: 64, 65
+  orig: 79, 73
+  offset: 8, 0
+  index: -1
+effect/nij2
+  rotate: true
+  xy: 805, 91
+  size: 71, 70
+  orig: 79, 73
+  offset: 4, 0
+  index: -1
+effect/nij3
+  rotate: true
+  xy: 730, 87
+  size: 75, 73
+  orig: 79, 73
+  offset: 2, 0
+  index: -1
+effect/nij4
+  rotate: true
+  xy: 746, 7
+  size: 78, 70
+  orig: 79, 73
+  offset: 0, 0
+  index: -1
+effect/nij5
+  rotate: false
+  xy: 160, 2
+  size: 78, 61
+  orig: 79, 73
+  offset: 0, 0
+  index: -1
+effect/nij6
+  rotate: false
+  xy: 600, 18
+  size: 77, 45
+  orig: 79, 73
+  offset: 2, 0
+  index: -1
+effect/nij7
+  rotate: false
+  xy: 2, 12
+  size: 156, 51
+  orig: 156, 51
+  offset: 0, 0
+  index: -1
+effect/yan6_5
+  rotate: false
+  xy: 679, 23
+  size: 65, 40
+  orig: 65, 40
+  offset: 0, 0
+  index: -1

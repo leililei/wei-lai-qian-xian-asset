@@ -1,0 +1,167 @@
+
+skill2_2.png
+size: 560,128
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+effect/0
+  rotate: true
+  xy: 194, 3
+  size: 38, 43
+  orig: 38, 43
+  offset: 0, 0
+  index: -1
+effect/00001
+  rotate: false
+  xy: 2, 8
+  size: 115, 116
+  orig: 160, 160
+  offset: 23, 22
+  index: -1
+effect/1
+  rotate: false
+  xy: 378, 5
+  size: 38, 46
+  orig: 38, 46
+  offset: 0, 0
+  index: -1
+effect/2
+  rotate: true
+  xy: 239, 5
+  size: 39, 48
+  orig: 39, 48
+  offset: 0, 0
+  index: -1
+effect/3
+  rotate: true
+  xy: 289, 5
+  size: 39, 47
+  orig: 39, 47
+  offset: 0, 0
+  index: -1
+effect/4
+  rotate: true
+  xy: 428, 34
+  size: 39, 47
+  orig: 39, 47
+  offset: 0, 0
+  index: -1
+effect/5
+  rotate: true
+  xy: 338, 5
+  size: 39, 38
+  orig: 39, 38
+  offset: 0, 0
+  index: -1
+effect/6
+  rotate: false
+  xy: 477, 35
+  size: 38, 38
+  orig: 38, 38
+  offset: 0, 0
+  index: -1
+effect/acid_swirl_diffAlpha
+  rotate: false
+  xy: 362, 72
+  size: 60, 52
+  orig: 60, 52
+  offset: 0, 0
+  index: -1
+effect/daoguang_1
+  rotate: true
+  xy: 362, 53
+  size: 17, 64
+  orig: 17, 64
+  offset: 0, 0
+  index: -1
+effect/duxin
+  rotate: false
+  xy: 119, 43
+  size: 108, 81
+  orig: 108, 81
+  offset: 0, 0
+  index: -1
+effect/gl
+  rotate: false
+  xy: 488, 78
+  size: 46, 46
+  orig: 46, 46
+  offset: 0, 0
+  index: -1
+effect/huo4
+  rotate: false
+  xy: 229, 46
+  size: 76, 78
+  orig: 76, 78
+  offset: 0, 0
+  index: -1
+effect/pao0002
+  rotate: false
+  xy: 535, 55
+  size: 20, 14
+  orig: 20, 14
+  offset: 0, 0
+  index: -1
+effect/pao0003
+  rotate: true
+  xy: 517, 54
+  size: 22, 16
+  orig: 22, 16
+  offset: 0, 0
+  index: -1
+effect/pao0004
+  rotate: false
+  xy: 536, 71
+  size: 22, 25
+  orig: 22, 25
+  offset: 0, 0
+  index: -1
+effect/pao0005
+  rotate: false
+  xy: 536, 98
+  size: 22, 26
+  orig: 22, 26
+  offset: 0, 0
+  index: -1
+effect/pao0006
+  rotate: false
+  xy: 455, 6
+  size: 23, 26
+  orig: 23, 26
+  offset: 0, 0
+  index: -1
+effect/wqfm_l1
+  rotate: true
+  xy: 480, 13
+  size: 20, 34
+  orig: 20, 34
+  offset: 0, 0
+  index: -1
+effect/wqfm_l3
+  rotate: true
+  xy: 119, 7
+  size: 34, 73
+  orig: 34, 73
+  offset: 0, 0
+  index: -1
+effect/wqfm_l5
+  rotate: false
+  xy: 307, 46
+  size: 53, 78
+  orig: 53, 78
+  offset: 0, 0
+  index: -1
+effect/wqfm_l7
+  rotate: true
+  xy: 424, 75
+  size: 49, 62
+  orig: 49, 62
+  offset: 0, 0
+  index: -1
+effect/wqfm_l9
+  rotate: true
+  xy: 418, 2
+  size: 30, 35
+  orig: 30, 35
+  offset: 0, 0
+  index: -1

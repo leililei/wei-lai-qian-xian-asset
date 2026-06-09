@@ -1,0 +1,48 @@
+
+bd.png
+size: 1720,324
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+effect/sk1/h2/h2_00000
+  rotate: false
+  xy: 1564, 168
+  size: 152, 152
+  orig: 320, 320
+  offset: 93, 79
+  index: -1
+effect/sk1/h2/h2_00002
+  rotate: false
+  xy: 320, 4
+  size: 312, 316
+  orig: 320, 320
+  offset: 6, 0
+  index: -1
+effect/sk1/h2/h2_00004
+  rotate: true
+  xy: 634, 4
+  size: 316, 312
+  orig: 320, 320
+  offset: 4, 2
+  index: -1
+effect/sk1/h2/h2_00006
+  rotate: false
+  xy: 2, 2
+  size: 316, 318
+  orig: 320, 320
+  offset: 0, 0
+  index: -1
+effect/sk1/h2/h2_00008
+  rotate: true
+  xy: 948, 6
+  size: 314, 306
+  orig: 320, 320
+  offset: 0, 4
+  index: -1
+effect/sk1/h2/h2_00010
+  rotate: true
+  xy: 1256, 12
+  size: 308, 306
+  orig: 320, 320
+  offset: 0, 6
+  index: -1

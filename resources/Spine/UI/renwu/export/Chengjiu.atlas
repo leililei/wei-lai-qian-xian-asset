@@ -1,0 +1,54 @@
+
+Chengjiu.png
+size: 1280,548
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+ggpr_b_jdtdi
+  rotate: false
+  xy: 2, 536
+  size: 70, 10
+  orig: 70, 10
+  offset: 0, 0
+  index: -1
+rw_db_xz
+  rotate: false
+  xy: 412, 420
+  size: 252, 126
+  orig: 252, 126
+  offset: 0, 0
+  index: -1
+rw_icon_xz01
+  rotate: true
+  xy: 74, 460
+  size: 86, 88
+  orig: 86, 90
+  offset: 0, 2
+  index: -1
+rw_js01
+  rotate: false
+  xy: 666, 2
+  size: 610, 544
+  orig: 610, 568
+  offset: 0, 24
+  index: -1
+rw_text_cj
+  rotate: false
+  xy: 164, 446
+  size: 246, 100
+  orig: 246, 100
+  offset: 0, 0
+  index: -1
+
+Chengjiu2.png
+size: 1564,724
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+rw_bg
+  rotate: true
+  xy: 2, 2
+  size: 720, 1560
+  orig: 720, 1560
+  offset: 0, 0
+  index: -1

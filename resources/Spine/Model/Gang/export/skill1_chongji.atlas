@@ -1,0 +1,48 @@
+
+skill1_chongji.png
+size: 284,216
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+fx_fxdg
+  rotate: false
+  xy: 2, 87
+  size: 176, 124
+  orig: 176, 124
+  offset: 0, 0
+  index: -1
+fx_guanban1
+  rotate: false
+  xy: 132, 41
+  size: 44, 44
+  orig: 44, 44
+  offset: 0, 0
+  index: -1
+fx_jtw
+  rotate: false
+  xy: 2, 2
+  size: 128, 83
+  orig: 138, 88
+  offset: 5, 4
+  index: -1
+fx_wl1
+  rotate: false
+  xy: 180, 68
+  size: 99, 143
+  orig: 99, 143
+  offset: 0, 0
+  index: -1
+fx_xianguang
+  rotate: false
+  xy: 132, 20
+  size: 44, 19
+  orig: 44, 27
+  offset: 0, 5
+  index: -1
+fx_yc_1
+  rotate: false
+  xy: 178, 16
+  size: 100, 50
+  orig: 100, 50
+  offset: 0, 0
+  index: -1

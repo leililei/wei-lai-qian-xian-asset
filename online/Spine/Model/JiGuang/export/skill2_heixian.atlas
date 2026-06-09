@@ -1,0 +1,27 @@
+
+skill2_heixian.png
+size: 120,56
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+fx_hitline
+  rotate: true
+  xy: 108, 43
+  size: 10, 9
+  orig: 102, 51
+  offset: 48, 24
+  index: -1
+fx_jianse_a1
+  rotate: false
+  xy: 2, 2
+  size: 51, 51
+  orig: 51, 51
+  offset: 0, 0
+  index: -1
+fx_yanwu
+  rotate: false
+  xy: 55, 2
+  size: 51, 51
+  orig: 51, 51
+  offset: 0, 0
+  index: -1

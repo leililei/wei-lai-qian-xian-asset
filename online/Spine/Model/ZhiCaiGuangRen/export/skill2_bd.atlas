@@ -1,0 +1,62 @@
+
+skill2_bd.png
+size: 236,140
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+attack_effect/attack_bd1_1/0000
+  rotate: false
+  xy: 190, 24
+  size: 41, 114
+  orig: 80, 200
+  offset: 19, 36
+  index: -1
+attack_effect/attack_bd1_1/0001
+  rotate: false
+  xy: 64, 5
+  size: 37, 133
+  orig: 80, 200
+  offset: 21, 42
+  index: -1
+attack_effect/attack_bd1_1/0002
+  rotate: false
+  xy: 2, 2
+  size: 31, 136
+  orig: 80, 200
+  offset: 24, 43
+  index: -1
+attack_effect/attack_bd1_1/0003
+  rotate: false
+  xy: 35, 2
+  size: 27, 136
+  orig: 80, 200
+  offset: 26, 45
+  index: -1
+attack_effect/attack_bd1_1/0004
+  rotate: false
+  xy: 103, 10
+  size: 22, 128
+  orig: 80, 200
+  offset: 28, 54
+  index: -1
+attack_effect/attack_bd1_1/0005
+  rotate: false
+  xy: 127, 14
+  size: 20, 124
+  orig: 80, 200
+  offset: 28, 57
+  index: -1
+attack_effect/attack_bd1_1/0006
+  rotate: false
+  xy: 149, 14
+  size: 20, 124
+  orig: 80, 200
+  offset: 28, 57
+  index: -1
+attack_effect/attack_bd1_1/0007
+  rotate: false
+  xy: 171, 14
+  size: 17, 124
+  orig: 80, 200
+  offset: 28, 58
+  index: -1

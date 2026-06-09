@@ -1,0 +1,160 @@
+
+huosheng_zi.png
+size: 984,608
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+huosheng/guang_add/00004
+  rotate: false
+  xy: 811, 20
+  size: 118, 68
+  orig: 488, 326
+  offset: 184, 136
+  index: -1
+huosheng/guang_add/00005
+  rotate: false
+  xy: 2, 93
+  size: 330, 265
+  orig: 488, 326
+  offset: 74, 36
+  index: -1
+huosheng/guang_add/00006
+  rotate: false
+  xy: 2, 360
+  size: 450, 244
+  orig: 488, 326
+  offset: 17, 46
+  index: -1
+huosheng/guang_add/00007
+  rotate: false
+  xy: 454, 392
+  size: 454, 212
+  orig: 488, 326
+  offset: 16, 62
+  index: -1
+huosheng/guang_add/00008
+  rotate: true
+  xy: 334, 111
+  size: 247, 196
+  orig: 488, 326
+  offset: 110, 70
+  index: -1
+huosheng/guang_add/00009
+  rotate: false
+  xy: 532, 215
+  size: 237, 175
+  orig: 488, 326
+  offset: 117, 81
+  index: -1
+huosheng/guang_add/00010
+  rotate: false
+  xy: 532, 73
+  size: 224, 140
+  orig: 488, 326
+  offset: 121, 98
+  index: -1
+huosheng/guang_add/00011
+  rotate: false
+  xy: 2, 11
+  size: 190, 80
+  orig: 488, 326
+  offset: 125, 126
+  index: -1
+huosheng/zi_nor/00001
+  rotate: true
+  xy: 771, 242
+  size: 148, 70
+  orig: 162, 120
+  offset: 10, 19
+  index: -1
+huosheng/zi_nor/00002
+  rotate: true
+  xy: 910, 455
+  size: 149, 70
+  orig: 162, 120
+  offset: 9, 28
+  index: -1
+huosheng/zi_nor/00003
+  rotate: true
+  xy: 843, 241
+  size: 149, 68
+  orig: 162, 120
+  offset: 9, 38
+  index: -1
+huosheng/zi_nor/00004
+  rotate: false
+  xy: 194, 24
+  size: 149, 67
+  orig: 162, 120
+  offset: 9, 48
+  index: -1
+huosheng/zi_nor/00005
+  rotate: false
+  xy: 345, 58
+  size: 150, 51
+  orig: 162, 120
+  offset: 8, 56
+  index: -1
+huosheng/zi_nor/00006
+  rotate: true
+  xy: 758, 64
+  size: 149, 51
+  orig: 162, 120
+  offset: 9, 56
+  index: -1
+huosheng/zi_nor/00007
+  rotate: true
+  xy: 811, 90
+  size: 149, 51
+  orig: 162, 120
+  offset: 9, 56
+  index: -1
+huosheng/zi_nor/00008
+  rotate: true
+  xy: 864, 90
+  size: 149, 51
+  orig: 162, 120
+  offset: 9, 56
+  index: -1
+huosheng/zi_nor/00009
+  rotate: true
+  xy: 913, 304
+  size: 149, 51
+  orig: 162, 120
+  offset: 9, 56
+  index: -1
+huosheng/zi_nor/00010
+  rotate: true
+  xy: 917, 153
+  size: 149, 51
+  orig: 162, 120
+  offset: 9, 56
+  index: -1
+huosheng/zi_nor/00011
+  rotate: true
+  xy: 931, 2
+  size: 149, 51
+  orig: 162, 120
+  offset: 9, 56
+  index: -1
+huosheng/zi_nor/00012
+  rotate: false
+  xy: 497, 20
+  size: 149, 51
+  orig: 162, 120
+  offset: 9, 56
+  index: -1
+huosheng/zi_nor/00013
+  rotate: false
+  xy: 648, 11
+  size: 149, 51
+  orig: 162, 120
+  offset: 9, 56
+  index: -1
+huosheng/zi_nor/00014
+  rotate: false
+  xy: 345, 5
+  size: 149, 51
+  orig: 162, 120
+  offset: 9, 56
+  index: -1

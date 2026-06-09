@@ -1,0 +1,34 @@
+
+skill1_8.png
+size: 192,188
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+effect/modian1
+  rotate: false
+  xy: 92, 75
+  size: 96, 108
+  orig: 96, 108
+  offset: 0, 0
+  index: -1
+effect/modian2
+  rotate: true
+  xy: 111, 2
+  size: 71, 76
+  orig: 71, 76
+  offset: 0, 0
+  index: -1
+effect/modian3
+  rotate: false
+  xy: 2, 46
+  size: 88, 137
+  orig: 88, 137
+  offset: 0, 0
+  index: -1
+effect/modian4
+  rotate: true
+  xy: 2, 5
+  size: 39, 107
+  orig: 39, 107
+  offset: 0, 0
+  index: -1

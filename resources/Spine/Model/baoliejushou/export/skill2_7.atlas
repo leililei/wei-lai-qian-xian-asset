@@ -1,0 +1,20 @@
+
+skill2_7.png
+size: 160,104
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+effect/dilie_1
+  rotate: false
+  xy: 2, 2
+  size: 154, 42
+  orig: 154, 42
+  offset: 0, 0
+  index: -1
+effect/shi5
+  rotate: false
+  xy: 2, 46
+  size: 145, 56
+  orig: 145, 56
+  offset: 0, 0
+  index: -1

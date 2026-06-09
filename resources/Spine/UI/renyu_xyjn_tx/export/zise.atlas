@@ -1,0 +1,13 @@
+
+zise.png
+size: 132,132
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+img/zise
+  rotate: false
+  xy: 2, 2
+  size: 125, 126
+  orig: 200, 200
+  offset: 38, 37
+  index: -1

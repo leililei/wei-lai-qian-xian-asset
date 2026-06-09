@@ -1,0 +1,48 @@
+
+zhanche9.png
+size: 444,164
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+12_back
+  rotate: false
+  xy: 219, 34
+  size: 121, 57
+  orig: 125, 64
+  offset: 4, 7
+  index: -1
+12_body
+  rotate: false
+  xy: 2, 5
+  size: 215, 154
+  orig: 215, 154
+  offset: 0, 0
+  index: -1
+12_luntai1
+  rotate: false
+  xy: 342, 30
+  size: 48, 61
+  orig: 48, 61
+  offset: 0, 0
+  index: -1
+12_luntai2
+  rotate: true
+  xy: 219, 2
+  size: 30, 44
+  orig: 30, 44
+  offset: 0, 0
+  index: -1
+12_luntai3
+  rotate: false
+  xy: 392, 40
+  size: 47, 51
+  orig: 47, 51
+  offset: 0, 0
+  index: -1
+12_yingzi
+  rotate: false
+  xy: 219, 93
+  size: 222, 66
+  orig: 225, 68
+  offset: 2, 1
+  index: -1

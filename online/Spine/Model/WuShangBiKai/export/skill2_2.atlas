@@ -1,0 +1,69 @@
+
+skill2_2.png
+size: 540,196
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+efffect/gl
+  rotate: false
+  xy: 312, 51
+  size: 25, 25
+  orig: 25, 25
+  offset: 0, 0
+  index: -1
+efffect/guangyun
+  rotate: false
+  xy: 67, 12
+  size: 182, 182
+  orig: 182, 182
+  offset: 0, 0
+  index: -1
+efffect/hundunqiu
+  rotate: false
+  xy: 251, 17
+  size: 59, 59
+  orig: 59, 59
+  offset: 0, 0
+  index: -1
+efffect/skill1_quan_ADD
+  rotate: true
+  xy: 348, 83
+  size: 111, 100
+  orig: 111, 100
+  offset: 0, 0
+  index: -1
+efffect/yanmu_1
+  rotate: true
+  xy: 251, 78
+  size: 116, 95
+  orig: 116, 95
+  offset: 0, 0
+  index: -1
+efffect/yanmu_2
+  rotate: false
+  xy: 450, 101
+  size: 86, 93
+  orig: 86, 93
+  offset: 0, 0
+  index: -1
+efffect/yanmu_3
+  rotate: true
+  xy: 348, 2
+  size: 79, 90
+  orig: 79, 90
+  offset: 0, 0
+  index: -1
+efffect/yanmu_4
+  rotate: true
+  xy: 450, 8
+  size: 91, 85
+  orig: 91, 85
+  offset: 0, 0
+  index: -1
+efffect/yun_c
+  rotate: true
+  xy: 2, 11
+  size: 183, 63
+  orig: 183, 65
+  offset: 0, 2
+  index: -1

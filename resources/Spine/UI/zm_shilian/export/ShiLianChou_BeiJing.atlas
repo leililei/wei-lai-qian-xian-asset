@@ -1,0 +1,83 @@
+
+ShiLianChou_BeiJing.png
+size: 688,272
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+SuCai/HERO
+  rotate: false
+  xy: 2, 136
+  size: 529, 134
+  orig: 530, 134
+  offset: 0, 0
+  index: -1
+SuCai/HERO_Chai/E
+  rotate: false
+  xy: 2, 2
+  size: 130, 132
+  orig: 130, 132
+  offset: 0, 0
+  index: -1
+SuCai/HERO_Chai/H
+  rotate: false
+  xy: 265, 2
+  size: 124, 132
+  orig: 124, 132
+  offset: 0, 0
+  index: -1
+SuCai/HERO_Chai/O
+  rotate: false
+  xy: 533, 136
+  size: 144, 134
+  orig: 144, 134
+  offset: 0, 0
+  index: -1
+SuCai/HERO_Chai/R
+  rotate: false
+  xy: 134, 2
+  size: 129, 132
+  orig: 129, 132
+  offset: 0, 0
+  index: -1
+SuCai/JianTou
+  rotate: true
+  xy: 391, 54
+  size: 80, 209
+  orig: 80, 210
+  offset: 0, 1
+  index: -1
+SuCai/WenBen_Chai/ZIMU1
+  rotate: false
+  xy: 602, 110
+  size: 78, 11
+  orig: 78, 11
+  offset: 0, 0
+  index: -1
+SuCai/WenBen_Chai/ZIMU2
+  rotate: false
+  xy: 542, 41
+  size: 137, 11
+  orig: 137, 11
+  offset: 0, 0
+  index: -1
+SuCai/WenBen_Chai/ZIMU3
+  rotate: false
+  xy: 602, 123
+  size: 84, 11
+  orig: 84, 11
+  offset: 0, 0
+  index: -1
+SuCai/WenBen_Chai/ZIMU4
+  rotate: false
+  xy: 542, 28
+  size: 140, 11
+  orig: 140, 11
+  offset: 0, 0
+  index: -1
+SuCai/WenBen_Chai/ZIMU_0
+  rotate: true
+  xy: 391, 13
+  size: 39, 149
+  orig: 39, 149
+  offset: 0, 0
+  index: -1

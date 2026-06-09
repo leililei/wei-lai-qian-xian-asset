@@ -1,0 +1,13 @@
+
+skill1_ac.png
+size: 40,40
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+image/eff/00002
+  rotate: false
+  xy: 2, 2
+  size: 35, 35
+  orig: 44, 44
+  offset: 5, 4
+  index: -1

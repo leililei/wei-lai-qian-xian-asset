@@ -1,0 +1,111 @@
+
+bx_daikaiqi.png
+size: 316,472
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+img/bx_daikaiqi/00000
+  rotate: false
+  xy: 2, 294
+  size: 110, 86
+  orig: 150, 150
+  offset: 21, 45
+  index: -1
+img/bx_daikaiqi/00001
+  rotate: false
+  xy: 114, 292
+  size: 109, 88
+  orig: 150, 150
+  offset: 22, 40
+  index: -1
+img/bx_daikaiqi/00002
+  rotate: false
+  xy: 2, 13
+  size: 103, 92
+  orig: 150, 150
+  offset: 26, 36
+  index: -1
+img/bx_daikaiqi/00003
+  rotate: false
+  xy: 206, 192
+  size: 103, 91
+  orig: 150, 150
+  offset: 28, 37
+  index: -1
+img/bx_daikaiqi/00004
+  rotate: false
+  xy: 2, 107
+  size: 104, 91
+  orig: 150, 150
+  offset: 28, 36
+  index: -1
+img/bx_daikaiqi/00005
+  rotate: false
+  xy: 100, 200
+  size: 104, 90
+  orig: 150, 150
+  offset: 27, 36
+  index: -1
+img/bx_daikaiqi/00006
+  rotate: false
+  xy: 205, 2
+  size: 101, 95
+  orig: 150, 150
+  offset: 25, 31
+  index: -1
+img/bx_daikaiqi/00007
+  rotate: true
+  xy: 108, 104
+  size: 94, 95
+  orig: 150, 150
+  offset: 23, 30
+  index: -1
+img/bx_daikaiqi/00008
+  rotate: false
+  xy: 225, 285
+  size: 89, 95
+  orig: 150, 150
+  offset: 20, 30
+  index: -1
+img/bx_daikaiqi/00009
+  rotate: true
+  xy: 208, 382
+  size: 85, 95
+  orig: 150, 150
+  offset: 17, 29
+  index: -1
+img/bx_daikaiqi/00010
+  rotate: true
+  xy: 2, 385
+  size: 82, 94
+  orig: 150, 150
+  offset: 20, 29
+  index: -1
+img/bx_daikaiqi/00011
+  rotate: true
+  xy: 2, 203
+  size: 89, 96
+  orig: 150, 150
+  offset: 22, 28
+  index: -1
+img/bx_daikaiqi/00012
+  rotate: true
+  xy: 107, 3
+  size: 99, 96
+  orig: 150, 150
+  offset: 20, 27
+  index: -1
+img/bx_daikaiqi/00013
+  rotate: false
+  xy: 205, 99
+  size: 107, 91
+  orig: 150, 150
+  offset: 19, 33
+  index: -1
+img/bx_daikaiqi/00014
+  rotate: false
+  xy: 98, 382
+  size: 108, 85
+  orig: 150, 150
+  offset: 20, 41
+  index: -1

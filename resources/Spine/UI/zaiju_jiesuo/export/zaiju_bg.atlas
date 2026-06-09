@@ -1,0 +1,20 @@
+
+zaiju_bg.png
+size: 264,220
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+texiao/fx_hjy_00000
+  rotate: true
+  xy: 2, 2
+  size: 216, 219
+  orig: 256, 256
+  offset: 11, 13
+  index: -1
+tyxx_sheet_A
+  rotate: false
+  xy: 223, 179
+  size: 36, 39
+  orig: 42, 42
+  offset: 2, 2
+  index: -1

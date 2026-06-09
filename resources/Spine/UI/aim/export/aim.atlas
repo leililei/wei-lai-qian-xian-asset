@@ -1,0 +1,55 @@
+
+aim.png
+size: 740,120
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+0000
+  rotate: false
+  xy: 663, 46
+  size: 72, 72
+  orig: 74, 74
+  offset: 1, 1
+  index: -1
+bowen/00000
+  rotate: false
+  xy: 561, 18
+  size: 100, 100
+  orig: 140, 140
+  offset: 20, 20
+  index: -1
+bowen/00001
+  rotate: false
+  xy: 2, 2
+  size: 116, 116
+  orig: 140, 140
+  offset: 12, 12
+  index: -1
+bowen/00002
+  rotate: false
+  xy: 120, 5
+  size: 113, 113
+  orig: 140, 140
+  offset: 14, 13
+  index: -1
+bowen/00003
+  rotate: false
+  xy: 235, 8
+  size: 110, 110
+  orig: 140, 140
+  offset: 15, 15
+  index: -1
+bowen/00004
+  rotate: false
+  xy: 347, 11
+  size: 107, 107
+  orig: 140, 140
+  offset: 17, 16
+  index: -1
+bowen/00005
+  rotate: false
+  xy: 456, 15
+  size: 103, 103
+  orig: 140, 140
+  offset: 19, 18
+  index: -1

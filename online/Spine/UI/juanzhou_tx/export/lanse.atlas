@@ -1,0 +1,90 @@
+
+lanse.png
+size: 1012,360
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+lanse/00000
+  rotate: false
+  xy: 374, 4
+  size: 154, 170
+  orig: 300, 300
+  offset: 63, 65
+  index: -1
+lanse/00001
+  rotate: false
+  xy: 530, 2
+  size: 159, 174
+  orig: 300, 300
+  offset: 63, 65
+  index: -1
+lanse/00002
+  rotate: false
+  xy: 660, 183
+  size: 162, 175
+  orig: 300, 300
+  offset: 63, 65
+  index: -1
+lanse/00003
+  rotate: false
+  xy: 691, 6
+  size: 160, 175
+  orig: 300, 300
+  offset: 68, 65
+  index: -1
+lanse/00004
+  rotate: false
+  xy: 501, 178
+  size: 157, 180
+  orig: 300, 300
+  offset: 71, 63
+  index: -1
+lanse/00005
+  rotate: false
+  xy: 338, 176
+  size: 161, 182
+  orig: 300, 300
+  offset: 72, 61
+  index: -1
+lanse/00006
+  rotate: false
+  xy: 172, 172
+  size: 164, 186
+  orig: 300, 300
+  offset: 72, 57
+  index: -1
+lanse/00007
+  rotate: false
+  xy: 2, 171
+  size: 168, 187
+  orig: 300, 300
+  offset: 72, 58
+  index: -1
+lanse/00008
+  rotate: true
+  xy: 2, 3
+  size: 166, 185
+  orig: 300, 300
+  offset: 74, 58
+  index: -1
+lanse/00009
+  rotate: true
+  xy: 189, 8
+  size: 162, 183
+  orig: 300, 300
+  offset: 71, 58
+  index: -1
+lanse/00010
+  rotate: false
+  xy: 824, 184
+  size: 159, 174
+  orig: 300, 300
+  offset: 68, 61
+  index: -1
+lanse/00011
+  rotate: false
+  xy: 853, 13
+  size: 154, 169
+  orig: 300, 300
+  offset: 65, 65
+  index: -1

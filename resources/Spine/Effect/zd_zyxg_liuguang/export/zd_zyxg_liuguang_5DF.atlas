@@ -1,0 +1,118 @@
+
+zd_zyxg_liuguang_5DF.png
+size: 80,300
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+effect/5dengfen/00000
+  rotate: false
+  xy: 2, 224
+  size: 37, 35
+  orig: 46, 46
+  offset: 5, 5
+  index: -1
+effect/5dengfen/00001
+  rotate: false
+  xy: 41, 223
+  size: 37, 35
+  orig: 46, 46
+  offset: 5, 5
+  index: -1
+effect/5dengfen/00002
+  rotate: false
+  xy: 2, 187
+  size: 37, 35
+  orig: 46, 46
+  offset: 5, 5
+  index: -1
+effect/5dengfen/00003
+  rotate: false
+  xy: 41, 186
+  size: 37, 35
+  orig: 46, 46
+  offset: 5, 5
+  index: -1
+effect/5dengfen/00004
+  rotate: false
+  xy: 2, 150
+  size: 37, 35
+  orig: 46, 46
+  offset: 5, 5
+  index: -1
+effect/5dengfen/00005
+  rotate: false
+  xy: 41, 149
+  size: 37, 35
+  orig: 46, 46
+  offset: 5, 5
+  index: -1
+effect/5dengfen/00006
+  rotate: false
+  xy: 2, 113
+  size: 37, 35
+  orig: 46, 46
+  offset: 5, 5
+  index: -1
+effect/5dengfen/00007
+  rotate: false
+  xy: 41, 112
+  size: 37, 35
+  orig: 46, 46
+  offset: 5, 5
+  index: -1
+effect/5dengfen/00008
+  rotate: false
+  xy: 2, 76
+  size: 37, 35
+  orig: 46, 46
+  offset: 5, 5
+  index: -1
+effect/5dengfen/00009
+  rotate: false
+  xy: 41, 75
+  size: 37, 35
+  orig: 46, 46
+  offset: 5, 5
+  index: -1
+effect/5dengfen/00010
+  rotate: false
+  xy: 2, 2
+  size: 36, 35
+  orig: 46, 46
+  offset: 6, 5
+  index: -1
+effect/5dengfen/00011
+  rotate: false
+  xy: 2, 39
+  size: 37, 35
+  orig: 46, 46
+  offset: 5, 5
+  index: -1
+effect/5dengfen/00012
+  rotate: false
+  xy: 41, 38
+  size: 37, 35
+  orig: 46, 46
+  offset: 5, 5
+  index: -1
+effect/5dengfen/00013
+  rotate: false
+  xy: 40, 4
+  size: 36, 32
+  orig: 46, 46
+  offset: 5, 8
+  index: -1
+effect/5dengfen/00014
+  rotate: true
+  xy: 44, 260
+  size: 37, 33
+  orig: 46, 46
+  offset: 5, 7
+  index: -1
+effect/gg_zhenying_s5
+  rotate: true
+  xy: 2, 261
+  size: 36, 40
+  orig: 36, 40
+  offset: 0, 0
+  index: -1

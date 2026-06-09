@@ -1,0 +1,125 @@
+
+taitan4.png
+size: 1012,416
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+img_1
+  rotate: false
+  xy: 877, 161
+  size: 99, 115
+  orig: 99, 115
+  offset: 0, 0
+  index: -1
+img_10
+  rotate: true
+  xy: 2, 15
+  size: 108, 186
+  orig: 111, 188
+  offset: 1, 1
+  index: -1
+img_11
+  rotate: false
+  xy: 354, 6
+  size: 145, 117
+  orig: 147, 119
+  offset: 1, 1
+  index: -1
+img_12
+  rotate: true
+  xy: 877, 278
+  size: 136, 130
+  orig: 138, 132
+  offset: 1, 1
+  index: -1
+img_13
+  rotate: false
+  xy: 310, 235
+  size: 188, 179
+  orig: 193, 181
+  offset: 4, 1
+  index: -1
+img_14
+  rotate: true
+  xy: 500, 246
+  size: 168, 196
+  orig: 168, 196
+  offset: 0, 0
+  index: -1
+img_15
+  rotate: false
+  xy: 501, 2
+  size: 120, 82
+  orig: 122, 84
+  offset: 1, 1
+  index: -1
+img_16
+  rotate: false
+  xy: 501, 86
+  size: 159, 158
+  orig: 161, 161
+  offset: 1, 1
+  index: -1
+img_17
+  rotate: true
+  xy: 798, 127
+  size: 140, 77
+  orig: 142, 79
+  offset: 1, 1
+  index: -1
+img_18
+  rotate: true
+  xy: 623, 5
+  size: 70, 91
+  orig: 72, 93
+  offset: 1, 1
+  index: -1
+img_2
+  rotate: true
+  xy: 310, 125
+  size: 108, 172
+  orig: 110, 174
+  offset: 1, 1
+  index: -1
+img_3
+  rotate: true
+  xy: 698, 269
+  size: 145, 177
+  orig: 147, 179
+  offset: 1, 1
+  index: -1
+img_5
+  rotate: false
+  xy: 2, 125
+  size: 306, 289
+  orig: 308, 291
+  offset: 1, 1
+  index: -1
+img_6
+  rotate: true
+  xy: 190, 12
+  size: 111, 162
+  orig: 113, 164
+  offset: 1, 1
+  index: -1
+img_7
+  rotate: true
+  xy: 798, 86
+  size: 39, 50
+  orig: 39, 50
+  offset: 0, 0
+  index: -1
+img_8
+  rotate: true
+  xy: 877, 105
+  size: 54, 112
+  orig: 54, 112
+  offset: 0, 0
+  index: -1
+img_9
+  rotate: false
+  xy: 662, 77
+  size: 134, 167
+  orig: 136, 169
+  offset: 1, 1
+  index: -1

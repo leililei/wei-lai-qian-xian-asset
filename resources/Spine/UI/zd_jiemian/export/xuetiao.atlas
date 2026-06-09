@@ -1,0 +1,216 @@
+
+xuetiao.png
+size: 932,252
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+pic/xuechao/hong_add/00000
+  rotate: false
+  xy: 2, 202
+  size: 308, 23
+  orig: 310, 24
+  offset: 2, 1
+  index: -1
+pic/xuechao/hong_add/00001
+  rotate: false
+  xy: 312, 227
+  size: 308, 23
+  orig: 310, 24
+  offset: 2, 1
+  index: -1
+pic/xuechao/hong_add/00002
+  rotate: false
+  xy: 2, 177
+  size: 308, 23
+  orig: 310, 24
+  offset: 2, 1
+  index: -1
+pic/xuechao/hong_add/00003
+  rotate: false
+  xy: 312, 202
+  size: 308, 23
+  orig: 310, 24
+  offset: 2, 1
+  index: -1
+pic/xuechao/hong_add/00004
+  rotate: false
+  xy: 622, 227
+  size: 308, 23
+  orig: 310, 24
+  offset: 2, 1
+  index: -1
+pic/xuechao/hong_add/00005
+  rotate: false
+  xy: 2, 152
+  size: 308, 23
+  orig: 310, 24
+  offset: 2, 1
+  index: -1
+pic/xuechao/hong_add/00006
+  rotate: false
+  xy: 312, 177
+  size: 308, 23
+  orig: 310, 24
+  offset: 2, 1
+  index: -1
+pic/xuechao/hong_add/00007
+  rotate: false
+  xy: 622, 202
+  size: 308, 23
+  orig: 310, 24
+  offset: 2, 1
+  index: -1
+pic/xuechao/hong_add/00008
+  rotate: false
+  xy: 2, 127
+  size: 308, 23
+  orig: 310, 24
+  offset: 2, 1
+  index: -1
+pic/xuechao/hong_add/00009
+  rotate: false
+  xy: 312, 152
+  size: 308, 23
+  orig: 310, 24
+  offset: 2, 1
+  index: -1
+pic/xuechao/hong_add/00010
+  rotate: false
+  xy: 622, 177
+  size: 308, 23
+  orig: 310, 24
+  offset: 2, 1
+  index: -1
+pic/xuechao/hong_add/00011
+  rotate: false
+  xy: 2, 102
+  size: 308, 23
+  orig: 310, 24
+  offset: 2, 1
+  index: -1
+pic/xuechao/hong_add/00012
+  rotate: false
+  xy: 312, 127
+  size: 308, 23
+  orig: 310, 24
+  offset: 2, 1
+  index: -1
+pic/xuechao/hong_add/00013
+  rotate: false
+  xy: 622, 152
+  size: 308, 23
+  orig: 310, 24
+  offset: 2, 1
+  index: -1
+pic/xuechao/hong_add/00014
+  rotate: false
+  xy: 2, 77
+  size: 308, 23
+  orig: 310, 24
+  offset: 2, 1
+  index: -1
+pic/xuechao/lan_add/00000
+  rotate: false
+  xy: 312, 102
+  size: 308, 23
+  orig: 310, 24
+  offset: 0, 1
+  index: -1
+pic/xuechao/lan_add/00001
+  rotate: false
+  xy: 622, 127
+  size: 308, 23
+  orig: 310, 24
+  offset: 0, 1
+  index: -1
+pic/xuechao/lan_add/00002
+  rotate: false
+  xy: 2, 52
+  size: 308, 23
+  orig: 310, 24
+  offset: 0, 1
+  index: -1
+pic/xuechao/lan_add/00003
+  rotate: false
+  xy: 312, 77
+  size: 308, 23
+  orig: 310, 24
+  offset: 0, 1
+  index: -1
+pic/xuechao/lan_add/00004
+  rotate: false
+  xy: 622, 102
+  size: 308, 23
+  orig: 310, 24
+  offset: 0, 1
+  index: -1
+pic/xuechao/lan_add/00005
+  rotate: false
+  xy: 2, 27
+  size: 308, 23
+  orig: 310, 24
+  offset: 0, 1
+  index: -1
+pic/xuechao/lan_add/00006
+  rotate: false
+  xy: 312, 52
+  size: 308, 23
+  orig: 310, 24
+  offset: 0, 1
+  index: -1
+pic/xuechao/lan_add/00007
+  rotate: false
+  xy: 622, 77
+  size: 308, 23
+  orig: 310, 24
+  offset: 0, 1
+  index: -1
+pic/xuechao/lan_add/00008
+  rotate: false
+  xy: 2, 2
+  size: 308, 23
+  orig: 310, 24
+  offset: 0, 1
+  index: -1
+pic/xuechao/lan_add/00009
+  rotate: false
+  xy: 312, 27
+  size: 308, 23
+  orig: 310, 24
+  offset: 0, 1
+  index: -1
+pic/xuechao/lan_add/00010
+  rotate: false
+  xy: 622, 52
+  size: 308, 23
+  orig: 310, 24
+  offset: 0, 1
+  index: -1
+pic/xuechao/lan_add/00011
+  rotate: false
+  xy: 312, 2
+  size: 308, 23
+  orig: 310, 24
+  offset: 0, 1
+  index: -1
+pic/xuechao/lan_add/00012
+  rotate: false
+  xy: 622, 27
+  size: 308, 23
+  orig: 310, 24
+  offset: 0, 1
+  index: -1
+pic/xuechao/lan_add/00013
+  rotate: false
+  xy: 622, 2
+  size: 308, 23
+  orig: 310, 24
+  offset: 0, 1
+  index: -1
+pic/xuechao/lan_add/00014
+  rotate: false
+  xy: 2, 227
+  size: 308, 23
+  orig: 310, 24
+  offset: 0, 1
+  index: -1

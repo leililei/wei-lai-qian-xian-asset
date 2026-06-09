@@ -1,0 +1,111 @@
+
+dj_pinzhikuang.png
+size: 680,400
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+00000
+  rotate: false
+  xy: 536, 136
+  size: 133, 130
+  orig: 152, 154
+  offset: 9, 14
+  index: -1
+00001
+  rotate: false
+  xy: 536, 2
+  size: 132, 132
+  orig: 152, 154
+  offset: 9, 13
+  index: -1
+00002
+  rotate: true
+  xy: 135, 5
+  size: 131, 132
+  orig: 152, 154
+  offset: 10, 13
+  index: -1
+00003
+  rotate: true
+  xy: 2, 269
+  size: 128, 134
+  orig: 152, 154
+  offset: 12, 12
+  index: -1
+00004
+  rotate: true
+  xy: 138, 269
+  size: 128, 134
+  orig: 152, 154
+  offset: 12, 12
+  index: -1
+00005
+  rotate: true
+  xy: 274, 269
+  size: 128, 134
+  orig: 152, 154
+  offset: 12, 12
+  index: -1
+00006
+  rotate: true
+  xy: 410, 269
+  size: 128, 133
+  orig: 152, 154
+  offset: 12, 13
+  index: -1
+00007
+  rotate: true
+  xy: 545, 268
+  size: 129, 132
+  orig: 152, 154
+  offset: 11, 13
+  index: -1
+00008
+  rotate: true
+  xy: 2, 6
+  size: 130, 131
+  orig: 152, 154
+  offset: 10, 13
+  index: -1
+00009
+  rotate: true
+  xy: 269, 5
+  size: 131, 132
+  orig: 152, 154
+  offset: 9, 12
+  index: -1
+00010
+  rotate: false
+  xy: 403, 4
+  size: 131, 132
+  orig: 152, 154
+  offset: 9, 12
+  index: -1
+00011
+  rotate: false
+  xy: 2, 138
+  size: 131, 129
+  orig: 152, 154
+  offset: 9, 14
+  index: -1
+00012
+  rotate: false
+  xy: 135, 138
+  size: 131, 129
+  orig: 152, 154
+  offset: 9, 14
+  index: -1
+00013
+  rotate: false
+  xy: 268, 138
+  size: 132, 129
+  orig: 152, 154
+  offset: 9, 14
+  index: -1
+00014
+  rotate: false
+  xy: 402, 138
+  size: 132, 129
+  orig: 152, 154
+  offset: 9, 14
+  index: -1

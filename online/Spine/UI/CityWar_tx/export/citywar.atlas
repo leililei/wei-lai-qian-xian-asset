@@ -1,0 +1,201 @@
+
+citywar.png
+size: 1012,928
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+burn/00001
+  rotate: false
+  xy: 581, 2
+  size: 287, 214
+  orig: 388, 370
+  offset: 45, 38
+  index: -1
+burn/00002
+  rotate: false
+  xy: 2, 6
+  size: 288, 215
+  orig: 388, 370
+  offset: 44, 38
+  index: -1
+burn/00003
+  rotate: false
+  xy: 591, 218
+  size: 291, 217
+  orig: 388, 370
+  offset: 43, 38
+  index: -1
+burn/00004
+  rotate: false
+  xy: 2, 223
+  size: 291, 218
+  orig: 388, 370
+  offset: 43, 38
+  index: -1
+burn/00005
+  rotate: false
+  xy: 297, 227
+  size: 292, 220
+  orig: 388, 370
+  offset: 43, 38
+  index: -1
+burn/00006
+  rotate: false
+  xy: 326, 449
+  size: 294, 223
+  orig: 388, 370
+  offset: 42, 38
+  index: -1
+burn/00007
+  rotate: false
+  xy: 2, 443
+  size: 293, 222
+  orig: 388, 370
+  offset: 42, 38
+  index: -1
+burn/00008
+  rotate: false
+  xy: 295, 3
+  size: 284, 222
+  orig: 388, 370
+  offset: 52, 39
+  index: -1
+surround/00000
+  rotate: false
+  xy: 326, 674
+  size: 317, 250
+  orig: 424, 386
+  offset: 43, 69
+  index: -1
+surround/00001
+  rotate: false
+  xy: 2, 667
+  size: 322, 257
+  orig: 424, 386
+  offset: 38, 62
+  index: -1
+surround/00002
+  rotate: false
+  xy: 645, 675
+  size: 316, 249
+  orig: 424, 386
+  offset: 43, 69
+  index: -1
+surround/00003
+  rotate: false
+  xy: 645, 437
+  size: 300, 236
+  orig: 424, 386
+  offset: 51, 81
+  index: -1
+surround/00008
+  rotate: true
+  xy: 870, 31
+  size: 170, 140
+  orig: 424, 386
+  offset: 106, 171
+  index: -1
+surround/00014
+  rotate: true
+  xy: 884, 203
+  size: 232, 114
+  orig: 424, 386
+  offset: 84, 169
+  index: -1
+
+citywar2.png
+size: 796,732
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+burn/00000
+  rotate: false
+  xy: 2, 248
+  size: 283, 213
+  orig: 388, 370
+  offset: 52, 38
+  index: -1
+burn/00009
+  rotate: false
+  xy: 2, 28
+  size: 280, 218
+  orig: 388, 370
+  offset: 53, 39
+  index: -1
+burn/00010
+  rotate: false
+  xy: 284, 2
+  size: 284, 216
+  orig: 388, 370
+  offset: 53, 39
+  index: -1
+burn/00011
+  rotate: false
+  xy: 287, 220
+  size: 285, 213
+  orig: 388, 370
+  offset: 52, 39
+  index: -1
+surround/00004
+  rotate: true
+  xy: 574, 75
+  size: 276, 219
+  orig: 424, 386
+  offset: 63, 99
+  index: -1
+surround/00005
+  rotate: true
+  xy: 584, 353
+  size: 248, 195
+  orig: 424, 386
+  offset: 75, 121
+  index: -1
+surround/00006
+  rotate: false
+  xy: 364, 435
+  size: 218, 172
+  orig: 424, 386
+  offset: 86, 143
+  index: -1
+surround/00007
+  rotate: false
+  xy: 171, 463
+  size: 191, 154
+  orig: 424, 386
+  offset: 97, 159
+  index: -1
+surround/00009
+  rotate: false
+  xy: 2, 490
+  size: 167, 131
+  orig: 424, 386
+  offset: 111, 178
+  index: -1
+surround/00010
+  rotate: false
+  xy: 615, 603
+  size: 173, 127
+  orig: 424, 386
+  offset: 113, 181
+  index: -1
+surround/00011
+  rotate: false
+  xy: 425, 609
+  size: 188, 121
+  orig: 424, 386
+  offset: 106, 181
+  index: -1
+surround/00012
+  rotate: false
+  xy: 221, 619
+  size: 202, 111
+  orig: 424, 386
+  offset: 99, 177
+  index: -1
+surround/00013
+  rotate: false
+  xy: 2, 623
+  size: 217, 107
+  orig: 424, 386
+  offset: 91, 173
+  index: -1

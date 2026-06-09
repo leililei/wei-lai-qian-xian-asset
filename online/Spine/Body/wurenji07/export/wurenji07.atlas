@@ -1,0 +1,41 @@
+
+wurenji07.png
+size: 528,284
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+00
+  rotate: true
+  xy: 2, 10
+  size: 269, 240
+  orig: 269, 240
+  offset: 0, 0
+  index: -1
+02
+  rotate: false
+  xy: 430, 115
+  size: 71, 164
+  orig: 71, 164
+  offset: 0, 0
+  index: -1
+04
+  rotate: false
+  xy: 503, 246
+  size: 20, 33
+  orig: 22, 35
+  offset: 1, 1
+  index: -1
+05
+  rotate: false
+  xy: 244, 95
+  size: 184, 184
+  orig: 184, 184
+  offset: 0, 0
+  index: -1
+yingzi
+  rotate: false
+  xy: 244, 2
+  size: 276, 91
+  orig: 297, 98
+  offset: 10, 4
+  index: -1

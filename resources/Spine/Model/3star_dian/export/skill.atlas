@@ -1,0 +1,160 @@
+
+skill.png
+size: 812,528
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+0000
+  rotate: false
+  xy: 203, 56
+  size: 72, 33
+  orig: 76, 34
+  offset: 2, 1
+  index: -1
+skill1/00000
+  rotate: false
+  xy: 226, 167
+  size: 68, 171
+  orig: 800, 800
+  offset: 364, 251
+  index: -1
+skill1/00003
+  rotate: false
+  xy: 728, 25
+  size: 75, 157
+  orig: 800, 800
+  offset: 365, 251
+  index: -1
+skill1/00006
+  rotate: false
+  xy: 415, 30
+  size: 93, 156
+  orig: 800, 800
+  offset: 373, 252
+  index: -1
+skill1/00009
+  rotate: false
+  xy: 510, 27
+  size: 77, 165
+  orig: 800, 800
+  offset: 409, 250
+  index: -1
+skill1/00012
+  rotate: false
+  xy: 296, 192
+  size: 118, 165
+  orig: 800, 800
+  offset: 406, 247
+  index: -1
+skill1/00015
+  rotate: false
+  xy: 507, 194
+  size: 119, 164
+  orig: 800, 800
+  offset: 405, 247
+  index: -1
+skill1/00018
+  rotate: false
+  xy: 622, 361
+  size: 121, 164
+  orig: 800, 800
+  offset: 405, 247
+  index: -1
+skill1/00021
+  rotate: false
+  xy: 497, 360
+  size: 123, 165
+  orig: 800, 800
+  offset: 405, 247
+  index: -1
+skill1/00023
+  rotate: false
+  xy: 296, 26
+  size: 117, 164
+  orig: 800, 800
+  offset: 405, 247
+  index: -1
+skill1/00025
+  rotate: false
+  xy: 628, 195
+  size: 111, 164
+  orig: 800, 800
+  offset: 405, 247
+  index: -1
+skill1/00033
+  rotate: false
+  xy: 416, 188
+  size: 89, 169
+  orig: 800, 800
+  offset: 404, 246
+  index: -1
+skill1/00036
+  rotate: false
+  xy: 589, 25
+  size: 67, 167
+  orig: 800, 800
+  offset: 373, 252
+  index: -1
+skill1/00039
+  rotate: false
+  xy: 745, 356
+  size: 65, 169
+  orig: 800, 800
+  offset: 367, 251
+  index: -1
+skill1/00042
+  rotate: false
+  xy: 741, 184
+  size: 69, 170
+  orig: 800, 800
+  offset: 363, 251
+  index: -1
+skill1/00045
+  rotate: false
+  xy: 658, 22
+  size: 68, 171
+  orig: 800, 800
+  offset: 364, 251
+  index: -1
+skill1_effect/skill1_gunfire/0
+  rotate: true
+  xy: 226, 91
+  size: 74, 68
+  orig: 76, 70
+  offset: 1, 1
+  index: -1
+skill1_effect/skill1_gunfire/3
+  rotate: false
+  xy: 203, 17
+  size: 42, 37
+  orig: 44, 39
+  offset: 1, 1
+  index: -1
+skill1_effect/skill1_mingzhong/00000
+  rotate: false
+  xy: 2, 2
+  size: 199, 134
+  orig: 403, 254
+  offset: 50, 60
+  index: -1
+skill1_effect/skill1_mingzhong/00001
+  rotate: false
+  xy: 2, 340
+  size: 248, 185
+  orig: 403, 254
+  offset: 42, 30
+  index: -1
+skill1_effect/skill1_mingzhong/00002
+  rotate: false
+  xy: 2, 138
+  size: 222, 200
+  orig: 403, 254
+  offset: 76, 17
+  index: -1
+skill1_effect/skill1_mingzhong/00003
+  rotate: false
+  xy: 252, 359
+  size: 243, 166
+  orig: 403, 254
+  offset: 82, 45
+  index: -1

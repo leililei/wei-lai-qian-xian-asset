@@ -1,0 +1,41 @@
+
+zhanche10_show.png
+size: 708,564
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+che
+  rotate: false
+  xy: 2, 197
+  size: 566, 362
+  orig: 568, 364
+  offset: 1, 1
+  index: -1
+l1
+  rotate: false
+  xy: 570, 397
+  size: 125, 162
+  orig: 125, 162
+  offset: 0, 0
+  index: -1
+l2
+  rotate: false
+  xy: 570, 249
+  size: 135, 146
+  orig: 136, 146
+  offset: 0, 0
+  index: -1
+l3
+  rotate: false
+  xy: 598, 100
+  size: 91, 147
+  orig: 93, 149
+  offset: 1, 1
+  index: -1
+yy
+  rotate: false
+  xy: 2, 2
+  size: 594, 193
+  orig: 612, 222
+  offset: 15, 13
+  index: -1

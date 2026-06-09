@@ -1,0 +1,90 @@
+
+bx_shexian.png
+size: 988,332
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+img/shexian/00000
+  rotate: true
+  xy: 2, 164
+  size: 166, 163
+  orig: 194, 188
+  offset: 11, 18
+  index: -1
+img/shexian/00001
+  rotate: true
+  xy: 331, 166
+  size: 164, 163
+  orig: 194, 188
+  offset: 11, 18
+  index: -1
+img/shexian/00002
+  rotate: false
+  xy: 496, 168
+  size: 162, 162
+  orig: 194, 188
+  offset: 13, 18
+  index: -1
+img/shexian/00003
+  rotate: true
+  xy: 826, 4
+  size: 164, 156
+  orig: 194, 188
+  offset: 11, 18
+  index: -1
+img/shexian/00004
+  rotate: false
+  xy: 825, 170
+  size: 161, 160
+  orig: 194, 188
+  offset: 12, 18
+  index: -1
+img/shexian/00005
+  rotate: false
+  xy: 665, 5
+  size: 159, 163
+  orig: 194, 188
+  offset: 15, 18
+  index: -1
+img/shexian/00006
+  rotate: true
+  xy: 660, 170
+  size: 160, 163
+  orig: 194, 188
+  offset: 15, 18
+  index: -1
+img/shexian/00007
+  rotate: true
+  xy: 337, 3
+  size: 161, 164
+  orig: 194, 188
+  offset: 15, 18
+  index: -1
+img/shexian/00008
+  rotate: true
+  xy: 2, 2
+  size: 160, 166
+  orig: 194, 188
+  offset: 15, 18
+  index: -1
+img/shexian/00009
+  rotate: false
+  xy: 503, 2
+  size: 160, 164
+  orig: 194, 188
+  offset: 15, 18
+  index: -1
+img/shexian/00010
+  rotate: true
+  xy: 170, 2
+  size: 160, 165
+  orig: 194, 188
+  offset: 15, 18
+  index: -1
+img/shexian/00011
+  rotate: false
+  xy: 167, 164
+  size: 162, 166
+  orig: 194, 188
+  offset: 14, 18
+  index: -1

@@ -1,0 +1,62 @@
+
+skill2_5.png
+size: 336,544
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+attack_effect/attack1nor/00000
+  rotate: true
+  xy: 2, 2
+  size: 123, 115
+  orig: 258, 149
+  offset: 79, 13
+  index: -1
+attack_effect/attack1nor/00001
+  rotate: false
+  xy: 119, 3
+  size: 187, 122
+  orig: 258, 149
+  offset: 40, 12
+  index: -1
+attack_effect/attack1nor/00002
+  rotate: false
+  xy: 2, 128
+  size: 220, 115
+  orig: 258, 149
+  offset: 29, 16
+  index: -1
+attack_effect/attack1nor/00003
+  rotate: true
+  xy: 228, 321
+  size: 220, 106
+  orig: 258, 149
+  offset: 29, 22
+  index: -1
+attack_effect/attack1nor/00004
+  rotate: false
+  xy: 2, 345
+  size: 222, 99
+  orig: 258, 149
+  offset: 28, 25
+  index: -1
+attack_effect/attack1nor/00005
+  rotate: false
+  xy: 2, 245
+  size: 222, 98
+  orig: 258, 149
+  offset: 28, 25
+  index: -1
+attack_effect/attack1nor/00007
+  rotate: false
+  xy: 2, 446
+  size: 224, 95
+  orig: 258, 149
+  offset: 27, 25
+  index: -1
+attack_effect/attack1nor/00009
+  rotate: true
+  xy: 226, 127
+  size: 192, 83
+  orig: 258, 149
+  offset: 37, 34
+  index: -1

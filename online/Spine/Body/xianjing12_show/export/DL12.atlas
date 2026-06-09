@@ -1,0 +1,48 @@
+
+DL12.png
+size: 436,320
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+DL12
+  rotate: false
+  xy: 2, 146
+  size: 292, 172
+  orig: 720, 720
+  offset: 212, 113
+  index: -1
+images/00000
+  rotate: false
+  xy: 205, 3
+  size: 111, 104
+  orig: 720, 720
+  offset: 276, 205
+  index: -1
+images/00001
+  rotate: false
+  xy: 296, 216
+  size: 135, 102
+  orig: 720, 720
+  offset: 284, 182
+  index: -1
+images/00002
+  rotate: false
+  xy: 296, 109
+  size: 124, 105
+  orig: 720, 720
+  offset: 346, 184
+  index: -1
+images/00003
+  rotate: true
+  xy: 318, 2
+  size: 105, 96
+  orig: 720, 720
+  offset: 362, 213
+  index: -1
+images/12_00000
+  rotate: false
+  xy: 2, 55
+  size: 201, 89
+  orig: 720, 720
+  offset: 273, 176
+  index: -1

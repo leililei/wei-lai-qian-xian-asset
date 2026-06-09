@@ -1,0 +1,62 @@
+
+skill1_bd.png
+size: 1404,192
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+effect/attack/lyjy_attack_hit1/lyjy_attack_hit1_00000
+  rotate: true
+  xy: 1098, 30
+  size: 160, 157
+  orig: 204, 204
+  offset: 22, 24
+  index: -1
+effect/attack/lyjy_attack_hit1/lyjy_attack_hit1_00001
+  rotate: false
+  xy: 2, 2
+  size: 187, 188
+  orig: 204, 204
+  offset: 10, 8
+  index: -1
+effect/attack/lyjy_attack_hit1/lyjy_attack_hit1_00002
+  rotate: false
+  xy: 191, 2
+  size: 187, 188
+  orig: 204, 204
+  offset: 10, 8
+  index: -1
+effect/attack/lyjy_attack_hit1/lyjy_attack_hit1_00003
+  rotate: true
+  xy: 380, 4
+  size: 186, 185
+  orig: 204, 204
+  offset: 10, 10
+  index: -1
+effect/attack/lyjy_attack_hit1/lyjy_attack_hit1_00005
+  rotate: false
+  xy: 567, 7
+  size: 182, 183
+  orig: 204, 204
+  offset: 12, 11
+  index: -1
+effect/attack/lyjy_attack_hit1/lyjy_attack_hit1_00007
+  rotate: false
+  xy: 751, 13
+  size: 176, 177
+  orig: 204, 204
+  offset: 15, 14
+  index: -1
+effect/attack/lyjy_attack_hit1/lyjy_attack_hit1_00009
+  rotate: true
+  xy: 929, 15
+  size: 175, 167
+  orig: 204, 204
+  offset: 11, 19
+  index: -1
+effect/attack/lyjy_attack_hit1/lyjy_attack_hit1_00011
+  rotate: false
+  xy: 1257, 46
+  size: 143, 144
+  orig: 204, 204
+  offset: 31, 30
+  index: -1

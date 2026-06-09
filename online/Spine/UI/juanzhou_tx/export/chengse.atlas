@@ -1,0 +1,90 @@
+
+chengse.png
+size: 960,336
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+chengse/00000
+  rotate: false
+  xy: 812, 10
+  size: 143, 157
+  orig: 300, 300
+  offset: 68, 72
+  index: -1
+chengse/00001
+  rotate: true
+  xy: 351, 10
+  size: 148, 163
+  orig: 300, 300
+  offset: 68, 70
+  index: -1
+chengse/00002
+  rotate: false
+  xy: 773, 169
+  size: 149, 165
+  orig: 300, 300
+  offset: 70, 70
+  index: -1
+chengse/00003
+  rotate: false
+  xy: 622, 168
+  size: 149, 166
+  orig: 300, 300
+  offset: 73, 70
+  index: -1
+chengse/00004
+  rotate: true
+  xy: 180, 13
+  size: 145, 169
+  orig: 300, 300
+  offset: 77, 69
+  index: -1
+chengse/00005
+  rotate: false
+  xy: 317, 160
+  size: 149, 174
+  orig: 300, 300
+  offset: 78, 66
+  index: -1
+chengse/00006
+  rotate: true
+  xy: 2, 2
+  size: 155, 176
+  orig: 300, 300
+  offset: 77, 64
+  index: -1
+chengse/00007
+  rotate: false
+  xy: 2, 159
+  size: 158, 175
+  orig: 300, 300
+  offset: 78, 65
+  index: -1
+chengse/00008
+  rotate: false
+  xy: 162, 160
+  size: 153, 174
+  orig: 300, 300
+  offset: 80, 64
+  index: -1
+chengse/00009
+  rotate: false
+  xy: 468, 163
+  size: 152, 171
+  orig: 300, 300
+  offset: 77, 64
+  index: -1
+chengse/00010
+  rotate: false
+  xy: 661, 3
+  size: 149, 163
+  orig: 300, 300
+  offset: 73, 67
+  index: -1
+chengse/00011
+  rotate: false
+  xy: 516, 3
+  size: 143, 158
+  orig: 300, 300
+  offset: 70, 71
+  index: -1

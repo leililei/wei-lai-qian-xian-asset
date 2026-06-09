@@ -1,0 +1,90 @@
+
+dj_tx.png
+size: 184,524
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+00000
+  rotate: false
+  xy: 2, 180
+  size: 92, 89
+  orig: 100, 102
+  offset: 0, 2
+  index: -1
+00001
+  rotate: false
+  xy: 2, 434
+  size: 94, 88
+  orig: 100, 102
+  offset: 0, 5
+  index: -1
+00002
+  rotate: false
+  xy: 2, 271
+  size: 93, 79
+  orig: 100, 102
+  offset: 2, 6
+  index: -1
+00003
+  rotate: false
+  xy: 2, 352
+  size: 94, 80
+  orig: 100, 102
+  offset: 1, 6
+  index: -1
+00004
+  rotate: true
+  xy: 96, 170
+  size: 90, 86
+  orig: 100, 102
+  offset: 2, 7
+  index: -1
+00005
+  rotate: true
+  xy: 96, 81
+  size: 87, 86
+  orig: 100, 102
+  offset: 4, 6
+  index: -1
+00006
+  rotate: false
+  xy: 98, 345
+  size: 84, 86
+  orig: 100, 102
+  offset: 6, 7
+  index: -1
+00007
+  rotate: true
+  xy: 97, 262
+  size: 81, 84
+  orig: 100, 102
+  offset: 7, 7
+  index: -1
+00008
+  rotate: true
+  xy: 87, 2
+  size: 77, 82
+  orig: 100, 102
+  offset: 5, 8
+  index: -1
+00009
+  rotate: true
+  xy: 2, 11
+  size: 78, 83
+  orig: 100, 102
+  offset: 3, 7
+  index: -1
+00010
+  rotate: false
+  xy: 98, 433
+  size: 84, 89
+  orig: 100, 102
+  offset: 0, 2
+  index: -1
+00011
+  rotate: true
+  xy: 2, 91
+  size: 87, 92
+  orig: 100, 102
+  offset: 0, 2
+  index: -1

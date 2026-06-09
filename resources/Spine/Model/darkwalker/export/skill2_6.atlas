@@ -1,0 +1,76 @@
+
+skill2_6.png
+size: 1224,220
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+eff/pinmu/00001
+  rotate: false
+  xy: 124, 2
+  size: 120, 216
+  orig: 320, 320
+  offset: 100, 52
+  index: -1
+eff/pinmu/00002
+  rotate: false
+  xy: 246, 2
+  size: 120, 216
+  orig: 320, 320
+  offset: 100, 52
+  index: -1
+eff/pinmu/00003
+  rotate: false
+  xy: 368, 2
+  size: 120, 216
+  orig: 320, 320
+  offset: 100, 52
+  index: -1
+eff/pinmu/00004
+  rotate: false
+  xy: 490, 2
+  size: 120, 216
+  orig: 320, 320
+  offset: 100, 52
+  index: -1
+eff/pinmu/00005
+  rotate: false
+  xy: 612, 2
+  size: 120, 216
+  orig: 320, 320
+  offset: 100, 52
+  index: -1
+eff/pinmu/00006
+  rotate: false
+  xy: 734, 2
+  size: 120, 216
+  orig: 320, 320
+  offset: 100, 52
+  index: -1
+eff/pinmu/00007
+  rotate: false
+  xy: 856, 2
+  size: 120, 216
+  orig: 320, 320
+  offset: 100, 52
+  index: -1
+eff/pinmu/00008
+  rotate: false
+  xy: 978, 2
+  size: 120, 216
+  orig: 320, 320
+  offset: 100, 52
+  index: -1
+eff/pinmu/00009
+  rotate: false
+  xy: 1100, 2
+  size: 120, 216
+  orig: 320, 320
+  offset: 100, 52
+  index: -1
+eff/pinmu/00010
+  rotate: false
+  xy: 2, 2
+  size: 120, 216
+  orig: 320, 320
+  offset: 100, 52
+  index: -1

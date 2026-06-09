@@ -1,0 +1,202 @@
+
+skill2.png
+size: 1688,532
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+0000
+  rotate: false
+  xy: 2, 7
+  size: 72, 33
+  orig: 76, 34
+  offset: 2, 1
+  index: -1
+effect/00000
+  rotate: false
+  xy: 2, 42
+  size: 177, 66
+  orig: 320, 160
+  offset: 60, 47
+  index: -1
+skill2/00000
+  rotate: true
+  xy: 570, 5
+  size: 143, 207
+  orig: 808, 808
+  offset: 344, 259
+  index: -1
+skill2/00001
+  rotate: true
+  xy: 1480, 241
+  size: 140, 204
+  orig: 808, 808
+  offset: 347, 259
+  index: -1
+skill2/00002
+  rotate: true
+  xy: 1292, 383
+  size: 146, 201
+  orig: 808, 808
+  offset: 341, 259
+  index: -1
+skill2/00003
+  rotate: true
+  xy: 1280, 208
+  size: 150, 198
+  orig: 808, 808
+  offset: 337, 259
+  index: -1
+skill2/00004
+  rotate: false
+  xy: 1358, 5
+  size: 146, 201
+  orig: 808, 808
+  offset: 341, 259
+  index: -1
+skill2/00005
+  rotate: true
+  xy: 975, 25
+  size: 148, 203
+  orig: 808, 808
+  offset: 339, 259
+  index: -1
+skill2/00006
+  rotate: true
+  xy: 930, 175
+  size: 178, 175
+  orig: 808, 808
+  offset: 309, 259
+  index: -1
+skill2/00007
+  rotate: true
+  xy: 1107, 178
+  size: 175, 171
+  orig: 808, 808
+  offset: 312, 259
+  index: -1
+skill2/00009
+  rotate: false
+  xy: 1180, 7
+  size: 176, 169
+  orig: 808, 808
+  offset: 311, 259
+  index: -1
+skill2/00011
+  rotate: false
+  xy: 1114, 360
+  size: 176, 169
+  orig: 808, 808
+  offset: 311, 259
+  index: -1
+skill2/00021
+  rotate: true
+  xy: 750, 167
+  size: 180, 178
+  orig: 808, 808
+  offset: 376, 258
+  index: -1
+skill2/00022
+  rotate: true
+  xy: 2, 317
+  size: 212, 181
+  orig: 808, 808
+  offset: 376, 258
+  index: -1
+skill2/00023
+  rotate: true
+  xy: 928, 355
+  size: 174, 184
+  orig: 808, 808
+  offset: 374, 258
+  index: -1
+skill2/00024
+  rotate: true
+  xy: 382, 141
+  size: 190, 186
+  orig: 808, 808
+  offset: 374, 258
+  index: -1
+skill2/00025
+  rotate: true
+  xy: 2, 110
+  size: 205, 186
+  orig: 808, 808
+  offset: 376, 258
+  index: -1
+skill2/00026
+  rotate: false
+  xy: 746, 349
+  size: 180, 180
+  orig: 808, 808
+  offset: 372, 258
+  index: -1
+skill2/00027
+  rotate: true
+  xy: 1495, 388
+  size: 141, 185
+  orig: 808, 808
+  offset: 376, 258
+  index: -1
+skill2/00028
+  rotate: false
+  xy: 1506, 53
+  size: 153, 186
+  orig: 808, 808
+  offset: 355, 259
+  index: -1
+skill2/00029
+  rotate: false
+  xy: 570, 150
+  size: 178, 185
+  orig: 808, 808
+  offset: 316, 257
+  index: -1
+skill2/00034
+  rotate: true
+  xy: 247, 2
+  size: 132, 214
+  orig: 808, 808
+  offset: 354, 260
+  index: -1
+skill2/00036
+  rotate: false
+  xy: 376, 333
+  size: 183, 196
+  orig: 808, 808
+  offset: 359, 255
+  index: -1
+skill2/00037
+  rotate: false
+  xy: 185, 331
+  size: 189, 198
+  orig: 808, 808
+  offset: 359, 255
+  index: -1
+skill2/00039
+  rotate: false
+  xy: 190, 136
+  size: 190, 193
+  orig: 808, 808
+  offset: 357, 255
+  index: -1
+skill2/00041
+  rotate: false
+  xy: 561, 337
+  size: 183, 192
+  orig: 808, 808
+  offset: 362, 254
+  index: -1
+skill2/00042
+  rotate: true
+  xy: 779, 4
+  size: 161, 194
+  orig: 808, 808
+  offset: 361, 255
+  index: -1
+tex_4
+  rotate: true
+  xy: 181, 28
+  size: 80, 64
+  orig: 80, 80
+  offset: 0, 16
+  index: -1

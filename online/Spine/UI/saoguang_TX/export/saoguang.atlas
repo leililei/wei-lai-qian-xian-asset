@@ -1,0 +1,20 @@
+
+saoguang.png
+size: 148,44
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+fx_guanban1
+  rotate: false
+  xy: 106, 2
+  size: 40, 40
+  orig: 51, 51
+  offset: 6, 5
+  index: -1
+xian_00000
+  rotate: true
+  xy: 2, 16
+  size: 26, 102
+  orig: 26, 102
+  offset: 0, 0
+  index: -1

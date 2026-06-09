@@ -1,0 +1,83 @@
+
+skill1_bd.png
+size: 532,260
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+effect/guang
+  rotate: true
+  xy: 431, 158
+  size: 97, 98
+  orig: 122, 122
+  offset: 13, 11
+  index: -1
+effect/lizi01
+  rotate: false
+  xy: 328, 140
+  size: 101, 115
+  orig: 132, 141
+  offset: 17, 4
+  index: -1
+effect/lizi02
+  rotate: true
+  xy: 123, 11
+  size: 114, 112
+  orig: 132, 141
+  offset: 8, 10
+  index: -1
+effect/lizi03
+  rotate: true
+  xy: 2, 2
+  size: 123, 119
+  orig: 132, 141
+  offset: 3, 5
+  index: -1
+effect/lizi04
+  rotate: true
+  xy: 2, 127
+  size: 128, 125
+  orig: 132, 141
+  offset: 1, 3
+  index: -1
+effect/lizi05
+  rotate: false
+  xy: 228, 130
+  size: 98, 125
+  orig: 132, 141
+  offset: 24, 7
+  index: -1
+effect/xiaosan01
+  rotate: false
+  xy: 129, 128
+  size: 97, 127
+  orig: 102, 127
+  offset: 2, 0
+  index: -1
+effect/xiaosan02
+  rotate: false
+  xy: 237, 6
+  size: 98, 122
+  orig: 102, 127
+  offset: 1, 2
+  index: -1
+effect/xiaosan03
+  rotate: false
+  xy: 431, 63
+  size: 97, 93
+  orig: 102, 127
+  offset: 5, 16
+  index: -1
+effect/xiaosan04
+  rotate: false
+  xy: 420, 3
+  size: 58, 58
+  orig: 102, 127
+  offset: 21, 33
+  index: -1
+effect/yuan
+  rotate: false
+  xy: 337, 57
+  size: 81, 81
+  orig: 95, 95
+  offset: 7, 7
+  index: -1

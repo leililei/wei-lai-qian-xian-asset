@@ -1,0 +1,83 @@
+
+skill1_bd.png
+size: 1264,228
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+guangxianad_0000
+  rotate: true
+  xy: 2, 6
+  size: 218, 633
+  orig: 720, 720
+  offset: 270, 0
+  index: -1
+lizib_0001
+  rotate: false
+  xy: 637, 31
+  size: 110, 193
+  orig: 720, 720
+  offset: 293, 281
+  index: -1
+lizib_0003
+  rotate: false
+  xy: 749, 30
+  size: 104, 194
+  orig: 720, 720
+  offset: 297, 286
+  index: -1
+lizib_0005
+  rotate: false
+  xy: 855, 45
+  size: 103, 179
+  orig: 720, 720
+  offset: 297, 308
+  index: -1
+lizib_0007
+  rotate: false
+  xy: 960, 48
+  size: 96, 176
+  orig: 720, 720
+  offset: 296, 316
+  index: -1
+lizib_0009
+  rotate: true
+  xy: 1058, 131
+  size: 93, 126
+  orig: 720, 720
+  offset: 297, 372
+  index: -1
+lizib_0011
+  rotate: false
+  xy: 1058, 2
+  size: 85, 127
+  orig: 720, 720
+  offset: 305, 376
+  index: -1
+lizib_0013
+  rotate: true
+  xy: 1145, 5
+  size: 80, 115
+  orig: 720, 720
+  offset: 308, 388
+  index: -1
+lizib_0015
+  rotate: false
+  xy: 1186, 147
+  size: 63, 77
+  orig: 720, 720
+  offset: 323, 427
+  index: -1
+lizib_0017
+  rotate: false
+  xy: 1186, 87
+  size: 58, 58
+  orig: 720, 720
+  offset: 325, 433
+  index: -1
+lizib_0019
+  rotate: false
+  xy: 637, 13
+  size: 43, 16
+  orig: 720, 720
+  offset: 325, 472
+  index: -1

@@ -1,0 +1,160 @@
+
+juese_djbh.png
+size: 792,212
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+effect/00000
+  rotate: false
+  xy: 222, 7
+  size: 57, 49
+  orig: 170, 132
+  offset: 58, 37
+  index: -1
+effect/00001
+  rotate: false
+  xy: 684, 14
+  size: 89, 75
+  orig: 170, 132
+  offset: 42, 24
+  index: -1
+effect/00002
+  rotate: true
+  xy: 648, 91
+  size: 119, 101
+  orig: 170, 132
+  offset: 27, 11
+  index: -1
+effect/00003
+  rotate: true
+  xy: 420, 67
+  size: 143, 119
+  orig: 170, 132
+  offset: 15, 3
+  index: -1
+effect/00004
+  rotate: true
+  xy: 541, 71
+  size: 139, 105
+  orig: 170, 132
+  offset: 16, 9
+  index: -1
+effect/00005
+  rotate: true
+  xy: 2, 57
+  size: 153, 89
+  orig: 170, 132
+  offset: 8, 17
+  index: -1
+effect/00006
+  rotate: true
+  xy: 284, 59
+  size: 151, 75
+  orig: 170, 132
+  offset: 9, 24
+  index: -1
+effect/00007
+  rotate: true
+  xy: 93, 57
+  size: 153, 64
+  orig: 170, 132
+  offset: 8, 30
+  index: -1
+effect/00008
+  rotate: true
+  xy: 159, 57
+  size: 153, 61
+  orig: 170, 132
+  offset: 8, 34
+  index: -1
+effect/00009
+  rotate: true
+  xy: 222, 58
+  size: 152, 60
+  orig: 170, 132
+  offset: 9, 35
+  index: -1
+effect/00010
+  rotate: true
+  xy: 361, 66
+  size: 144, 57
+  orig: 170, 132
+  offset: 13, 37
+  index: -1
+effect/00011
+  rotate: false
+  xy: 357, 2
+  size: 86, 55
+  orig: 170, 132
+  offset: 39, 39
+  index: -1
+effect/00012
+  rotate: false
+  xy: 2, 2
+  size: 78, 53
+  orig: 170, 132
+  offset: 42, 42
+  index: -1
+effect/00013
+  rotate: false
+  xy: 82, 2
+  size: 78, 53
+  orig: 170, 132
+  offset: 42, 44
+  index: -1
+effect/00014
+  rotate: false
+  xy: 281, 10
+  size: 74, 46
+  orig: 170, 132
+  offset: 45, 45
+  index: -1
+effect/00015
+  rotate: false
+  xy: 445, 20
+  size: 74, 45
+  orig: 170, 132
+  offset: 46, 47
+  index: -1
+effect/00016
+  rotate: false
+  xy: 521, 20
+  size: 71, 45
+  orig: 170, 132
+  offset: 49, 48
+  index: -1
+effect/00017
+  rotate: true
+  xy: 594, 2
+  size: 67, 43
+  orig: 170, 132
+  offset: 50, 50
+  index: -1
+effect/00018
+  rotate: true
+  xy: 639, 3
+  size: 66, 43
+  orig: 170, 132
+  offset: 50, 51
+  index: -1
+effect/00019
+  rotate: true
+  xy: 751, 146
+  size: 64, 36
+  orig: 170, 132
+  offset: 50, 54
+  index: -1
+effect/00020
+  rotate: true
+  xy: 162, 3
+  size: 52, 33
+  orig: 170, 132
+  offset: 60, 57
+  index: -1
+effect/00021
+  rotate: true
+  xy: 197, 4
+  size: 51, 23
+  orig: 170, 132
+  offset: 61, 58
+  index: -1

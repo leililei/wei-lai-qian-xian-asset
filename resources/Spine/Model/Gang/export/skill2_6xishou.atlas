@@ -1,0 +1,76 @@
+
+skill2_6xishou.png
+size: 504,280
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+fx_guanban1
+  rotate: false
+  xy: 467, 241
+  size: 35, 35
+  orig: 44, 44
+  offset: 5, 4
+  index: -1
+fx_luomenz
+  rotate: false
+  xy: 338, 52
+  size: 83, 82
+  orig: 88, 88
+  offset: 3, 2
+  index: -1
+fx_quanyun
+  rotate: false
+  xy: 248, 2
+  size: 42, 42
+  orig: 42, 42
+  offset: 0, 0
+  index: -1
+fx_wl
+  rotate: false
+  xy: 248, 46
+  size: 88, 88
+  orig: 88, 88
+  offset: 0, 0
+  index: -1
+xuli/0000
+  rotate: false
+  xy: 159, 136
+  size: 155, 140
+  orig: 640, 640
+  offset: 253, 246
+  index: -1
+xuli/0001
+  rotate: false
+  xy: 2, 124
+  size: 155, 152
+  orig: 640, 640
+  offset: 247, 231
+  index: -1
+xuli/0002
+  rotate: false
+  xy: 316, 136
+  size: 149, 140
+  orig: 640, 640
+  offset: 251, 238
+  index: -1
+xuli/0003
+  rotate: false
+  xy: 2, 2
+  size: 139, 120
+  orig: 640, 640
+  offset: 257, 248
+  index: -1
+xuli/0004
+  rotate: false
+  xy: 143, 10
+  size: 103, 112
+  orig: 640, 640
+  offset: 260, 254
+  index: -1
+xuli/0005
+  rotate: false
+  xy: 423, 49
+  size: 78, 85
+  orig: 640, 640
+  offset: 280, 277
+  index: -1

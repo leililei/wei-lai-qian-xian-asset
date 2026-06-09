@@ -1,0 +1,48 @@
+
+skeleton.png
+size: 284,512
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+img/cloud/1
+  rotate: true
+  xy: 167, 33
+  size: 338, 112
+  orig: 353, 137
+  offset: 0, 11
+  index: -1
+img/cloud/2
+  rotate: true
+  xy: 100, 78
+  size: 293, 65
+  orig: 293, 67
+  offset: 0, 1
+  index: -1
+img/cloud/3
+  rotate: true
+  xy: 2, 60
+  size: 365, 96
+  orig: 365, 118
+  offset: 0, 10
+  index: -1
+img/cloud/4
+  rotate: false
+  xy: 2, 427
+  size: 240, 82
+  orig: 240, 118
+  offset: 0, 0
+  index: -1
+img/cloud/5
+  rotate: false
+  xy: 100, 373
+  size: 173, 52
+  orig: 173, 52
+  offset: 0, 0
+  index: -1
+img/cloud/6
+  rotate: false
+  xy: 2, 2
+  size: 103, 56
+  orig: 103, 58
+  offset: 0, 2
+  index: -1

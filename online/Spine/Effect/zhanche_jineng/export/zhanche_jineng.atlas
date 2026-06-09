@@ -1,0 +1,76 @@
+
+zhanche_jineng.png
+size: 1124,524
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+beijing
+  rotate: false
+  xy: 2, 2
+  size: 720, 517
+  orig: 720, 1560
+  offset: 0, 523
+  index: -1
+fx_cx
+  rotate: true
+  xy: 982, 86
+  size: 230, 75
+  orig: 241, 75
+  offset: 6, 0
+  index: -1
+fx_fsha_00000
+  rotate: false
+  xy: 724, 26
+  size: 256, 235
+  orig: 256, 235
+  offset: 0, 0
+  index: -1
+fx_guanban1
+  rotate: false
+  xy: 1059, 256
+  size: 60, 60
+  orig: 60, 60
+  offset: 0, 0
+  index: -1
+fx_lizi
+  rotate: false
+  xy: 982, 399
+  size: 120, 120
+  orig: 120, 120
+  offset: 0, 0
+  index: -1
+fx_sp
+  rotate: false
+  xy: 982, 318
+  size: 79, 79
+  orig: 96, 102
+  offset: 6, 8
+  index: -1
+fx_xiang
+  rotate: false
+  xy: 982, 23
+  size: 90, 61
+  orig: 120, 75
+  offset: 23, 7
+  index: -1
+fx_yw_00000
+  rotate: false
+  xy: 724, 263
+  size: 256, 256
+  orig: 256, 256
+  offset: 0, 0
+  index: -1
+lz_00000
+  rotate: false
+  xy: 1063, 355
+  size: 44, 42
+  orig: 50, 50
+  offset: 3, 4
+  index: -1
+suduxian_00
+  rotate: false
+  xy: 724, 8
+  size: 180, 16
+  orig: 256, 64
+  offset: 38, 24
+  index: -1

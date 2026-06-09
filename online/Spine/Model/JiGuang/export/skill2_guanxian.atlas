@@ -1,0 +1,13 @@
+
+skill2_guanxian.png
+size: 16,84
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+fx_liantiaoguang
+  rotate: false
+  xy: 2, 2
+  size: 11, 79
+  orig: 13, 85
+  offset: 1, 6
+  index: -1

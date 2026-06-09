@@ -1,0 +1,20 @@
+
+skill2_3.png
+size: 192,240
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+ef/baox
+  rotate: false
+  xy: 2, 46
+  size: 187, 191
+  orig: 256, 256
+  offset: 33, 34
+  index: -1
+ef/dd_4
+  rotate: false
+  xy: 2, 2
+  size: 42, 42
+  orig: 50, 50
+  offset: 4, 4
+  index: -1

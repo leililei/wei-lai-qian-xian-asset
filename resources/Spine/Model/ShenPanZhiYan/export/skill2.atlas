@@ -1,0 +1,300 @@
+
+skill2.png
+size: 2036,424
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+0000
+  rotate: false
+  xy: 1219, 227
+  size: 72, 33
+  orig: 76, 34
+  offset: 2, 1
+  index: -1
+skill2/10000
+  rotate: false
+  xy: 1300, 263
+  size: 105, 159
+  orig: 728, 728
+  offset: 323, 232
+  index: -1
+skill2/10001
+  rotate: false
+  xy: 1305, 103
+  size: 82, 158
+  orig: 728, 728
+  offset: 316, 232
+  index: -1
+skill2/10002
+  rotate: false
+  xy: 1219, 262
+  size: 79, 160
+  orig: 728, 728
+  offset: 306, 233
+  index: -1
+skill2/10003
+  rotate: false
+  xy: 263, 6
+  size: 88, 172
+  orig: 728, 728
+  offset: 296, 233
+  index: -1
+skill2/10004
+  rotate: false
+  xy: 1548, 125
+  size: 103, 139
+  orig: 728, 728
+  offset: 288, 233
+  index: -1
+skill2/10005
+  rotate: false
+  xy: 1653, 164
+  size: 119, 126
+  orig: 728, 728
+  offset: 285, 228
+  index: -1
+skill2/10006
+  rotate: false
+  xy: 1793, 300
+  size: 119, 122
+  orig: 728, 728
+  offset: 285, 227
+  index: -1
+skill2/10007
+  rotate: false
+  xy: 1722, 39
+  size: 119, 123
+  orig: 728, 728
+  offset: 285, 227
+  index: -1
+skill2/10008
+  rotate: false
+  xy: 1914, 301
+  size: 118, 121
+  orig: 728, 728
+  offset: 285, 228
+  index: -1
+skill2/10009
+  rotate: false
+  xy: 1914, 178
+  size: 118, 121
+  orig: 728, 728
+  offset: 285, 228
+  index: -1
+skill2/10010
+  rotate: false
+  xy: 1774, 171
+  size: 119, 123
+  orig: 728, 728
+  offset: 284, 227
+  index: -1
+skill2/10011
+  rotate: false
+  xy: 1680, 296
+  size: 111, 126
+  orig: 728, 728
+  offset: 284, 232
+  index: -1
+skill2/10012
+  rotate: true
+  xy: 1895, 69
+  size: 107, 121
+  orig: 728, 728
+  offset: 284, 232
+  index: -1
+skill2/10013
+  rotate: false
+  xy: 180, 16
+  size: 81, 140
+  orig: 728, 728
+  offset: 303, 232
+  index: -1
+skill2/10014
+  rotate: false
+  xy: 1490, 266
+  size: 75, 156
+  orig: 728, 728
+  offset: 316, 232
+  index: -1
+skill2/10015
+  rotate: false
+  xy: 1407, 266
+  size: 81, 156
+  orig: 728, 728
+  offset: 322, 232
+  index: -1
+skill2/10016
+  rotate: true
+  xy: 1382, 13
+  size: 88, 155
+  orig: 728, 728
+  offset: 320, 232
+  index: -1
+skill2/10017
+  rotate: true
+  xy: 1539, 2
+  size: 100, 157
+  orig: 728, 728
+  offset: 320, 232
+  index: -1
+skill2_effect/fazhen_add/suoxiao/00000
+  rotate: false
+  xy: 1389, 104
+  size: 157, 157
+  orig: 208, 208
+  offset: 13, 15
+  index: -1
+skill2_effect/fx_guanban1
+  rotate: false
+  xy: 1955, 16
+  size: 51, 51
+  orig: 64, 64
+  offset: 7, 6
+  index: -1
+skill2_effect/shifa_add/00000
+  rotate: false
+  xy: 1653, 109
+  size: 67, 53
+  orig: 320, 320
+  offset: 140, 248
+  index: -1
+skill2_effect/shifa_add/00001
+  rotate: false
+  xy: 226, 180
+  size: 136, 242
+  orig: 320, 320
+  offset: 112, 59
+  index: -1
+skill2_effect/shifa_add/00002
+  rotate: false
+  xy: 2, 158
+  size: 222, 264
+  orig: 320, 320
+  offset: 62, 36
+  index: -1
+skill2_effect/shifa_add/00003
+  rotate: true
+  xy: 581, 195
+  size: 227, 210
+  orig: 320, 320
+  offset: 63, 38
+  index: -1
+skill2_effect/shifa_add/00004
+  rotate: true
+  xy: 364, 183
+  size: 239, 215
+  orig: 320, 320
+  offset: 55, 37
+  index: -1
+skill2_effect/shifa_add/00005
+  rotate: false
+  xy: 886, 3
+  size: 199, 207
+  orig: 320, 320
+  offset: 74, 48
+  index: -1
+skill2_effect/shifa_add/00006
+  rotate: false
+  xy: 793, 212
+  size: 198, 210
+  orig: 320, 320
+  offset: 75, 47
+  index: -1
+skill2_effect/shifa_add/00007
+  rotate: true
+  xy: 353, 14
+  size: 164, 200
+  orig: 320, 320
+  offset: 75, 60
+  index: -1
+skill2_effect/shifa_add/00008
+  rotate: true
+  xy: 685, 31
+  size: 162, 199
+  orig: 320, 320
+  offset: 76, 63
+  index: -1
+skill2_effect/shifa_add/00009
+  rotate: false
+  xy: 993, 223
+  size: 160, 199
+  orig: 320, 320
+  offset: 77, 65
+  index: -1
+skill2_effect/shifa_add/00010
+  rotate: false
+  xy: 1087, 22
+  size: 118, 199
+  orig: 320, 320
+  offset: 116, 67
+  index: -1
+skill2_effect/shifa_add/00011
+  rotate: false
+  xy: 1207, 27
+  size: 96, 196
+  orig: 320, 320
+  offset: 121, 72
+  index: -1
+skill2_effect/shifa_add/00012
+  rotate: false
+  xy: 597, 29
+  size: 86, 164
+  orig: 320, 320
+  offset: 121, 105
+  index: -1
+skill2_effect/shoushanguang_add/00000
+  rotate: true
+  xy: 1305, 12
+  size: 89, 75
+  orig: 640, 640
+  offset: 299, 293
+  index: -1
+skill2_effect/shoushanguang_add/00001
+  rotate: true
+  xy: 1567, 292
+  size: 130, 111
+  orig: 640, 640
+  offset: 273, 318
+  index: -1
+skill2_effect/shoushanguang_add/00002
+  rotate: true
+  xy: 2, 4
+  size: 152, 147
+  orig: 640, 640
+  offset: 270, 316
+  index: -1
+skill2_effect/shoutuowei_add/00000
+  rotate: true
+  xy: 1843, 4
+  size: 63, 110
+  orig: 640, 640
+  offset: 328, 278
+  index: -1
+skill2_effect/shoutuowei_add/00001
+  rotate: false
+  xy: 1155, 225
+  size: 62, 197
+  orig: 640, 640
+  offset: 344, 173
+  index: -1
+skill2_effect/shoutuowei_add/00002
+  rotate: false
+  xy: 555, 4
+  size: 40, 177
+  orig: 640, 640
+  offset: 363, 172
+  index: -1
+skill2_effect/shoutuowei_add/00003
+  rotate: false
+  xy: 151, 4
+  size: 27, 152
+  orig: 640, 640
+  offset: 373, 172
+  index: -1
+skill2_effect/shoutuowei_add/00004
+  rotate: true
+  xy: 597, 4
+  size: 23, 115
+  orig: 640, 640
+  offset: 373, 173
+  index: -1

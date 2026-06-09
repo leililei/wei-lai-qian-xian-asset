@@ -1,0 +1,146 @@
+
+skill1_6.png
+size: 1632,196
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+tx/hero_1033_chuanci_0001
+  rotate: true
+  xy: 485, 7
+  size: 79, 359
+  orig: 360, 862
+  offset: 144, 269
+  index: -1
+tx/quan_hei
+  rotate: false
+  xy: 1088, 66
+  size: 62, 63
+  orig: 68, 68
+  offset: 3, 3
+  index: -1
+tx/s1
+  rotate: false
+  xy: 2, 4
+  size: 240, 65
+  orig: 493, 133
+  offset: 127, 34
+  index: -1
+tx/s2
+  rotate: false
+  xy: 603, 130
+  size: 238, 64
+  orig: 493, 133
+  offset: 128, 35
+  index: -1
+tx/s3
+  rotate: false
+  xy: 843, 131
+  size: 240, 63
+  orig: 493, 133
+  offset: 126, 36
+  index: -1
+tx/s4
+  rotate: false
+  xy: 1152, 67
+  size: 238, 62
+  orig: 493, 133
+  offset: 127, 36
+  index: -1
+tx/s5
+  rotate: false
+  xy: 846, 2
+  size: 240, 62
+  orig: 493, 133
+  offset: 127, 36
+  index: -1
+tx/s6
+  rotate: false
+  xy: 1392, 71
+  size: 236, 60
+  orig: 493, 133
+  offset: 129, 37
+  index: -1
+tx/s_liang (1)
+  rotate: false
+  xy: 244, 8
+  size: 239, 65
+  orig: 493, 133
+  offset: 127, 34
+  index: -1
+tx/s_liang (2)
+  rotate: false
+  xy: 1085, 131
+  size: 239, 63
+  orig: 493, 133
+  offset: 127, 36
+  index: -1
+tx/s_liang (3)
+  rotate: false
+  xy: 846, 66
+  size: 240, 63
+  orig: 493, 133
+  offset: 126, 36
+  index: -1
+tx/s_liang (4)
+  rotate: false
+  xy: 1330, 3
+  size: 238, 62
+  orig: 493, 133
+  offset: 127, 36
+  index: -1
+tx/s_liang (5)
+  rotate: false
+  xy: 1088, 2
+  size: 240, 62
+  orig: 493, 133
+  offset: 127, 36
+  index: -1
+tx/s_liang (6)
+  rotate: false
+  xy: 1326, 133
+  size: 237, 61
+  orig: 493, 133
+  offset: 128, 36
+  index: -1
+tx/san1
+  rotate: false
+  xy: 461, 88
+  size: 91, 106
+  orig: 97, 110
+  offset: 2, 2
+  index: -1
+tx/san2
+  rotate: true
+  xy: 235, 75
+  size: 119, 116
+  orig: 122, 120
+  offset: 1, 2
+  index: -1
+tx/san3
+  rotate: false
+  xy: 115, 72
+  size: 118, 122
+  orig: 122, 126
+  offset: 2, 2
+  index: -1
+tx/san4
+  rotate: false
+  xy: 2, 71
+  size: 111, 123
+  orig: 116, 126
+  offset: 4, 2
+  index: -1
+tx/san5
+  rotate: false
+  xy: 353, 84
+  size: 106, 110
+  orig: 114, 114
+  offset: 7, 2
+  index: -1
+tx/san6
+  rotate: false
+  xy: 554, 94
+  size: 47, 100
+  orig: 50, 106
+  offset: 1, 2
+  index: -1

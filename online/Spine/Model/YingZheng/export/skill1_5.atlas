@@ -1,0 +1,48 @@
+
+skill1_5.png
+size: 608,572
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+tx/chih1
+  rotate: true
+  xy: 374, 6
+  size: 120, 202
+  orig: 120, 202
+  offset: 0, 0
+  index: -1
+tx/guangyun
+  rotate: true
+  xy: 300, 128
+  size: 144, 288
+  orig: 144, 288
+  offset: 0, 0
+  index: -1
+tx/huoxin
+  rotate: false
+  xy: 218, 2
+  size: 154, 124
+  orig: 154, 124
+  offset: 0, 0
+  index: -1
+tx/psh6
+  rotate: true
+  xy: 2, 263
+  size: 305, 296
+  orig: 305, 296
+  offset: 0, 0
+  index: -1
+tx/psh8
+  rotate: false
+  xy: 300, 274
+  size: 304, 294
+  orig: 304, 294
+  offset: 0, 0
+  index: -1
+tx/yun_w1
+  rotate: true
+  xy: 2, 36
+  size: 225, 214
+  orig: 225, 214
+  offset: 0, 0
+  index: -1

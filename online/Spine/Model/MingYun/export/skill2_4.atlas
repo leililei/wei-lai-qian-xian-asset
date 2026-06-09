@@ -1,0 +1,20 @@
+
+skill2_4.png
+size: 276,172
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+TX/chilun0
+  rotate: false
+  xy: 172, 68
+  size: 99, 102
+  orig: 168, 168
+  offset: 69, 66
+  index: -1
+TX/quan
+  rotate: false
+  xy: 2, 2
+  size: 168, 168
+  orig: 168, 168
+  offset: 0, 0
+  index: -1

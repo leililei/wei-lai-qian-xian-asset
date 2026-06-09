@@ -1,0 +1,20 @@
+
+skill2_3.png
+size: 152,92
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+TX/guangyun
+  rotate: false
+  xy: 90, 28
+  size: 60, 60
+  orig: 60, 60
+  offset: 0, 0
+  index: -1
+TX/yuan
+  rotate: false
+  xy: 2, 2
+  size: 86, 86
+  orig: 86, 86
+  offset: 0, 0
+  index: -1

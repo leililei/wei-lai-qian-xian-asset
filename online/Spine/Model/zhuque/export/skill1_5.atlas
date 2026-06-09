@@ -1,0 +1,13 @@
+
+skill1_5.png
+size: 160,128
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+tx/huoxin
+  rotate: false
+  xy: 2, 2
+  size: 154, 124
+  orig: 154, 124
+  offset: 0, 0
+  index: -1

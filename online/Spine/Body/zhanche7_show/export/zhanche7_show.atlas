@@ -1,0 +1,55 @@
+
+zhanche7_show.png
+size: 708,496
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+che
+  rotate: false
+  xy: 2, 2
+  size: 512, 322
+  orig: 514, 324
+  offset: 1, 1
+  index: -1
+che1
+  rotate: false
+  xy: 637, 140
+  size: 69, 126
+  orig: 71, 128
+  offset: 1, 1
+  index: -1
+che2
+  rotate: false
+  xy: 516, 127
+  size: 119, 139
+  orig: 122, 141
+  offset: 1, 1
+  index: -1
+cl
+  rotate: false
+  xy: 605, 373
+  size: 84, 119
+  orig: 84, 119
+  offset: 0, 0
+  index: -1
+cl1
+  rotate: true
+  xy: 516, 9
+  size: 116, 151
+  orig: 116, 151
+  offset: 0, 0
+  index: -1
+cl2
+  rotate: false
+  xy: 605, 268
+  size: 80, 103
+  orig: 80, 103
+  offset: 0, 0
+  index: -1
+yy
+  rotate: false
+  xy: 2, 326
+  size: 601, 166
+  orig: 608, 170
+  offset: 4, 2
+  index: -1

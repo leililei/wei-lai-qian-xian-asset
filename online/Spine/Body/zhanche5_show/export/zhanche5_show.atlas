@@ -1,0 +1,41 @@
+
+zhanche5_show.png
+size: 1088,684
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+13_body
+  rotate: true
+  xy: 2, 2
+  size: 679, 642
+  orig: 679, 642
+  offset: 0, 0
+  index: -1
+13_luntai1
+  rotate: false
+  xy: 925, 493
+  size: 150, 188
+  orig: 154, 219
+  offset: 4, 31
+  index: -1
+13_luntai2
+  rotate: true
+  xy: 925, 270
+  size: 104, 146
+  orig: 105, 146
+  offset: 0, 0
+  index: -1
+13_yingzi
+  rotate: true
+  xy: 646, 6
+  size: 675, 277
+  orig: 679, 285
+  offset: 2, 2
+  index: -1
+13_zhedang
+  rotate: true
+  xy: 925, 376
+  size: 115, 158
+  orig: 115, 158
+  offset: 0, 0
+  index: -1

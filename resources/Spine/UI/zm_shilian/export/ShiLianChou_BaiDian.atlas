@@ -1,0 +1,13 @@
+
+ShiLianChou_BaiDian.png
+size: 92,108
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+SuCai/BaiDian
+  rotate: false
+  xy: 2, 2
+  size: 85, 101
+  orig: 85, 101
+  offset: 0, 0
+  index: -1

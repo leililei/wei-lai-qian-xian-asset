@@ -1,0 +1,83 @@
+
+chongsheng.png
+size: 1928,912
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+effect_chongsheng/00000
+  rotate: false
+  xy: 1434, 33
+  size: 190, 128
+  orig: 640, 659
+  offset: 226, 403
+  index: -1
+effect_chongsheng/00001
+  rotate: true
+  xy: 1463, 163
+  size: 301, 459
+  orig: 640, 659
+  offset: 171, 122
+  index: -1
+effect_chongsheng/00002
+  rotate: false
+  xy: 2, 398
+  size: 502, 509
+  orig: 640, 659
+  offset: 74, 66
+  index: -1
+effect_chongsheng/00003
+  rotate: false
+  xy: 506, 412
+  size: 478, 495
+  orig: 640, 659
+  offset: 84, 70
+  index: -1
+effect_chongsheng/00004
+  rotate: true
+  xy: 986, 429
+  size: 478, 475
+  orig: 640, 659
+  offset: 84, 70
+  index: -1
+effect_chongsheng/00005
+  rotate: true
+  xy: 1463, 466
+  size: 441, 461
+  orig: 640, 659
+  offset: 96, 74
+  index: -1
+effect_chongsheng/00006
+  rotate: true
+  xy: 1019, 6
+  size: 421, 413
+  orig: 640, 659
+  offset: 105, 78
+  index: -1
+effect_chongsheng/00007
+  rotate: true
+  xy: 2, 2
+  size: 394, 403
+  orig: 640, 659
+  offset: 122, 82
+  index: -1
+effect_chongsheng/00008
+  rotate: true
+  xy: 407, 54
+  size: 342, 407
+  orig: 640, 659
+  offset: 154, 91
+  index: -1
+effect_chongsheng/00009
+  rotate: false
+  xy: 816, 98
+  size: 201, 312
+  orig: 640, 659
+  offset: 225, 138
+  index: -1
+effect_chongsheng/00010
+  rotate: true
+  xy: 1626, 37
+  size: 124, 187
+  orig: 640, 659
+  offset: 277, 272
+  index: -1

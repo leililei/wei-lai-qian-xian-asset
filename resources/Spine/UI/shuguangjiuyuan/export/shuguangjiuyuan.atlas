@@ -1,0 +1,20 @@
+
+shuguangjiuyuan.png
+size: 508,180
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+images/0
+  rotate: true
+  xy: 359, 27
+  size: 149, 146
+  orig: 164, 153
+  offset: 7, 4
+  index: -1
+images/fxts_icon_zb
+  rotate: false
+  xy: 2, 2
+  size: 355, 174
+  orig: 450, 222
+  offset: 48, 25
+  index: -1

@@ -1,0 +1,204 @@
+
+zccs_tx.png
+size: 1900,944
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+baozha/00010
+  rotate: false
+  xy: 856, 149
+  size: 405, 405
+  orig: 720, 880
+  offset: 159, 230
+  index: -1
+baozha/00024
+  rotate: true
+  xy: 2, 2
+  size: 473, 534
+  orig: 720, 880
+  offset: 88, 215
+  index: -1
+baozha/00026
+  rotate: false
+  xy: 1263, 104
+  size: 496, 449
+  orig: 720, 880
+  offset: 73, 215
+  index: -1
+baozha/00027
+  rotate: true
+  xy: 977, 556
+  size: 386, 452
+  orig: 720, 880
+  offset: 141, 210
+  index: -1
+baozha/00028
+  rotate: true
+  xy: 1431, 555
+  size: 387, 464
+  orig: 720, 880
+  offset: 141, 206
+  index: -1
+baozha/00029
+  rotate: true
+  xy: 2, 479
+  size: 393, 422
+  orig: 720, 880
+  offset: 136, 245
+  index: -1
+baozha/00030
+  rotate: true
+  xy: 426, 477
+  size: 395, 428
+  orig: 720, 880
+  offset: 136, 241
+  index: -1
+zi/zscs_text_cx
+  rotate: false
+  xy: 327, 874
+  size: 323, 68
+  orig: 324, 70
+  offset: 1, 2
+  index: -1
+zi/zscs_text_ks
+  rotate: false
+  xy: 2, 876
+  size: 323, 66
+  orig: 324, 70
+  offset: 1, 2
+  index: -1
+zi/zscs_text_zb
+  rotate: false
+  xy: 652, 874
+  size: 323, 68
+  orig: 324, 70
+  offset: 1, 1
+  index: -1
+
+zccs_tx2.png
+size: 1592,724
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+baozha/00014
+  rotate: true
+  xy: 801, 2
+  size: 720, 788
+  orig: 720, 880
+  offset: 0, 50
+  index: -1
+baozha/00015
+  rotate: true
+  xy: 2, 2
+  size: 720, 797
+  orig: 720, 880
+  offset: 0, 62
+  index: -1
+
+zccs_tx3.png
+size: 2048,572
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+baozha/00011
+  rotate: true
+  xy: 1021, 59
+  size: 509, 510
+  orig: 720, 880
+  offset: 106, 187
+  index: -1
+baozha/00022
+  rotate: false
+  xy: 1533, 2
+  size: 511, 566
+  orig: 720, 880
+  offset: 55, 178
+  index: -1
+baozha/00023
+  rotate: true
+  xy: 491, 61
+  size: 507, 528
+  orig: 720, 880
+  offset: 53, 216
+  index: -1
+baozha/00025
+  rotate: true
+  xy: 2, 82
+  size: 486, 487
+  orig: 720, 880
+  offset: 80, 212
+  index: -1
+
+zccs_tx4.png
+size: 1884,564
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+baozha/00019
+  rotate: true
+  xy: 2, 16
+  size: 545, 620
+  orig: 720, 880
+  offset: 86, 129
+  index: -1
+baozha/00020
+  rotate: true
+  xy: 624, 9
+  size: 552, 629
+  orig: 720, 880
+  offset: 79, 118
+  index: -1
+baozha/00021
+  rotate: true
+  xy: 1255, 2
+  size: 559, 627
+  orig: 720, 880
+  offset: 68, 112
+  index: -1
+
+zccs_tx5.png
+size: 1488,720
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+baozha/00013
+  rotate: true
+  xy: 2, 2
+  size: 715, 749
+  orig: 720, 880
+  offset: 5, 66
+  index: -1
+baozha/00016
+  rotate: true
+  xy: 753, 13
+  size: 704, 730
+  orig: 720, 880
+  offset: 16, 88
+  index: -1
+
+zccs_tx6.png
+size: 1936,712
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+baozha/00012
+  rotate: false
+  xy: 2, 2
+  size: 704, 706
+  orig: 720, 880
+  offset: 8, 87
+  index: -1
+baozha/00017
+  rotate: false
+  xy: 708, 37
+  size: 650, 671
+  orig: 720, 880
+  offset: 35, 122
+  index: -1
+baozha/00018
+  rotate: false
+  xy: 1360, 80
+  size: 572, 628
+  orig: 720, 880
+  offset: 85, 120
+  index: -1

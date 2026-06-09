@@ -1,0 +1,76 @@
+
+skill_buff.png
+size: 492,424
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+effect/chisongzi_shandian/chisongzi_sd_00000
+  rotate: true
+  xy: 2, 40
+  size: 148, 151
+  orig: 194, 187
+  offset: 24, 14
+  index: -1
+effect/chisongzi_shandian/chisongzi_sd_00003
+  rotate: true
+  xy: 2, 354
+  size: 66, 81
+  orig: 194, 187
+  offset: 35, 80
+  index: -1
+effect/chisongzi_shandian/chisongzi_sd_00006
+  rotate: false
+  xy: 155, 4
+  size: 164, 146
+  orig: 194, 187
+  offset: 12, 22
+  index: -1
+effect/chisongzi_shandian/chisongzi_sd_00009
+  rotate: false
+  xy: 321, 2
+  size: 168, 148
+  orig: 194, 187
+  offset: 12, 14
+  index: -1
+effect/chisongzi_shandian/chisongzi_sd_00011
+  rotate: false
+  xy: 2, 190
+  size: 159, 125
+  orig: 194, 187
+  offset: 20, 23
+  index: -1
+effect/chisongzi_shandian/chisongzi_sd_00013
+  rotate: true
+  xy: 202, 310
+  size: 110, 114
+  orig: 194, 187
+  offset: 38, 29
+  index: -1
+effect/chisongzi_shandian/chisongzi_sd_00015
+  rotate: false
+  xy: 311, 152
+  size: 160, 145
+  orig: 194, 187
+  offset: 20, 16
+  index: -1
+effect/chisongzi_shandian/chisongzi_sd_00017
+  rotate: false
+  xy: 318, 299
+  size: 131, 121
+  orig: 194, 187
+  offset: 33, 39
+  index: -1
+effect/chisongzi_shandian/chisongzi_sd_00020
+  rotate: true
+  xy: 163, 164
+  size: 144, 146
+  orig: 194, 187
+  offset: 28, 16
+  index: -1
+effect/chisongzi_shandian/chisongzi_sd_00022
+  rotate: false
+  xy: 85, 317
+  size: 115, 103
+  orig: 194, 187
+  offset: 36, 33
+  index: -1

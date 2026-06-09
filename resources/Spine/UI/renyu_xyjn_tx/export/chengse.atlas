@@ -1,0 +1,13 @@
+
+chengse.png
+size: 112,112
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+img/cheng
+  rotate: false
+  xy: 2, 2
+  size: 106, 107
+  orig: 200, 200
+  offset: 47, 46
+  index: -1

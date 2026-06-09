@@ -1,0 +1,76 @@
+
+jidiweishi.png
+size: 1164,260
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+jidiweishi/jidiweishi_00000
+  rotate: false
+  xy: 931, 2
+  size: 225, 126
+  orig: 275, 245
+  offset: 24, 87
+  index: -1
+jidiweishi/jidiweishi_00001
+  rotate: false
+  xy: 473, 2
+  size: 227, 126
+  orig: 275, 245
+  offset: 24, 87
+  index: -1
+jidiweishi/jidiweishi_00002
+  rotate: false
+  xy: 706, 130
+  size: 227, 126
+  orig: 275, 245
+  offset: 22, 87
+  index: -1
+jidiweishi/jidiweishi_00003
+  rotate: false
+  xy: 2, 130
+  size: 237, 126
+  orig: 275, 245
+  offset: 18, 87
+  index: -1
+jidiweishi/jidiweishi_00004
+  rotate: false
+  xy: 476, 130
+  size: 228, 126
+  orig: 275, 245
+  offset: 24, 87
+  index: -1
+jidiweishi/jidiweishi_00005
+  rotate: false
+  xy: 241, 130
+  size: 233, 126
+  orig: 275, 245
+  offset: 20, 87
+  index: -1
+jidiweishi/jidiweishi_00006
+  rotate: false
+  xy: 241, 2
+  size: 230, 126
+  orig: 275, 245
+  offset: 24, 87
+  index: -1
+jidiweishi/jidiweishi_00007
+  rotate: false
+  xy: 935, 130
+  size: 226, 126
+  orig: 275, 245
+  offset: 23, 87
+  index: -1
+jidiweishi/jidiweishi_00008
+  rotate: false
+  xy: 702, 2
+  size: 227, 126
+  orig: 275, 245
+  offset: 24, 87
+  index: -1
+jidiweishi/jidiweishi_00009
+  rotate: false
+  xy: 2, 2
+  size: 237, 126
+  orig: 275, 245
+  offset: 21, 87
+  index: -1

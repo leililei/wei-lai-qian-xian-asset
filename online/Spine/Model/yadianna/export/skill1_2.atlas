@@ -1,0 +1,34 @@
+
+skill1_2.png
+size: 328,352
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+TX/00000
+  rotate: false
+  xy: 176, 154
+  size: 147, 194
+  orig: 205, 205
+  offset: 22, 4
+  index: -1
+TX/gb
+  rotate: false
+  xy: 2, 176
+  size: 172, 172
+  orig: 172, 172
+  offset: 0, 0
+  index: -1
+TX/guangshu
+  rotate: false
+  xy: 176, 14
+  size: 110, 138
+  orig: 110, 138
+  offset: 0, 0
+  index: -1
+TX/quan
+  rotate: false
+  xy: 2, 2
+  size: 172, 172
+  orig: 172, 172
+  offset: 0, 0
+  index: -1

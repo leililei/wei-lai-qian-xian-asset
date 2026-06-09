@@ -1,0 +1,62 @@
+
+skill2_6.png
+size: 764,296
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+TX/guangyun
+  rotate: true
+  xy: 2, 11
+  size: 283, 282
+  orig: 283, 282
+  offset: 0, 0
+  index: -1
+TX/huobao_01
+  rotate: true
+  xy: 582, 130
+  size: 164, 139
+  orig: 164, 139
+  offset: 0, 0
+  index: -1
+TX/shouji21_000
+  rotate: false
+  xy: 581, 38
+  size: 70, 70
+  orig: 70, 70
+  offset: 0, 0
+  index: -1
+TX/shouji21_001
+  rotate: true
+  xy: 487, 12
+  size: 96, 92
+  orig: 96, 92
+  offset: 0, 0
+  index: -1
+TX/shouji21_002
+  rotate: false
+  xy: 387, 4
+  size: 98, 104
+  orig: 98, 104
+  offset: 0, 0
+  index: -1
+TX/shouji21_003
+  rotate: false
+  xy: 286, 2
+  size: 99, 106
+  orig: 99, 106
+  offset: 0, 0
+  index: -1
+TX/sssq1
+  rotate: false
+  xy: 653, 20
+  size: 107, 108
+  orig: 111, 112
+  offset: 0, 4
+  index: -1
+TX/xingyun4
+  rotate: false
+  xy: 286, 110
+  size: 294, 184
+  orig: 294, 184
+  offset: 0, 0
+  index: -1

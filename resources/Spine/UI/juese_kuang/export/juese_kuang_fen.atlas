@@ -1,0 +1,97 @@
+
+juese_kuang_fen.png
+size: 1992,296
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+fx_fangshe
+  rotate: true
+  xy: 1859, 72
+  size: 89, 95
+  orig: 89, 95
+  offset: 0, 0
+  index: -1
+fx_hxg
+  rotate: false
+  xy: 1859, 163
+  size: 128, 128
+  orig: 128, 128
+  offset: 0, 0
+  index: -1
+fx_lizisz
+  rotate: false
+  xy: 1859, 6
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+fx_rg_00000
+  rotate: false
+  xy: 1493, 10
+  size: 182, 281
+  orig: 720, 1560
+  offset: 269, 640
+  index: -1
+fx_rg_00001
+  rotate: false
+  xy: 1677, 7
+  size: 180, 284
+  orig: 720, 1560
+  offset: 270, 638
+  index: -1
+fx_rg_00002
+  rotate: false
+  xy: 939, 6
+  size: 184, 285
+  orig: 720, 1560
+  offset: 268, 638
+  index: -1
+fx_rg_00003
+  rotate: false
+  xy: 567, 7
+  size: 186, 284
+  orig: 720, 1560
+  offset: 267, 639
+  index: -1
+fx_rg_00004
+  rotate: false
+  xy: 2, 8
+  size: 187, 283
+  orig: 720, 1560
+  offset: 267, 640
+  index: -1
+fx_rg_00005
+  rotate: false
+  xy: 191, 8
+  size: 187, 283
+  orig: 720, 1560
+  offset: 267, 641
+  index: -1
+fx_rg_00006
+  rotate: false
+  xy: 380, 5
+  size: 185, 286
+  orig: 720, 1560
+  offset: 268, 637
+  index: -1
+fx_rg_00007
+  rotate: false
+  xy: 755, 2
+  size: 182, 289
+  orig: 720, 1560
+  offset: 269, 637
+  index: -1
+fx_rg_00008
+  rotate: false
+  xy: 1125, 7
+  size: 182, 284
+  orig: 720, 1560
+  offset: 269, 638
+  index: -1
+fx_rg_00009
+  rotate: false
+  xy: 1309, 9
+  size: 182, 282
+  orig: 720, 1560
+  offset: 269, 639
+  index: -1

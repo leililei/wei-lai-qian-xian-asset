@@ -1,0 +1,41 @@
+
+zhanche8.png
+size: 164,232
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+che
+  rotate: true
+  xy: 2, 8
+  size: 181, 90
+  orig: 181, 90
+  offset: 0, 0
+  index: -1
+l1
+  rotate: true
+  xy: 36, 196
+  size: 32, 42
+  orig: 32, 42
+  offset: 0, 0
+  index: -1
+l2
+  rotate: true
+  xy: 80, 191
+  size: 37, 53
+  orig: 37, 53
+  offset: 0, 0
+  index: -1
+l3
+  rotate: true
+  xy: 2, 200
+  size: 28, 32
+  orig: 28, 32
+  offset: 0, 0
+  index: -1
+yingzi
+  rotate: true
+  xy: 94, 2
+  size: 187, 66
+  orig: 194, 78
+  offset: 4, 6
+  index: -1

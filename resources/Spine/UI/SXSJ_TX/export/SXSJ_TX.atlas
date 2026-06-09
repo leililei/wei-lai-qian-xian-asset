@@ -1,0 +1,34 @@
+
+SXSJ_TX.png
+size: 355,145
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+fx_cx
+  rotate: false
+  xy: 2, 68
+  size: 229, 75
+  orig: 241, 75
+  offset: 6, 0
+  index: -1
+fx_guanban1
+  rotate: false
+  xy: 99, 2
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+fx_lizi
+  rotate: false
+  xy: 233, 23
+  size: 120, 120
+  orig: 120, 120
+  offset: 0, 0
+  index: -1
+fx_xiang
+  rotate: false
+  xy: 2, 2
+  size: 95, 64
+  orig: 128, 80
+  offset: 25, 8
+  index: -1

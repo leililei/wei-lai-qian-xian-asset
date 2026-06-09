@@ -1,0 +1,118 @@
+
+skill2_1.png
+size: 644,268
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+skill1_effect/zhiliao/1_00
+  rotate: false
+  xy: 535, 36
+  size: 76, 101
+  orig: 167, 154
+  offset: 46, 0
+  index: -1
+skill1_effect/zhiliao/1_02
+  rotate: true
+  xy: 2, 2
+  size: 111, 124
+  orig: 167, 154
+  offset: 29, 0
+  index: -1
+skill1_effect/zhiliao/1_04
+  rotate: true
+  xy: 128, 8
+  size: 109, 124
+  orig: 167, 154
+  offset: 30, 0
+  index: -1
+skill1_effect/zhiliao/1_06
+  rotate: false
+  xy: 362, 6
+  size: 107, 122
+  orig: 167, 154
+  offset: 30, 0
+  index: -1
+skill1_effect/zhiliao/1_08
+  rotate: false
+  xy: 254, 2
+  size: 106, 121
+  orig: 167, 154
+  offset: 31, 0
+  index: -1
+skill1_effect/zhiliao/1_10
+  rotate: false
+  xy: 484, 139
+  size: 105, 127
+  orig: 167, 154
+  offset: 32, 0
+  index: -1
+skill1_effect/zhiliao/1_12
+  rotate: false
+  xy: 380, 135
+  size: 102, 131
+  orig: 167, 154
+  offset: 33, 0
+  index: -1
+skill1_effect/zhiliao/1_14
+  rotate: false
+  xy: 280, 130
+  size: 98, 136
+  orig: 167, 154
+  offset: 35, 0
+  index: -1
+skill1_effect/zhiliao/1_16
+  rotate: false
+  xy: 183, 125
+  size: 95, 141
+  orig: 167, 154
+  offset: 37, 0
+  index: -1
+skill1_effect/zhiliao/1_18
+  rotate: false
+  xy: 90, 119
+  size: 91, 147
+  orig: 167, 154
+  offset: 40, 0
+  index: -1
+skill1_effect/zhiliao/1_20
+  rotate: false
+  xy: 2, 115
+  size: 86, 151
+  orig: 167, 154
+  offset: 43, 0
+  index: -1
+skill1_effect/zhiliao/1_22
+  rotate: false
+  xy: 471, 3
+  size: 62, 130
+  orig: 167, 154
+  offset: 47, 11
+  index: -1
+skill1_effect/zhiliao/1_24
+  rotate: false
+  xy: 591, 185
+  size: 50, 81
+  orig: 167, 154
+  offset: 55, 55
+  index: -1
+skill1_effect/zhiliao/1_26
+  rotate: true
+  xy: 535, 6
+  size: 9, 44
+  orig: 167, 206
+  offset: 68, 70
+  index: -1
+skill1_effect/zhiliao/1_28
+  rotate: false
+  xy: 552, 28
+  size: 5, 6
+  orig: 167, 206
+  offset: 72, 109
+  index: -1
+skill1_effect/zhiliao/1_30
+  rotate: false
+  xy: 535, 17
+  size: 15, 17
+  orig: 167, 206
+  offset: 67, 105
+  index: -1

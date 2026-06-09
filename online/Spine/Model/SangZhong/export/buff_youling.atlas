@@ -1,0 +1,20 @@
+
+buff_youling.png
+size: 224,172
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+effect/smoke
+  rotate: false
+  xy: 2, 2
+  size: 171, 167
+  orig: 171, 167
+  offset: 0, 0
+  index: -1
+effect/yun_5
+  rotate: true
+  xy: 175, 7
+  size: 162, 46
+  orig: 162, 46
+  offset: 0, 0
+  index: -1

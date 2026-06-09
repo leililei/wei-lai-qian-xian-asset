@@ -1,0 +1,188 @@
+
+skill2_5.png
+size: 1988,316
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+00001
+  rotate: true
+  xy: 1290, 150
+  size: 164, 125
+  orig: 400, 240
+  offset: 103, 58
+  index: -1
+00002
+  rotate: true
+  xy: 1762, 107
+  size: 117, 108
+  orig: 400, 240
+  offset: 136, 68
+  index: -1
+A_ci_00000
+  rotate: false
+  xy: 1567, 162
+  size: 97, 152
+  orig: 102, 205
+  offset: 0, 5
+  index: -1
+A_ci_00001
+  rotate: false
+  xy: 537, 128
+  size: 102, 186
+  orig: 102, 205
+  offset: 0, 0
+  index: -1
+A_ci_00002
+  rotate: false
+  xy: 433, 115
+  size: 102, 199
+  orig: 102, 205
+  offset: 0, 0
+  index: -1
+A_ci_00003
+  rotate: false
+  xy: 1155, 8
+  size: 102, 138
+  orig: 102, 205
+  offset: 0, 64
+  index: -1
+A_ci_00004
+  rotate: false
+  xy: 617, 4
+  size: 102, 122
+  orig: 102, 205
+  offset: 0, 83
+  index: -1
+A_ci_00005
+  rotate: true
+  xy: 1762, 3
+  size: 102, 94
+  orig: 102, 205
+  offset: 0, 111
+  index: -1
+A_ci_00006
+  rotate: false
+  xy: 311, 3
+  size: 102, 85
+  orig: 102, 205
+  offset: 0, 120
+  index: -1
+A_green_lizi_00000
+  rotate: true
+  xy: 1417, 155
+  size: 159, 148
+  orig: 178, 174
+  offset: 11, 14
+  index: -1
+A_green_lizi_00001
+  rotate: true
+  xy: 721, 5
+  size: 140, 144
+  orig: 178, 174
+  offset: 14, 18
+  index: -1
+A_green_lizi_00002
+  rotate: false
+  xy: 1013, 6
+  size: 140, 140
+  orig: 178, 174
+  offset: 14, 20
+  index: -1
+A_green_lizi_00003
+  rotate: true
+  xy: 1659, 27
+  size: 133, 101
+  orig: 178, 174
+  offset: 14, 39
+  index: -1
+A_green_lizi_00004
+  rotate: true
+  xy: 415, 4
+  size: 84, 101
+  orig: 178, 174
+  offset: 62, 39
+  index: -1
+A_hit_glowci3
+  rotate: true
+  xy: 1858, 9
+  size: 96, 94
+  orig: 102, 102
+  offset: 1, 6
+  index: -1
+A_juji
+  rotate: true
+  xy: 867, 5
+  size: 140, 144
+  orig: 205, 205
+  offset: 26, 26
+  index: -1
+A_lizi_bai_00000
+  rotate: true
+  xy: 1580, 10
+  size: 150, 77
+  orig: 400, 240
+  offset: 116, 79
+  index: -1
+A_lizi_bai_00001
+  rotate: true
+  xy: 311, 90
+  size: 224, 120
+  orig: 400, 240
+  offset: 82, 59
+  index: -1
+A_lizi_bai_00002
+  rotate: true
+  xy: 164, 33
+  size: 281, 145
+  orig: 400, 240
+  offset: 61, 47
+  index: -1
+A_lizi_bai_00003
+  rotate: true
+  xy: 2, 4
+  size: 310, 160
+  orig: 400, 240
+  offset: 49, 39
+  index: -1
+A_lizi_bai_00004
+  rotate: false
+  xy: 959, 148
+  size: 329, 166
+  orig: 400, 240
+  offset: 43, 36
+  index: -1
+A_lizi_bai_00005
+  rotate: false
+  xy: 641, 147
+  size: 316, 167
+  orig: 400, 240
+  offset: 40, 37
+  index: -1
+A_lizi_bai_00006
+  rotate: false
+  xy: 1259, 13
+  size: 319, 133
+  orig: 400, 240
+  offset: 40, 69
+  index: -1
+A_lizi_bai_00007
+  rotate: false
+  xy: 1666, 226
+  size: 318, 88
+  orig: 400, 240
+  offset: 41, 72
+  index: -1
+A_lizi_bai_00008
+  rotate: true
+  xy: 164, 27
+  size: 4, 2
+  orig: 400, 240
+  offset: 354, 127
+  index: -1
+A_xin
+  rotate: true
+  xy: 518, 2
+  size: 111, 97
+  orig: 182, 182
+  offset: 36, 43
+  index: -1

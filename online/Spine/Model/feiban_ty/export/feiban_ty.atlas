@@ -1,0 +1,69 @@
+
+feiban_ty.png
+size: 800,148
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+idle/0000000
+  rotate: false
+  xy: 2, 2
+  size: 264, 44
+  orig: 1000, 1000
+  offset: 388, 331
+  index: -1
+idle/0000003
+  rotate: false
+  xy: 534, 49
+  size: 264, 45
+  orig: 1000, 1000
+  offset: 388, 330
+  index: -1
+idle/0000006
+  rotate: false
+  xy: 2, 48
+  size: 264, 46
+  orig: 1000, 1000
+  offset: 388, 330
+  index: -1
+idle/0000009
+  rotate: false
+  xy: 2, 96
+  size: 264, 47
+  orig: 1000, 1000
+  offset: 388, 329
+  index: -1
+idle/0000012
+  rotate: false
+  xy: 268, 96
+  size: 264, 47
+  orig: 1000, 1000
+  offset: 388, 329
+  index: -1
+idle/0000015
+  rotate: false
+  xy: 534, 96
+  size: 264, 47
+  orig: 1000, 1000
+  offset: 388, 329
+  index: -1
+idle/0000018
+  rotate: false
+  xy: 268, 48
+  size: 264, 46
+  orig: 1000, 1000
+  offset: 388, 330
+  index: -1
+idle/0000021
+  rotate: false
+  xy: 534, 2
+  size: 264, 45
+  orig: 1000, 1000
+  offset: 388, 330
+  index: -1
+idle/feiban
+  rotate: false
+  xy: 268, 2
+  size: 263, 44
+  orig: 2000, 2000
+  offset: 889, 685
+  index: -1

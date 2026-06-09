@@ -1,0 +1,251 @@
+
+zhucheng1.png
+size: 1956,1176
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+1
+  rotate: false
+  xy: 2, 2
+  size: 1807, 1172
+  orig: 1807, 1172
+  offset: 0, 0
+  index: -1
+eff/00001
+  rotate: true
+  xy: 1811, 608
+  size: 41, 38
+  orig: 1966, 1283
+  offset: 418, 324
+  index: -1
+eff/00002
+  rotate: true
+  xy: 1811, 457
+  size: 33, 34
+  orig: 1966, 1283
+  offset: 346, 291
+  index: -1
+eff/00003
+  rotate: false
+  xy: 1811, 492
+  size: 37, 34
+  orig: 1966, 1283
+  offset: 314, 276
+  index: -1
+eff/00005
+  rotate: false
+  xy: 1811, 651
+  size: 38, 72
+  orig: 1966, 1283
+  offset: 494, 302
+  index: -1
+eff/00010
+  rotate: false
+  xy: 1811, 238
+  size: 96, 77
+  orig: 1966, 1283
+  offset: 527, 607
+  index: -1
+eff/00011
+  rotate: true
+  xy: 1811, 27
+  size: 41, 40
+  orig: 1966, 1283
+  offset: 644, 750
+  index: -1
+eff/00012
+  rotate: false
+  xy: 1811, 426
+  size: 29, 29
+  orig: 1966, 1283
+  offset: 678, 758
+  index: -1
+eff/00014
+  rotate: true
+  xy: 1909, 280
+  size: 50, 45
+  orig: 1966, 1283
+  offset: 678, 839
+  index: -1
+eff/00016
+  rotate: false
+  xy: 1881, 998
+  size: 68, 54
+  orig: 1966, 1283
+  offset: 866, 612
+  index: -1
+eff/00017
+  rotate: false
+  xy: 1895, 40
+  size: 44, 44
+  orig: 1966, 1283
+  offset: 784, 594
+  index: -1
+eff/00018
+  rotate: true
+  xy: 1895, 86
+  size: 44, 45
+  orig: 1966, 1283
+  offset: 950, 525
+  index: -1
+eff/00019
+  rotate: true
+  xy: 1901, 181
+  size: 47, 48
+  orig: 1966, 1283
+  offset: 1047, 516
+  index: -1
+eff/00023
+  rotate: false
+  xy: 1901, 132
+  size: 48, 47
+  orig: 1966, 1283
+  offset: 1309, 628
+  index: -1
+eff/00024
+  rotate: false
+  xy: 1909, 230
+  size: 45, 48
+  orig: 1966, 1283
+  offset: 1361, 595
+  index: -1
+eff/00025
+  rotate: false
+  xy: 1811, 528
+  size: 38, 37
+  orig: 1966, 1283
+  offset: 1508, 769
+  index: -1
+eff/00027
+  rotate: true
+  xy: 1811, 567
+  size: 39, 38
+  orig: 1966, 1283
+  offset: 1070, 897
+  index: -1
+eff/00028
+  rotate: true
+  xy: 1881, 1054
+  size: 120, 55
+  orig: 1966, 1283
+  offset: 1071, 712
+  index: -1
+eff/00029
+  rotate: true
+  xy: 1811, 1027
+  size: 147, 68
+  orig: 1966, 1283
+  offset: 1041, 638
+  index: -1
+eff/00030
+  rotate: true
+  xy: 1847, 400
+  size: 80, 100
+  orig: 1966, 1283
+  offset: 725, 502
+  index: -1
+eff/00031
+  rotate: false
+  xy: 1811, 70
+  size: 82, 82
+  orig: 1966, 1283
+  offset: 724, 501
+  index: -1
+eff/00032
+  rotate: true
+  xy: 1811, 154
+  size: 82, 88
+  orig: 1966, 1283
+  offset: 722, 496
+  index: -1
+eff/00033
+  rotate: true
+  xy: 1811, 317
+  size: 81, 96
+  orig: 1966, 1283
+  offset: 719, 494
+  index: -1
+eff/00034
+  rotate: false
+  xy: 1856, 678
+  size: 80, 109
+  orig: 1966, 1283
+  offset: 720, 486
+  index: -1
+eff/00035
+  rotate: false
+  xy: 1856, 789
+  size: 81, 115
+  orig: 1966, 1283
+  offset: 722, 482
+  index: -1
+eff/00036
+  rotate: false
+  xy: 1851, 563
+  size: 77, 113
+  orig: 1966, 1283
+  offset: 726, 489
+  index: -1
+eff/00037
+  rotate: true
+  xy: 1851, 482
+  size: 79, 102
+  orig: 1966, 1283
+  offset: 726, 496
+  index: -1
+feiji/00000
+  rotate: false
+  xy: 1909, 332
+  size: 41, 66
+  orig: 1966, 1283
+  offset: 1340, 852
+  index: -1
+feiji/00001
+  rotate: true
+  xy: 1879, 906
+  size: 43, 67
+  orig: 1966, 1283
+  offset: 1337, 851
+  index: -1
+feiji/00002
+  rotate: false
+  xy: 1811, 862
+  size: 43, 67
+  orig: 1966, 1283
+  offset: 1338, 851
+  index: -1
+feiji/00003
+  rotate: false
+  xy: 1811, 725
+  size: 43, 65
+  orig: 1966, 1283
+  offset: 1336, 853
+  index: -1
+feiji/00004
+  rotate: true
+  xy: 1811, 978
+  size: 47, 66
+  orig: 1966, 1283
+  offset: 1334, 852
+  index: -1
+feiji/00005
+  rotate: true
+  xy: 1879, 951
+  size: 45, 67
+  orig: 1966, 1283
+  offset: 1335, 851
+  index: -1
+feiji/00006
+  rotate: false
+  xy: 1811, 792
+  size: 42, 68
+  orig: 1966, 1283
+  offset: 1338, 850
+  index: -1
+feiji/00007
+  rotate: true
+  xy: 1811, 931
+  size: 45, 66
+  orig: 1966, 1283
+  offset: 1334, 852
+  index: -1

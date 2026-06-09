@@ -1,0 +1,62 @@
+
+skill1_2.png
+size: 1220,84
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+effect/skill/xfr_skill_xuli_bkjd/xfr_skill_xuli_bkjd_71
+  rotate: false
+  xy: 2, 2
+  size: 150, 80
+  orig: 150, 80
+  offset: 0, 0
+  index: -1
+effect/skill/xfr_skill_xuli_bkjd/xfr_skill_xuli_bkjd_73
+  rotate: false
+  xy: 154, 2
+  size: 150, 80
+  orig: 150, 80
+  offset: 0, 0
+  index: -1
+effect/skill/xfr_skill_xuli_bkjd/xfr_skill_xuli_bkjd_75
+  rotate: false
+  xy: 306, 2
+  size: 150, 80
+  orig: 150, 80
+  offset: 0, 0
+  index: -1
+effect/skill/xfr_skill_xuli_bkjd/xfr_skill_xuli_bkjd_77
+  rotate: false
+  xy: 458, 2
+  size: 150, 80
+  orig: 150, 80
+  offset: 0, 0
+  index: -1
+effect/skill/xfr_skill_xuli_bkjd/xfr_skill_xuli_bkjd_79
+  rotate: false
+  xy: 610, 2
+  size: 150, 80
+  orig: 150, 80
+  offset: 0, 0
+  index: -1
+effect/skill/xfr_skill_xuli_bkjd/xfr_skill_xuli_bkjd_81
+  rotate: false
+  xy: 762, 2
+  size: 150, 80
+  orig: 150, 80
+  offset: 0, 0
+  index: -1
+effect/skill/xfr_skill_xuli_bkjd/xfr_skill_xuli_bkjd_83
+  rotate: false
+  xy: 914, 2
+  size: 150, 80
+  orig: 150, 80
+  offset: 0, 0
+  index: -1
+effect/skill/xfr_skill_xuli_bkjd/xfr_skill_xuli_bkjd_85
+  rotate: false
+  xy: 1066, 2
+  size: 150, 80
+  orig: 150, 80
+  offset: 0, 0
+  index: -1

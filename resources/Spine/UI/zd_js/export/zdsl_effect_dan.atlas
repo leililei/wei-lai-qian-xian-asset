@@ -1,0 +1,20 @@
+
+zdsl_effect_dan.png
+size: 396,284
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+effect/shengli/00005
+  rotate: false
+  xy: 2, 141
+  size: 392, 140
+  orig: 400, 140
+  offset: 4, 0
+  index: -1
+img/Victory/zdjs_text_zdsl
+  rotate: false
+  xy: 2, 2
+  size: 389, 137
+  orig: 392, 150
+  offset: 1, 6
+  index: -1

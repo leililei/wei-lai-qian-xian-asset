@@ -1,0 +1,83 @@
+
+skill1_3.png
+size: 624,192
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+efffect/fx_dq_00000
+  rotate: false
+  xy: 489, 99
+  size: 90, 90
+  orig: 102, 102
+  offset: 6, 6
+  index: -1
+efffect/gl
+  rotate: false
+  xy: 581, 164
+  size: 25, 25
+  orig: 25, 25
+  offset: 0, 0
+  index: -1
+efffect/guangyun
+  rotate: false
+  xy: 2, 7
+  size: 182, 182
+  orig: 182, 182
+  offset: 0, 0
+  index: -1
+efffect/hundunqiu
+  rotate: false
+  xy: 299, 65
+  size: 59, 59
+  orig: 59, 59
+  offset: 0, 0
+  index: -1
+efffect/qp3
+  rotate: true
+  xy: 299, 9
+  size: 54, 55
+  orig: 54, 55
+  offset: 0, 0
+  index: -1
+efffect/skill1_quan_ADD
+  rotate: false
+  xy: 186, 24
+  size: 111, 100
+  orig: 111, 100
+  offset: 0, 0
+  index: -1
+efffect/yanmu_1
+  rotate: false
+  xy: 371, 94
+  size: 116, 95
+  orig: 116, 95
+  offset: 0, 0
+  index: -1
+efffect/yanmu_2
+  rotate: true
+  xy: 360, 6
+  size: 86, 93
+  orig: 86, 93
+  offset: 0, 0
+  index: -1
+efffect/yanmu_3
+  rotate: false
+  xy: 455, 2
+  size: 79, 90
+  orig: 79, 90
+  offset: 0, 0
+  index: -1
+efffect/yanmu_4
+  rotate: true
+  xy: 536, 6
+  size: 91, 85
+  orig: 91, 85
+  offset: 0, 0
+  index: -1
+efffect/yun_c
+  rotate: false
+  xy: 186, 126
+  size: 183, 63
+  orig: 183, 65
+  offset: 0, 2
+  index: -1

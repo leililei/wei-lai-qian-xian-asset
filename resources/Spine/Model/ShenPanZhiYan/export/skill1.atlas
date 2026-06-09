@@ -1,0 +1,139 @@
+
+skill1.png
+size: 1296,700
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+0000
+  rotate: false
+  xy: 945, 341
+  size: 72, 33
+  orig: 76, 34
+  offset: 2, 1
+  index: -1
+skill1/10000
+  rotate: false
+  xy: 1058, 372
+  size: 96, 158
+  orig: 728, 728
+  offset: 324, 233
+  index: -1
+skill1/10001
+  rotate: false
+  xy: 810, 84
+  size: 124, 148
+  orig: 728, 728
+  offset: 304, 231
+  index: -1
+skill1/10002
+  rotate: false
+  xy: 1058, 532
+  size: 111, 164
+  orig: 728, 728
+  offset: 282, 228
+  index: -1
+skill1/10003
+  rotate: false
+  xy: 1058, 228
+  size: 110, 142
+  orig: 728, 728
+  offset: 283, 228
+  index: -1
+skill1/10004
+  rotate: false
+  xy: 1058, 112
+  size: 115, 114
+  orig: 728, 728
+  offset: 281, 228
+  index: -1
+skill1/10005
+  rotate: false
+  xy: 1058, 2
+  size: 116, 108
+  orig: 728, 728
+  offset: 277, 228
+  index: -1
+skill1/10019
+  rotate: false
+  xy: 936, 77
+  size: 120, 101
+  orig: 728, 728
+  offset: 277, 228
+  index: -1
+skill1/10020
+  rotate: false
+  xy: 1156, 398
+  size: 125, 132
+  orig: 728, 728
+  offset: 268, 228
+  index: -1
+skill1/10021
+  rotate: false
+  xy: 1171, 560
+  size: 121, 136
+  orig: 728, 728
+  offset: 272, 228
+  index: -1
+skill1/10022
+  rotate: false
+  xy: 1175, 137
+  size: 112, 125
+  orig: 728, 728
+  offset: 281, 228
+  index: -1
+skill1/10023
+  rotate: false
+  xy: 1170, 264
+  size: 110, 132
+  orig: 728, 728
+  offset: 283, 228
+  index: -1
+skill1/10024
+  rotate: false
+  xy: 810, 234
+  size: 133, 140
+  orig: 728, 728
+  offset: 282, 228
+  index: -1
+skill1_effect/hognwaixian/suoxiao/00007
+  rotate: true
+  xy: 1019, 180
+  size: 516, 37
+  orig: 1016, 46
+  offset: 494, 4
+  index: -1
+skill1_effect/zhunxing_da/fazhen/fa1
+  rotate: false
+  xy: 1176, 23
+  size: 112, 112
+  orig: 144, 144
+  offset: 16, 16
+  index: -1
+skill1_effect/zhunxing_da/fazhen/fa2
+  rotate: false
+  xy: 697, 376
+  size: 320, 320
+  orig: 320, 320
+  offset: 0, 0
+  index: -1
+skill1_effect/zhunxing_da/fazhen/fa3
+  rotate: false
+  xy: 2, 4
+  size: 693, 692
+  orig: 720, 720
+  offset: 0, 28
+  index: -1
+skill1_effect/zidan/suoxiao/00006
+  rotate: true
+  xy: 697, 20
+  size: 354, 111
+  orig: 376, 126
+  offset: 15, 7
+  index: -1
+sucai/fx_guanban1
+  rotate: false
+  xy: 810, 42
+  size: 40, 40
+  orig: 51, 51
+  offset: 6, 5
+  index: -1

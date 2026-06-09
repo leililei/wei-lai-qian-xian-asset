@@ -1,0 +1,104 @@
+
+skill2_1.png
+size: 524,524
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+SK2/I
+  rotate: true
+  xy: 353, 256
+  size: 14, 34
+  orig: 14, 34
+  offset: 0, 0
+  index: -1
+SK2/V
+  rotate: false
+  xy: 419, 318
+  size: 34, 34
+  orig: 34, 34
+  offset: 0, 0
+  index: -1
+SK2/X
+  rotate: false
+  xy: 419, 282
+  size: 34, 34
+  orig: 34, 34
+  offset: 0, 0
+  index: -1
+SK2/pan1
+  rotate: true
+  xy: 234, 2
+  size: 36, 287
+  orig: 36, 287
+  offset: 0, 0
+  index: -1
+SK2/pan2
+  rotate: false
+  xy: 315, 240
+  size: 36, 282
+  orig: 36, 282
+  offset: 0, 0
+  index: -1
+TX/chilun0
+  rotate: false
+  xy: 181, 40
+  size: 168, 168
+  orig: 168, 168
+  offset: 0, 0
+  index: -1
+TX/chilun1
+  rotate: false
+  xy: 351, 50
+  size: 168, 168
+  orig: 168, 168
+  offset: 0, 0
+  index: -1
+TX/guangxian1_1
+  rotate: false
+  xy: 2, 5
+  size: 114, 19
+  orig: 114, 19
+  offset: 0, 0
+  index: -1
+TX/guangxian1_2
+  rotate: false
+  xy: 315, 220
+  size: 113, 18
+  orig: 113, 18
+  offset: 0, 0
+  index: -1
+TX/guangxian1_3
+  rotate: false
+  xy: 118, 6
+  size: 114, 18
+  orig: 114, 18
+  offset: 0, 0
+  index: -1
+TX/guangyun
+  rotate: false
+  xy: 2, 210
+  size: 311, 312
+  orig: 336, 336
+  offset: 12, 12
+  index: -1
+TX/quan
+  rotate: false
+  xy: 353, 354
+  size: 168, 168
+  orig: 168, 168
+  offset: 0, 0
+  index: -1
+TX/tex_4
+  rotate: true
+  xy: 353, 272
+  size: 80, 64
+  orig: 80, 80
+  offset: 0, 16
+  index: -1
+TX/xz
+  rotate: false
+  xy: 2, 26
+  size: 177, 182
+  orig: 727, 737
+  offset: 276, 278
+  index: -1

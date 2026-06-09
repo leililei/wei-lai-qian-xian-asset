@@ -1,0 +1,585 @@
+
+LV_UP.png
+size: 1024,956
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+sucai/GuangTiao1/00000
+  rotate: false
+  xy: 633, 917
+  size: 36, 36
+  orig: 477, 142
+  offset: 220, 53
+  index: -1
+sucai/GuangTiao1/00001
+  rotate: false
+  xy: 671, 913
+  size: 41, 40
+  orig: 477, 142
+  offset: 217, 51
+  index: -1
+sucai/GuangTiao1/00002
+  rotate: false
+  xy: 714, 909
+  size: 44, 44
+  orig: 477, 142
+  offset: 216, 49
+  index: -1
+sucai/GuangTiao1/00003
+  rotate: false
+  xy: 760, 909
+  size: 44, 44
+  orig: 477, 142
+  offset: 216, 49
+  index: -1
+sucai/GuangTiao1/00004
+  rotate: false
+  xy: 806, 891
+  size: 63, 62
+  orig: 477, 142
+  offset: 206, 40
+  index: -1
+sucai/GuangTiao1/00005
+  rotate: true
+  xy: 2, 870
+  size: 71, 72
+  orig: 477, 142
+  offset: 202, 35
+  index: -1
+sucai/GuangTiao1/00006
+  rotate: true
+  xy: 318, 858
+  size: 79, 80
+  orig: 477, 142
+  offset: 198, 31
+  index: -1
+sucai/GuangTiao1/00007
+  rotate: true
+  xy: 400, 848
+  size: 87, 88
+  orig: 477, 142
+  offset: 194, 27
+  index: -1
+sucai/GuangTiao1/00009
+  rotate: false
+  xy: 804, 777
+  size: 106, 106
+  orig: 477, 142
+  offset: 185, 18
+  index: -1
+sucai/GuangTiao1/00010
+  rotate: false
+  xy: 912, 777
+  size: 106, 106
+  orig: 477, 142
+  offset: 185, 18
+  index: -1
+sucai/GuangTiao1/00011
+  rotate: false
+  xy: 746, 669
+  size: 122, 106
+  orig: 477, 142
+  offset: 177, 18
+  index: -1
+sucai/GuangTiao1/00012
+  rotate: true
+  xy: 870, 615
+  size: 160, 106
+  orig: 477, 142
+  offset: 158, 18
+  index: -1
+sucai/GuangTiao1/00013
+  rotate: false
+  xy: 744, 507
+  size: 229, 106
+  orig: 477, 142
+  offset: 123, 18
+  index: -1
+sucai/GuangTiao1/00014
+  rotate: true
+  xy: 758, 177
+  size: 328, 106
+  orig: 477, 142
+  offset: 74, 18
+  index: -1
+sucai/GuangTiao1/00030
+  rotate: false
+  xy: 2, 701
+  size: 362, 80
+  orig: 477, 142
+  offset: 57, 31
+  index: -1
+sucai/GuangTiao1/00031
+  rotate: false
+  xy: 2, 619
+  size: 362, 80
+  orig: 477, 142
+  offset: 57, 31
+  index: -1
+sucai/GuangTiao1/00032
+  rotate: false
+  xy: 2, 537
+  size: 362, 80
+  orig: 477, 142
+  offset: 57, 31
+  index: -1
+sucai/GuangTiao1/00033
+  rotate: false
+  xy: 380, 452
+  size: 362, 80
+  orig: 477, 142
+  offset: 57, 31
+  index: -1
+sucai/GuangTiao1/00039
+  rotate: true
+  xy: 866, 145
+  size: 360, 80
+  orig: 477, 142
+  offset: 58, 31
+  index: -1
+sucai/GuangTiao2/00072
+  rotate: true
+  xy: 2, 943
+  size: 10, 68
+  orig: 477, 98
+  offset: 234, 14
+  index: -1
+sucai/GuangTiao2/00073
+  rotate: true
+  xy: 213, 941
+  size: 12, 68
+  orig: 477, 98
+  offset: 233, 14
+  index: -1
+sucai/GuangTiao2/00074
+  rotate: true
+  xy: 283, 940
+  size: 13, 68
+  orig: 477, 98
+  offset: 232, 14
+  index: -1
+sucai/GuangTiao2/00075
+  rotate: true
+  xy: 353, 939
+  size: 14, 68
+  orig: 477, 98
+  offset: 232, 14
+  index: -1
+sucai/GuangTiao2/00076
+  rotate: true
+  xy: 423, 937
+  size: 16, 68
+  orig: 477, 98
+  offset: 231, 14
+  index: -1
+sucai/GuangTiao2/00077
+  rotate: true
+  xy: 493, 937
+  size: 16, 68
+  orig: 477, 98
+  offset: 231, 14
+  index: -1
+sucai/GuangTiao2/00078
+  rotate: true
+  xy: 563, 921
+  size: 32, 68
+  orig: 477, 98
+  offset: 223, 14
+  index: -1
+sucai/GuangTiao2/00079
+  rotate: false
+  xy: 871, 885
+  size: 82, 68
+  orig: 477, 98
+  offset: 198, 14
+  index: -1
+sucai/GuangTiao2/00080
+  rotate: false
+  xy: 76, 865
+  size: 240, 73
+  orig: 477, 98
+  offset: 119, 12
+  index: -1
+sucai/GuangTiao2/00081
+  rotate: false
+  xy: 490, 834
+  size: 312, 73
+  orig: 477, 98
+  offset: 83, 12
+  index: -1
+sucai/GuangTiao2/00082
+  rotate: false
+  xy: 2, 783
+  size: 364, 73
+  orig: 477, 98
+  offset: 57, 12
+  index: -1
+sucai/GuangTiao2/00083
+  rotate: false
+  xy: 368, 759
+  size: 376, 73
+  orig: 477, 98
+  offset: 51, 12
+  index: -1
+sucai/GuangTiao2/00084
+  rotate: false
+  xy: 368, 759
+  size: 376, 73
+  orig: 477, 98
+  offset: 51, 12
+  index: -1
+sucai/GuangTiao2/00085
+  rotate: false
+  xy: 366, 684
+  size: 376, 73
+  orig: 477, 98
+  offset: 51, 12
+  index: -1
+sucai/GuangTiao2/00086
+  rotate: false
+  xy: 366, 609
+  size: 376, 73
+  orig: 477, 98
+  offset: 51, 12
+  index: -1
+sucai/GuangTiao2/00087
+  rotate: false
+  xy: 366, 534
+  size: 376, 73
+  orig: 477, 98
+  offset: 51, 12
+  index: -1
+sucai/GuangTiao2/00088
+  rotate: false
+  xy: 2, 459
+  size: 376, 73
+  orig: 477, 98
+  offset: 51, 12
+  index: -1
+sucai/GuangTiao2/00089
+  rotate: false
+  xy: 2, 384
+  size: 376, 73
+  orig: 477, 98
+  offset: 51, 12
+  index: -1
+sucai/GuangTiao2/00090
+  rotate: false
+  xy: 380, 377
+  size: 376, 73
+  orig: 477, 98
+  offset: 51, 12
+  index: -1
+sucai/GuangTiao2/00091
+  rotate: false
+  xy: 2, 309
+  size: 376, 73
+  orig: 477, 98
+  offset: 51, 12
+  index: -1
+sucai/GuangTiao2/00092
+  rotate: false
+  xy: 380, 302
+  size: 376, 73
+  orig: 477, 98
+  offset: 51, 12
+  index: -1
+sucai/GuangTiao2/00093
+  rotate: false
+  xy: 2, 234
+  size: 376, 73
+  orig: 477, 98
+  offset: 51, 12
+  index: -1
+sucai/GuangTiao2/00094
+  rotate: false
+  xy: 380, 227
+  size: 376, 73
+  orig: 477, 98
+  offset: 51, 12
+  index: -1
+sucai/GuangTiao2/00095
+  rotate: false
+  xy: 2, 159
+  size: 376, 73
+  orig: 477, 98
+  offset: 51, 12
+  index: -1
+sucai/GuangTiao2/00096
+  rotate: false
+  xy: 380, 152
+  size: 376, 73
+  orig: 477, 98
+  offset: 51, 12
+  index: -1
+sucai/GuangTiao2/00097
+  rotate: true
+  xy: 948, 129
+  size: 376, 73
+  orig: 477, 98
+  offset: 51, 12
+  index: -1
+sucai/GuangTiao2/00098
+  rotate: false
+  xy: 2, 84
+  size: 376, 73
+  orig: 477, 98
+  offset: 51, 12
+  index: -1
+sucai/GuangTiao2/00099
+  rotate: false
+  xy: 380, 77
+  size: 376, 73
+  orig: 477, 98
+  offset: 51, 12
+  index: -1
+sucai/GuangTiao2/00100
+  rotate: false
+  xy: 2, 9
+  size: 376, 73
+  orig: 477, 98
+  offset: 51, 12
+  index: -1
+sucai/GuangTiao2/00101
+  rotate: false
+  xy: 380, 2
+  size: 376, 73
+  orig: 477, 98
+  offset: 51, 12
+  index: -1
+sucai/GuangTiao2/00102
+  rotate: false
+  xy: 380, 2
+  size: 376, 73
+  orig: 477, 98
+  offset: 51, 12
+  index: -1
+sucai/GuangTiao2/00103
+  rotate: false
+  xy: 380, 2
+  size: 376, 73
+  orig: 477, 98
+  offset: 51, 12
+  index: -1
+sucai/GuangTiao2/00104
+  rotate: false
+  xy: 380, 2
+  size: 376, 73
+  orig: 477, 98
+  offset: 51, 12
+  index: -1
+sucai/GuangTiao2/00105
+  rotate: false
+  xy: 380, 2
+  size: 376, 73
+  orig: 477, 98
+  offset: 51, 12
+  index: -1
+sucai/GuangTiao2/00106
+  rotate: false
+  xy: 380, 2
+  size: 376, 73
+  orig: 477, 98
+  offset: 51, 12
+  index: -1
+sucai/GuangTiao2/00107
+  rotate: false
+  xy: 380, 2
+  size: 376, 73
+  orig: 477, 98
+  offset: 51, 12
+  index: -1
+sucai/tyxx_text_djts
+  rotate: false
+  xy: 72, 943
+  size: 139, 10
+  orig: 139, 10
+  offset: 0, 0
+  index: -1
+
+LV_UP2.png
+size: 996,908
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+sucai/GuangTiao1/00015
+  rotate: false
+  xy: 2, 436
+  size: 410, 106
+  orig: 477, 142
+  offset: 33, 18
+  index: -1
+sucai/GuangTiao1/00016
+  rotate: false
+  xy: 454, 326
+  size: 423, 106
+  orig: 477, 142
+  offset: 26, 18
+  index: -1
+sucai/GuangTiao1/00017
+  rotate: false
+  xy: 2, 220
+  size: 442, 106
+  orig: 477, 142
+  offset: 17, 18
+  index: -1
+sucai/GuangTiao1/00018
+  rotate: false
+  xy: 446, 218
+  size: 456, 106
+  orig: 477, 142
+  offset: 10, 18
+  index: -1
+sucai/GuangTiao1/00019
+  rotate: false
+  xy: 446, 218
+  size: 456, 106
+  orig: 477, 142
+  offset: 10, 18
+  index: -1
+sucai/GuangTiao1/00020
+  rotate: false
+  xy: 2, 110
+  size: 456, 106
+  orig: 477, 142
+  offset: 10, 18
+  index: -1
+sucai/GuangTiao1/00021
+  rotate: false
+  xy: 460, 110
+  size: 456, 106
+  orig: 477, 142
+  offset: 10, 18
+  index: -1
+sucai/GuangTiao1/00022
+  rotate: false
+  xy: 2, 2
+  size: 456, 106
+  orig: 477, 142
+  offset: 10, 18
+  index: -1
+sucai/GuangTiao1/00023
+  rotate: false
+  xy: 460, 2
+  size: 456, 106
+  orig: 477, 142
+  offset: 10, 18
+  index: -1
+sucai/GuangTiao1/00024
+  rotate: false
+  xy: 460, 2
+  size: 456, 106
+  orig: 477, 142
+  offset: 10, 18
+  index: -1
+sucai/GuangTiao1/00025
+  rotate: false
+  xy: 414, 434
+  size: 453, 104
+  orig: 477, 142
+  offset: 11, 19
+  index: -1
+sucai/GuangTiao1/00026
+  rotate: false
+  xy: 2, 328
+  size: 450, 104
+  orig: 477, 142
+  offset: 13, 19
+  index: -1
+sucai/GuangTiao1/00027
+  rotate: false
+  xy: 443, 540
+  size: 445, 102
+  orig: 477, 142
+  offset: 15, 20
+  index: -1
+sucai/GuangTiao1/00028
+  rotate: false
+  xy: 2, 544
+  size: 439, 98
+  orig: 477, 142
+  offset: 18, 22
+  index: -1
+sucai/GuangTiao1/00029
+  rotate: false
+  xy: 365, 644
+  size: 423, 96
+  orig: 477, 142
+  offset: 26, 23
+  index: -1
+sucai/GuangTiao1/00034
+  rotate: false
+  xy: 2, 824
+  size: 361, 80
+  orig: 477, 142
+  offset: 57, 31
+  index: -1
+sucai/GuangTiao1/00035
+  rotate: false
+  xy: 365, 824
+  size: 361, 80
+  orig: 477, 142
+  offset: 57, 31
+  index: -1
+sucai/GuangTiao1/00036
+  rotate: false
+  xy: 2, 742
+  size: 361, 80
+  orig: 477, 142
+  offset: 57, 31
+  index: -1
+sucai/GuangTiao1/00037
+  rotate: false
+  xy: 365, 742
+  size: 361, 80
+  orig: 477, 142
+  offset: 57, 31
+  index: -1
+sucai/GuangTiao1/00038
+  rotate: false
+  xy: 2, 660
+  size: 361, 80
+  orig: 477, 142
+  offset: 57, 31
+  index: -1
+sucai/tyxx_text_yxdjts
+  rotate: true
+  xy: 890, 508
+  size: 396, 102
+  orig: 406, 104
+  offset: 6, 0
+  index: -1
+
+LV_UP3.png
+size: 904,516
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+sucai/Dibu/DiBu1
+  rotate: true
+  xy: 2, 37
+  size: 477, 182
+  orig: 477, 317
+  offset: 0, 0
+  index: -1
+sucai/Jiantou_Chai/00000
+  rotate: false
+  xy: 545, 247
+  size: 357, 267
+  orig: 357, 440
+  offset: 0, 173
+  index: -1
+sucai/Jiantou_Chai/00001
+  rotate: false
+  xy: 545, 2
+  size: 357, 243
+  orig: 357, 440
+  offset: 0, 69
+  index: -1
+sucai/tyxx_db_djts
+  rotate: false
+  xy: 186, 97
+  size: 357, 417
+  orig: 357, 440
+  offset: 0, 23
+  index: -1

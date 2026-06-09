@@ -1,0 +1,48 @@
+
+skill1_bd.png
+size: 768,256
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+effect/skill1/1/fx_wuqi_a1
+  rotate: true
+  xy: 714, 46
+  size: 205, 49
+  orig: 205, 55
+  offset: 0, 4
+  index: -1
+effect/skill1/daoguangadd/00000
+  rotate: false
+  xy: 2, 2
+  size: 368, 120
+  orig: 440, 440
+  offset: 68, 162
+  index: -1
+effect/skill1/daoguangadd/00001
+  rotate: false
+  xy: 2, 124
+  size: 375, 127
+  orig: 440, 440
+  offset: 50, 158
+  index: -1
+effect/skill1/daoguangadd/00003
+  rotate: false
+  xy: 379, 124
+  size: 333, 127
+  orig: 440, 440
+  offset: 42, 159
+  index: -1
+effect/skill1/daoguangadd/00004
+  rotate: false
+  xy: 372, 40
+  size: 314, 82
+  orig: 440, 440
+  offset: 38, 200
+  index: -1
+effect/skill1/daoguangadd/00005
+  rotate: false
+  xy: 372, 4
+  size: 221, 34
+  orig: 440, 440
+  offset: 91, 210
+  index: -1

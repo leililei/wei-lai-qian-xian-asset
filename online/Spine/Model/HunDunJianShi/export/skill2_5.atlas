@@ -1,0 +1,132 @@
+
+skill2_5.png
+size: 396,272
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+fx_csx
+  rotate: false
+  xy: 188, 2
+  size: 102, 23
+  orig: 102, 23
+  offset: 0, 0
+  index: -1
+fx_fan
+  rotate: false
+  xy: 210, 217
+  size: 102, 51
+  orig: 102, 51
+  offset: 0, 0
+  index: -1
+fx_fangshe
+  rotate: false
+  xy: 210, 55
+  size: 71, 76
+  orig: 71, 76
+  offset: 0, 0
+  index: -1
+fx_guanban1
+  rotate: false
+  xy: 349, 115
+  size: 40, 40
+  orig: 51, 51
+  offset: 6, 5
+  index: -1
+fx_guangci1
+  rotate: false
+  xy: 2, 166
+  size: 102, 102
+  orig: 102, 102
+  offset: 0, 0
+  index: -1
+fx_huoxi_a
+  rotate: false
+  xy: 349, 157
+  size: 42, 48
+  orig: 42, 48
+  offset: 0, 0
+  index: -1
+fx_huoxi_b
+  rotate: true
+  xy: 314, 207
+  size: 61, 78
+  orig: 61, 78
+  offset: 0, 0
+  index: -1
+fx_huoxi_c
+  rotate: false
+  xy: 210, 133
+  size: 69, 82
+  orig: 69, 82
+  offset: 0, 0
+  index: -1
+fx_ksquan
+  rotate: false
+  xy: 2, 62
+  size: 102, 102
+  orig: 102, 102
+  offset: 0, 0
+  index: -1
+fx_kxg
+  rotate: false
+  xy: 106, 166
+  size: 102, 102
+  orig: 102, 102
+  offset: 0, 0
+  index: -1
+fx_lizi
+  rotate: false
+  xy: 281, 139
+  size: 66, 66
+  orig: 70, 72
+  offset: 2, 2
+  index: -1
+fx_lizi_a1
+  rotate: false
+  xy: 106, 62
+  size: 102, 102
+  orig: 102, 102
+  offset: 0, 0
+  index: -1
+fx_lizijianse_a1
+  rotate: true
+  xy: 292, 17
+  size: 51, 34
+  orig: 51, 38
+  offset: 0, 1
+  index: -1
+fx_saber_ring1
+  rotate: false
+  xy: 2, 4
+  size: 99, 56
+  orig: 99, 56
+  offset: 0, 0
+  index: -1
+fx_saber_ring2
+  rotate: false
+  xy: 103, 4
+  size: 83, 56
+  orig: 83, 56
+  offset: 0, 0
+  index: -1
+fx_saber_ring3
+  rotate: true
+  xy: 283, 70
+  size: 67, 56
+  orig: 67, 56
+  offset: 0, 0
+  index: -1
+fx_xianguang
+  rotate: true
+  xy: 328, 17
+  size: 51, 32
+  orig: 51, 32
+  offset: 0, 0
+  index: -1
+fx_xuanfan1
+  rotate: false
+  xy: 188, 27
+  size: 102, 26
+  orig: 102, 26
+  offset: 0, 0
+  index: -1

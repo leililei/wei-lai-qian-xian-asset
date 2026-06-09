@@ -1,0 +1,20 @@
+
+qirizhisheng1.png
+size: 160,108
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+texiao/002_000
+  rotate: true
+  xy: 2, 2
+  size: 104, 120
+  orig: 256, 256
+  offset: 76, 68
+  index: -1
+texiao/bg_petal01_00
+  rotate: false
+  xy: 124, 73
+  size: 33, 33
+  orig: 42, 42
+  offset: 4, 5
+  index: -1

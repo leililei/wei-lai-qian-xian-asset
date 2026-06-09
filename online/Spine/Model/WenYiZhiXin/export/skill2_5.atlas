@@ -1,0 +1,132 @@
+
+skill2_5.png
+size: 1684,108
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+fx_bzwl_00000
+  rotate: false
+  xy: 2, 2
+  size: 102, 102
+  orig: 102, 102
+  offset: 0, 0
+  index: -1
+fx_bzwl_00001
+  rotate: false
+  xy: 106, 2
+  size: 102, 102
+  orig: 102, 102
+  offset: 0, 0
+  index: -1
+fx_bzwl_00002
+  rotate: false
+  xy: 210, 2
+  size: 102, 102
+  orig: 102, 102
+  offset: 0, 0
+  index: -1
+fx_bzwl_00003
+  rotate: false
+  xy: 314, 2
+  size: 102, 102
+  orig: 102, 102
+  offset: 0, 0
+  index: -1
+fx_bzwl_00004
+  rotate: false
+  xy: 418, 2
+  size: 102, 102
+  orig: 102, 102
+  offset: 0, 0
+  index: -1
+fx_bzwl_00005
+  rotate: false
+  xy: 522, 2
+  size: 102, 102
+  orig: 102, 102
+  offset: 0, 0
+  index: -1
+fx_dikeng
+  rotate: false
+  xy: 626, 2
+  size: 102, 102
+  orig: 102, 102
+  offset: 0, 0
+  index: -1
+fx_dust1
+  rotate: false
+  xy: 1556, 16
+  size: 102, 10
+  orig: 102, 10
+  offset: 0, 0
+  index: -1
+fx_fangshe
+  rotate: false
+  xy: 1556, 28
+  size: 71, 76
+  orig: 71, 76
+  offset: 0, 0
+  index: -1
+fx_ffzz
+  rotate: true
+  xy: 1458, 2
+  size: 102, 96
+  orig: 102, 96
+  offset: 0, 0
+  index: -1
+fx_guanban1
+  rotate: false
+  xy: 1629, 53
+  size: 51, 51
+  orig: 51, 51
+  offset: 0, 0
+  index: -1
+fx_qilan
+  rotate: false
+  xy: 730, 2
+  size: 102, 102
+  orig: 102, 102
+  offset: 0, 0
+  index: -1
+fx_quan1
+  rotate: false
+  xy: 834, 2
+  size: 102, 102
+  orig: 102, 102
+  offset: 0, 0
+  index: -1
+fx_quan2
+  rotate: false
+  xy: 938, 2
+  size: 102, 102
+  orig: 102, 102
+  offset: 0, 0
+  index: -1
+fx_quan3
+  rotate: false
+  xy: 1042, 2
+  size: 102, 102
+  orig: 102, 102
+  offset: 0, 0
+  index: -1
+fx_quan4
+  rotate: false
+  xy: 1146, 2
+  size: 102, 102
+  orig: 102, 102
+  offset: 0, 0
+  index: -1
+fx_smokeradial
+  rotate: false
+  xy: 1250, 2
+  size: 102, 102
+  orig: 102, 102
+  offset: 0, 0
+  index: -1
+fx_yanwu
+  rotate: false
+  xy: 1354, 2
+  size: 102, 102
+  orig: 102, 102
+  offset: 0, 0
+  index: -1

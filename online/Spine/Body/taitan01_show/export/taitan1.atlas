@@ -1,0 +1,146 @@
+
+taitan1.png
+size: 980,380
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+img_1
+  rotate: false
+  xy: 910, 139
+  size: 66, 70
+  orig: 68, 72
+  offset: 1, 1
+  index: -1
+img_10
+  rotate: true
+  xy: 212, 10
+  size: 129, 170
+  orig: 131, 172
+  offset: 1, 1
+  index: -1
+img_11
+  rotate: true
+  xy: 912, 43
+  size: 17, 41
+  orig: 17, 41
+  offset: 0, 0
+  index: -1
+img_12
+  rotate: true
+  xy: 387, 78
+  size: 105, 166
+  orig: 105, 166
+  offset: 0, 0
+  index: -1
+img_13
+  rotate: true
+  xy: 505, 8
+  size: 66, 160
+  orig: 68, 162
+  offset: 1, 1
+  index: -1
+img_14
+  rotate: true
+  xy: 890, 211
+  size: 167, 83
+  orig: 169, 85
+  offset: 1, 1
+  index: -1
+img_15
+  rotate: false
+  xy: 828, 127
+  size: 80, 81
+  orig: 82, 83
+  offset: 1, 1
+  index: -1
+img_16
+  rotate: false
+  xy: 912, 62
+  size: 44, 75
+  orig: 46, 77
+  offset: 1, 1
+  index: -1
+img_17
+  rotate: true
+  xy: 387, 185
+  size: 193, 293
+  orig: 195, 296
+  offset: 1, 1
+  index: -1
+img_18
+  rotate: true
+  xy: 912, 19
+  size: 22, 36
+  orig: 24, 38
+  offset: 1, 1
+  index: -1
+img_19
+  rotate: true
+  xy: 667, 43
+  size: 31, 10
+  orig: 33, 12
+  offset: 1, 1
+  index: -1
+img_2
+  rotate: true
+  xy: 683, 52
+  size: 68, 154
+  orig: 70, 156
+  offset: 1, 1
+  index: -1
+img_20
+  rotate: true
+  xy: 682, 210
+  size: 168, 206
+  orig: 171, 208
+  offset: 2, 1
+  index: -1
+img_3
+  rotate: false
+  xy: 839, 28
+  size: 71, 97
+  orig: 73, 99
+  offset: 1, 1
+  index: -1
+img_4
+  rotate: false
+  xy: 2, 4
+  size: 36, 10
+  orig: 38, 12
+  offset: 1, 1
+  index: -1
+img_5
+  rotate: true
+  xy: 683, 122
+  size: 86, 143
+  orig: 88, 145
+  offset: 1, 1
+  index: -1
+img_6
+  rotate: true
+  xy: 2, 16
+  size: 123, 208
+  orig: 123, 208
+  offset: 0, 0
+  index: -1
+img_7
+  rotate: true
+  xy: 555, 76
+  size: 107, 126
+  orig: 109, 128
+  offset: 1, 1
+  index: -1
+img_8
+  rotate: true
+  xy: 2, 141
+  size: 237, 383
+  orig: 240, 388
+  offset: 1, 1
+  index: -1
+img_9
+  rotate: false
+  xy: 384, 2
+  size: 119, 74
+  orig: 121, 76
+  offset: 1, 1
+  index: -1

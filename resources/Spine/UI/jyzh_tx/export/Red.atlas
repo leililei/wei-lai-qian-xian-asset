@@ -1,0 +1,13 @@
+
+Red.png
+size: 37,37
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+png/hongzhu
+  rotate: false
+  xy: 2, 2
+  size: 33, 33
+  orig: 40, 40
+  offset: 3, 3
+  index: -1

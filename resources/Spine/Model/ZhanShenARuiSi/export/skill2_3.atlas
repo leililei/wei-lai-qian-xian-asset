@@ -1,0 +1,41 @@
+
+skill2_3.png
+size: 468,196
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+fx_fc
+  rotate: false
+  xy: 164, 106
+  size: 205, 88
+  orig: 205, 88
+  offset: 0, 0
+  index: -1
+fx_fqx
+  rotate: false
+  xy: 164, 2
+  size: 102, 102
+  orig: 102, 102
+  offset: 0, 0
+  index: -1
+fx_gqx
+  rotate: true
+  xy: 372, 99
+  size: 95, 94
+  orig: 102, 102
+  offset: 4, 3
+  index: -1
+fx_ksquan_a1
+  rotate: false
+  xy: 268, 2
+  size: 102, 102
+  orig: 102, 102
+  offset: 0, 0
+  index: -1
+fx_xingcheng
+  rotate: false
+  xy: 2, 34
+  size: 160, 160
+  orig: 160, 160
+  offset: 0, 0
+  index: -1

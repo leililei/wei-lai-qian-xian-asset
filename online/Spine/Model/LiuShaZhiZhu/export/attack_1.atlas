@@ -1,0 +1,97 @@
+
+attack_1.png
+size: 700,300
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+TX/TX_a_yan_0017
+  rotate: true
+  xy: 2, 2
+  size: 93, 82
+  orig: 93, 82
+  offset: 0, 0
+  index: -1
+TX/guangyun
+  rotate: false
+  xy: 2, 97
+  size: 201, 201
+  orig: 201, 201
+  offset: 0, 0
+  index: -1
+TX/qiu
+  rotate: false
+  xy: 535, 17
+  size: 116, 115
+  orig: 120, 120
+  offset: 2, 1
+  index: -1
+TX/shouji11_5
+  rotate: false
+  xy: 653, 72
+  size: 44, 60
+  orig: 44, 60
+  offset: 0, 0
+  index: -1
+TX/shouji11_6
+  rotate: true
+  xy: 422, 13
+  size: 50, 62
+  orig: 50, 62
+  offset: 0, 0
+  index: -1
+TX/shouji11_7
+  rotate: false
+  xy: 371, 2
+  size: 49, 61
+  orig: 49, 61
+  offset: 0, 0
+  index: -1
+TX/shouji11_8
+  rotate: false
+  xy: 132, 39
+  size: 50, 56
+  orig: 50, 56
+  offset: 0, 0
+  index: -1
+TX/shouji20_1
+  rotate: false
+  xy: 205, 4
+  size: 164, 142
+  orig: 164, 142
+  offset: 0, 0
+  index: -1
+TX/shouji20_2
+  rotate: false
+  xy: 205, 148
+  size: 164, 150
+  orig: 164, 150
+  offset: 0, 0
+  index: -1
+TX/shouji20_3
+  rotate: false
+  xy: 371, 148
+  size: 164, 150
+  orig: 164, 150
+  offset: 0, 0
+  index: -1
+TX/shouji20_4
+  rotate: true
+  xy: 537, 134
+  size: 164, 150
+  orig: 164, 150
+  offset: 0, 0
+  index: -1
+TX/suduxian_mi1
+  rotate: false
+  xy: 86, 14
+  size: 44, 81
+  orig: 44, 81
+  offset: 0, 0
+  index: -1
+TX/yc_1
+  rotate: false
+  xy: 371, 65
+  size: 162, 81
+  orig: 162, 81
+  offset: 0, 0
+  index: -1

@@ -1,0 +1,139 @@
+
+skill2_2.png
+size: 508,152
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+effect/Energy 007 Impact Radial_00008
+  rotate: false
+  xy: 267, 77
+  size: 72, 72
+  orig: 72, 72
+  offset: 0, 0
+  index: -1
+effect/Energy 007 Impact Radial_00010
+  rotate: false
+  xy: 280, 3
+  size: 72, 72
+  orig: 72, 72
+  offset: 0, 0
+  index: -1
+effect/Energy 007 Impact Radial_00012
+  rotate: false
+  xy: 341, 77
+  size: 72, 72
+  orig: 72, 72
+  offset: 0, 0
+  index: -1
+effect/Energy 007 Impact Radial_00015
+  rotate: false
+  xy: 354, 3
+  size: 72, 72
+  orig: 72, 72
+  offset: 0, 0
+  index: -1
+effect/ndrlrd_001
+  rotate: false
+  xy: 479, 121
+  size: 26, 28
+  orig: 26, 28
+  offset: 0, 0
+  index: -1
+effect/ndrlrd_002
+  rotate: false
+  xy: 470, 50
+  size: 30, 34
+  orig: 30, 34
+  offset: 0, 0
+  index: -1
+effect/ndrlrd_003
+  rotate: false
+  xy: 428, 2
+  size: 32, 38
+  orig: 32, 38
+  offset: 0, 0
+  index: -1
+effect/ndrlrd_004
+  rotate: true
+  xy: 462, 3
+  size: 37, 40
+  orig: 37, 40
+  offset: 0, 0
+  index: -1
+effect/ndrlrd_005
+  rotate: false
+  xy: 428, 42
+  size: 40, 42
+  orig: 40, 42
+  offset: 0, 0
+  index: -1
+effect/ndrlrd_006
+  rotate: false
+  xy: 236, 17
+  size: 42, 44
+  orig: 42, 44
+  offset: 0, 0
+  index: -1
+effect/ndrlrd_007
+  rotate: false
+  xy: 191, 15
+  size: 43, 46
+  orig: 43, 46
+  offset: 0, 0
+  index: -1
+effect/ndrlrd_008
+  rotate: false
+  xy: 143, 6
+  size: 46, 48
+  orig: 46, 48
+  offset: 0, 0
+  index: -1
+effect/ndrlrd_009
+  rotate: false
+  xy: 45, 4
+  size: 46, 49
+  orig: 46, 49
+  offset: 0, 0
+  index: -1
+effect/ndrlrd_010
+  rotate: false
+  xy: 93, 6
+  size: 48, 48
+  orig: 48, 48
+  offset: 0, 0
+  index: -1
+effect/ndrlrd_011
+  rotate: true
+  xy: 2, 2
+  size: 51, 41
+  orig: 51, 41
+  offset: 0, 0
+  index: -1
+effect/shouji21_000
+  rotate: false
+  xy: 415, 86
+  size: 62, 63
+  orig: 62, 63
+  offset: 0, 0
+  index: -1
+effect/shouji21_001
+  rotate: true
+  xy: 183, 63
+  size: 86, 82
+  orig: 86, 82
+  offset: 0, 0
+  index: -1
+effect/shouji21_002
+  rotate: false
+  xy: 93, 56
+  size: 88, 93
+  orig: 88, 93
+  offset: 0, 0
+  index: -1
+effect/shouji21_003
+  rotate: false
+  xy: 2, 55
+  size: 89, 94
+  orig: 89, 94
+  offset: 0, 0
+  index: -1

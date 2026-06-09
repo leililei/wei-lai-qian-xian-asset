@@ -1,0 +1,265 @@
+
+attack.png
+size: 1764,536
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+0000
+  rotate: true
+  xy: 1508, 165
+  size: 122, 56
+  orig: 126, 58
+  offset: 3, 2
+  index: -1
+attack/0000
+  rotate: false
+  xy: 2, 108
+  size: 176, 212
+  orig: 680, 680
+  offset: 152, 232
+  index: -1
+attack/0004
+  rotate: false
+  xy: 1050, 242
+  size: 163, 196
+  orig: 680, 680
+  offset: 182, 232
+  index: -1
+attack/0008
+  rotate: false
+  xy: 1573, 117
+  size: 145, 194
+  orig: 680, 680
+  offset: 187, 230
+  index: -1
+attack/0011
+  rotate: false
+  xy: 186, 333
+  size: 181, 198
+  orig: 680, 680
+  offset: 184, 231
+  index: -1
+attack/0012
+  rotate: false
+  xy: 881, 200
+  size: 167, 198
+  orig: 680, 680
+  offset: 184, 231
+  index: -1
+attack/0016
+  rotate: true
+  xy: 1380, 289
+  size: 150, 191
+  orig: 680, 680
+  offset: 184, 231
+  index: -1
+attack/0020
+  rotate: false
+  xy: 700, 204
+  size: 179, 187
+  orig: 680, 680
+  offset: 168, 230
+  index: -1
+attack/0022
+  rotate: true
+  xy: 817, 400
+  size: 131, 202
+  orig: 680, 680
+  offset: 157, 237
+  index: -1
+attack/0024
+  rotate: false
+  xy: 2, 322
+  size: 182, 209
+  orig: 680, 680
+  offset: 168, 234
+  index: -1
+attack/0026
+  rotate: true
+  xy: 439, 2
+  size: 124, 229
+  orig: 680, 680
+  offset: 192, 232
+  index: -1
+attack/0030
+  rotate: false
+  xy: 531, 161
+  size: 167, 203
+  orig: 680, 680
+  offset: 144, 227
+  index: -1
+attack/0044
+  rotate: false
+  xy: 356, 128
+  size: 173, 203
+  orig: 680, 680
+  offset: 181, 230
+  index: -1
+attack/0104
+  rotate: true
+  xy: 582, 393
+  size: 138, 233
+  orig: 680, 680
+  offset: 156, 284
+  index: -1
+attack/0110
+  rotate: true
+  xy: 670, 4
+  size: 155, 216
+  orig: 680, 680
+  offset: 141, 293
+  index: -1
+attack/0116
+  rotate: false
+  xy: 1062, 27
+  size: 145, 213
+  orig: 680, 680
+  offset: 150, 291
+  index: -1
+attack/0120
+  rotate: false
+  xy: 888, 11
+  size: 172, 187
+  orig: 680, 680
+  offset: 182, 233
+  index: -1
+attack/0122
+  rotate: false
+  xy: 1215, 255
+  size: 163, 184
+  orig: 680, 680
+  offset: 172, 233
+  index: -1
+attack/0148
+  rotate: false
+  xy: 1209, 38
+  size: 151, 202
+  orig: 680, 680
+  offset: 177, 234
+  index: -1
+attack/0152
+  rotate: false
+  xy: 1362, 47
+  size: 144, 206
+  orig: 680, 680
+  offset: 176, 233
+  index: -1
+attack/0156
+  rotate: true
+  xy: 369, 366
+  size: 165, 211
+  orig: 680, 680
+  offset: 155, 232
+  index: -1
+attack/0160
+  rotate: false
+  xy: 180, 108
+  size: 174, 212
+  orig: 680, 680
+  offset: 149, 232
+  index: -1
+effect/attack/baodianadd/00000
+  rotate: false
+  xy: 1666, 326
+  size: 81, 81
+  orig: 107, 107
+  offset: 13, 13
+  index: -1
+effect/attack/baodianadd/00001
+  rotate: false
+  xy: 1573, 14
+  size: 101, 101
+  orig: 107, 107
+  offset: 3, 3
+  index: -1
+effect/attack/baodianadd/00002
+  rotate: false
+  xy: 1508, 81
+  size: 63, 82
+  orig: 107, 107
+  offset: 22, 12
+  index: -1
+effect/attack/baodianadd/00003
+  rotate: false
+  xy: 1508, 4
+  size: 57, 75
+  orig: 107, 107
+  offset: 25, 16
+  index: -1
+effect/attack/baodianadd/00004
+  rotate: true
+  xy: 1676, 62
+  size: 53, 69
+  orig: 107, 107
+  offset: 27, 19
+  index: -1
+effect/attack/zhua1/00000
+  rotate: false
+  xy: 2, 16
+  size: 157, 90
+  orig: 162, 105
+  offset: 3, 4
+  index: -1
+effect/attack/zhua1/00001
+  rotate: false
+  xy: 161, 12
+  size: 138, 94
+  orig: 162, 105
+  offset: 22, 8
+  index: -1
+effect/attack/zhua1/00002
+  rotate: false
+  xy: 301, 14
+  size: 136, 92
+  orig: 162, 105
+  offset: 24, 9
+  index: -1
+effect/attack/zhua1/00003
+  rotate: false
+  xy: 1021, 440
+  size: 133, 91
+  orig: 162, 105
+  offset: 27, 10
+  index: -1
+effect/attack/zhua1/00004
+  rotate: true
+  xy: 1573, 313
+  size: 131, 91
+  orig: 162, 105
+  offset: 29, 10
+  index: -1
+effect/attack/zhua2/00000
+  rotate: true
+  xy: 1690, 409
+  size: 122, 71
+  orig: 138, 94
+  offset: 16, 3
+  index: -1
+effect/attack/zhua2/00001
+  rotate: false
+  xy: 1156, 441
+  size: 133, 90
+  orig: 138, 94
+  offset: 3, 4
+  index: -1
+effect/attack/zhua2/00002
+  rotate: false
+  xy: 1425, 447
+  size: 132, 84
+  orig: 138, 94
+  offset: 3, 4
+  index: -1
+effect/attack/zhua2/00003
+  rotate: false
+  xy: 1291, 441
+  size: 132, 90
+  orig: 138, 94
+  offset: 2, 4
+  index: -1
+effect/attack/zhua2/00004
+  rotate: false
+  xy: 1559, 446
+  size: 129, 85
+  orig: 138, 94
+  offset: 3, 5
+  index: -1

@@ -1,0 +1,27 @@
+
+skill1_1.png
+size: 244,108
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+203010/2030100101/fx_guanban1
+  rotate: false
+  xy: 220, 83
+  size: 21, 21
+  orig: 26, 26
+  offset: 3, 2
+  index: -1
+faz/fazhen01
+  rotate: false
+  xy: 116, 2
+  size: 102, 102
+  orig: 102, 102
+  offset: 0, 0
+  index: -1
+faz/tuteng
+  rotate: false
+  xy: 2, 4
+  size: 112, 100
+  orig: 128, 128
+  offset: 8, 19
+  index: -1

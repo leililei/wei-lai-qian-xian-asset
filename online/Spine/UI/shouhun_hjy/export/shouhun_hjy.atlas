@@ -1,0 +1,111 @@
+
+shouhun_hjy.png
+size: 1872,484
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+pic/00000
+  rotate: false
+  xy: 1183, 241
+  size: 237, 241
+  orig: 364, 322
+  offset: 70, 39
+  index: -1
+pic/00001
+  rotate: false
+  xy: 722, 240
+  size: 237, 242
+  orig: 364, 322
+  offset: 69, 38
+  index: -1
+pic/00002
+  rotate: false
+  xy: 2, 238
+  size: 240, 244
+  orig: 364, 322
+  offset: 66, 37
+  index: -1
+pic/00003
+  rotate: false
+  xy: 244, 238
+  size: 239, 244
+  orig: 364, 322
+  offset: 68, 37
+  index: -1
+pic/00004
+  rotate: false
+  xy: 485, 238
+  size: 235, 244
+  orig: 364, 322
+  offset: 71, 36
+  index: -1
+pic/00005
+  rotate: true
+  xy: 245, 9
+  size: 227, 244
+  orig: 364, 322
+  offset: 75, 35
+  index: -1
+pic/00006
+  rotate: false
+  xy: 961, 240
+  size: 220, 242
+  orig: 364, 322
+  offset: 77, 36
+  index: -1
+pic/00007
+  rotate: false
+  xy: 1422, 241
+  size: 221, 241
+  orig: 364, 322
+  offset: 76, 37
+  index: -1
+pic/00008
+  rotate: false
+  xy: 1645, 242
+  size: 223, 240
+  orig: 364, 322
+  offset: 75, 37
+  index: -1
+pic/00009
+  rotate: true
+  xy: 1455, 14
+  size: 225, 238
+  orig: 364, 322
+  offset: 74, 37
+  index: -1
+pic/00010
+  rotate: true
+  xy: 972, 13
+  size: 225, 239
+  orig: 364, 322
+  offset: 74, 37
+  index: -1
+pic/00011
+  rotate: true
+  xy: 732, 12
+  size: 226, 238
+  orig: 364, 322
+  offset: 73, 38
+  index: -1
+pic/00012
+  rotate: true
+  xy: 491, 9
+  size: 227, 239
+  orig: 364, 322
+  offset: 73, 38
+  index: -1
+pic/00013
+  rotate: true
+  xy: 2, 4
+  size: 232, 241
+  orig: 364, 322
+  offset: 72, 37
+  index: -1
+pic/00014
+  rotate: true
+  xy: 1213, 2
+  size: 237, 240
+  orig: 364, 322
+  offset: 71, 39
+  index: -1

@@ -1,0 +1,153 @@
+
+attack1_1.png
+size: 516,524
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+TX/guangyun
+  rotate: false
+  xy: 159, 369
+  size: 153, 153
+  orig: 175, 175
+  offset: 11, 11
+  index: -1
+TX/zj_zhaoyun_tx_xianl_00000
+  rotate: false
+  xy: 2, 23
+  size: 140, 21
+  orig: 140, 21
+  offset: 0, 0
+  index: -1
+txjia/TX_a_yan_0017
+  rotate: true
+  xy: 293, 59
+  size: 128, 112
+  orig: 128, 112
+  offset: 0, 0
+  index: -1
+txjia/TX_hxs_0000
+  rotate: true
+  xy: 156, 186
+  size: 176, 67
+  orig: 176, 67
+  offset: 0, 0
+  index: -1
+txjia/TX_hxs_0001
+  rotate: true
+  xy: 297, 189
+  size: 178, 62
+  orig: 178, 62
+  offset: 0, 0
+  index: -1
+txjia/TX_hxs_0002
+  rotate: true
+  xy: 226, 10
+  size: 178, 65
+  orig: 178, 65
+  offset: 0, 0
+  index: -1
+txjia/TX_hxs_0004
+  rotate: true
+  xy: 225, 190
+  size: 177, 70
+  orig: 177, 70
+  offset: 0, 0
+  index: -1
+txjia/TX_hxs_0005
+  rotate: true
+  xy: 154, 9
+  size: 175, 70
+  orig: 175, 70
+  offset: 0, 0
+  index: -1
+txjia/TX_sj_0001
+  rotate: true
+  xy: 407, 48
+  size: 68, 79
+  orig: 68, 79
+  offset: 0, 0
+  index: -1
+txjia/TX_sj_0002
+  rotate: false
+  xy: 361, 227
+  size: 134, 143
+  orig: 134, 143
+  offset: 0, 0
+  index: -1
+txjia/TX_sj_0003
+  rotate: false
+  xy: 314, 372
+  size: 144, 150
+  orig: 144, 150
+  offset: 0, 0
+  index: -1
+txjia/TX_sj_0004
+  rotate: false
+  xy: 2, 364
+  size: 155, 158
+  orig: 155, 158
+  offset: 0, 0
+  index: -1
+txjia/TX_sj_0005
+  rotate: false
+  xy: 2, 201
+  size: 152, 161
+  orig: 152, 161
+  offset: 0, 0
+  index: -1
+txjia/TX_sj_0006
+  rotate: false
+  xy: 2, 46
+  size: 150, 153
+  orig: 150, 153
+  offset: 0, 0
+  index: -1
+txjia/TX_sj_0007
+  rotate: false
+  xy: 407, 118
+  size: 106, 107
+  orig: 106, 107
+  offset: 0, 0
+  index: -1
+txjia/shouji1_4
+  rotate: true
+  xy: 460, 448
+  size: 74, 40
+  orig: 74, 40
+  offset: 0, 0
+  index: -1
+txjia/yan6_1
+  rotate: false
+  xy: 330, 23
+  size: 54, 34
+  orig: 54, 34
+  offset: 0, 0
+  index: -1
+txjia/yan6_2
+  rotate: true
+  xy: 460, 392
+  size: 54, 34
+  orig: 54, 34
+  offset: 0, 0
+  index: -1
+txjia/yan6_3
+  rotate: false
+  xy: 386, 12
+  size: 54, 34
+  orig: 54, 34
+  offset: 0, 0
+  index: -1
+txjia/yan6_4
+  rotate: true
+  xy: 293, 2
+  size: 55, 35
+  orig: 55, 35
+  offset: 0, 0
+  index: -1
+txjia/yan6_5
+  rotate: false
+  xy: 442, 12
+  size: 52, 34
+  orig: 52, 34
+  offset: 0, 0
+  index: -1

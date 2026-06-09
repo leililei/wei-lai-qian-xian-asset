@@ -1,0 +1,279 @@
+
+tongguan_zh.png
+size: 2012,936
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+baodian/00001
+  rotate: true
+  xy: 579, 21
+  size: 118, 68
+  orig: 478, 312
+  offset: 155, 116
+  index: -1
+baodian/00002
+  rotate: true
+  xy: 1237, 170
+  size: 330, 265
+  orig: 478, 312
+  offset: 45, 16
+  index: -1
+baodian/00003
+  rotate: true
+  xy: 2, 53
+  size: 438, 244
+  orig: 478, 312
+  offset: 0, 26
+  index: -1
+baodian/00004
+  rotate: true
+  xy: 2, 493
+  size: 441, 212
+  orig: 478, 312
+  offset: 0, 42
+  index: -1
+baodian/00005
+  rotate: false
+  xy: 1543, 3
+  size: 283, 196
+  orig: 478, 312
+  offset: 81, 50
+  index: -1
+baodian/00006
+  rotate: true
+  xy: 1828, 164
+  size: 275, 175
+  orig: 478, 312
+  offset: 88, 61
+  index: -1
+baodian/00007
+  rotate: false
+  xy: 949, 2
+  size: 287, 140
+  orig: 478, 312
+  offset: 80, 78
+  index: -1
+baodian/00008
+  rotate: true
+  xy: 1504, 201
+  size: 299, 99
+  orig: 478, 312
+  offset: 71, 103
+  index: -1
+baodian/00009
+  rotate: false
+  xy: 649, 40
+  size: 298, 101
+  orig: 478, 312
+  offset: 71, 101
+  index: -1
+baodian/00010
+  rotate: true
+  xy: 1605, 203
+  size: 297, 96
+  orig: 478, 312
+  offset: 71, 106
+  index: -1
+baodian/00011
+  rotate: false
+  xy: 1470, 502
+  size: 296, 100
+  orig: 478, 312
+  offset: 71, 102
+  index: -1
+baodian/00012
+  rotate: true
+  xy: 1703, 204
+  size: 296, 99
+  orig: 478, 312
+  offset: 71, 101
+  index: -1
+baodian/00013
+  rotate: true
+  xy: 1768, 504
+  size: 293, 95
+  orig: 478, 312
+  offset: 72, 101
+  index: -1
+baodian/00014
+  rotate: true
+  xy: 1865, 508
+  size: 289, 93
+  orig: 478, 312
+  offset: 74, 101
+  index: -1
+baodian/00015
+  rotate: false
+  xy: 216, 493
+  size: 283, 89
+  orig: 478, 312
+  offset: 77, 103
+  index: -1
+baodian/00016
+  rotate: false
+  xy: 501, 495
+  size: 274, 87
+  orig: 478, 312
+  offset: 83, 104
+  index: -1
+baodian/00017
+  rotate: false
+  xy: 777, 496
+  size: 271, 86
+  orig: 478, 312
+  offset: 84, 104
+  index: -1
+baodian/00018
+  rotate: false
+  xy: 1050, 502
+  size: 209, 80
+  orig: 478, 312
+  offset: 145, 104
+  index: -1
+baodian/00019
+  rotate: false
+  xy: 1261, 515
+  size: 207, 75
+  orig: 478, 312
+  offset: 146, 106
+  index: -1
+baodian/00020
+  rotate: false
+  xy: 1804, 799
+  size: 205, 65
+  orig: 478, 312
+  offset: 147, 111
+  index: -1
+baodian/00021
+  rotate: false
+  xy: 1804, 441
+  size: 205, 61
+  orig: 478, 312
+  offset: 146, 114
+  index: -1
+baodian/00022
+  rotate: true
+  xy: 248, 7
+  size: 132, 58
+  orig: 478, 312
+  offset: 145, 116
+  index: -1
+wenzi/00002
+  rotate: true
+  xy: 1828, 97
+  size: 65, 64
+  orig: 478, 312
+  offset: 113, 115
+  index: -1
+wenzi/00003
+  rotate: true
+  xy: 248, 141
+  size: 350, 196
+  orig: 478, 312
+  offset: 46, 50
+  index: -1
+wenzi/00004
+  rotate: true
+  xy: 446, 141
+  size: 350, 196
+  orig: 478, 312
+  offset: 46, 50
+  index: -1
+wenzi/00005
+  rotate: true
+  xy: 617, 584
+  size: 350, 196
+  orig: 478, 312
+  offset: 46, 50
+  index: -1
+wenzi/00006
+  rotate: true
+  xy: 644, 143
+  size: 350, 196
+  orig: 478, 312
+  offset: 46, 50
+  index: -1
+wenzi/00007
+  rotate: true
+  xy: 815, 584
+  size: 350, 196
+  orig: 478, 312
+  offset: 46, 50
+  index: -1
+wenzi/00008
+  rotate: true
+  xy: 1013, 584
+  size: 350, 196
+  orig: 478, 312
+  offset: 46, 50
+  index: -1
+wenzi/00009
+  rotate: true
+  xy: 842, 144
+  size: 350, 196
+  orig: 478, 312
+  offset: 46, 50
+  index: -1
+wenzi/00010
+  rotate: true
+  xy: 216, 584
+  size: 350, 199
+  orig: 478, 312
+  offset: 46, 47
+  index: -1
+wenzi/00011
+  rotate: true
+  xy: 417, 584
+  size: 350, 198
+  orig: 478, 312
+  offset: 46, 48
+  index: -1
+wenzi/00012
+  rotate: true
+  xy: 1040, 152
+  size: 342, 195
+  orig: 478, 312
+  offset: 50, 47
+  index: -1
+wenzi/00013
+  rotate: true
+  xy: 1211, 592
+  size: 342, 191
+  orig: 478, 312
+  offset: 50, 51
+  index: -1
+wenzi/00014
+  rotate: true
+  xy: 1404, 604
+  size: 330, 183
+  orig: 478, 312
+  offset: 56, 53
+  index: -1
+wenzi/00015
+  rotate: true
+  xy: 1589, 614
+  size: 320, 171
+  orig: 478, 312
+  offset: 61, 61
+  index: -1
+wenzi/00016
+  rotate: false
+  xy: 1238, 15
+  size: 303, 153
+  orig: 478, 312
+  offset: 69, 71
+  index: -1
+wenzi/00017
+  rotate: false
+  xy: 308, 17
+  size: 269, 122
+  orig: 478, 312
+  offset: 86, 87
+  index: -1
+wenzi/00018
+  rotate: false
+  xy: 1768, 866
+  size: 239, 68
+  orig: 478, 312
+  offset: 102, 115
+  index: -1

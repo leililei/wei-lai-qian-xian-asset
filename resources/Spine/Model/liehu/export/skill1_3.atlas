@@ -1,0 +1,132 @@
+
+skill1_3.png
+size: 1232,248
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+effect/3chen
+  rotate: false
+  xy: 1101, 72
+  size: 121, 48
+  orig: 121, 48
+  offset: 0, 0
+  index: -1
+effect/attack_2_0001
+  rotate: true
+  xy: 1109, 122
+  size: 124, 121
+  orig: 124, 121
+  offset: 0, 0
+  index: -1
+effect/attack_2_0003
+  rotate: true
+  xy: 861, 121
+  size: 125, 122
+  orig: 125, 122
+  offset: 0, 0
+  index: -1
+effect/attack_2_0005
+  rotate: true
+  xy: 985, 122
+  size: 124, 122
+  orig: 124, 122
+  offset: 0, 0
+  index: -1
+effect/attack_2_0007
+  rotate: false
+  xy: 736, 4
+  size: 103, 106
+  orig: 103, 106
+  offset: 0, 0
+  index: -1
+effect/gj
+  rotate: true
+  xy: 250, 65
+  size: 181, 102
+  orig: 181, 102
+  offset: 0, 0
+  index: -1
+effect/gqq_1
+  rotate: false
+  xy: 2, 4
+  size: 246, 242
+  orig: 246, 242
+  offset: 0, 0
+  index: -1
+effect/guangyun
+  rotate: false
+  xy: 725, 112
+  size: 134, 134
+  orig: 134, 134
+  offset: 0, 0
+  index: -1
+effect/sj_0043
+  rotate: true
+  xy: 682, 5
+  size: 99, 52
+  orig: 99, 52
+  offset: 0, 0
+  index: -1
+effect/sj_0045
+  rotate: true
+  xy: 608, 5
+  size: 99, 72
+  orig: 99, 72
+  offset: 0, 0
+  index: -1
+effect/sj_0046
+  rotate: false
+  xy: 466, 2
+  size: 140, 92
+  orig: 140, 92
+  offset: 0, 0
+  index: -1
+effect/sj_0047
+  rotate: true
+  xy: 445, 96
+  size: 150, 140
+  orig: 150, 140
+  offset: 0, 0
+  index: -1
+effect/sj_0049
+  rotate: false
+  xy: 587, 106
+  size: 136, 140
+  orig: 136, 140
+  offset: 0, 0
+  index: -1
+effect/sj_0050
+  rotate: true
+  xy: 354, 94
+  size: 152, 89
+  orig: 152, 89
+  offset: 0, 0
+  index: -1
+effect/sj_0052
+  rotate: false
+  xy: 366, 5
+  size: 98, 87
+  orig: 98, 87
+  offset: 0, 0
+  index: -1
+effect/sj_0054
+  rotate: true
+  xy: 250, 6
+  size: 57, 45
+  orig: 57, 45
+  offset: 0, 0
+  index: -1
+effect/sx_0025
+  rotate: false
+  xy: 841, 44
+  size: 258, 66
+  orig: 258, 66
+  offset: 0, 0
+  index: -1
+effect/yan_0006
+  rotate: false
+  xy: 297, 7
+  size: 67, 56
+  orig: 67, 56
+  offset: 0, 0
+  index: -1

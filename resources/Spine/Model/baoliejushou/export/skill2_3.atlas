@@ -1,0 +1,27 @@
+
+skill2_3.png
+size: 164,184
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+tx/TX_S1_quan_0012
+  rotate: false
+  xy: 100, 122
+  size: 60, 60
+  orig: 60, 60
+  offset: 0, 0
+  index: -1
+tx/xvedi
+  rotate: false
+  xy: 2, 2
+  size: 154, 118
+  orig: 154, 118
+  offset: 0, 0
+  index: -1
+tx/yanjiang
+  rotate: false
+  xy: 2, 152
+  size: 96, 30
+  orig: 96, 30
+  offset: 0, 0
+  index: -1

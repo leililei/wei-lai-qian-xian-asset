@@ -1,0 +1,20 @@
+
+skill1_4.png
+size: 196,20
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+texiao/s_guangxian_a
+  rotate: true
+  xy: 2, 2
+  size: 13, 85
+  orig: 13, 85
+  offset: 0, 0
+  index: -1
+texiao/s_guangxian_b
+  rotate: true
+  xy: 89, 2
+  size: 13, 102
+  orig: 13, 102
+  offset: 0, 0
+  index: -1

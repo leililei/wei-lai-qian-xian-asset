@@ -1,0 +1,111 @@
+
+zhandouzhong2_tx.png
+size: 276,88
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+png/00000
+  rotate: true
+  xy: 56, 59
+  size: 26, 52
+  orig: 100, 100
+  offset: 38, 43
+  index: -1
+png/00001
+  rotate: true
+  xy: 110, 59
+  size: 26, 52
+  orig: 100, 100
+  offset: 38, 43
+  index: -1
+png/00002
+  rotate: true
+  xy: 164, 2
+  size: 27, 53
+  orig: 100, 100
+  offset: 38, 42
+  index: -1
+png/00003
+  rotate: true
+  xy: 219, 2
+  size: 27, 53
+  orig: 100, 100
+  offset: 38, 42
+  index: -1
+png/00004
+  rotate: true
+  xy: 164, 59
+  size: 26, 52
+  orig: 100, 100
+  offset: 38, 43
+  index: -1
+png/00005
+  rotate: true
+  xy: 218, 59
+  size: 26, 52
+  orig: 100, 100
+  offset: 38, 43
+  index: -1
+png/00006
+  rotate: true
+  xy: 2, 31
+  size: 26, 52
+  orig: 100, 100
+  offset: 38, 43
+  index: -1
+png/00007
+  rotate: true
+  xy: 56, 31
+  size: 26, 52
+  orig: 100, 100
+  offset: 38, 43
+  index: -1
+png/00008
+  rotate: true
+  xy: 110, 31
+  size: 26, 52
+  orig: 100, 100
+  offset: 38, 43
+  index: -1
+png/00009
+  rotate: true
+  xy: 164, 31
+  size: 26, 52
+  orig: 100, 100
+  offset: 38, 43
+  index: -1
+png/00010
+  rotate: true
+  xy: 218, 31
+  size: 26, 52
+  orig: 100, 100
+  offset: 38, 43
+  index: -1
+png/00011
+  rotate: true
+  xy: 2, 3
+  size: 26, 52
+  orig: 100, 100
+  offset: 38, 43
+  index: -1
+png/00012
+  rotate: true
+  xy: 56, 3
+  size: 26, 52
+  orig: 100, 100
+  offset: 38, 43
+  index: -1
+png/00013
+  rotate: true
+  xy: 110, 3
+  size: 26, 52
+  orig: 100, 100
+  offset: 38, 43
+  index: -1
+png/00014
+  rotate: true
+  xy: 2, 59
+  size: 26, 52
+  orig: 100, 100
+  offset: 38, 43
+  index: -1

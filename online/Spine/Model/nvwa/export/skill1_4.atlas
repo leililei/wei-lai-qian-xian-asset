@@ -1,0 +1,104 @@
+
+skill1_4.png
+size: 1948,212
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+Skbuff/000
+  rotate: false
+  xy: 1792, 101
+  size: 153, 106
+  orig: 205, 205
+  offset: 26, 10
+  index: -1
+Skbuff/001
+  rotate: false
+  xy: 1026, 2
+  size: 161, 205
+  orig: 205, 205
+  offset: 22, 0
+  index: -1
+Skbuff/002
+  rotate: false
+  xy: 2, 2
+  size: 169, 205
+  orig: 205, 205
+  offset: 18, 0
+  index: -1
+Skbuff/003
+  rotate: false
+  xy: 173, 2
+  size: 169, 205
+  orig: 205, 205
+  offset: 18, 0
+  index: -1
+Skbuff/004
+  rotate: false
+  xy: 344, 2
+  size: 169, 205
+  orig: 205, 205
+  offset: 18, 0
+  index: -1
+Skbuff/005
+  rotate: false
+  xy: 515, 2
+  size: 169, 205
+  orig: 205, 205
+  offset: 18, 0
+  index: -1
+Skbuff/006
+  rotate: false
+  xy: 686, 2
+  size: 169, 205
+  orig: 205, 205
+  offset: 18, 0
+  index: -1
+Skbuff/007
+  rotate: false
+  xy: 857, 2
+  size: 167, 205
+  orig: 205, 205
+  offset: 19, 0
+  index: -1
+Skbuff/008
+  rotate: false
+  xy: 1189, 2
+  size: 161, 205
+  orig: 205, 205
+  offset: 22, 0
+  index: -1
+Skbuff/009
+  rotate: false
+  xy: 1352, 7
+  size: 155, 200
+  orig: 205, 205
+  offset: 25, 0
+  index: -1
+Skbuff/010
+  rotate: false
+  xy: 1509, 22
+  size: 150, 185
+  orig: 205, 205
+  offset: 28, 0
+  index: -1
+Skbuff/011
+  rotate: true
+  xy: 1661, 65
+  size: 142, 129
+  orig: 205, 205
+  offset: 32, 12
+  index: -1
+Skbuff/012
+  rotate: false
+  xy: 1792, 14
+  size: 136, 85
+  orig: 205, 205
+  offset: 35, 14
+  index: -1
+Skbuff/013
+  rotate: false
+  xy: 1661, 3
+  size: 118, 60
+  orig: 205, 205
+  offset: 44, 17
+  index: -1

@@ -1,0 +1,13 @@
+
+atk_2.png
+size: 344,364
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+effect/qiliu
+  rotate: false
+  xy: 2, 2
+  size: 339, 358
+  orig: 339, 358
+  offset: 0, 0
+  index: -1

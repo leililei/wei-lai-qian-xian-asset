@@ -1,0 +1,167 @@
+
+skill2_5.png
+size: 1148,280
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+A_fire_once_00002
+  rotate: true
+  xy: 558, 21
+  size: 76, 106
+  orig: 102, 136
+  offset: 14, 0
+  index: -1
+A_fire_once_00003
+  rotate: true
+  xy: 94, 5
+  size: 80, 116
+  orig: 102, 136
+  offset: 13, 3
+  index: -1
+A_fire_once_00004
+  rotate: true
+  xy: 212, 7
+  size: 79, 115
+  orig: 102, 136
+  offset: 14, 8
+  index: -1
+A_fire_once_00005
+  rotate: true
+  xy: 448, 11
+  size: 77, 108
+  orig: 102, 136
+  offset: 17, 16
+  index: -1
+A_fire_once_00006
+  rotate: false
+  xy: 666, 3
+  size: 72, 107
+  orig: 102, 136
+  offset: 19, 17
+  index: -1
+A_fire_once_00007
+  rotate: false
+  xy: 740, 5
+  size: 70, 105
+  orig: 102, 136
+  offset: 20, 19
+  index: -1
+A_fire_once_00008
+  rotate: false
+  xy: 812, 2
+  size: 68, 109
+  orig: 102, 136
+  offset: 20, 20
+  index: -1
+A_fire_once_00009
+  rotate: false
+  xy: 1070, 7
+  size: 66, 51
+  orig: 102, 136
+  offset: 22, 80
+  index: -1
+A_fire_once_00010
+  rotate: false
+  xy: 1003, 4
+  size: 65, 54
+  orig: 102, 136
+  offset: 23, 82
+  index: -1
+A_fire_once_00011
+  rotate: false
+  xy: 1061, 230
+  size: 60, 48
+  orig: 102, 136
+  offset: 27, 88
+  index: -1
+A_glow_orange_small
+  rotate: false
+  xy: 1061, 188
+  size: 41, 40
+  orig: 51, 51
+  offset: 5, 5
+  index: -1
+A_kuosan
+  rotate: true
+  xy: 612, 112
+  size: 166, 163
+  orig: 205, 205
+  offset: 21, 22
+  index: -1
+A_lizi_fire01
+  rotate: false
+  xy: 882, 14
+  size: 119, 97
+  orig: 205, 205
+  offset: 42, 62
+  index: -1
+A_lizi_fire02
+  rotate: false
+  xy: 329, 3
+  size: 117, 85
+  orig: 205, 205
+  offset: 44, 73
+  index: -1
+A_lizi_fire03
+  rotate: false
+  xy: 2, 2
+  size: 90, 83
+  orig: 205, 205
+  offset: 70, 73
+  index: -1
+huo/00010
+  rotate: true
+  xy: 2, 87
+  size: 191, 152
+  orig: 589, 470
+  offset: 180, 174
+  index: -1
+huo/00011
+  rotate: true
+  xy: 455, 99
+  size: 179, 155
+  orig: 589, 470
+  offset: 194, 179
+  index: -1
+huo/00012
+  rotate: true
+  xy: 301, 90
+  size: 188, 152
+  orig: 589, 470
+  offset: 185, 178
+  index: -1
+huo/00013
+  rotate: true
+  xy: 156, 88
+  size: 190, 143
+  orig: 589, 470
+  offset: 183, 177
+  index: -1
+huo/00014
+  rotate: true
+  xy: 777, 113
+  size: 165, 140
+  orig: 589, 470
+  offset: 185, 178
+  index: -1
+huo/00015
+  rotate: true
+  xy: 919, 117
+  size: 161, 140
+  orig: 589, 470
+  offset: 187, 180
+  index: -1
+huo/00016
+  rotate: true
+  xy: 1003, 60
+  size: 55, 136
+  orig: 589, 470
+  offset: 221, 184
+  index: -1
+huo/00017
+  rotate: false
+  xy: 1104, 196
+  size: 40, 32
+  orig: 589, 470
+  offset: 225, 269
+  index: -1

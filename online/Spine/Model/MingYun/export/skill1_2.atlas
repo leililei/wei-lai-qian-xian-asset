@@ -1,0 +1,125 @@
+
+skill1_2.png
+size: 684,340
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+SK2/I
+  rotate: true
+  xy: 340, 3
+  size: 14, 34
+  orig: 14, 34
+  offset: 0, 0
+  index: -1
+SK2/V
+  rotate: false
+  xy: 590, 125
+  size: 34, 34
+  orig: 34, 34
+  offset: 0, 0
+  index: -1
+SK2/X
+  rotate: false
+  xy: 626, 125
+  size: 34, 34
+  orig: 34, 34
+  offset: 0, 0
+  index: -1
+SK2/chilun
+  rotate: false
+  xy: 340, 153
+  size: 102, 185
+  orig: 102, 185
+  offset: 0, 0
+  index: -1
+TX/chilun0
+  rotate: false
+  xy: 340, 19
+  size: 132, 132
+  orig: 168, 168
+  offset: 36, 36
+  index: -1
+TX/guangyun
+  rotate: false
+  xy: 2, 2
+  size: 336, 336
+  orig: 336, 336
+  offset: 0, 0
+  index: -1
+TX/quan
+  rotate: false
+  xy: 444, 170
+  size: 168, 168
+  orig: 168, 168
+  offset: 0, 0
+  index: -1
+TX/wargolem_cannon_impact_a_sheet_blue_bright_001
+  rotate: true
+  xy: 614, 299
+  size: 39, 66
+  orig: 39, 66
+  offset: 0, 0
+  index: -1
+TX/wargolem_cannon_impact_a_sheet_blue_bright_002
+  rotate: true
+  xy: 518, 125
+  size: 43, 70
+  orig: 43, 70
+  offset: 0, 0
+  index: -1
+TX/wargolem_cannon_impact_a_sheet_blue_bright_003
+  rotate: true
+  xy: 614, 254
+  size: 43, 65
+  orig: 43, 65
+  offset: 0, 0
+  index: -1
+TX/wargolem_cannon_impact_a_sheet_blue_bright_004
+  rotate: true
+  xy: 614, 210
+  size: 42, 58
+  orig: 42, 58
+  offset: 0, 0
+  index: -1
+TX/wargolem_cannon_impact_a_sheet_blue_bright_005
+  rotate: true
+  xy: 632, 81
+  size: 42, 50
+  orig: 42, 50
+  offset: 0, 0
+  index: -1
+TX/wargolem_cannon_impact_a_sheet_blue_bright_006
+  rotate: false
+  xy: 632, 40
+  size: 43, 39
+  orig: 43, 39
+  offset: 0, 0
+  index: -1
+TX/wargolem_cannon_impact_a_sheet_blue_bright_007
+  rotate: false
+  xy: 632, 5
+  size: 41, 33
+  orig: 41, 33
+  offset: 0, 0
+  index: -1
+TX/xing
+  rotate: false
+  xy: 518, 11
+  size: 112, 112
+  orig: 112, 112
+  offset: 0, 0
+  index: -1
+TX/zhizhen1
+  rotate: false
+  xy: 474, 5
+  size: 42, 154
+  orig: 42, 154
+  offset: 0, 0
+  index: -1
+buff/quan
+  rotate: true
+  xy: 614, 161
+  size: 47, 56
+  orig: 47, 56
+  offset: 0, 0
+  index: -1

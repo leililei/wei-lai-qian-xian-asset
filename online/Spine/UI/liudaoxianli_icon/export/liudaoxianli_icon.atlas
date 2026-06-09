@@ -1,0 +1,111 @@
+
+liudaoxianli_icon.png
+size: 1536,108
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+icon/00000
+  rotate: false
+  xy: 1047, 3
+  size: 98, 100
+  orig: 110, 110
+  offset: 6, 7
+  index: -1
+icon/00001
+  rotate: true
+  xy: 637, 3
+  size: 100, 101
+  orig: 110, 110
+  offset: 4, 7
+  index: -1
+icon/00002
+  rotate: false
+  xy: 740, 2
+  size: 101, 101
+  orig: 110, 110
+  offset: 3, 7
+  index: -1
+icon/00003
+  rotate: false
+  xy: 843, 2
+  size: 100, 101
+  orig: 110, 110
+  offset: 3, 8
+  index: -1
+icon/00004
+  rotate: false
+  xy: 321, 2
+  size: 103, 101
+  orig: 110, 110
+  offset: 2, 8
+  index: -1
+icon/00005
+  rotate: false
+  xy: 426, 3
+  size: 104, 100
+  orig: 110, 110
+  offset: 2, 9
+  index: -1
+icon/00006
+  rotate: false
+  xy: 2, 2
+  size: 105, 101
+  orig: 110, 110
+  offset: 2, 8
+  index: -1
+icon/00007
+  rotate: false
+  xy: 109, 2
+  size: 104, 101
+  orig: 110, 110
+  offset: 3, 8
+  index: -1
+icon/00008
+  rotate: false
+  xy: 215, 2
+  size: 104, 101
+  orig: 110, 110
+  offset: 3, 8
+  index: -1
+icon/00009
+  rotate: false
+  xy: 532, 4
+  size: 103, 99
+  orig: 110, 110
+  offset: 4, 9
+  index: -1
+icon/00010
+  rotate: false
+  xy: 945, 3
+  size: 100, 100
+  orig: 110, 110
+  offset: 6, 8
+  index: -1
+icon/00011
+  rotate: false
+  xy: 1147, 4
+  size: 96, 99
+  orig: 110, 110
+  offset: 9, 8
+  index: -1
+icon/00012
+  rotate: false
+  xy: 1343, 5
+  size: 94, 98
+  orig: 110, 110
+  offset: 10, 8
+  index: -1
+icon/00013
+  rotate: false
+  xy: 1439, 8
+  size: 95, 95
+  orig: 110, 110
+  offset: 9, 8
+  index: -1
+icon/00014
+  rotate: false
+  xy: 1245, 4
+  size: 96, 99
+  orig: 110, 110
+  offset: 8, 7
+  index: -1

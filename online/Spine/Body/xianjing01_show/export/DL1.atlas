@@ -1,0 +1,20 @@
+
+DL1.png
+size: 388,148
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+DL1
+  rotate: false
+  xy: 0, 0
+  size: 314, 147
+  orig: 720, 720
+  offset: 193, 111
+  index: -1
+images/light
+  rotate: true
+  xy: 316, 40
+  size: 107, 72
+  orig: 720, 720
+  offset: 328, 176
+  index: -1

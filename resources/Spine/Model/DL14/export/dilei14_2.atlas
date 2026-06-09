@@ -1,0 +1,27 @@
+
+dilei14_2.png
+size: 344,228
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+14/47
+  rotate: true
+  xy: 249, 22
+  size: 102, 63
+  orig: 256, 88
+  offset: 77, 12
+  index: -1
+14/48
+  rotate: false
+  xy: 0, 0
+  size: 247, 226
+  orig: 256, 231
+  offset: 4, 0
+  index: -1
+14/d08_00
+  rotate: true
+  xy: 249, 126
+  size: 100, 94
+  orig: 128, 128
+  offset: 14, 17
+  index: -1

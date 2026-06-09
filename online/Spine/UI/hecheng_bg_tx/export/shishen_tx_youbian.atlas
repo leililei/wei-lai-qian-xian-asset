@@ -1,0 +1,62 @@
+
+shishen_tx_youbian.png
+size: 376,100
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+shishen_tx/youbian/00000
+  rotate: true
+  xy: 98, 2
+  size: 95, 51
+  orig: 150, 198
+  offset: 50, 5
+  index: -1
+shishen_tx/youbian/00001
+  rotate: true
+  xy: 2, 2
+  size: 95, 94
+  orig: 150, 198
+  offset: 50, 24
+  index: -1
+shishen_tx/youbian/00002
+  rotate: true
+  xy: 151, 3
+  size: 94, 92
+  orig: 150, 198
+  offset: 51, 76
+  index: -1
+shishen_tx/youbian/00003
+  rotate: false
+  xy: 280, 8
+  size: 59, 66
+  orig: 150, 198
+  offset: 49, 112
+  index: -1
+shishen_tx/youbian/00004
+  rotate: true
+  xy: 245, 19
+  size: 78, 33
+  orig: 150, 198
+  offset: 27, 145
+  index: -1
+shishen_tx/youbian/00005
+  rotate: false
+  xy: 280, 76
+  size: 74, 21
+  orig: 150, 198
+  offset: 9, 161
+  index: -1
+shishen_tx/youbian/00006
+  rotate: true
+  xy: 341, 6
+  size: 45, 21
+  orig: 150, 198
+  offset: 9, 161
+  index: -1
+shishen_tx/youbian/00007
+  rotate: false
+  xy: 341, 53
+  size: 33, 21
+  orig: 150, 198
+  offset: 9, 161
+  index: -1

@@ -1,0 +1,90 @@
+
+lizi.png
+size: 1572,548
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+lhrs/lizi/00000
+  rotate: true
+  xy: 781, 366
+  size: 180, 390
+  orig: 180, 390
+  offset: 0, 0
+  index: -1
+lhrs/lizi/00001
+  rotate: true
+  xy: 1173, 366
+  size: 180, 390
+  orig: 180, 390
+  offset: 0, 0
+  index: -1
+lhrs/lizi/00002
+  rotate: true
+  xy: 2, 187
+  size: 180, 390
+  orig: 180, 390
+  offset: 0, 0
+  index: -1
+lhrs/lizi/00003
+  rotate: true
+  xy: 394, 184
+  size: 180, 390
+  orig: 180, 390
+  offset: 0, 0
+  index: -1
+lhrs/lizi/00004
+  rotate: true
+  xy: 786, 184
+  size: 180, 390
+  orig: 180, 390
+  offset: 0, 0
+  index: -1
+lhrs/lizi/00005
+  rotate: true
+  xy: 1178, 184
+  size: 180, 390
+  orig: 180, 390
+  offset: 0, 0
+  index: -1
+lhrs/lizi/00006
+  rotate: true
+  xy: 2, 5
+  size: 180, 390
+  orig: 180, 390
+  offset: 0, 0
+  index: -1
+lhrs/lizi/00007
+  rotate: true
+  xy: 394, 2
+  size: 180, 390
+  orig: 180, 390
+  offset: 0, 0
+  index: -1
+lhrs/lizi/00008
+  rotate: true
+  xy: 786, 2
+  size: 180, 390
+  orig: 180, 390
+  offset: 0, 0
+  index: -1
+lhrs/lizi/00009
+  rotate: true
+  xy: 2, 369
+  size: 177, 390
+  orig: 180, 390
+  offset: 0, 0
+  index: -1
+lhrs/lizi/00010
+  rotate: true
+  xy: 1178, 2
+  size: 180, 389
+  orig: 180, 390
+  offset: 0, 0
+  index: -1
+lhrs/lizi/00011
+  rotate: true
+  xy: 394, 366
+  size: 180, 385
+  orig: 180, 390
+  offset: 0, 3
+  index: -1

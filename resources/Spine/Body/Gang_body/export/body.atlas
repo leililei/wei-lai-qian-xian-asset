@@ -1,0 +1,153 @@
+
+body.png
+size: 1068,528
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+1
+  rotate: false
+  xy: 618, 260
+  size: 220, 266
+  orig: 220, 266
+  offset: 0, 0
+  index: -1
+10
+  rotate: false
+  xy: 342, 123
+  size: 24, 54
+  orig: 24, 54
+  offset: 0, 0
+  index: -1
+11
+  rotate: true
+  xy: 919, 102
+  size: 206, 141
+  orig: 206, 141
+  offset: 0, 0
+  index: -1
+17
+  rotate: true
+  xy: 618, 195
+  size: 63, 195
+  orig: 63, 195
+  offset: 0, 0
+  index: -1
+2
+  rotate: true
+  xy: 665, 83
+  size: 110, 147
+  orig: 110, 147
+  offset: 0, 0
+  index: -1
+22
+  rotate: true
+  xy: 665, 9
+  size: 30, 206
+  orig: 30, 206
+  offset: 0, 0
+  index: -1
+23
+  rotate: true
+  xy: 51, 6
+  size: 68, 195
+  orig: 68, 195
+  offset: 0, 0
+  index: -1
+24
+  rotate: false
+  xy: 198, 122
+  size: 142, 404
+  orig: 142, 404
+  offset: 0, 0
+  index: -1
+25
+  rotate: false
+  xy: 198, 77
+  size: 25, 43
+  orig: 25, 43
+  offset: 0, 0
+  index: -1
+26
+  rotate: false
+  xy: 633, 41
+  size: 26, 40
+  orig: 26, 40
+  offset: 0, 0
+  index: -1
+3
+  rotate: false
+  xy: 936, 328
+  size: 128, 198
+  orig: 128, 198
+  offset: 0, 0
+  index: -1
+30
+  rotate: false
+  xy: 342, 179
+  size: 274, 347
+  orig: 274, 347
+  offset: 0, 0
+  index: -1
+32
+  rotate: false
+  xy: 815, 41
+  size: 102, 217
+  orig: 102, 217
+  offset: 0, 0
+  index: -1
+33
+  rotate: true
+  xy: 248, 6
+  size: 114, 129
+  orig: 114, 129
+  offset: 0, 0
+  index: -1
+35
+  rotate: false
+  xy: 2, 76
+  size: 194, 450
+  orig: 194, 450
+  offset: 0, 0
+  index: -1
+36
+  rotate: false
+  xy: 840, 310
+  size: 94, 216
+  orig: 94, 216
+  offset: 0, 0
+  index: -1
+4
+  rotate: true
+  xy: 379, 7
+  size: 170, 252
+  orig: 170, 252
+  offset: 0, 0
+  index: -1
+4 1
+  rotate: true
+  xy: 2, 3
+  size: 71, 47
+  orig: 71, 47
+  offset: 0, 0
+  index: -1
+7
+  rotate: true
+  xy: 633, 167
+  size: 26, 28
+  orig: 26, 28
+  offset: 0, 0
+  index: -1
+8
+  rotate: false
+  xy: 633, 2
+  size: 30, 37
+  orig: 30, 37
+  offset: 0, 0
+  index: -1
+9
+  rotate: false
+  xy: 633, 120
+  size: 27, 45
+  orig: 27, 45
+  offset: 0, 0
+  index: -1

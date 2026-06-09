@@ -1,0 +1,104 @@
+
+skill_bd.png
+size: 596,532
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+effect/skill2/lighting_explore add/00000
+  rotate: false
+  xy: 322, 194
+  size: 176, 176
+  orig: 283, 197
+  offset: 42, 2
+  index: -1
+effect/skill2/lighting_explore add/00001
+  rotate: true
+  xy: 2, 117
+  size: 224, 173
+  orig: 283, 197
+  offset: 42, 3
+  index: -1
+effect/skill2/lighting_explore add/00002
+  rotate: false
+  xy: 2, 343
+  size: 214, 185
+  orig: 283, 197
+  offset: 43, 6
+  index: -1
+effect/skill2/lighting_explore add/00003
+  rotate: false
+  xy: 218, 372
+  size: 213, 156
+  orig: 283, 197
+  offset: 43, 9
+  index: -1
+effect/skill2/lighting_explore add/00004
+  rotate: true
+  xy: 177, 121
+  size: 220, 143
+  orig: 283, 197
+  offset: 54, 15
+  index: -1
+effect/skill2/lighting_explore add/00005
+  rotate: true
+  xy: 500, 239
+  size: 153, 85
+  orig: 283, 197
+  offset: 84, 26
+  index: -1
+effect/skill2/lighting_explore add/00006
+  rotate: false
+  xy: 322, 135
+  size: 138, 57
+  orig: 283, 197
+  offset: 101, 43
+  index: -1
+effect/skill2/lighting_explore add/00007
+  rotate: false
+  xy: 345, 27
+  size: 101, 106
+  orig: 283, 197
+  offset: 74, 50
+  index: -1
+effect/skill2/lighting_explore add/00008
+  rotate: false
+  xy: 500, 162
+  size: 88, 75
+  orig: 283, 197
+  offset: 86, 78
+  index: -1
+effect/skill2/lighting_explore add/00009
+  rotate: true
+  xy: 448, 14
+  size: 49, 59
+  orig: 283, 197
+  offset: 116, 83
+  index: -1
+effect/skill2/lighting_explore nor/00000
+  rotate: true
+  xy: 448, 65
+  size: 68, 61
+  orig: 283, 197
+  offset: 97, 61
+  index: -1
+effect/skill2/lighting_explore nor/00001
+  rotate: false
+  xy: 433, 394
+  size: 161, 134
+  orig: 283, 197
+  offset: 45, 26
+  index: -1
+effect/skill2/lighting_explore nor/00002
+  rotate: false
+  xy: 2, 2
+  size: 176, 113
+  orig: 283, 197
+  offset: 42, 41
+  index: -1
+effect/skill2/lighting_explore nor/00003
+  rotate: false
+  xy: 180, 6
+  size: 163, 113
+  orig: 283, 197
+  offset: 43, 40
+  index: -1

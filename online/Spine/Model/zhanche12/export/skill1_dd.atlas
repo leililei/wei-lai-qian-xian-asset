@@ -1,0 +1,13 @@
+
+skill1_dd.png
+size: 380,172
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+daodan
+  rotate: false
+  xy: 2, 2
+  size: 374, 167
+  orig: 410, 240
+  offset: 18, 34
+  index: -1

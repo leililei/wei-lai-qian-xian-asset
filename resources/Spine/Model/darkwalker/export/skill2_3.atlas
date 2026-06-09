@@ -1,0 +1,335 @@
+
+skill2_3.png
+size: 2036,528
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+images/dazhao/baodian01/00000
+  rotate: false
+  xy: 1774, 413
+  size: 211, 112
+  orig: 320, 320
+  offset: 55, 103
+  index: -1
+images/dazhao/baodian01/00001
+  rotate: false
+  xy: 2, 92
+  size: 249, 167
+  orig: 320, 320
+  offset: 36, 76
+  index: -1
+images/dazhao/baodian01/00002
+  rotate: false
+  xy: 253, 129
+  size: 254, 130
+  orig: 320, 320
+  offset: 33, 94
+  index: -1
+images/dazhao/baodian01/00003
+  rotate: false
+  xy: 277, 8
+  size: 259, 119
+  orig: 320, 320
+  offset: 31, 92
+  index: -1
+images/dazhao/baodian01/00004
+  rotate: false
+  xy: 538, 13
+  size: 264, 118
+  orig: 320, 320
+  offset: 28, 93
+  index: -1
+images/dazhao/baodian01/00005
+  rotate: false
+  xy: 509, 220
+  size: 266, 118
+  orig: 320, 320
+  offset: 27, 93
+  index: -1
+images/dazhao/baodian01/00006
+  rotate: false
+  xy: 1048, 368
+  size: 268, 98
+  orig: 320, 320
+  offset: 26, 105
+  index: -1
+images/dazhao/baodian01/00007
+  rotate: false
+  xy: 509, 133
+  size: 270, 85
+  orig: 320, 320
+  offset: 25, 118
+  index: -1
+images/dazhao/baodian01/00008
+  rotate: false
+  xy: 522, 340
+  size: 272, 87
+  orig: 320, 320
+  offset: 24, 117
+  index: -1
+images/dazhao/baodian01/00009
+  rotate: false
+  xy: 2, 2
+  size: 273, 88
+  orig: 320, 320
+  offset: 24, 116
+  index: -1
+images/dazhao/baodian02/00001
+  rotate: true
+  xy: 1318, 355
+  size: 111, 176
+  orig: 546, 546
+  offset: 215, 189
+  index: -1
+images/dazhao/baodian02/00002
+  rotate: true
+  xy: 844, 338
+  size: 118, 198
+  orig: 546, 546
+  offset: 213, 176
+  index: -1
+images/dazhao/baodian02/00003
+  rotate: true
+  xy: 777, 220
+  size: 116, 198
+  orig: 546, 546
+  offset: 214, 176
+  index: -1
+images/dazhao/baodian02/00004
+  rotate: true
+  xy: 804, 19
+  size: 117, 198
+  orig: 546, 546
+  offset: 213, 175
+  index: -1
+images/dazhao/baodian02/00005
+  rotate: true
+  xy: 1044, 249
+  size: 117, 197
+  orig: 546, 546
+  offset: 213, 176
+  index: -1
+images/dazhao/dian/00001
+  rotate: true
+  xy: 1496, 300
+  size: 62, 195
+  orig: 240, 320
+  offset: 91, 59
+  index: -1
+images/dazhao/dian/00002
+  rotate: true
+  xy: 1004, 13
+  size: 62, 178
+  orig: 240, 320
+  offset: 96, 69
+  index: -1
+images/dazhao/dian/00003
+  rotate: true
+  xy: 1509, 9
+  size: 83, 176
+  orig: 240, 320
+  offset: 79, 78
+  index: -1
+images/dazhao/dian/00004
+  rotate: false
+  xy: 1946, 189
+  size: 88, 176
+  orig: 240, 320
+  offset: 83, 75
+  index: -1
+images/dazhao/dian/00005
+  rotate: true
+  xy: 1739, 278
+  size: 44, 176
+  orig: 240, 320
+  offset: 96, 71
+  index: -1
+images/dazhao/dian/00006
+  rotate: true
+  xy: 1330, 20
+  size: 55, 177
+  orig: 240, 320
+  offset: 89, 74
+  index: -1
+images/dazhao/dian/00007
+  rotate: true
+  xy: 1739, 221
+  size: 55, 175
+  orig: 240, 320
+  offset: 90, 75
+  index: -1
+images/dazhao/dian/00008
+  rotate: false
+  xy: 1856, 50
+  size: 52, 169
+  orig: 240, 320
+  offset: 92, 80
+  index: -1
+images/dazhao/guangshu/-0087
+  rotate: true
+  xy: 1653, 101
+  size: 135, 29
+  orig: 240, 240
+  offset: 38, 120
+  index: -1
+images/dazhao/guangshu/-0088
+  rotate: true
+  xy: 1987, 367
+  size: 158, 46
+  orig: 240, 240
+  offset: 36, 120
+  index: -1
+images/dazhao/guangshu/-0089
+  rotate: false
+  xy: 1488, 94
+  size: 163, 142
+  orig: 240, 240
+  offset: 35, 49
+  index: -1
+images/dazhao/guangshu/-0090
+  rotate: false
+  xy: 1167, 79
+  size: 162, 166
+  orig: 240, 240
+  offset: 35, 37
+  index: -1
+images/dazhao/guangshu/-0091
+  rotate: false
+  xy: 1004, 77
+  size: 161, 170
+  orig: 240, 240
+  offset: 35, 35
+  index: -1
+images/dazhao/guangshu/-0092
+  rotate: false
+  xy: 1331, 77
+  size: 155, 168
+  orig: 240, 240
+  offset: 36, 36
+  index: -1
+images/dazhao/guangshu/-0093
+  rotate: false
+  xy: 1739, 104
+  size: 115, 115
+  orig: 240, 240
+  offset: 44, 76
+  index: -1
+images/dazhao/lieheng/00000
+  rotate: false
+  xy: 2, 261
+  size: 469, 80
+  orig: 560, 240
+  offset: 60, 85
+  index: -1
+images/dazhao/lieheng/00001
+  rotate: false
+  xy: 2, 343
+  size: 518, 91
+  orig: 560, 240
+  offset: 33, 74
+  index: -1
+images/dazhao/lieheng/00002
+  rotate: false
+  xy: 2, 436
+  size: 554, 89
+  orig: 560, 240
+  offset: 6, 73
+  index: -1
+images/dazhao/lieheng/00003
+  rotate: false
+  xy: 558, 458
+  size: 488, 67
+  orig: 560, 240
+  offset: 44, 88
+  index: -1
+images/dazhao/lieheng/00004
+  rotate: false
+  xy: 1048, 468
+  size: 387, 57
+  orig: 560, 240
+  offset: 94, 95
+  index: -1
+images/dazhao/lieheng/00005
+  rotate: false
+  xy: 1437, 475
+  size: 335, 50
+  orig: 560, 240
+  offset: 121, 100
+  index: -1
+images/dazhao/lieheng/00006
+  rotate: false
+  xy: 558, 429
+  size: 284, 27
+  orig: 560, 240
+  offset: 149, 107
+  index: -1
+images/dazhao/yanwu03/00000
+  rotate: true
+  xy: 1684, 106
+  size: 130, 53
+  orig: 400, 400
+  offset: 107, 135
+  index: -1
+images/dazhao/yanwu03/00001
+  rotate: false
+  xy: 1496, 238
+  size: 188, 60
+  orig: 400, 400
+  offset: 107, 135
+  index: -1
+images/dazhao/yanwu03/00002
+  rotate: false
+  xy: 1243, 247
+  size: 183, 106
+  orig: 400, 400
+  offset: 112, 132
+  index: -1
+images/dazhao/yanwu03/00003
+  rotate: false
+  xy: 1496, 364
+  size: 188, 109
+  orig: 400, 400
+  offset: 107, 130
+  index: -1
+images/dazhao/yanwu03/00004
+  rotate: false
+  xy: 781, 138
+  size: 188, 80
+  orig: 400, 400
+  offset: 107, 128
+  index: -1
+images/dazhao/yanwu03/00005
+  rotate: false
+  xy: 1765, 324
+  size: 179, 87
+  orig: 400, 400
+  offset: 117, 129
+  index: -1
+images/dazhao/yanwu03/00006
+  rotate: false
+  xy: 1184, 28
+  size: 144, 49
+  orig: 400, 400
+  offset: 131, 130
+  index: -1
+images/dazhao/yanwu03/00007
+  rotate: false
+  xy: 1910, 98
+  size: 98, 89
+  orig: 400, 400
+  offset: 192, 132
+  index: -1
+images/dazhao/yanwu03/00008
+  rotate: false
+  xy: 1686, 398
+  size: 77, 75
+  orig: 400, 400
+  offset: 208, 151
+  index: -1
+images/skill2/gg_00000
+  rotate: true
+  xy: 1428, 289
+  size: 64, 66
+  orig: 80, 80
+  offset: 8, 7
+  index: -1

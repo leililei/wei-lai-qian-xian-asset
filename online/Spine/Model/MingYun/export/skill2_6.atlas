@@ -1,0 +1,13 @@
+
+skill2_6.png
+size: 212,276
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+effect/new_effect/skill1/200001
+  rotate: false
+  xy: 2, 2
+  size: 206, 270
+  orig: 288, 288
+  offset: 41, 9
+  index: -1

@@ -1,0 +1,139 @@
+
+ZW_yueshi.png
+size: 896,416
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+ZWda_25109_00000
+  rotate: false
+  xy: 2, 11
+  size: 403, 401
+  orig: 720, 720
+  offset: 160, 152
+  index: -1
+lizi
+  rotate: false
+  xy: 700, 20
+  size: 26, 26
+  orig: 32, 32
+  offset: 3, 3
+  index: -1
+sanjiao
+  rotate: true
+  xy: 696, 48
+  size: 40, 26
+  orig: 40, 26
+  offset: 0, 0
+  index: -1
+weaponmagic/0001
+  rotate: true
+  xy: 651, 2
+  size: 41, 47
+  orig: 186, 181
+  offset: 42, 73
+  index: -1
+weaponmagic/0002
+  rotate: true
+  xy: 821, 4
+  size: 54, 60
+  orig: 186, 181
+  offset: 37, 63
+  index: -1
+weaponmagic/0003
+  rotate: true
+  xy: 821, 60
+  size: 67, 63
+  orig: 186, 181
+  offset: 36, 60
+  index: -1
+weaponmagic/0004
+  rotate: true
+  xy: 815, 129
+  size: 82, 70
+  orig: 186, 181
+  offset: 36, 52
+  index: -1
+weaponmagic/0005
+  rotate: true
+  xy: 825, 214
+  size: 101, 65
+  orig: 186, 181
+  offset: 37, 50
+  index: -1
+weaponmagic/0006
+  rotate: false
+  xy: 407, 26
+  size: 103, 62
+  orig: 186, 181
+  offset: 45, 48
+  index: -1
+weaponmagic/0007
+  rotate: false
+  xy: 736, 45
+  size: 83, 75
+  orig: 186, 181
+  offset: 68, 50
+  index: -1
+weaponmagic/0008
+  rotate: false
+  xy: 736, 122
+  size: 77, 89
+  orig: 186, 181
+  offset: 75, 50
+  index: -1
+weaponmagic/0009
+  rotate: false
+  xy: 736, 317
+  size: 91, 95
+  orig: 186, 181
+  offset: 60, 51
+  index: -1
+weaponmagic/0010
+  rotate: true
+  xy: 736, 213
+  size: 102, 87
+  orig: 186, 181
+  offset: 47, 61
+  index: -1
+weaponmagic/0011
+  rotate: true
+  xy: 829, 317
+  size: 95, 63
+  orig: 186, 181
+  offset: 45, 85
+  index: -1
+weaponmagic/0012
+  rotate: false
+  xy: 512, 30
+  size: 79, 58
+  orig: 186, 181
+  offset: 45, 89
+  index: -1
+weaponmagic/0013
+  rotate: false
+  xy: 593, 37
+  size: 56, 51
+  orig: 186, 181
+  offset: 46, 91
+  index: -1
+weaponmagic/0014
+  rotate: false
+  xy: 651, 45
+  size: 43, 43
+  orig: 186, 181
+  offset: 49, 94
+  index: -1
+weaponmagic/0015
+  rotate: true
+  xy: 593, 12
+  size: 23, 24
+  orig: 186, 181
+  offset: 57, 102
+  index: -1
+z11
+  rotate: true
+  xy: 407, 90
+  size: 322, 327
+  orig: 720, 720
+  offset: 203, 175
+  index: -1

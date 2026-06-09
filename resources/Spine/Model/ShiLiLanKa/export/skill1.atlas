@@ -1,0 +1,111 @@
+
+skill1.png
+size: 680,520
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+0000
+  rotate: false
+  xy: 137, 203
+  size: 72, 33
+  orig: 76, 34
+  offset: 2, 1
+  index: -1
+attack/10000
+  rotate: true
+  xy: 253, 243
+  size: 102, 164
+  orig: 688, 688
+  offset: 294, 218
+  index: -1
+attack/10012
+  rotate: false
+  xy: 2, 2
+  size: 106, 184
+  orig: 688, 688
+  offset: 298, 218
+  index: -1
+attack/10015
+  rotate: false
+  xy: 110, 8
+  size: 133, 178
+  orig: 688, 688
+  offset: 295, 218
+  index: -1
+attack/10016
+  rotate: false
+  xy: 245, 30
+  size: 136, 176
+  orig: 688, 688
+  offset: 292, 218
+  index: -1
+attack/10018
+  rotate: false
+  xy: 253, 347
+  size: 142, 171
+  orig: 688, 688
+  offset: 286, 217
+  index: -1
+attack/10020
+  rotate: false
+  xy: 515, 356
+  size: 160, 162
+  orig: 688, 688
+  offset: 317, 215
+  index: -1
+attack/10024
+  rotate: false
+  xy: 496, 25
+  size: 160, 161
+  orig: 688, 688
+  offset: 317, 215
+  index: -1
+attack/10030
+  rotate: false
+  xy: 496, 188
+  size: 161, 163
+  orig: 688, 688
+  offset: 317, 215
+  index: -1
+attack/10035
+  rotate: false
+  xy: 383, 76
+  size: 111, 165
+  orig: 688, 688
+  offset: 321, 218
+  index: -1
+attack/10041
+  rotate: false
+  xy: 397, 353
+  size: 116, 165
+  orig: 688, 688
+  offset: 292, 218
+  index: -1
+attack_effect/chongji_add/0000
+  rotate: true
+  xy: 137, 238
+  size: 280, 114
+  orig: 480, 320
+  offset: 72, 101
+  index: -1
+attack_effect/chongji_add/0001
+  rotate: true
+  xy: 2, 188
+  size: 330, 133
+  orig: 480, 320
+  offset: 54, 93
+  index: -1
+attack_effect/chongji_add/0002
+  rotate: false
+  xy: 211, 208
+  size: 168, 28
+  orig: 480, 320
+  offset: 228, 146
+  index: -1
+attack_effect/chongji_add/0003
+  rotate: false
+  xy: 245, 8
+  size: 165, 20
+  orig: 480, 320
+  offset: 246, 150
+  index: -1

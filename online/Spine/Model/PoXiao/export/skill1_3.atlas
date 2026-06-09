@@ -1,0 +1,153 @@
+
+skill1_3.png
+size: 1976,108
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+fx_energy_l1
+  rotate: true
+  xy: 1146, 2
+  size: 102, 95
+  orig: 102, 95
+  offset: 0, 0
+  index: -1
+fx_energy_l2
+  rotate: true
+  xy: 1243, 2
+  size: 102, 95
+  orig: 102, 95
+  offset: 0, 0
+  index: -1
+fx_energy_l3
+  rotate: true
+  xy: 1340, 2
+  size: 102, 95
+  orig: 102, 95
+  offset: 0, 0
+  index: -1
+fx_energy_l4
+  rotate: true
+  xy: 1437, 2
+  size: 102, 95
+  orig: 102, 95
+  offset: 0, 0
+  index: -1
+fx_energy_l5
+  rotate: true
+  xy: 1534, 2
+  size: 102, 95
+  orig: 102, 95
+  offset: 0, 0
+  index: -1
+fx_energy_l6
+  rotate: true
+  xy: 1631, 2
+  size: 102, 95
+  orig: 102, 95
+  offset: 0, 0
+  index: -1
+fx_energy_l7
+  rotate: true
+  xy: 1728, 2
+  size: 102, 95
+  orig: 102, 95
+  offset: 0, 0
+  index: -1
+fx_energy_l8
+  rotate: true
+  xy: 1825, 2
+  size: 102, 95
+  orig: 102, 95
+  offset: 0, 0
+  index: -1
+fx_guanban1
+  rotate: false
+  xy: 1922, 53
+  size: 51, 51
+  orig: 51, 51
+  offset: 0, 0
+  index: -1
+fx_sdq_00000
+  rotate: false
+  xy: 2, 2
+  size: 102, 102
+  orig: 102, 102
+  offset: 0, 0
+  index: -1
+fx_sdq_00001
+  rotate: false
+  xy: 106, 2
+  size: 102, 102
+  orig: 102, 102
+  offset: 0, 0
+  index: -1
+fx_sdq_00002
+  rotate: false
+  xy: 210, 2
+  size: 102, 102
+  orig: 102, 102
+  offset: 0, 0
+  index: -1
+fx_sdq_00003
+  rotate: false
+  xy: 314, 2
+  size: 102, 102
+  orig: 102, 102
+  offset: 0, 0
+  index: -1
+fx_sssd_00000
+  rotate: false
+  xy: 418, 2
+  size: 102, 102
+  orig: 102, 102
+  offset: 0, 0
+  index: -1
+fx_sssd_00001
+  rotate: false
+  xy: 522, 2
+  size: 102, 102
+  orig: 102, 102
+  offset: 0, 0
+  index: -1
+fx_sssd_00002
+  rotate: false
+  xy: 626, 2
+  size: 102, 102
+  orig: 102, 102
+  offset: 0, 0
+  index: -1
+fx_sssd_00003
+  rotate: false
+  xy: 626, 2
+  size: 102, 102
+  orig: 102, 102
+  offset: 0, 0
+  index: -1
+fx_sssd_00004
+  rotate: false
+  xy: 730, 2
+  size: 102, 102
+  orig: 102, 102
+  offset: 0, 0
+  index: -1
+fx_sssd_00005
+  rotate: false
+  xy: 834, 2
+  size: 102, 102
+  orig: 102, 102
+  offset: 0, 0
+  index: -1
+fx_sssd_00006
+  rotate: false
+  xy: 938, 2
+  size: 102, 102
+  orig: 102, 102
+  offset: 0, 0
+  index: -1
+fx_sssd_00007
+  rotate: false
+  xy: 1042, 2
+  size: 102, 102
+  orig: 102, 102
+  offset: 0, 0
+  index: -1

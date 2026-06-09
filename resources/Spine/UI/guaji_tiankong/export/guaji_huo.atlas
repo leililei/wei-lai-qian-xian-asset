@@ -1,0 +1,40 @@
+
+guaji_huo.png
+size: 1508,712
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+tower/33
+  rotate: false
+  xy: 2, 99
+  size: 750, 610
+  orig: 750, 610
+  offset: 0, 0
+  index: -1
+tower/44
+  rotate: false
+  xy: 754, 2
+  size: 750, 707
+  orig: 750, 707
+  offset: 0, 0
+  index: -1
+
+guaji_huo2.png
+size: 1792,932
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+tower/11
+  rotate: false
+  xy: 1038, 2
+  size: 750, 925
+  orig: 750, 925
+  offset: 0, 0
+  index: -1
+tower/22
+  rotate: true
+  xy: 2, 177
+  size: 750, 1034
+  orig: 750, 1076
+  offset: 0, 42
+  index: -1

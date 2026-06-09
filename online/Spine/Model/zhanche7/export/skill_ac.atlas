@@ -1,0 +1,13 @@
+
+skill_ac.png
+size: 32,16
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+images/baifabaizhong/texiao/002
+  rotate: false
+  xy: 2, 2
+  size: 26, 10
+  orig: 42, 15
+  offset: 7, 2
+  index: -1

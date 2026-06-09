@@ -1,0 +1,27 @@
+
+bg.png
+size: 664,404
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+lhrs/light/glow
+  rotate: false
+  xy: 2, 2
+  size: 406, 49
+  orig: 410, 102
+  offset: 1, 27
+  index: -1
+lhrs/ws_db_lhrs01
+  rotate: false
+  xy: 2, 53
+  size: 576, 349
+  orig: 576, 355
+  offset: 0, 3
+  index: -1
+lhrs/ws_title_lhrs
+  rotate: true
+  xy: 580, 110
+  size: 292, 82
+  orig: 298, 84
+  offset: 3, 1
+  index: -1

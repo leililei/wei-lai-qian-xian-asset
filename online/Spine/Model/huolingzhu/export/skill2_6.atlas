@@ -1,0 +1,48 @@
+
+skill2_6.png
+size: 1656,160
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+s2_gy5
+  rotate: false
+  xy: 1632, 136
+  size: 20, 21
+  orig: 21, 21
+  offset: 1, 0
+  index: -1
+zhuahen_0008
+  rotate: false
+  xy: 779, 8
+  size: 352, 149
+  orig: 426, 182
+  offset: 6, 0
+  index: -1
+zhuahen_0010
+  rotate: false
+  xy: 2, 3
+  size: 422, 154
+  orig: 426, 182
+  offset: 4, 2
+  index: -1
+zhuahen_0013
+  rotate: false
+  xy: 426, 2
+  size: 351, 155
+  orig: 426, 182
+  offset: 75, 3
+  index: -1
+zhuahen_0015
+  rotate: false
+  xy: 1133, 14
+  size: 266, 143
+  orig: 426, 182
+  offset: 160, 17
+  index: -1
+zhuahen_0016
+  rotate: false
+  xy: 1401, 16
+  size: 229, 141
+  orig: 426, 182
+  offset: 197, 22
+  index: -1

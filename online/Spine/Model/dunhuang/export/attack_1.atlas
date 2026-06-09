@@ -1,0 +1,139 @@
+
+attack_1.png
+size: 1140,192
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+TX/guangban01
+  rotate: false
+  xy: 650, 30
+  size: 152, 160
+  orig: 152, 160
+  offset: 0, 0
+  index: -1
+TX/guangquan
+  rotate: false
+  xy: 1008, 104
+  size: 86, 86
+  orig: 86, 86
+  offset: 0, 0
+  index: -1
+TX/guangshu
+  rotate: false
+  xy: 896, 52
+  size: 110, 138
+  orig: 110, 138
+  offset: 0, 0
+  index: -1
+TX/guangyun
+  rotate: true
+  xy: 138, 18
+  size: 172, 344
+  orig: 172, 344
+  offset: 0, 0
+  index: -1
+TX/hua2_000
+  rotate: false
+  xy: 1100, 4
+  size: 38, 38
+  orig: 38, 38
+  offset: 0, 0
+  index: -1
+TX/hua2_001
+  rotate: true
+  xy: 1052, 59
+  size: 43, 42
+  orig: 43, 42
+  offset: 0, 0
+  index: -1
+TX/hua2_002
+  rotate: true
+  xy: 1056, 14
+  size: 43, 42
+  orig: 43, 42
+  offset: 0, 0
+  index: -1
+TX/hua2_003
+  rotate: true
+  xy: 1096, 87
+  size: 43, 41
+  orig: 43, 41
+  offset: 0, 0
+  index: -1
+TX/lizi
+  rotate: true
+  xy: 484, 18
+  size: 172, 164
+  orig: 172, 164
+  offset: 0, 0
+  index: -1
+TX/shouji_001
+  rotate: true
+  xy: 804, 2
+  size: 39, 66
+  orig: 39, 66
+  offset: 0, 0
+  index: -1
+TX/shouji_002
+  rotate: true
+  xy: 917, 7
+  size: 43, 70
+  orig: 43, 70
+  offset: 0, 0
+  index: -1
+TX/shouji_003
+  rotate: true
+  xy: 989, 7
+  size: 43, 65
+  orig: 43, 65
+  offset: 0, 0
+  index: -1
+TX/shouji_004
+  rotate: false
+  xy: 1096, 132
+  size: 42, 58
+  orig: 42, 58
+  offset: 0, 0
+  index: -1
+TX/shouji_005
+  rotate: false
+  xy: 1008, 52
+  size: 42, 50
+  orig: 42, 50
+  offset: 0, 0
+  index: -1
+TX/shouji_006
+  rotate: false
+  xy: 872, 2
+  size: 43, 39
+  orig: 43, 39
+  offset: 0, 0
+  index: -1
+TX/shouji_007
+  rotate: true
+  xy: 1100, 44
+  size: 41, 33
+  orig: 41, 33
+  offset: 0, 0
+  index: -1
+TX/suduxian_mi1
+  rotate: false
+  xy: 2, 15
+  size: 66, 175
+  orig: 66, 175
+  offset: 0, 0
+  index: -1
+TX/suduxian_mi1_2
+  rotate: false
+  xy: 70, 15
+  size: 66, 175
+  orig: 66, 175
+  offset: 0, 0
+  index: -1
+TX/yezi3
+  rotate: true
+  xy: 804, 43
+  size: 147, 90
+  orig: 150, 90
+  offset: 3, 0
+  index: -1

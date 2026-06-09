@@ -1,0 +1,90 @@
+
+ShiLianChou_JinGuang.png
+size: 760,1092
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+SuCai/jinguang2/shan/00000
+  rotate: true
+  xy: 105, 565
+  size: 128, 541
+  orig: 165, 614
+  offset: 19, 11
+  index: -1
+SuCai/jinguang2/shan/00001
+  rotate: true
+  xy: 2, 134
+  size: 133, 541
+  orig: 165, 614
+  offset: 17, 11
+  index: -1
+SuCai/jinguang2/shan/00002
+  rotate: true
+  xy: 105, 695
+  size: 133, 541
+  orig: 165, 614
+  offset: 17, 11
+  index: -1
+SuCai/jinguang2/shan/00003
+  rotate: true
+  xy: 2, 269
+  size: 132, 544
+  orig: 165, 614
+  offset: 17, 11
+  index: -1
+SuCai/jinguang2/shan/00004
+  rotate: true
+  xy: 105, 959
+  size: 131, 544
+  orig: 165, 614
+  offset: 18, 11
+  index: -1
+SuCai/jinguang2/shan/00005
+  rotate: true
+  xy: 2, 2
+  size: 130, 542
+  orig: 165, 614
+  offset: 18, 13
+  index: -1
+SuCai/jinguang2/shan/00006
+  rotate: true
+  xy: 105, 830
+  size: 127, 542
+  orig: 165, 614
+  offset: 20, 18
+  index: -1
+SuCai/jinguang2/shan/00007
+  rotate: true
+  xy: 2, 403
+  size: 122, 558
+  orig: 165, 614
+  offset: 22, 18
+  index: -1
+SuCai/jinguang2/shan/00008
+  rotate: false
+  xy: 2, 527
+  size: 101, 563
+  orig: 165, 614
+  offset: 36, 26
+  index: -1
+SuCai/jinguang2/shan/00009
+  rotate: false
+  xy: 562, 37
+  size: 99, 526
+  orig: 165, 614
+  offset: 36, 26
+  index: -1
+SuCai/jinguang2/shan/00010
+  rotate: false
+  xy: 663, 564
+  size: 95, 526
+  orig: 165, 614
+  offset: 36, 26
+  index: -1
+SuCai/jinguang2/shan/00011
+  rotate: false
+  xy: 663, 36
+  size: 95, 526
+  orig: 165, 614
+  offset: 36, 26
+  index: -1

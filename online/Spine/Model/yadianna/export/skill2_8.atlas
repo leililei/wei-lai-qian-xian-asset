@@ -1,0 +1,62 @@
+
+skill2_8.png
+size: 464,248
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+TX/dianliu_000
+  rotate: false
+  xy: 229, 4
+  size: 104, 68
+  orig: 104, 68
+  offset: 0, 0
+  index: -1
+TX/dianliu_001
+  rotate: false
+  xy: 114, 3
+  size: 113, 69
+  orig: 113, 69
+  offset: 0, 0
+  index: -1
+TX/dianliu_002
+  rotate: false
+  xy: 2, 2
+  size: 110, 70
+  orig: 110, 70
+  offset: 0, 0
+  index: -1
+TX/dianliu_003
+  rotate: false
+  xy: 350, 33
+  size: 104, 73
+  orig: 104, 73
+  offset: 0, 0
+  index: -1
+TX/gb
+  rotate: false
+  xy: 2, 74
+  size: 172, 172
+  orig: 172, 172
+  offset: 0, 0
+  index: -1
+TX/guangshu
+  rotate: false
+  xy: 350, 108
+  size: 110, 138
+  orig: 110, 138
+  offset: 0, 0
+  index: -1
+TX/quan
+  rotate: false
+  xy: 176, 74
+  size: 172, 172
+  orig: 172, 172
+  offset: 0, 0
+  index: -1
+hei
+  rotate: true
+  xy: 335, 64
+  size: 8, 5
+  orig: 8, 5
+  offset: 0, 0
+  index: -1

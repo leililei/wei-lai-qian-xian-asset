@@ -1,0 +1,20 @@
+
+huosheng_biao.png
+size: 84,36
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+huosheng/feibiao_nor/swmy_icon_fb
+  rotate: true
+  xy: 2, 4
+  size: 28, 40
+  orig: 28, 40
+  offset: 0, 0
+  index: -1
+huosheng/feibiao_nor/swmy_icon_fb2
+  rotate: true
+  xy: 44, 2
+  size: 30, 37
+  orig: 32, 38
+  offset: 0, 0
+  index: -1

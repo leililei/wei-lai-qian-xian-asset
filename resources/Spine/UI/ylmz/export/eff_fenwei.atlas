@@ -1,0 +1,20 @@
+
+eff_fenwei.png
+size: 100,68
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+eff_ylz_00000
+  rotate: false
+  xy: 68, 36
+  size: 30, 30
+  orig: 30, 30
+  offset: 0, 0
+  index: -1
+eff_yw
+  rotate: false
+  xy: 2, 2
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1

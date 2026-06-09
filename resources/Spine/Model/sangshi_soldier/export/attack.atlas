@@ -1,0 +1,153 @@
+
+attack.png
+size: 572,268
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+0000
+  rotate: false
+  xy: 219, 5
+  size: 75, 35
+  orig: 79, 36
+  offset: 2, 1
+  index: -1
+attack/00000
+  rotate: false
+  xy: 270, 69
+  size: 49, 91
+  orig: 490, 490
+  offset: 224, 154
+  index: -1
+attack/00006
+  rotate: false
+  xy: 300, 175
+  size: 47, 91
+  orig: 490, 490
+  offset: 226, 154
+  index: -1
+attack/00010
+  rotate: false
+  xy: 321, 82
+  size: 47, 91
+  orig: 490, 490
+  offset: 226, 154
+  index: -1
+attack/00014
+  rotate: false
+  xy: 219, 42
+  size: 49, 110
+  orig: 490, 490
+  offset: 224, 154
+  index: -1
+attack/00016
+  rotate: false
+  xy: 242, 162
+  size: 56, 104
+  orig: 490, 490
+  offset: 227, 154
+  index: -1
+attack/00018
+  rotate: true
+  xy: 398, 177
+  size: 89, 86
+  orig: 490, 490
+  offset: 226, 154
+  index: -1
+attack/00021
+  rotate: true
+  xy: 482, 65
+  size: 57, 85
+  orig: 490, 490
+  offset: 226, 154
+  index: -1
+attack/00025
+  rotate: true
+  xy: 486, 197
+  size: 69, 84
+  orig: 490, 490
+  offset: 215, 154
+  index: -1
+attack/00028
+  rotate: true
+  xy: 486, 124
+  size: 71, 82
+  orig: 490, 490
+  offset: 213, 154
+  index: -1
+attack/00031
+  rotate: true
+  xy: 296, 5
+  size: 62, 81
+  orig: 490, 490
+  offset: 221, 154
+  index: -1
+attack/00034
+  rotate: false
+  xy: 420, 13
+  size: 56, 85
+  orig: 490, 490
+  offset: 227, 154
+  index: -1
+attack/00037
+  rotate: true
+  xy: 478, 10
+  size: 53, 89
+  orig: 490, 490
+  offset: 226, 154
+  index: -1
+attack/00040
+  rotate: false
+  xy: 370, 83
+  size: 48, 90
+  orig: 490, 490
+  offset: 226, 154
+  index: -1
+attack/00043
+  rotate: false
+  xy: 349, 175
+  size: 47, 91
+  orig: 490, 490
+  offset: 226, 154
+  index: -1
+effect/baodianadd/00000
+  rotate: true
+  xy: 132, 154
+  size: 112, 108
+  orig: 169, 146
+  offset: 27, 14
+  index: -1
+effect/baodianadd/00001
+  rotate: true
+  xy: 2, 128
+  size: 138, 128
+  orig: 169, 146
+  offset: 17, 7
+  index: -1
+effect/baodianadd/00002
+  rotate: true
+  xy: 2, 2
+  size: 124, 110
+  orig: 169, 146
+  offset: 30, 23
+  index: -1
+effect/baodianadd/00003
+  rotate: true
+  xy: 114, 13
+  size: 113, 103
+  orig: 169, 146
+  offset: 35, 26
+  index: -1
+effect/baodianadd/00004
+  rotate: true
+  xy: 420, 100
+  size: 75, 60
+  orig: 169, 146
+  offset: 38, 40
+  index: -1
+effect/baodianadd/00005
+  rotate: false
+  xy: 114, 3
+  size: 37, 8
+  orig: 169, 146
+  offset: 51, 81
+  index: -1

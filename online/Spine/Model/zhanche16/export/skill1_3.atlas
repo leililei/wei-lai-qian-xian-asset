@@ -1,0 +1,117 @@
+
+skill1_3.png
+size: 1836,920
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+skill/luban_skill_daodan1/luban_skill_daodan1_00
+  rotate: true
+  xy: 158, 3
+  size: 44, 153
+  orig: 48, 160
+  offset: 2, 6
+  index: -1
+skill/luban_skill_daodan1/luban_skill_daodan1_01
+  rotate: true
+  xy: 313, 3
+  size: 44, 132
+  orig: 48, 160
+  offset: 3, 27
+  index: -1
+skill/luban_skill_daodan1/luban_skill_daodan1_02
+  rotate: true
+  xy: 447, 4
+  size: 43, 142
+  orig: 48, 160
+  offset: 4, 17
+  index: -1
+skill/luban_skill_daodan1/luban_skill_daodan1_03
+  rotate: true
+  xy: 2, 2
+  size: 45, 154
+  orig: 48, 160
+  offset: 2, 5
+  index: -1
+skill/luban_skill_hit_bz/luban_skill_hit_bz_08
+  rotate: true
+  xy: 2, 483
+  size: 432, 464
+  orig: 432, 464
+  offset: 0, 0
+  index: -1
+skill/luban_skill_hit_bz/luban_skill_hit_bz_12
+  rotate: true
+  xy: 468, 483
+  size: 432, 464
+  orig: 432, 464
+  offset: 0, 0
+  index: -1
+skill/luban_skill_hit_bz/luban_skill_hit_bz_14
+  rotate: true
+  xy: 934, 483
+  size: 432, 464
+  orig: 432, 464
+  offset: 0, 0
+  index: -1
+skill/luban_skill_hit_bz/luban_skill_hit_bz_15
+  rotate: false
+  xy: 1400, 451
+  size: 432, 464
+  orig: 432, 464
+  offset: 0, 0
+  index: -1
+skill/luban_skill_hit_bz/luban_skill_hit_bz_16
+  rotate: true
+  xy: 2, 49
+  size: 432, 464
+  orig: 432, 464
+  offset: 0, 0
+  index: -1
+skill/luban_skill_hit_bz/luban_skill_hit_bz_17
+  rotate: true
+  xy: 468, 49
+  size: 432, 464
+  orig: 432, 464
+  offset: 0, 0
+  index: -1
+skill/luban_skill_hit_bz/luban_skill_hit_bz_18
+  rotate: false
+  xy: 934, 17
+  size: 432, 464
+  orig: 432, 464
+  offset: 0, 0
+  index: -1
+skill/luban_skill_hit_bz/luban_skill_hit_bz_20
+  rotate: true
+  xy: 1368, 17
+  size: 432, 464
+  orig: 432, 464
+  offset: 0, 0
+  index: -1
+
+skill1_32.png
+size: 1304,468
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+skill/luban_skill_hit_bz/luban_skill_hit_bz_22
+  rotate: false
+  xy: 2, 2
+  size: 432, 464
+  orig: 432, 464
+  offset: 0, 0
+  index: -1
+skill/luban_skill_hit_bz/luban_skill_hit_bz_24
+  rotate: false
+  xy: 436, 2
+  size: 432, 464
+  orig: 432, 464
+  offset: 0, 0
+  index: -1
+skill/luban_skill_hit_bz/luban_skill_hit_bz_26
+  rotate: false
+  xy: 870, 2
+  size: 432, 464
+  orig: 432, 464
+  offset: 0, 0
+  index: -1

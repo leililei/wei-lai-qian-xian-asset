@@ -1,0 +1,181 @@
+
+skill1.png
+size: 1644,532
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+0000
+  rotate: false
+  xy: 949, 249
+  size: 72, 33
+  orig: 76, 34
+  offset: 2, 1
+  index: -1
+attack/0000004
+  rotate: false
+  xy: 1446, 176
+  size: 193, 167
+  orig: 800, 800
+  offset: 297, 252
+  index: -1
+attack/0000008
+  rotate: true
+  xy: 1113, 314
+  size: 215, 166
+  orig: 800, 800
+  offset: 279, 252
+  index: -1
+attack/0000012
+  rotate: true
+  xy: 1109, 66
+  size: 216, 172
+  orig: 800, 800
+  offset: 273, 252
+  index: -1
+attack/0000014
+  rotate: false
+  xy: 1446, 345
+  size: 194, 184
+  orig: 800, 800
+  offset: 335, 252
+  index: -1
+attack/0000024
+  rotate: true
+  xy: 949, 284
+  size: 245, 162
+  orig: 800, 800
+  offset: 355, 252
+  index: -1
+attack/0000028
+  rotate: true
+  xy: 813, 14
+  size: 227, 162
+  orig: 800, 800
+  offset: 357, 252
+  index: -1
+attack/0000032
+  rotate: true
+  xy: 1281, 319
+  size: 210, 163
+  orig: 800, 800
+  offset: 357, 252
+  index: -1
+effect_attack_3/00004
+  rotate: true
+  xy: 2, 118
+  size: 411, 163
+  orig: 528, 272
+  offset: 52, 49
+  index: -1
+effect_attack_3/00005
+  rotate: false
+  xy: 122, 7
+  size: 287, 109
+  orig: 528, 272
+  offset: 116, 80
+  index: -1
+effect_attack_3/00006
+  rotate: true
+  xy: 566, 241
+  size: 288, 128
+  orig: 528, 272
+  offset: 130, 75
+  index: -1
+effect_attack_3/00007
+  rotate: true
+  xy: 696, 243
+  size: 286, 128
+  orig: 528, 272
+  offset: 134, 71
+  index: -1
+effect_attack_3/00008
+  rotate: true
+  xy: 302, 232
+  size: 297, 124
+  orig: 528, 272
+  offset: 124, 72
+  index: -1
+effect_attack_3/00009
+  rotate: true
+  xy: 167, 214
+  size: 315, 133
+  orig: 528, 272
+  offset: 107, 70
+  index: -1
+effect_attack_3/00010
+  rotate: true
+  xy: 428, 238
+  size: 291, 136
+  orig: 528, 272
+  offset: 82, 66
+  index: -1
+effect_attack_3/00011
+  rotate: true
+  xy: 826, 276
+  size: 253, 121
+  orig: 528, 272
+  offset: 110, 73
+  index: -1
+effect_attack_3/00012
+  rotate: false
+  xy: 167, 123
+  size: 218, 89
+  orig: 528, 272
+  offset: 127, 89
+  index: -1
+effect_attack_4/00004
+  rotate: false
+  xy: 2, 4
+  size: 118, 112
+  orig: 528, 272
+  offset: 235, 76
+  index: -1
+effect_attack_4/00005
+  rotate: true
+  xy: 1283, 8
+  size: 181, 124
+  orig: 528, 272
+  offset: 165, 70
+  index: -1
+effect_attack_4/00006
+  rotate: true
+  xy: 411, 2
+  size: 228, 131
+  orig: 528, 272
+  offset: 130, 67
+  index: -1
+effect_attack_4/00007
+  rotate: true
+  xy: 544, 4
+  size: 232, 133
+  orig: 528, 272
+  offset: 104, 66
+  index: -1
+effect_attack_4/00008
+  rotate: false
+  xy: 1409, 47
+  size: 193, 127
+  orig: 528, 272
+  offset: 151, 69
+  index: -1
+effect_attack_4/00009
+  rotate: true
+  xy: 977, 24
+  size: 223, 130
+  orig: 528, 272
+  offset: 130, 67
+  index: -1
+effect_attack_4/00010
+  rotate: true
+  xy: 679, 9
+  size: 230, 132
+  orig: 528, 272
+  offset: 104, 66
+  index: -1
+effect_attack_4/00011
+  rotate: false
+  xy: 1283, 191
+  size: 132, 126
+  orig: 528, 272
+  offset: 153, 69
+  index: -1

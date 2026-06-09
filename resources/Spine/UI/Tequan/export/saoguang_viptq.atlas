@@ -1,0 +1,13 @@
+
+saoguang_viptq.png
+size: 232,20
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+img/ZH/tq_text_viptq_b
+  rotate: false
+  xy: 0, 0
+  size: 229, 17
+  orig: 230, 18
+  offset: 0, 1
+  index: -1

@@ -1,0 +1,216 @@
+
+zhihuan.png
+size: 2000,648
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+effect_zhihuan_guangshu/00001
+  rotate: false
+  xy: 1163, 30
+  size: 171, 238
+  orig: 200, 416
+  offset: 15, 10
+  index: -1
+effect_zhihuan_guangshu/00002
+  rotate: false
+  xy: 1473, 5
+  size: 173, 268
+  orig: 200, 416
+  offset: 14, 1
+  index: -1
+effect_zhihuan_guangshu/00003
+  rotate: false
+  xy: 2, 258
+  size: 172, 388
+  orig: 200, 416
+  offset: 14, 8
+  index: -1
+effect_zhihuan_guangshu/00004
+  rotate: false
+  xy: 176, 259
+  size: 172, 387
+  orig: 200, 416
+  offset: 14, 10
+  index: -1
+effect_zhihuan_guangshu/00005
+  rotate: false
+  xy: 350, 260
+  size: 167, 386
+  orig: 200, 416
+  offset: 17, 11
+  index: -1
+effect_zhihuan_guangshu/00006
+  rotate: false
+  xy: 519, 263
+  size: 167, 383
+  orig: 200, 416
+  offset: 16, 12
+  index: -1
+effect_zhihuan_guangshu/00007
+  rotate: false
+  xy: 688, 266
+  size: 165, 380
+  orig: 200, 416
+  offset: 17, 13
+  index: -1
+effect_zhihuan_guangshu/00008
+  rotate: false
+  xy: 855, 268
+  size: 162, 378
+  orig: 200, 416
+  offset: 19, 14
+  index: -1
+effect_zhihuan_guangshu/00009
+  rotate: false
+  xy: 1019, 270
+  size: 157, 376
+  orig: 200, 416
+  offset: 21, 15
+  index: -1
+effect_zhihuan_guangshu/00010
+  rotate: false
+  xy: 1178, 272
+  size: 153, 374
+  orig: 200, 416
+  offset: 22, 16
+  index: -1
+effect_zhihuan_guangshu/00011
+  rotate: false
+  xy: 1478, 278
+  size: 146, 368
+  orig: 200, 416
+  offset: 23, 19
+  index: -1
+effect_zhihuan_guangshu/00012
+  rotate: false
+  xy: 1333, 275
+  size: 143, 371
+  orig: 200, 416
+  offset: 26, 12
+  index: -1
+effect_zhihuan_guangshu/00013
+  rotate: false
+  xy: 1626, 287
+  size: 122, 359
+  orig: 200, 416
+  offset: 28, 21
+  index: -1
+effect_zhihuan_guangshu/00014
+  rotate: false
+  xy: 1805, 15
+  size: 122, 342
+  orig: 200, 416
+  offset: 28, 25
+  index: -1
+effect_zhihuan_guangshu/00015
+  rotate: false
+  xy: 545, 2
+  size: 117, 259
+  orig: 200, 416
+  offset: 27, 27
+  index: -1
+effect_zhihuan_guangshu/00016
+  rotate: false
+  xy: 937, 6
+  size: 111, 260
+  orig: 200, 416
+  offset: 27, 28
+  index: -1
+effect_zhihuan_guangshu/00017
+  rotate: false
+  xy: 1050, 8
+  size: 111, 260
+  orig: 200, 416
+  offset: 27, 30
+  index: -1
+effect_zhihuan_guangshu/00018
+  rotate: true
+  xy: 1750, 492
+  size: 86, 236
+  orig: 200, 416
+  offset: 27, 32
+  index: -1
+effect_zhihuan_luoxuanxian/00000
+  rotate: false
+  xy: 1784, 580
+  size: 212, 66
+  orig: 301, 354
+  offset: 52, 24
+  index: -1
+effect_zhihuan_luoxuanxian/00001
+  rotate: false
+  xy: 1805, 359
+  size: 178, 131
+  orig: 301, 354
+  offset: 19, 20
+  index: -1
+effect_zhihuan_luoxuanxian/00002
+  rotate: true
+  xy: 664, 3
+  size: 258, 153
+  orig: 301, 354
+  offset: 9, 42
+  index: -1
+effect_zhihuan_luoxuanxian/00003
+  rotate: true
+  xy: 1648, 13
+  size: 272, 134
+  orig: 301, 354
+  offset: 14, 75
+  index: -1
+effect_zhihuan_luoxuanxian/00004
+  rotate: true
+  xy: 819, 4
+  size: 260, 116
+  orig: 301, 354
+  offset: 29, 113
+  index: -1
+effect_zhihuan_luoxuanxian/00005
+  rotate: true
+  xy: 1336, 3
+  size: 270, 135
+  orig: 301, 354
+  offset: 18, 126
+  index: -1
+effect_zhihuan_luoxuanxian/00006
+  rotate: true
+  xy: 232, 2
+  size: 255, 153
+  orig: 301, 354
+  offset: 17, 127
+  index: -1
+effect_zhihuan_luoxuanxian/00007
+  rotate: true
+  xy: 2, 2
+  size: 254, 152
+  orig: 301, 354
+  offset: 15, 139
+  index: -1
+effect_zhihuan_luoxuanxian/00008
+  rotate: true
+  xy: 387, 9
+  size: 249, 84
+  orig: 301, 354
+  offset: 35, 217
+  index: -1
+effect_zhihuan_luoxuanxian/00009
+  rotate: true
+  xy: 473, 9
+  size: 249, 70
+  orig: 301, 354
+  offset: 36, 242
+  index: -1
+effect_zhihuan_luoxuanxian/00010
+  rotate: true
+  xy: 156, 6
+  size: 250, 74
+  orig: 301, 354
+  offset: 30, 246
+  index: -1
+effect_zhihuan_luoxuanxian/00011
+  rotate: true
+  xy: 1750, 305
+  size: 185, 53
+  orig: 301, 354
+  offset: 26, 283
+  index: -1

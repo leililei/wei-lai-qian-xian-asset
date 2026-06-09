@@ -1,0 +1,13 @@
+
+skill2_1.png
+size: 416,212
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+tx/hero_1033_qifen
+  rotate: false
+  xy: 2, 2
+  size: 410, 205
+  orig: 410, 205
+  offset: 0, 0
+  index: -1

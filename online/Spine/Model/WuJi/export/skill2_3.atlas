@@ -1,0 +1,55 @@
+
+skill2_3.png
+size: 1176,172
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+00000
+  rotate: true
+  xy: 882, 14
+  size: 154, 149
+  orig: 240, 240
+  offset: 49, 42
+  index: -1
+00001
+  rotate: false
+  xy: 2, 2
+  size: 184, 166
+  orig: 240, 240
+  offset: 30, 40
+  index: -1
+00002
+  rotate: false
+  xy: 188, 6
+  size: 180, 162
+  orig: 240, 240
+  offset: 31, 38
+  index: -1
+00003
+  rotate: false
+  xy: 550, 11
+  size: 174, 157
+  orig: 240, 240
+  offset: 37, 41
+  index: -1
+00004
+  rotate: false
+  xy: 370, 10
+  size: 178, 158
+  orig: 240, 240
+  offset: 35, 41
+  index: -1
+00005
+  rotate: false
+  xy: 726, 11
+  size: 154, 157
+  orig: 240, 240
+  offset: 48, 38
+  index: -1
+00006
+  rotate: false
+  xy: 1033, 22
+  size: 138, 146
+  orig: 240, 240
+  offset: 60, 50
+  index: -1

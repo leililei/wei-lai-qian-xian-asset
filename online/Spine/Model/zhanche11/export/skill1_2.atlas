@@ -1,0 +1,41 @@
+
+skill1_2.png
+size: 512,260
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+daodan/daodan3
+  rotate: true
+  xy: 481, 100
+  size: 158, 27
+  orig: 205, 102
+  offset: 18, 38
+  index: -1
+gj/ddao_00000
+  rotate: true
+  xy: 409, 66
+  size: 192, 70
+  orig: 457, 91
+  offset: 42, 8
+  index: -1
+gj/ddao_00001
+  rotate: false
+  xy: 2, 2
+  size: 391, 86
+  orig: 457, 91
+  offset: 8, 1
+  index: -1
+gj/ddao_00002
+  rotate: false
+  xy: 2, 172
+  size: 399, 86
+  orig: 457, 91
+  offset: 25, 1
+  index: -1
+gj/ddao_00003
+  rotate: false
+  xy: 2, 90
+  size: 405, 80
+  orig: 457, 91
+  offset: 43, 1
+  index: -1

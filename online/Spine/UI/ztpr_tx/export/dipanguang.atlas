@@ -1,0 +1,90 @@
+
+dipanguang.png
+size: 616,116
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+box/dipan_add/00000
+  rotate: false
+  xy: 513, 59
+  size: 101, 55
+  orig: 118, 66
+  offset: 7, 5
+  index: -1
+box/dipan_add/00001
+  rotate: false
+  xy: 2, 3
+  size: 103, 55
+  orig: 118, 66
+  offset: 5, 5
+  index: -1
+box/dipan_add/00002
+  rotate: false
+  xy: 107, 3
+  size: 102, 55
+  orig: 118, 66
+  offset: 5, 5
+  index: -1
+box/dipan_add/00003
+  rotate: false
+  xy: 211, 3
+  size: 100, 55
+  orig: 118, 66
+  offset: 6, 5
+  index: -1
+box/dipan_add/00004
+  rotate: false
+  xy: 313, 3
+  size: 99, 55
+  orig: 118, 66
+  offset: 6, 5
+  index: -1
+box/dipan_add/00005
+  rotate: false
+  xy: 414, 2
+  size: 97, 56
+  orig: 118, 66
+  offset: 7, 5
+  index: -1
+box/dipan_add/00006
+  rotate: false
+  xy: 513, 2
+  size: 99, 55
+  orig: 118, 66
+  offset: 7, 6
+  index: -1
+box/dipan_add/00007
+  rotate: false
+  xy: 102, 60
+  size: 102, 54
+  orig: 118, 66
+  offset: 8, 6
+  index: -1
+box/dipan_add/00008
+  rotate: false
+  xy: 206, 60
+  size: 101, 54
+  orig: 118, 66
+  offset: 9, 6
+  index: -1
+box/dipan_add/00009
+  rotate: false
+  xy: 309, 60
+  size: 100, 54
+  orig: 118, 66
+  offset: 10, 6
+  index: -1
+box/dipan_add/00010
+  rotate: false
+  xy: 411, 60
+  size: 100, 54
+  orig: 118, 66
+  offset: 10, 6
+  index: -1
+box/dipan_add/00011
+  rotate: false
+  xy: 2, 60
+  size: 98, 54
+  orig: 118, 66
+  offset: 11, 6
+  index: -1

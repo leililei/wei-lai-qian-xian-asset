@@ -1,0 +1,48 @@
+
+skill2_2.png
+size: 408,140
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+tx/TX_S1_lizi_0002
+  rotate: true
+  xy: 348, 37
+  size: 99, 57
+  orig: 99, 57
+  offset: 0, 0
+  index: -1
+tx/daoguang_1
+  rotate: true
+  xy: 302, 12
+  size: 23, 90
+  orig: 23, 90
+  offset: 0, 0
+  index: -1
+tx/dilie1
+  rotate: false
+  xy: 259, 9
+  size: 41, 39
+  orig: 41, 39
+  offset: 0, 0
+  index: -1
+tx/guangyun
+  rotate: false
+  xy: 2, 2
+  size: 134, 134
+  orig: 134, 134
+  offset: 0, 0
+  index: -1
+tx/quan
+  rotate: true
+  xy: 259, 50
+  size: 86, 87
+  orig: 86, 87
+  offset: 0, 0
+  index: -1
+tx/vzs_sk2_bz0007
+  rotate: false
+  xy: 138, 17
+  size: 119, 119
+  orig: 123, 124
+  offset: 2, 2
+  index: -1

@@ -1,0 +1,293 @@
+
+skill2_effect.png
+size: 1324,544
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+effect/skill2/dark-disappear-d.img/0
+  rotate: true
+  xy: 179, 43
+  size: 179, 153
+  orig: 182, 182
+  offset: 2, 16
+  index: -1
+effect/skill2/dark-disappear-d.img/1
+  rotate: false
+  xy: 826, 301
+  size: 234, 241
+  orig: 238, 246
+  offset: 2, 3
+  index: -1
+effect/skill2/dark-disappear-d.img/2
+  rotate: false
+  xy: 2, 34
+  size: 175, 188
+  orig: 178, 189
+  offset: 2, 0
+  index: -1
+effect/skill2/dark-disappear-d.img/3
+  rotate: false
+  xy: 1062, 370
+  size: 175, 172
+  orig: 179, 174
+  offset: 2, 2
+  index: -1
+effect/skill2/dark-disappear-d.img/4
+  rotate: false
+  xy: 334, 91
+  size: 171, 168
+  orig: 174, 169
+  offset: 2, 0
+  index: -1
+effect/skill2/dark-disappear-d.img/5
+  rotate: true
+  xy: 507, 90
+  size: 169, 167
+  orig: 171, 170
+  offset: 1, 1
+  index: -1
+effect/skill2/dark-disappear-d.img/6
+  rotate: true
+  xy: 676, 124
+  size: 167, 151
+  orig: 169, 154
+  offset: 1, 2
+  index: -1
+effect/skill2/dark-disappear-d.img/7
+  rotate: false
+  xy: 829, 150
+  size: 163, 149
+  orig: 166, 152
+  offset: 0, 2
+  index: -1
+effect/skill2/projectiled.img/0
+  rotate: false
+  xy: 994, 149
+  size: 76, 63
+  orig: 102, 93
+  offset: 25, 1
+  index: -1
+effect/skill2/projectiled.img/1
+  rotate: false
+  xy: 1077, 21
+  size: 74, 62
+  orig: 101, 93
+  offset: 26, 1
+  index: -1
+effect/skill2/projectiled.img/10
+  rotate: false
+  xy: 1245, 296
+  size: 77, 72
+  orig: 98, 100
+  offset: 20, 1
+  index: -1
+effect/skill2/projectiled.img/11
+  rotate: false
+  xy: 762, 49
+  size: 76, 73
+  orig: 105, 100
+  offset: 23, 1
+  index: -1
+effect/skill2/projectiled.img/12
+  rotate: false
+  xy: 1153, 147
+  size: 90, 72
+  orig: 105, 99
+  offset: 14, 1
+  index: -1
+effect/skill2/projectiled.img/13
+  rotate: true
+  xy: 334, 2
+  size: 87, 70
+  orig: 104, 98
+  offset: 16, 1
+  index: -1
+effect/skill2/projectiled.img/14
+  rotate: false
+  xy: 991, 81
+  size: 80, 66
+  orig: 103, 96
+  offset: 22, 1
+  index: -1
+effect/skill2/projectiled.img/15
+  rotate: false
+  xy: 918, 6
+  size: 75, 64
+  orig: 102, 94
+  offset: 26, 1
+  index: -1
+effect/skill2/projectiled.img/16
+  rotate: true
+  xy: 1239, 370
+  size: 78, 67
+  orig: 101, 93
+  offset: 22, 1
+  index: -1
+effect/skill2/projectiled.img/17
+  rotate: true
+  xy: 1236, 67
+  size: 78, 62
+  orig: 99, 92
+  offset: 20, 1
+  index: -1
+effect/skill2/projectiled.img/18
+  rotate: false
+  xy: 1245, 223
+  size: 77, 71
+  orig: 99, 100
+  offset: 21, 1
+  index: -1
+effect/skill2/projectiled.img/19
+  rotate: false
+  xy: 1153, 221
+  size: 90, 73
+  orig: 105, 100
+  offset: 14, 1
+  index: -1
+effect/skill2/projectiled.img/2
+  rotate: false
+  xy: 1153, 19
+  size: 78, 60
+  orig: 99, 93
+  offset: 20, 1
+  index: -1
+effect/skill2/projectiled.img/20
+  rotate: false
+  xy: 478, 13
+  size: 88, 75
+  orig: 104, 99
+  offset: 15, 1
+  index: -1
+effect/skill2/projectiled.img/21
+  rotate: false
+  xy: 676, 49
+  size: 84, 73
+  orig: 104, 97
+  offset: 19, 1
+  index: -1
+effect/skill2/projectiled.img/22
+  rotate: false
+  xy: 840, 77
+  size: 80, 71
+  orig: 103, 101
+  offset: 22, 1
+  index: -1
+effect/skill2/projectiled.img/23
+  rotate: true
+  xy: 922, 72
+  size: 76, 67
+  orig: 102, 97
+  offset: 25, 1
+  index: -1
+effect/skill2/projectiled.img/24
+  rotate: false
+  xy: 1073, 85
+  size: 78, 64
+  orig: 99, 95
+  offset: 20, 1
+  index: -1
+effect/skill2/projectiled.img/25
+  rotate: false
+  xy: 1245, 156
+  size: 77, 65
+  orig: 98, 98
+  offset: 20, 1
+  index: -1
+effect/skill2/projectiled.img/26
+  rotate: false
+  xy: 840, 2
+  size: 76, 73
+  orig: 105, 100
+  offset: 23, 1
+  index: -1
+effect/skill2/projectiled.img/27
+  rotate: false
+  xy: 1062, 296
+  size: 91, 72
+  orig: 105, 99
+  offset: 13, 1
+  index: -1
+effect/skill2/projectiled.img/28
+  rotate: true
+  xy: 406, 2
+  size: 87, 70
+  orig: 104, 98
+  offset: 16, 1
+  index: -1
+effect/skill2/projectiled.img/29
+  rotate: true
+  xy: 994, 214
+  size: 85, 66
+  orig: 104, 96
+  offset: 18, 1
+  index: -1
+effect/skill2/projectiled.img/3
+  rotate: false
+  xy: 1155, 296
+  size: 88, 72
+  orig: 105, 101
+  offset: 16, 1
+  index: -1
+effect/skill2/projectiled.img/4
+  rotate: true
+  xy: 1239, 450
+  size: 92, 74
+  orig: 105, 101
+  offset: 12, 1
+  index: -1
+effect/skill2/projectiled.img/5
+  rotate: false
+  xy: 1062, 218
+  size: 89, 76
+  orig: 104, 98
+  offset: 14, 1
+  index: -1
+effect/skill2/projectiled.img/6
+  rotate: false
+  xy: 568, 16
+  size: 85, 72
+  orig: 104, 97
+  offset: 18, 1
+  index: -1
+effect/skill2/projectiled.img/7
+  rotate: false
+  xy: 1153, 81
+  size: 81, 64
+  orig: 103, 94
+  offset: 21, 1
+  index: -1
+effect/skill2/projectiled.img/8
+  rotate: false
+  xy: 995, 16
+  size: 80, 63
+  orig: 102, 93
+  offset: 21, 1
+  index: -1
+effect/skill2/projectiled.img/9
+  rotate: false
+  xy: 1072, 151
+  size: 78, 65
+  orig: 101, 93
+  offset: 22, 1
+  index: -1
+effect/skill2/specialhalo.img/0
+  rotate: false
+  xy: 579, 293
+  size: 245, 249
+  orig: 282, 285
+  offset: 36, 0
+  index: -1
+effect/skill2/specialhalo.img/1
+  rotate: false
+  xy: 2, 224
+  size: 293, 318
+  orig: 311, 320
+  offset: 14, 1
+  index: -1
+effect/skill2/specialhalo.img/2
+  rotate: false
+  xy: 297, 261
+  size: 280, 281
+  orig: 300, 301
+  offset: 20, 0
+  index: -1

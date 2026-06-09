@@ -1,0 +1,90 @@
+
+skill1_2.png
+size: 488,296
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+fx_dgtw_00000
+  rotate: true
+  xy: 2, 55
+  size: 160, 51
+  orig: 160, 51
+  offset: 0, 0
+  index: -1
+fx_dgtw_00001
+  rotate: false
+  xy: 2, 2
+  size: 160, 51
+  orig: 160, 51
+  offset: 0, 0
+  index: -1
+fx_dgtw_00002
+  rotate: true
+  xy: 55, 55
+  size: 160, 51
+  orig: 160, 51
+  offset: 0, 0
+  index: -1
+fx_dgtw_00003
+  rotate: true
+  xy: 108, 55
+  size: 160, 51
+  orig: 160, 51
+  offset: 0, 0
+  index: -1
+fx_dgtw_00004
+  rotate: true
+  xy: 161, 55
+  size: 160, 51
+  orig: 160, 51
+  offset: 0, 0
+  index: -1
+fx_dgtw_00005
+  rotate: false
+  xy: 164, 2
+  size: 160, 51
+  orig: 160, 51
+  offset: 0, 0
+  index: -1
+fx_dgtw_00006
+  rotate: false
+  xy: 326, 164
+  size: 160, 51
+  orig: 160, 51
+  offset: 0, 0
+  index: -1
+fx_dgtw_00007
+  rotate: true
+  xy: 214, 55
+  size: 160, 51
+  orig: 160, 51
+  offset: 0, 0
+  index: -1
+fx_guanban1
+  rotate: false
+  xy: 267, 164
+  size: 51, 51
+  orig: 51, 51
+  offset: 0, 0
+  index: -1
+fx_twb_00000
+  rotate: true
+  xy: 267, 60
+  size: 102, 64
+  orig: 102, 64
+  offset: 0, 0
+  index: -1
+longshen
+  rotate: false
+  xy: 2, 217
+  size: 451, 74
+  orig: 451, 74
+  offset: 0, 0
+  index: -1
+longtou_a1
+  rotate: false
+  xy: 333, 44
+  size: 144, 118
+  orig: 160, 160
+  offset: 0, 20
+  index: -1

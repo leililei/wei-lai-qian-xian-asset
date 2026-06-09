@@ -1,0 +1,48 @@
+
+skill1_baozha.png
+size: 1528,196
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+baozha_4
+  rotate: true
+  xy: 1361, 2
+  size: 192, 165
+  orig: 280, 200
+  offset: 49, 0
+  index: -1
+baozha_5
+  rotate: false
+  xy: 1128, 29
+  size: 231, 165
+  orig: 280, 200
+  offset: 26, 0
+  index: -1
+baozha_6
+  rotate: false
+  xy: 848, 29
+  size: 278, 165
+  orig: 280, 200
+  offset: 2, 0
+  index: -1
+baozha_7
+  rotate: false
+  xy: 566, 26
+  size: 280, 168
+  orig: 280, 200
+  offset: 0, 0
+  index: -1
+baozha_8
+  rotate: false
+  xy: 284, 17
+  size: 280, 177
+  orig: 280, 200
+  offset: 0, 2
+  index: -1
+baozha_9
+  rotate: false
+  xy: 2, 3
+  size: 280, 191
+  orig: 280, 200
+  offset: 0, 0
+  index: -1

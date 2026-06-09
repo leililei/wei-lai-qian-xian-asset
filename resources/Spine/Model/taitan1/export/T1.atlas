@@ -1,0 +1,257 @@
+
+T1.png
+size: 2032,960
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+0000
+  rotate: false
+  xy: 2, 913
+  size: 90, 42
+  orig: 95, 43
+  offset: 3, 1
+  index: -1
+images/T1_atk1_00000
+  rotate: true
+  xy: 94, 772
+  size: 183, 248
+  orig: 800, 800
+  offset: 314, 296
+  index: -1
+images/T1_atk1_00001
+  rotate: true
+  xy: 344, 772
+  size: 183, 247
+  orig: 800, 800
+  offset: 314, 296
+  index: -1
+images/T1_atk1_00002
+  rotate: true
+  xy: 593, 772
+  size: 183, 247
+  orig: 800, 800
+  offset: 314, 296
+  index: -1
+images/T1_atk1_00003
+  rotate: true
+  xy: 842, 772
+  size: 183, 246
+  orig: 800, 800
+  offset: 314, 296
+  index: -1
+images/T1_atk1_00004
+  rotate: true
+  xy: 1090, 768
+  size: 187, 245
+  orig: 800, 800
+  offset: 314, 296
+  index: -1
+images/T1_atk1_00005
+  rotate: true
+  xy: 1337, 761
+  size: 194, 243
+  orig: 800, 800
+  offset: 314, 296
+  index: -1
+images/T1_atk1_00006
+  rotate: true
+  xy: 1582, 755
+  size: 200, 242
+  orig: 800, 800
+  offset: 315, 296
+  index: -1
+images/T1_atk1_00007
+  rotate: false
+  xy: 1826, 713
+  size: 204, 242
+  orig: 800, 800
+  offset: 316, 296
+  index: -1
+images/T1_atk1_00008
+  rotate: true
+  xy: 2, 563
+  size: 207, 245
+  orig: 800, 800
+  offset: 316, 296
+  index: -1
+images/T1_atk1_00009
+  rotate: true
+  xy: 493, 547
+  size: 223, 245
+  orig: 800, 800
+  offset: 316, 296
+  index: -1
+images/T1_atk1_00011
+  rotate: true
+  xy: 977, 537
+  size: 229, 242
+  orig: 800, 800
+  offset: 318, 296
+  index: -1
+images/T1_atk1_00013
+  rotate: true
+  xy: 976, 295
+  size: 240, 243
+  orig: 800, 800
+  offset: 317, 296
+  index: -1
+images/T1_atk1_00014
+  rotate: true
+  xy: 733, 303
+  size: 237, 241
+  orig: 800, 800
+  offset: 316, 296
+  index: -1
+images/T1_atk1_00015
+  rotate: true
+  xy: 867, 55
+  size: 238, 246
+  orig: 800, 800
+  offset: 317, 296
+  index: -1
+images/T1_atk1_00018
+  rotate: true
+  xy: 1115, 46
+  size: 239, 248
+  orig: 800, 800
+  offset: 317, 296
+  index: -1
+images/T1_atk1_00019
+  rotate: false
+  xy: 1365, 2
+  size: 250, 239
+  orig: 800, 800
+  offset: 313, 296
+  index: -1
+images/T1_atk1_00020
+  rotate: false
+  xy: 597, 65
+  size: 268, 236
+  orig: 800, 800
+  offset: 308, 296
+  index: -1
+images/T1_atk1_00021
+  rotate: false
+  xy: 2, 85
+  size: 265, 235
+  orig: 800, 800
+  offset: 305, 296
+  index: -1
+images/T1_atk1_00022
+  rotate: false
+  xy: 477, 310
+  size: 254, 235
+  orig: 800, 800
+  offset: 300, 296
+  index: -1
+images/T1_atk1_00023
+  rotate: true
+  xy: 2, 328
+  size: 233, 235
+  orig: 800, 800
+  offset: 299, 296
+  index: -1
+images/T1_atk1_00024
+  rotate: true
+  xy: 740, 542
+  size: 228, 235
+  orig: 800, 800
+  offset: 296, 296
+  index: -1
+images/T1_atk1_00025
+  rotate: true
+  xy: 1765, 479
+  size: 232, 235
+  orig: 800, 800
+  offset: 295, 296
+  index: -1
+images/T1_atk1_00026
+  rotate: true
+  xy: 1221, 530
+  size: 229, 234
+  orig: 800, 800
+  offset: 293, 296
+  index: -1
+images/T1_atk1_00027
+  rotate: false
+  xy: 239, 322
+  size: 236, 233
+  orig: 800, 800
+  offset: 293, 297
+  index: -1
+images/T1_atk1_00028
+  rotate: false
+  xy: 269, 73
+  size: 326, 235
+  orig: 800, 800
+  offset: 305, 296
+  index: -1
+images/T1_atk1_00029
+  rotate: false
+  xy: 1221, 287
+  size: 322, 233
+  orig: 800, 800
+  offset: 292, 297
+  index: -1
+images/T1_atk1_00030
+  rotate: false
+  xy: 1457, 522
+  size: 306, 231
+  orig: 800, 800
+  offset: 289, 297
+  index: -1
+images/T1_atk1_00031
+  rotate: false
+  xy: 1545, 243
+  size: 286, 234
+  orig: 800, 800
+  offset: 294, 297
+  index: -1
+images/T1_atk1_00032
+  rotate: false
+  xy: 1617, 2
+  size: 253, 239
+  orig: 800, 800
+  offset: 305, 297
+  index: -1
+images/T1_atk1_00033
+  rotate: true
+  xy: 249, 557
+  size: 213, 242
+  orig: 800, 800
+  offset: 310, 297
+  index: -1
+
+T12.png
+size: 496,496
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+images/T1_atk1_00010
+  rotate: true
+  xy: 250, 2
+  size: 241, 243
+  orig: 800, 800
+  offset: 316, 296
+  index: -1
+images/T1_atk1_00012
+  rotate: true
+  xy: 2, 4
+  size: 243, 246
+  orig: 800, 800
+  offset: 316, 296
+  index: -1
+images/T1_atk1_00016
+  rotate: false
+  xy: 2, 249
+  size: 247, 244
+  orig: 800, 800
+  offset: 316, 296
+  index: -1
+images/T1_atk1_00017
+  rotate: false
+  xy: 251, 245
+  size: 242, 248
+  orig: 800, 800
+  offset: 317, 296
+  index: -1

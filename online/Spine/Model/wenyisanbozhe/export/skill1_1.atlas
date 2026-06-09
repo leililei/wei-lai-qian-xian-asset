@@ -1,0 +1,118 @@
+
+skill1_1.png
+size: 288,276
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+effect/4lizi
+  rotate: false
+  xy: 2, 196
+  size: 116, 78
+  orig: 116, 78
+  offset: 0, 0
+  index: -1
+effect/f04
+  rotate: true
+  xy: 74, 75
+  size: 63, 53
+  orig: 64, 53
+  offset: 0, 0
+  index: -1
+effect/f05
+  rotate: false
+  xy: 120, 154
+  size: 63, 53
+  orig: 64, 53
+  offset: 0, 0
+  index: -1
+effect/f06
+  rotate: true
+  xy: 129, 89
+  size: 63, 53
+  orig: 64, 53
+  offset: 0, 0
+  index: -1
+effect/f07
+  rotate: true
+  xy: 74, 10
+  size: 63, 53
+  orig: 64, 53
+  offset: 0, 0
+  index: -1
+effect/f08
+  rotate: false
+  xy: 129, 2
+  size: 63, 53
+  orig: 64, 53
+  offset: 0, 0
+  index: -1
+effect/f09
+  rotate: true
+  xy: 184, 89
+  size: 63, 53
+  orig: 64, 53
+  offset: 0, 0
+  index: -1
+effect/f10
+  rotate: false
+  xy: 185, 154
+  size: 63, 53
+  orig: 64, 53
+  offset: 0, 0
+  index: -1
+effect/f11
+  rotate: true
+  xy: 194, 24
+  size: 63, 53
+  orig: 64, 53
+  offset: 0, 0
+  index: -1
+effect/huo_zhu_0082
+  rotate: false
+  xy: 129, 57
+  size: 60, 30
+  orig: 60, 30
+  offset: 0, 0
+  index: -1
+effect/huo_zhu_0084
+  rotate: true
+  xy: 239, 93
+  size: 59, 46
+  orig: 59, 46
+  offset: 0, 0
+  index: -1
+effect/huo_zhu_0086
+  rotate: false
+  xy: 191, 212
+  size: 69, 62
+  orig: 69, 62
+  offset: 0, 0
+  index: -1
+effect/huo_zhu_0089
+  rotate: false
+  xy: 120, 209
+  size: 69, 65
+  orig: 69, 65
+  offset: 0, 0
+  index: -1
+effect/huo_zhu_0092
+  rotate: false
+  xy: 2, 74
+  size: 70, 64
+  orig: 70, 64
+  offset: 0, 0
+  index: -1
+effect/huo_zhu_0094
+  rotate: false
+  xy: 2, 8
+  size: 67, 64
+  orig: 67, 64
+  offset: 0, 0
+  index: -1
+effect/yc_1
+  rotate: false
+  xy: 2, 140
+  size: 108, 54
+  orig: 108, 54
+  offset: 0, 0
+  index: -1

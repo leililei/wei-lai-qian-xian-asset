@@ -1,0 +1,139 @@
+
+skill2_penhuo2.png
+size: 776,156
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+TX/TX_hy1_0000
+  rotate: true
+  xy: 2, 96
+  size: 55, 56
+  orig: 55, 56
+  offset: 0, 0
+  index: -1
+TX/TX_hy1_0002
+  rotate: true
+  xy: 82, 8
+  size: 75, 85
+  orig: 75, 85
+  offset: 0, 0
+  index: -1
+TX/TX_hy1_0003
+  rotate: true
+  xy: 249, 5
+  size: 78, 84
+  orig: 78, 84
+  offset: 0, 0
+  index: -1
+TX/TX_hy1_0004
+  rotate: true
+  xy: 335, 5
+  size: 78, 82
+  orig: 78, 82
+  offset: 0, 0
+  index: -1
+TX/TX_hy1_0005
+  rotate: false
+  xy: 419, 5
+  size: 78, 78
+  orig: 78, 78
+  offset: 0, 0
+  index: -1
+TX/TX_hy1_0006
+  rotate: false
+  xy: 2, 9
+  size: 78, 74
+  orig: 78, 74
+  offset: 0, 0
+  index: -1
+TX/TX_sh_0008
+  rotate: false
+  xy: 499, 5
+  size: 90, 78
+  orig: 90, 78
+  offset: 0, 0
+  index: -1
+TX/TX_sh_0009
+  rotate: false
+  xy: 683, 2
+  size: 90, 80
+  orig: 90, 80
+  offset: 0, 0
+  index: -1
+TX/TX_sh_0010
+  rotate: false
+  xy: 591, 5
+  size: 90, 78
+  orig: 90, 78
+  offset: 0, 0
+  index: -1
+TX/TX_sh_0012
+  rotate: false
+  xy: 169, 7
+  size: 78, 76
+  orig: 78, 76
+  offset: 0, 0
+  index: -1
+TX/TX_sh_0014
+  rotate: true
+  xy: 700, 84
+  size: 67, 74
+  orig: 67, 74
+  offset: 0, 0
+  index: -1
+TX/f04
+  rotate: false
+  xy: 60, 85
+  size: 78, 66
+  orig: 80, 66
+  offset: 2, 0
+  index: -1
+TX/f05
+  rotate: false
+  xy: 140, 85
+  size: 78, 66
+  orig: 80, 66
+  offset: 2, 0
+  index: -1
+TX/f06
+  rotate: false
+  xy: 220, 85
+  size: 78, 66
+  orig: 80, 66
+  offset: 2, 0
+  index: -1
+TX/f07
+  rotate: false
+  xy: 300, 85
+  size: 78, 66
+  orig: 80, 66
+  offset: 2, 0
+  index: -1
+TX/f08
+  rotate: false
+  xy: 380, 85
+  size: 78, 66
+  orig: 80, 66
+  offset: 2, 0
+  index: -1
+TX/f09
+  rotate: false
+  xy: 460, 85
+  size: 78, 66
+  orig: 80, 66
+  offset: 2, 0
+  index: -1
+TX/f10
+  rotate: false
+  xy: 540, 85
+  size: 78, 66
+  orig: 80, 66
+  offset: 2, 0
+  index: -1
+TX/f11
+  rotate: false
+  xy: 620, 85
+  size: 78, 66
+  orig: 80, 66
+  offset: 2, 0
+  index: -1

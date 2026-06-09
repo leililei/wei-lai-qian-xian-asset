@@ -1,0 +1,34 @@
+
+skill1_7.png
+size: 548,176
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+TX/9lizi2
+  rotate: true
+  xy: 340, 23
+  size: 151, 132
+  orig: 151, 132
+  offset: 0, 0
+  index: -1
+TX/dian
+  rotate: false
+  xy: 510, 2
+  size: 34, 172
+  orig: 34, 172
+  offset: 0, 0
+  index: -1
+TX/dian0
+  rotate: false
+  xy: 474, 2
+  size: 34, 172
+  orig: 34, 172
+  offset: 0, 0
+  index: -1
+TX/guangyun
+  rotate: true
+  xy: 2, 6
+  size: 168, 336
+  orig: 168, 336
+  offset: 0, 0
+  index: -1

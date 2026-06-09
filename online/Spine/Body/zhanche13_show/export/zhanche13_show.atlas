@@ -1,0 +1,62 @@
+
+zhanche13_show.png
+size: 1104,672
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+14_back
+  rotate: true
+  xy: 840, 2
+  size: 348, 152
+  orig: 348, 152
+  offset: 0, 0
+  index: -1
+14_body
+  rotate: true
+  xy: 2, 11
+  size: 658, 618
+  orig: 693, 720
+  offset: 35, 0
+  index: -1
+14_luntai1
+  rotate: true
+  xy: 840, 516
+  size: 153, 195
+  orig: 153, 196
+  offset: 0, 1
+  index: -1
+14_luntai2
+  rotate: false
+  xy: 994, 202
+  size: 105, 148
+  orig: 105, 149
+  offset: 0, 1
+  index: -1
+14_luntai3
+  rotate: false
+  xy: 1013, 388
+  size: 89, 126
+  orig: 90, 127
+  offset: 0, 1
+  index: -1
+14_luntai4
+  rotate: false
+  xy: 1037, 567
+  size: 63, 102
+  orig: 64, 102
+  offset: 0, 0
+  index: -1
+14_luntai5
+  rotate: true
+  xy: 840, 352
+  size: 162, 171
+  orig: 162, 171
+  offset: 0, 0
+  index: -1
+14_yingzi
+  rotate: true
+  xy: 622, 37
+  size: 632, 216
+  orig: 636, 220
+  offset: 2, 2
+  index: -1

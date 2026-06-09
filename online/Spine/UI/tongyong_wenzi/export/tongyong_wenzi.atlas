@@ -1,0 +1,48 @@
+
+tongyong_wenzi.png
+size: 152,368
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+texiao/fx_cx
+  rotate: true
+  xy: 2, 122
+  size: 244, 80
+  orig: 256, 80
+  offset: 7, 0
+  index: -1
+texiao/fx_gfr
+  rotate: true
+  xy: 2, 2
+  size: 118, 119
+  orig: 119, 119
+  offset: 1, 0
+  index: -1
+texiao/fx_guanban1
+  rotate: false
+  xy: 84, 219
+  size: 50, 50
+  orig: 64, 64
+  offset: 7, 7
+  index: -1
+texiao/fx_guanfangkuai_00
+  rotate: false
+  xy: 84, 153
+  size: 24, 24
+  orig: 32, 32
+  offset: 4, 4
+  index: -1
+texiao/fx_xiang
+  rotate: true
+  xy: 84, 271
+  size: 95, 64
+  orig: 128, 80
+  offset: 25, 8
+  index: -1
+texiao/yingbian
+  rotate: false
+  xy: 84, 179
+  size: 52, 38
+  orig: 52, 38
+  offset: 0, 0
+  index: -1

@@ -1,0 +1,216 @@
+
+attack.png
+size: 1074,524
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+0000
+  rotate: false
+  xy: 80, 15
+  size: 72, 33
+  orig: 76, 34
+  offset: 2, 1
+  index: -1
+attack/000000
+  rotate: false
+  xy: 511, 341
+  size: 69, 181
+  orig: 800, 800
+  offset: 380, 262
+  index: -1
+attack/000002
+  rotate: false
+  xy: 813, 6
+  size: 81, 169
+  orig: 800, 800
+  offset: 391, 264
+  index: -1
+attack/000004
+  rotate: true
+  xy: 378, 17
+  size: 109, 167
+  orig: 800, 800
+  offset: 395, 265
+  index: -1
+attack/000006
+  rotate: true
+  xy: 906, 240
+  size: 109, 166
+  orig: 800, 800
+  offset: 406, 266
+  index: -1
+attack/000008
+  rotate: false
+  xy: 984, 353
+  size: 83, 169
+  orig: 800, 800
+  offset: 423, 263
+  index: -1
+attack/000010
+  rotate: false
+  xy: 703, 176
+  size: 98, 172
+  orig: 800, 800
+  offset: 426, 260
+  index: -1
+attack/000012
+  rotate: true
+  xy: 204, 4
+  size: 121, 172
+  orig: 800, 800
+  offset: 428, 260
+  index: -1
+attack/000014
+  rotate: true
+  xy: 547, 5
+  size: 145, 171
+  orig: 800, 800
+  offset: 414, 261
+  index: -1
+attack/000016
+  rotate: false
+  xy: 665, 350
+  size: 158, 172
+  orig: 800, 800
+  offset: 401, 261
+  index: -1
+attack/000018
+  rotate: false
+  xy: 204, 127
+  size: 110, 194
+  orig: 800, 800
+  offset: 406, 262
+  index: -1
+attack/000020
+  rotate: false
+  xy: 316, 128
+  size: 89, 193
+  orig: 800, 800
+  offset: 400, 263
+  index: -1
+attack/000022
+  rotate: false
+  xy: 325, 334
+  size: 89, 188
+  orig: 800, 800
+  offset: 395, 263
+  index: -1
+attack/000024
+  rotate: false
+  xy: 416, 336
+  size: 93, 186
+  orig: 800, 800
+  offset: 392, 262
+  index: -1
+attack/000026
+  rotate: false
+  xy: 407, 146
+  size: 95, 186
+  orig: 800, 800
+  offset: 392, 262
+  index: -1
+attack/000028
+  rotate: false
+  xy: 504, 152
+  size: 99, 182
+  orig: 800, 800
+  offset: 394, 262
+  index: -1
+attack/000030
+  rotate: false
+  xy: 605, 169
+  size: 96, 174
+  orig: 800, 800
+  offset: 400, 261
+  index: -1
+attack/000032
+  rotate: false
+  xy: 720, 2
+  size: 91, 172
+  orig: 800, 800
+  offset: 409, 262
+  index: -1
+attack/000034
+  rotate: false
+  xy: 825, 351
+  size: 84, 171
+  orig: 800, 800
+  offset: 416, 265
+  index: -1
+attack/000036
+  rotate: false
+  xy: 896, 6
+  size: 75, 169
+  orig: 800, 800
+  offset: 413, 267
+  index: -1
+attack/000038
+  rotate: false
+  xy: 911, 351
+  size: 71, 171
+  orig: 800, 800
+  offset: 400, 264
+  index: -1
+attack/000040
+  rotate: false
+  xy: 803, 177
+  size: 101, 171
+  orig: 800, 800
+  offset: 381, 263
+  index: -1
+attack/000042
+  rotate: false
+  xy: 582, 345
+  size: 81, 177
+  orig: 800, 800
+  offset: 380, 262
+  index: -1
+attack_effect/gunkou/0
+  rotate: false
+  xy: 976, 170
+  size: 74, 68
+  orig: 76, 70
+  offset: 1, 1
+  index: -1
+attack_effect/gunkou/1
+  rotate: true
+  xy: 41, 8
+  size: 40, 37
+  orig: 42, 39
+  offset: 1, 1
+  index: -1
+attack_effect/gunkou/2
+  rotate: false
+  xy: 906, 185
+  size: 68, 53
+  orig: 70, 55
+  offset: 1, 1
+  index: -1
+attack_effect/gunkou/3
+  rotate: true
+  xy: 2, 6
+  size: 42, 37
+  orig: 44, 39
+  offset: 1, 1
+  index: -1
+attack_effect/mingzhong/00000
+  rotate: true
+  xy: 189, 323
+  size: 199, 134
+  orig: 403, 254
+  offset: 50, 60
+  index: -1
+attack_effect/mingzhong/00001
+  rotate: true
+  xy: 2, 274
+  size: 248, 185
+  orig: 403, 254
+  offset: 42, 30
+  index: -1
+attack_effect/mingzhong/00002
+  rotate: true
+  xy: 2, 50
+  size: 222, 200
+  orig: 403, 254
+  offset: 76, 17
+  index: -1

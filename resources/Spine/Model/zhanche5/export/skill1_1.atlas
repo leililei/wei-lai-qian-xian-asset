@@ -1,0 +1,13 @@
+
+skill1_1.png
+size: 136,136
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+effect/fazhen
+  rotate: false
+  xy: 2, 2
+  size: 129, 129
+  orig: 152, 152
+  offset: 12, 12
+  index: -1

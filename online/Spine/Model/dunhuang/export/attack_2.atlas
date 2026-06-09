@@ -1,0 +1,97 @@
+
+attack_2.png
+size: 2024,328
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+0000
+  rotate: false
+  xy: 929, 6
+  size: 122, 56
+  orig: 126, 58
+  offset: 3, 2
+  index: -1
+TX/guanghuan_cai
+  rotate: true
+  xy: 606, 26
+  size: 86, 172
+  orig: 86, 172
+  offset: 0, 0
+  index: -1
+TX/guangquan
+  rotate: false
+  xy: 929, 64
+  size: 86, 86
+  orig: 86, 86
+  offset: 0, 0
+  index: -1
+TX/guangshu
+  rotate: true
+  xy: 466, 2
+  size: 110, 138
+  orig: 110, 138
+  offset: 0, 0
+  index: -1
+TX/guangyun
+  rotate: true
+  xy: 804, 152
+  size: 172, 344
+  orig: 172, 344
+  offset: 0, 0
+  index: -1
+TX/yezi3
+  rotate: false
+  xy: 780, 22
+  size: 147, 90
+  orig: 150, 90
+  offset: 3, 0
+  index: -1
+attack/00000
+  rotate: true
+  xy: 1150, 11
+  size: 313, 222
+  orig: 800, 800
+  offset: 159, 269
+  index: -1
+attack/00006
+  rotate: true
+  xy: 2, 4
+  size: 320, 235
+  orig: 800, 800
+  offset: 156, 240
+  index: -1
+attack/00012
+  rotate: false
+  xy: 466, 114
+  size: 336, 210
+  orig: 800, 800
+  offset: 146, 272
+  index: -1
+attack/00018
+  rotate: true
+  xy: 239, 3
+  size: 321, 225
+  orig: 800, 800
+  offset: 163, 266
+  index: -1
+attack/00024
+  rotate: true
+  xy: 1821, 32
+  size: 292, 201
+  orig: 800, 800
+  offset: 193, 300
+  index: -1
+attack/00060
+  rotate: true
+  xy: 1594, 35
+  size: 289, 225
+  orig: 800, 800
+  offset: 198, 284
+  index: -1
+attack/00066
+  rotate: true
+  xy: 1374, 18
+  size: 306, 218
+  orig: 800, 800
+  offset: 166, 276
+  index: -1

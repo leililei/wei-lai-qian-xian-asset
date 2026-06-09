@@ -1,0 +1,55 @@
+
+shou.png
+size: 148,268
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+gunkou/0
+  rotate: false
+  xy: 2, 2
+  size: 74, 68
+  orig: 76, 70
+  offset: 1, 1
+  index: -1
+gunkou/1
+  rotate: true
+  xy: 107, 181
+  size: 40, 37
+  orig: 42, 39
+  offset: 1, 1
+  index: -1
+gunkou/2
+  rotate: false
+  xy: 78, 15
+  size: 68, 53
+  orig: 70, 55
+  offset: 1, 1
+  index: -1
+gunkou/3
+  rotate: true
+  xy: 107, 223
+  size: 42, 37
+  orig: 44, 39
+  offset: 1, 1
+  index: -1
+ren/1/gun1/0000
+  rotate: false
+  xy: 79, 70
+  size: 57, 102
+  orig: 800, 800
+  offset: 380, 372
+  index: -1
+ren/2/gun2/0000
+  rotate: false
+  xy: 2, 72
+  size: 75, 100
+  orig: 800, 800
+  offset: 385, 366
+  index: -1
+ren/3/gun3/0000
+  rotate: false
+  xy: 2, 174
+  size: 103, 91
+  orig: 800, 800
+  offset: 393, 360
+  index: -1

@@ -1,0 +1,20 @@
+
+zdsb_effect.png
+size: 240,136
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+img/Defeat/zdjs_text_zdsb
+  rotate: false
+  xy: 2, 67
+  size: 234, 65
+  orig: 237, 67
+  offset: 1, 1
+  index: -1
+img/Defeat/zdjs_text_zdsbd
+  rotate: false
+  xy: 2, 2
+  size: 232, 63
+  orig: 233, 64
+  offset: 0, 1
+  index: -1

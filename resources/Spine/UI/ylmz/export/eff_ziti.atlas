@@ -1,0 +1,20 @@
+
+eff_ziti.png
+size: 280,192
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+eff/00000
+  rotate: true
+  xy: 198, 22
+  size: 166, 80
+  orig: 720, 1560
+  offset: 554, 818
+  index: -1
+eff/00001
+  rotate: true
+  xy: 2, 2
+  size: 186, 194
+  orig: 720, 1560
+  offset: 534, 620
+  index: -1

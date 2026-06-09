@@ -1,0 +1,111 @@
+
+skill2_3.png
+size: 376,528
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+effect/00000
+  rotate: false
+  xy: 252, 389
+  size: 122, 137
+  orig: 172, 165
+  offset: 22, 11
+  index: -1
+effect/00002
+  rotate: false
+  xy: 2, 311
+  size: 248, 215
+  orig: 410, 410
+  offset: 84, 119
+  index: -1
+effect/00003
+  rotate: false
+  xy: 2, 39
+  size: 136, 86
+  orig: 517, 480
+  offset: 188, 209
+  index: -1
+effect/084957ndrlrdwff4z46s45_006
+  rotate: true
+  xy: 316, 311
+  size: 34, 36
+  orig: 34, 36
+  offset: 0, 0
+  index: -1
+effect/084957ndrlrdwff4z46s45_007
+  rotate: true
+  xy: 2, 2
+  size: 35, 37
+  orig: 35, 37
+  offset: 0, 0
+  index: -1
+effect/084957ndrlrdwff4z46s45_009
+  rotate: false
+  xy: 289, 27
+  size: 37, 38
+  orig: 37, 38
+  offset: 0, 0
+  index: -1
+effect/084957ndrlrdwff4z46s45_011
+  rotate: false
+  xy: 249, 26
+  size: 38, 39
+  orig: 38, 39
+  offset: 0, 0
+  index: -1
+effect/084957ndrlrdwff4z46s45_013
+  rotate: false
+  xy: 309, 87
+  size: 38, 38
+  orig: 38, 38
+  offset: 0, 0
+  index: -1
+effect/084957ndrlrdwff4z46s45_015
+  rotate: false
+  xy: 41, 5
+  size: 41, 32
+  orig: 41, 32
+  offset: 0, 0
+  index: -1
+effect/guanghuan
+  rotate: false
+  xy: 252, 325
+  size: 62, 62
+  orig: 62, 62
+  offset: 0, 0
+  index: -1
+effect/guangyun
+  rotate: false
+  xy: 249, 67
+  size: 58, 58
+  orig: 58, 58
+  offset: 0, 0
+  index: -1
+effect/skill2_9_1
+  rotate: false
+  xy: 140, 18
+  size: 107, 107
+  orig: 107, 107
+  offset: 0, 0
+  index: -1
+effect/wujiaoxing_a
+  rotate: false
+  xy: 2, 127
+  size: 182, 182
+  orig: 182, 182
+  offset: 0, 0
+  index: -1
+effect/wujiaoxing_b
+  rotate: false
+  xy: 186, 127
+  size: 182, 182
+  orig: 182, 182
+  offset: 0, 0
+  index: -1
+effect/xingguang_xiao
+  rotate: false
+  xy: 316, 347
+  size: 42, 40
+  orig: 42, 40
+  offset: 0, 0
+  index: -1

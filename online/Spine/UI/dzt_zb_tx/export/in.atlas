@@ -1,0 +1,62 @@
+
+in.png
+size: 268,156
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+img/in/zhongjian/00011
+  rotate: false
+  xy: 68, 2
+  size: 60, 37
+  orig: 100, 102
+  offset: 20, 7
+  index: -1
+img/in/zhongjian/00012
+  rotate: true
+  xy: 185, 4
+  size: 60, 64
+  orig: 100, 102
+  offset: 20, 7
+  index: -1
+img/in/zhongjian/00013
+  rotate: false
+  xy: 199, 66
+  size: 64, 86
+  orig: 100, 102
+  offset: 18, 7
+  index: -1
+img/in/zhongjian/00014
+  rotate: true
+  xy: 2, 60
+  size: 92, 93
+  orig: 100, 102
+  offset: 4, 7
+  index: -1
+img/in/zuo/00011
+  rotate: true
+  xy: 130, 6
+  size: 33, 37
+  orig: 96, 110
+  offset: 20, 5
+  index: -1
+img/in/zuo/00012
+  rotate: true
+  xy: 2, 12
+  size: 46, 64
+  orig: 96, 110
+  offset: 20, 5
+  index: -1
+img/in/zuo/00013
+  rotate: true
+  xy: 97, 41
+  size: 47, 86
+  orig: 96, 110
+  offset: 20, 5
+  index: -1
+img/in/zuo/00014
+  rotate: true
+  xy: 97, 90
+  size: 62, 100
+  orig: 96, 110
+  offset: 20, 5
+  index: -1

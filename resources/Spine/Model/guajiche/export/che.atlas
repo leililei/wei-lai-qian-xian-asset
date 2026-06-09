@@ -1,0 +1,62 @@
+
+che.png
+size: 944,452
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+1
+  rotate: false
+  xy: 2, 2
+  size: 780, 448
+  orig: 781, 448
+  offset: 1, 0
+  index: -1
+2
+  rotate: false
+  xy: 784, 291
+  size: 157, 159
+  orig: 157, 159
+  offset: 0, 0
+  index: -1
+4
+  rotate: false
+  xy: 843, 266
+  size: 77, 23
+  orig: 77, 23
+  offset: 0, 0
+  index: -1
+efffect/ks_yan1
+  rotate: false
+  xy: 784, 75
+  size: 48, 44
+  orig: 48, 44
+  offset: 0, 0
+  index: -1
+efffect/ks_yan3
+  rotate: true
+  xy: 784, 23
+  size: 50, 42
+  orig: 50, 42
+  offset: 0, 0
+  index: -1
+efffect/ks_yan5
+  rotate: false
+  xy: 784, 121
+  size: 50, 49
+  orig: 50, 49
+  offset: 0, 0
+  index: -1
+efffect/ks_yan7
+  rotate: false
+  xy: 784, 172
+  size: 55, 57
+  orig: 55, 57
+  offset: 0, 0
+  index: -1
+efffect/ks_yan8
+  rotate: false
+  xy: 784, 231
+  size: 57, 58
+  orig: 57, 58
+  offset: 0, 0
+  index: -1

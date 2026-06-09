@@ -1,0 +1,62 @@
+
+renwu_zhuangtai.png
+size: 658,302
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+image/g/00000
+  rotate: true
+  xy: 182, 2
+  size: 298, 86
+  orig: 430, 196
+  offset: 55, 48
+  index: -1
+image/g/00001
+  rotate: true
+  xy: 353, 6
+  size: 294, 83
+  orig: 430, 196
+  offset: 57, 49
+  index: -1
+image/g/00002
+  rotate: true
+  xy: 270, 5
+  size: 295, 81
+  orig: 430, 196
+  offset: 55, 52
+  index: -1
+image/g/00003
+  rotate: true
+  xy: 438, 9
+  size: 291, 68
+  orig: 430, 196
+  offset: 52, 65
+  index: -1
+image/g/00004
+  rotate: true
+  xy: 586, 12
+  size: 288, 70
+  orig: 430, 196
+  offset: 52, 66
+  index: -1
+image/g/00005
+  rotate: true
+  xy: 508, 10
+  size: 290, 76
+  orig: 430, 196
+  offset: 53, 65
+  index: -1
+image/g/00006
+  rotate: true
+  xy: 2, 2
+  size: 298, 89
+  orig: 430, 196
+  offset: 53, 52
+  index: -1
+image/g/00007
+  rotate: true
+  xy: 93, 2
+  size: 298, 87
+  orig: 430, 196
+  offset: 54, 48
+  index: -1

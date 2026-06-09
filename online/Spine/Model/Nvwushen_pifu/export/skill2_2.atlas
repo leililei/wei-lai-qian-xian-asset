@@ -1,0 +1,27 @@
+
+skill2_2.png
+size: 208,248
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+effect/dilei2_0013
+  rotate: true
+  xy: 96, 153
+  size: 91, 101
+  orig: 94, 104
+  offset: 1, 2
+  index: -1
+effect/dilei30013
+  rotate: false
+  xy: 2, 161
+  size: 92, 83
+  orig: 96, 87
+  offset: 2, 2
+  index: -1
+effect/dilie10016
+  rotate: true
+  xy: 2, 2
+  size: 149, 201
+  orig: 166, 236
+  offset: 3, 20
+  index: -1

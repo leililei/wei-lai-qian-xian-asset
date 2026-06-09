@@ -1,0 +1,146 @@
+
+skill_bd.png
+size: 1592,380
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+skill2_effect/baodian/upadd/00000
+  rotate: false
+  xy: 2, 150
+  size: 224, 228
+  orig: 251, 256
+  offset: 13, 14
+  index: -1
+skill2_effect/baodian/upadd/00001
+  rotate: true
+  xy: 828, 2
+  size: 171, 174
+  orig: 251, 256
+  offset: 30, 43
+  index: -1
+skill2_effect/baodian/upadd/00002
+  rotate: false
+  xy: 1334, 204
+  size: 160, 174
+  orig: 251, 256
+  offset: 30, 43
+  index: -1
+skill2_effect/baodian/upadd/00003
+  rotate: true
+  xy: 466, 2
+  size: 165, 192
+  orig: 251, 256
+  offset: 29, 41
+  index: -1
+skill2_effect/baodian/upadd/00004
+  rotate: false
+  xy: 980, 186
+  size: 164, 192
+  orig: 251, 256
+  offset: 29, 41
+  index: -1
+skill2_effect/baodian/upadd/00005
+  rotate: false
+  xy: 1004, 3
+  size: 153, 181
+  orig: 251, 256
+  offset: 31, 41
+  index: -1
+skill2_effect/baodian/upadd/00006
+  rotate: false
+  xy: 1159, 8
+  size: 153, 181
+  orig: 251, 256
+  offset: 31, 41
+  index: -1
+skill2_effect/baodian/xiaadd/00000
+  rotate: true
+  xy: 1314, 10
+  size: 179, 97
+  orig: 233, 235
+  offset: 31, 75
+  index: -1
+skill2_effect/baodian/xiaadd/00001
+  rotate: true
+  xy: 624, 171
+  size: 207, 156
+  orig: 233, 235
+  offset: 16, 31
+  index: -1
+skill2_effect/baodian/xiaadd/00002
+  rotate: false
+  xy: 259, 2
+  size: 205, 163
+  orig: 233, 235
+  offset: 18, 31
+  index: -1
+skill2_effect/baodian/xiaadd/00003
+  rotate: true
+  xy: 228, 167
+  size: 211, 196
+  orig: 233, 235
+  offset: 17, 18
+  index: -1
+skill2_effect/baodian/xiaadd/00004
+  rotate: true
+  xy: 426, 169
+  size: 209, 196
+  orig: 233, 235
+  offset: 17, 18
+  index: -1
+skill2_effect/baodian/xiaadd/00005
+  rotate: true
+  xy: 782, 175
+  size: 203, 196
+  orig: 233, 235
+  offset: 17, 18
+  index: -1
+skill2_effect/baodian/xiaadd/00006
+  rotate: false
+  xy: 1146, 191
+  size: 186, 187
+  orig: 233, 235
+  offset: 21, 22
+  index: -1
+skill2_effect/baodian/xiaadd/00007
+  rotate: false
+  xy: 660, 3
+  size: 166, 166
+  orig: 233, 235
+  offset: 31, 33
+  index: -1
+skill2_effect/baodian/zhongnor/00000
+  rotate: false
+  xy: 2, 9
+  size: 131, 139
+  orig: 148, 159
+  offset: 5, 5
+  index: -1
+skill2_effect/baodian/zhongnor/00001
+  rotate: true
+  xy: 1413, 3
+  size: 73, 82
+  orig: 148, 159
+  offset: 38, 42
+  index: -1
+skill2_effect/baodian/zhongnor/00002
+  rotate: true
+  xy: 1413, 78
+  size: 124, 123
+  orig: 148, 159
+  offset: 12, 12
+  index: -1
+skill2_effect/baodian/zhongnor/00003
+  rotate: false
+  xy: 1496, 260
+  size: 92, 118
+  orig: 148, 159
+  offset: 39, 14
+  index: -1
+skill2_effect/baodian/zhongnor/00004
+  rotate: false
+  xy: 135, 17
+  size: 122, 131
+  orig: 148, 159
+  offset: 13, 16
+  index: -1

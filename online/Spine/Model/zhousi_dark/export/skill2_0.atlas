@@ -1,0 +1,27 @@
+
+skill2_0.png
+size: 136,84
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+images/glow
+  rotate: false
+  xy: 84, 33
+  size: 49, 49
+  orig: 58, 50
+  offset: 5, 0
+  index: -1
+images/landi
+  rotate: true
+  xy: 84, 7
+  size: 24, 48
+  orig: 24, 55
+  offset: 0, 0
+  index: -1
+images/tex_5
+  rotate: false
+  xy: 2, 2
+  size: 80, 80
+  orig: 80, 80
+  offset: 0, 0
+  index: -1

@@ -1,0 +1,370 @@
+
+jixieshi.png
+size: 112,500
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+pic/jixieshi/chongneng/cheng/00001
+  rotate: false
+  xy: 35, 75
+  size: 40, 37
+  orig: 80, 80
+  offset: 21, 21
+  index: -1
+pic/jixieshi/chongneng/cheng/00002
+  rotate: true
+  xy: 85, 197
+  size: 26, 25
+  orig: 80, 80
+  offset: 27, 28
+  index: -1
+pic/jixieshi/chongneng/cheng/00003
+  rotate: true
+  xy: 72, 370
+  size: 62, 37
+  orig: 80, 80
+  offset: 12, 26
+  index: -1
+pic/jixieshi/chongneng/cheng/00004
+  rotate: false
+  xy: 2, 449
+  size: 68, 46
+  orig: 80, 80
+  offset: 9, 22
+  index: -1
+pic/jixieshi/chongneng/cheng/00005
+  rotate: false
+  xy: 89, 55
+  size: 16, 16
+  orig: 80, 80
+  offset: 32, 32
+  index: -1
+pic/jixieshi/chongneng/cheng/00006
+  rotate: false
+  xy: 88, 38
+  size: 16, 15
+  orig: 80, 80
+  offset: 32, 33
+  index: -1
+pic/jixieshi/chongneng/cheng/00007
+  rotate: true
+  xy: 94, 301
+  size: 18, 16
+  orig: 80, 80
+  offset: 32, 33
+  index: -1
+pic/jixieshi/chongneng/cheng/00008
+  rotate: false
+  xy: 48, 339
+  size: 19, 16
+  orig: 80, 80
+  offset: 31, 33
+  index: -1
+pic/jixieshi/chongneng/cheng/00009
+  rotate: false
+  xy: 88, 21
+  size: 16, 15
+  orig: 80, 80
+  offset: 32, 33
+  index: -1
+pic/jixieshi/chongneng/cheng/00010
+  rotate: true
+  xy: 94, 281
+  size: 18, 16
+  orig: 80, 80
+  offset: 30, 33
+  index: -1
+pic/jixieshi/chongneng/cheng/00011
+  rotate: true
+  xy: 91, 225
+  size: 16, 17
+  orig: 80, 80
+  offset: 32, 33
+  index: -1
+pic/jixieshi/chongneng/cheng/00012
+  rotate: false
+  xy: 2, 54
+  size: 17, 16
+  orig: 80, 80
+  offset: 32, 33
+  index: -1
+pic/jixieshi/chongneng/cheng/00013
+  rotate: false
+  xy: 21, 23
+  size: 16, 15
+  orig: 80, 80
+  offset: 32, 33
+  index: -1
+pic/jixieshi/chongneng/cheng_add
+  rotate: false
+  xy: 2, 19
+  size: 16, 15
+  orig: 18, 18
+  offset: 1, 2
+  index: -1
+pic/jixieshi/chongneng/lan/00000
+  rotate: false
+  xy: 21, 61
+  size: 10, 9
+  orig: 80, 80
+  offset: 35, 36
+  index: -1
+pic/jixieshi/chongneng/cheng/00000
+  rotate: false
+  xy: 21, 61
+  size: 10, 9
+  orig: 80, 80
+  offset: 35, 36
+  index: -1
+pic/jixieshi/xiaohao/cheng_xiaohao/00010
+  rotate: false
+  xy: 21, 61
+  size: 10, 9
+  orig: 80, 80
+  offset: 35, 36
+  index: -1
+pic/jixieshi/xiaohao/lan_xiaohao/00010
+  rotate: false
+  xy: 21, 61
+  size: 10, 9
+  orig: 80, 80
+  offset: 35, 36
+  index: -1
+pic/jixieshi/chongneng/lan/00001
+  rotate: false
+  xy: 39, 198
+  size: 44, 40
+  orig: 80, 80
+  offset: 19, 19
+  index: -1
+pic/jixieshi/chongneng/lan/00002
+  rotate: false
+  xy: 2, 72
+  size: 29, 27
+  orig: 80, 80
+  offset: 26, 27
+  index: -1
+pic/jixieshi/chongneng/lan/00003
+  rotate: true
+  xy: 72, 434
+  size: 61, 38
+  orig: 80, 80
+  offset: 12, 26
+  index: -1
+pic/jixieshi/chongneng/lan/00004
+  rotate: false
+  xy: 2, 401
+  size: 68, 46
+  orig: 80, 80
+  offset: 9, 22
+  index: -1
+pic/jixieshi/chongneng/lan/00005
+  rotate: false
+  xy: 70, 37
+  size: 16, 16
+  orig: 80, 80
+  offset: 32, 32
+  index: -1
+pic/jixieshi/chongneng/lan/00006
+  rotate: false
+  xy: 39, 23
+  size: 16, 15
+  orig: 80, 80
+  offset: 32, 33
+  index: -1
+pic/jixieshi/chongneng/lan/00007
+  rotate: true
+  xy: 94, 261
+  size: 18, 16
+  orig: 80, 80
+  offset: 32, 33
+  index: -1
+pic/jixieshi/chongneng/lan/00008
+  rotate: false
+  xy: 48, 321
+  size: 19, 16
+  orig: 80, 80
+  offset: 31, 33
+  index: -1
+pic/jixieshi/chongneng/lan/00009
+  rotate: false
+  xy: 57, 20
+  size: 16, 15
+  orig: 80, 80
+  offset: 32, 33
+  index: -1
+pic/jixieshi/chongneng/lan/00010
+  rotate: false
+  xy: 91, 243
+  size: 18, 16
+  orig: 80, 80
+  offset: 30, 33
+  index: -1
+pic/jixieshi/chongneng/lan/00011
+  rotate: true
+  xy: 2, 36
+  size: 16, 17
+  orig: 80, 80
+  offset: 32, 33
+  index: -1
+pic/jixieshi/chongneng/lan/00012
+  rotate: false
+  xy: 70, 55
+  size: 17, 16
+  orig: 80, 80
+  offset: 32, 33
+  index: -1
+pic/jixieshi/chongneng/lan/00013
+  rotate: false
+  xy: 75, 4
+  size: 16, 15
+  orig: 80, 80
+  offset: 32, 33
+  index: -1
+pic/jixieshi/chongneng/lan_add
+  rotate: false
+  xy: 93, 4
+  size: 16, 15
+  orig: 18, 18
+  offset: 1, 2
+  index: -1
+pic/jixieshi/xiaohao/cheng_xiaohao/00000
+  rotate: false
+  xy: 20, 6
+  size: 16, 15
+  orig: 80, 80
+  offset: 32, 33
+  index: -1
+pic/jixieshi/xiaohao/cheng_xiaohao/00001
+  rotate: true
+  xy: 51, 379
+  size: 20, 17
+  orig: 80, 80
+  offset: 30, 31
+  index: -1
+pic/jixieshi/xiaohao/cheng_xiaohao/00002
+  rotate: true
+  xy: 82, 153
+  size: 42, 28
+  orig: 80, 80
+  offset: 21, 26
+  index: -1
+pic/jixieshi/xiaohao/cheng_xiaohao/00003
+  rotate: true
+  xy: 2, 142
+  size: 39, 31
+  orig: 80, 80
+  offset: 22, 24
+  index: -1
+pic/jixieshi/xiaohao/cheng_xiaohao/00004
+  rotate: true
+  xy: 77, 73
+  size: 35, 33
+  orig: 80, 80
+  offset: 24, 23
+  index: -1
+pic/jixieshi/xiaohao/cheng_xiaohao/00005
+  rotate: true
+  xy: 2, 224
+  size: 39, 35
+  orig: 80, 80
+  offset: 22, 22
+  index: -1
+pic/jixieshi/xiaohao/cheng_xiaohao/00006
+  rotate: false
+  xy: 39, 156
+  size: 41, 40
+  orig: 80, 80
+  offset: 20, 22
+  index: -1
+pic/jixieshi/xiaohao/cheng_xiaohao/00007
+  rotate: false
+  xy: 2, 316
+  size: 44, 41
+  orig: 80, 80
+  offset: 19, 21
+  index: -1
+pic/jixieshi/xiaohao/cheng_xiaohao/00008
+  rotate: false
+  xy: 2, 359
+  size: 47, 40
+  orig: 80, 80
+  offset: 17, 21
+  index: -1
+pic/jixieshi/xiaohao/cheng_xiaohao/00009
+  rotate: true
+  xy: 2, 265
+  size: 49, 36
+  orig: 80, 80
+  offset: 16, 25
+  index: -1
+pic/jixieshi/xiaohao/lan_xiaohao/00000
+  rotate: false
+  xy: 2, 2
+  size: 16, 15
+  orig: 80, 80
+  offset: 32, 33
+  index: -1
+pic/jixieshi/xiaohao/lan_xiaohao/00001
+  rotate: true
+  xy: 51, 357
+  size: 20, 17
+  orig: 80, 80
+  offset: 30, 31
+  index: -1
+pic/jixieshi/xiaohao/lan_xiaohao/00002
+  rotate: true
+  xy: 78, 110
+  size: 41, 28
+  orig: 80, 80
+  offset: 21, 26
+  index: -1
+pic/jixieshi/xiaohao/lan_xiaohao/00003
+  rotate: true
+  xy: 2, 101
+  size: 39, 31
+  orig: 80, 80
+  offset: 22, 24
+  index: -1
+pic/jixieshi/xiaohao/lan_xiaohao/00004
+  rotate: false
+  xy: 33, 40
+  size: 35, 33
+  orig: 80, 80
+  offset: 24, 23
+  index: -1
+pic/jixieshi/xiaohao/lan_xiaohao/00005
+  rotate: true
+  xy: 2, 183
+  size: 39, 35
+  orig: 80, 80
+  offset: 22, 22
+  index: -1
+pic/jixieshi/xiaohao/lan_xiaohao/00006
+  rotate: false
+  xy: 35, 114
+  size: 41, 40
+  orig: 80, 80
+  offset: 20, 22
+  index: -1
+pic/jixieshi/xiaohao/lan_xiaohao/00007
+  rotate: false
+  xy: 48, 278
+  size: 44, 41
+  orig: 80, 80
+  offset: 19, 21
+  index: -1
+pic/jixieshi/xiaohao/lan_xiaohao/00008
+  rotate: true
+  xy: 70, 321
+  size: 47, 40
+  orig: 80, 80
+  offset: 17, 21
+  index: -1
+pic/jixieshi/xiaohao/lan_xiaohao/00009
+  rotate: false
+  xy: 40, 240
+  size: 49, 36
+  orig: 80, 80
+  offset: 16, 25
+  index: -1

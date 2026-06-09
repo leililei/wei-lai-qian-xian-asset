@@ -1,0 +1,90 @@
+
+skill1_2.png
+size: 1188,136
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+hero_1025_ready_guangxian_0
+  rotate: false
+  xy: 1025, 16
+  size: 91, 117
+  orig: 150, 150
+  offset: 24, 8
+  index: -1
+hero_1025_ready_guangxian_1
+  rotate: false
+  xy: 929, 13
+  size: 94, 120
+  orig: 150, 150
+  offset: 25, 12
+  index: -1
+hero_1025_ready_guangxian_2
+  rotate: false
+  xy: 732, 8
+  size: 95, 125
+  orig: 150, 150
+  offset: 25, 11
+  index: -1
+hero_1025_ready_guangxian_3
+  rotate: false
+  xy: 235, 2
+  size: 97, 131
+  orig: 150, 150
+  offset: 25, 7
+  index: -1
+hero_1025_ready_guangxian_4
+  rotate: false
+  xy: 534, 10
+  size: 97, 123
+  orig: 150, 150
+  offset: 25, 10
+  index: -1
+hero_1025_ready_guangxian_5
+  rotate: false
+  xy: 135, 3
+  size: 98, 130
+  orig: 150, 150
+  offset: 24, 6
+  index: -1
+hero_1025_ready_guangxian_6
+  rotate: false
+  xy: 334, 4
+  size: 98, 129
+  orig: 150, 150
+  offset: 24, 8
+  index: -1
+hero_1025_ready_guangxian_7
+  rotate: false
+  xy: 434, 5
+  size: 98, 128
+  orig: 150, 150
+  offset: 24, 6
+  index: -1
+hero_1025_ready_guangxian_8
+  rotate: false
+  xy: 633, 10
+  size: 97, 123
+  orig: 150, 150
+  offset: 25, 6
+  index: -1
+hero_1025_ready_guangxian_9
+  rotate: false
+  xy: 829, 14
+  size: 98, 119
+  orig: 150, 150
+  offset: 24, 6
+  index: -1
+q
+  rotate: false
+  xy: 0, 0
+  size: 133, 133
+  orig: 133, 133
+  offset: 0, 0
+  index: -1
+zd
+  rotate: false
+  xy: 1118, 66
+  size: 67, 67
+  orig: 71, 71
+  offset: 2, 2
+  index: -1

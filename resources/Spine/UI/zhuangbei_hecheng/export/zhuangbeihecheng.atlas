@@ -1,0 +1,146 @@
+
+zhuangbeihecheng.png
+size: 1148,48
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+z1/z1_00000
+  rotate: true
+  xy: 798, 19
+  size: 27, 96
+  orig: 180, 200
+  offset: 148, 50
+  index: -1
+z1/z1_00001
+  rotate: true
+  xy: 896, 19
+  size: 27, 96
+  orig: 180, 200
+  offset: 148, 52
+  index: -1
+z1/z1_00002
+  rotate: true
+  xy: 102, 17
+  size: 29, 97
+  orig: 180, 200
+  offset: 148, 50
+  index: -1
+z1/z1_00003
+  rotate: true
+  xy: 201, 17
+  size: 29, 96
+  orig: 180, 200
+  offset: 148, 51
+  index: -1
+z1/z1_00004
+  rotate: true
+  xy: 2, 17
+  size: 29, 98
+  orig: 180, 200
+  offset: 148, 50
+  index: -1
+z1/z1_00005
+  rotate: true
+  xy: 299, 18
+  size: 28, 99
+  orig: 180, 200
+  offset: 148, 50
+  index: -1
+z1/z1_00006
+  rotate: true
+  xy: 600, 18
+  size: 28, 97
+  orig: 180, 200
+  offset: 148, 52
+  index: -1
+z1/z1_00007
+  rotate: true
+  xy: 699, 19
+  size: 27, 97
+  orig: 180, 200
+  offset: 148, 52
+  index: -1
+z1/z1_00008
+  rotate: true
+  xy: 400, 18
+  size: 28, 98
+  orig: 180, 200
+  offset: 148, 50
+  index: -1
+z1/z1_00009
+  rotate: true
+  xy: 500, 18
+  size: 28, 98
+  orig: 180, 200
+  offset: 148, 50
+  index: -1
+z3/z3_00000
+  rotate: false
+  xy: 994, 34
+  size: 143, 12
+  orig: 150, 60
+  offset: 7, 21
+  index: -1
+z3/z3_00001
+  rotate: false
+  xy: 1008, 6
+  size: 138, 12
+  orig: 150, 60
+  offset: 6, 21
+  index: -1
+z3/z3_00002
+  rotate: false
+  xy: 867, 4
+  size: 139, 13
+  orig: 150, 60
+  offset: 6, 21
+  index: -1
+z3/z3_00003
+  rotate: false
+  xy: 725, 4
+  size: 140, 13
+  orig: 150, 60
+  offset: 6, 21
+  index: -1
+z3/z3_00004
+  rotate: false
+  xy: 582, 3
+  size: 141, 13
+  orig: 150, 60
+  offset: 6, 21
+  index: -1
+z3/z3_00005
+  rotate: false
+  xy: 2, 2
+  size: 144, 13
+  orig: 150, 60
+  offset: 6, 21
+  index: -1
+z3/z3_00006
+  rotate: false
+  xy: 148, 2
+  size: 143, 13
+  orig: 150, 60
+  offset: 7, 21
+  index: -1
+z3/z3_00007
+  rotate: false
+  xy: 438, 3
+  size: 142, 13
+  orig: 150, 60
+  offset: 7, 21
+  index: -1
+z3/z3_00008
+  rotate: false
+  xy: 293, 2
+  size: 143, 13
+  orig: 150, 60
+  offset: 7, 21
+  index: -1
+z3/z3_00009
+  rotate: false
+  xy: 994, 20
+  size: 142, 12
+  orig: 150, 60
+  offset: 8, 21
+  index: -1

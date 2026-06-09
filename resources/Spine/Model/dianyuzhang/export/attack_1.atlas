@@ -1,0 +1,237 @@
+
+attack_1.png
+size: 1180,276
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+SD00000
+  rotate: true
+  xy: 339, 80
+  size: 21, 24
+  orig: 240, 240
+  offset: 114, 110
+  index: -1
+SD00001
+  rotate: false
+  xy: 510, 104
+  size: 168, 170
+  orig: 240, 240
+  offset: 48, 40
+  index: -1
+SD00002
+  rotate: false
+  xy: 165, 79
+  size: 172, 195
+  orig: 240, 240
+  offset: 46, 30
+  index: -1
+SD00003
+  rotate: false
+  xy: 2, 62
+  size: 161, 212
+  orig: 240, 240
+  offset: 46, 22
+  index: -1
+SD00004
+  rotate: false
+  xy: 840, 142
+  size: 131, 132
+  orig: 240, 240
+  offset: 55, 54
+  index: -1
+SD00005
+  rotate: true
+  xy: 470, 3
+  size: 98, 95
+  orig: 240, 240
+  offset: 78, 67
+  index: -1
+SD00006
+  rotate: false
+  xy: 284, 11
+  size: 42, 66
+  orig: 240, 240
+  offset: 78, 106
+  index: -1
+elec_25_003
+  rotate: false
+  xy: 766, 12
+  size: 94, 102
+  orig: 102, 102
+  offset: 7, 0
+  index: -1
+elec_25_004
+  rotate: false
+  xy: 369, 2
+  size: 99, 99
+  orig: 102, 102
+  offset: 3, 0
+  index: -1
+elec_25_005
+  rotate: false
+  xy: 1054, 122
+  size: 89, 61
+  orig: 102, 102
+  offset: 6, 2
+  index: -1
+elec_25_006
+  rotate: false
+  xy: 113, 7
+  size: 59, 53
+  orig: 102, 102
+  offset: 14, 9
+  index: -1
+elec_25_007
+  rotate: true
+  xy: 670, 4
+  size: 98, 94
+  orig: 102, 102
+  offset: 4, 0
+  index: -1
+elec_25_008
+  rotate: false
+  xy: 973, 172
+  size: 79, 102
+  orig: 102, 102
+  offset: 6, 0
+  index: -1
+elec_25_009
+  rotate: false
+  xy: 174, 4
+  size: 63, 73
+  orig: 102, 102
+  offset: 7, 0
+  index: -1
+elec_25_013
+  rotate: true
+  xy: 567, 2
+  size: 100, 101
+  orig: 102, 102
+  offset: 0, 1
+  index: -1
+elec_25_014
+  rotate: true
+  xy: 1054, 185
+  size: 89, 98
+  orig: 102, 102
+  offset: 3, 4
+  index: -1
+elec_25_015
+  rotate: false
+  xy: 1119, 2
+  size: 41, 40
+  orig: 102, 102
+  offset: 6, 7
+  index: -1
+fx_ci_a1
+  rotate: false
+  xy: 986, 66
+  size: 59, 59
+  orig: 82, 77
+  offset: 3, 2
+  index: -1
+fx_ci_a2
+  rotate: false
+  xy: 47, 4
+  size: 64, 56
+  orig: 82, 77
+  offset: 6, 18
+  index: -1
+fx_ci_a3
+  rotate: true
+  xy: 328, 11
+  size: 66, 39
+  orig: 82, 77
+  offset: 12, 35
+  index: -1
+fx_gc
+  rotate: false
+  xy: 862, 11
+  size: 122, 129
+  orig: 129, 130
+  offset: 6, 0
+  index: -1
+fx_guanban1
+  rotate: false
+  xy: 1028, 13
+  size: 51, 51
+  orig: 64, 64
+  offset: 7, 6
+  index: -1
+fx_guangquan_a1
+  rotate: false
+  xy: 680, 116
+  size: 158, 158
+  orig: 164, 164
+  offset: 3, 3
+  index: -1
+fx_hit_a001
+  rotate: true
+  xy: 339, 103
+  size: 171, 169
+  orig: 171, 169
+  offset: 0, 0
+  index: -1
+fx_hitline
+  rotate: false
+  xy: 1090, 85
+  size: 76, 35
+  orig: 82, 41
+  offset: 4, 4
+  index: -1
+fx_saber_ring_0
+  rotate: true
+  xy: 1081, 21
+  size: 48, 36
+  orig: 82, 43
+  offset: 0, 4
+  index: -1
+fx_saber_ring_1
+  rotate: true
+  xy: 986, 5
+  size: 59, 40
+  orig: 82, 43
+  offset: 3, 2
+  index: -1
+fx_saber_ring_2
+  rotate: true
+  xy: 239, 6
+  size: 71, 43
+  orig: 82, 43
+  offset: 10, 0
+  index: -1
+fx_saber_ring_3
+  rotate: false
+  xy: 986, 127
+  size: 63, 43
+  orig: 82, 43
+  offset: 18, 0
+  index: -1
+fx_saber_ring_4
+  rotate: true
+  xy: 2, 2
+  size: 58, 43
+  orig: 82, 43
+  offset: 23, 0
+  index: -1
+fx_saber_ring_5
+  rotate: true
+  xy: 1047, 71
+  size: 49, 41
+  orig: 82, 43
+  offset: 32, 0
+  index: -1
+fx_saber_ring_6
+  rotate: false
+  xy: 1119, 44
+  size: 45, 39
+  orig: 82, 43
+  offset: 36, 0
+  index: -1
+fx_saber_ring_7
+  rotate: false
+  xy: 1145, 149
+  size: 30, 34
+  orig: 82, 43
+  offset: 50, 0
+  index: -1

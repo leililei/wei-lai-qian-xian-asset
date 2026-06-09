@@ -1,0 +1,41 @@
+
+bd.png
+size: 972,540
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+1/00000
+  rotate: true
+  xy: 776, 31
+  size: 236, 194
+  orig: 432, 318
+  offset: 66, 50
+  index: -1
+1/00001
+  rotate: false
+  xy: 411, 269
+  size: 387, 266
+  orig: 432, 318
+  offset: 20, 12
+  index: -1
+1/00002
+  rotate: false
+  xy: 2, 271
+  size: 407, 264
+  orig: 432, 318
+  offset: 25, 15
+  index: -1
+1/00003
+  rotate: false
+  xy: 2, 2
+  size: 390, 267
+  orig: 432, 318
+  offset: 33, 16
+  index: -1
+1/00004
+  rotate: false
+  xy: 394, 9
+  size: 380, 258
+  orig: 432, 318
+  offset: 43, 22
+  index: -1

@@ -1,0 +1,76 @@
+
+dilei5.png
+size: 2008,904
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+5/5
+  rotate: true
+  xy: 936, 7
+  size: 406, 209
+  orig: 720, 720
+  offset: 158, 83
+  index: -1
+5/dianci2_01
+  rotate: false
+  xy: 1411, 11
+  size: 531, 427
+  orig: 733, 587
+  offset: 79, 53
+  index: -1
+5/dianci2_03
+  rotate: false
+  xy: 494, 415
+  size: 524, 488
+  orig: 733, 587
+  offset: 122, 51
+  index: -1
+5/dianci2_05
+  rotate: false
+  xy: 0, 379
+  size: 492, 524
+  orig: 733, 587
+  offset: 116, 30
+  index: -1
+5/dianci2_07
+  rotate: true
+  xy: 1020, 447
+  size: 456, 508
+  orig: 733, 587
+  offset: 148, 43
+  index: -1
+5/dianci2_09
+  rotate: true
+  xy: 1530, 440
+  size: 463, 478
+  orig: 733, 587
+  offset: 143, 54
+  index: -1
+5/dianci2_11
+  rotate: true
+  xy: 494, 0
+  size: 413, 440
+  orig: 733, 587
+  offset: 148, 89
+  index: -1
+5/dianci2_13
+  rotate: true
+  xy: 0, 21
+  size: 356, 425
+  orig: 733, 587
+  offset: 170, 94
+  index: -1
+5/dianci2_16
+  rotate: false
+  xy: 1147, 107
+  size: 262, 338
+  orig: 733, 587
+  offset: 187, 80
+  index: -1
+fx_guanban1
+  rotate: false
+  xy: 427, 327
+  size: 50, 50
+  orig: 64, 64
+  offset: 7, 7
+  index: -1

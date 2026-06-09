@@ -1,0 +1,41 @@
+
+skeleton.png
+size: 1924,480
+format: RGBA8888
+filter: Nearest,Nearest
+repeat: none
+renwu/pws_pic_ren1_1
+  rotate: false
+  xy: 544, 10
+  size: 421, 467
+  orig: 421, 467
+  offset: 0, 0
+  index: -1
+renwu/pws_pic_ren2_1
+  rotate: false
+  xy: 1, 1
+  size: 541, 476
+  orig: 541, 476
+  offset: 0, 0
+  index: -1
+renwu/pws_pic_ren3_1
+  rotate: false
+  xy: 1388, 27
+  size: 408, 450
+  orig: 408, 462
+  offset: 0, 12
+  index: -1
+renwu/pws_pic_ren4_1
+  rotate: false
+  xy: 967, 12
+  size: 419, 465
+  orig: 419, 474
+  offset: 0, 9
+  index: -1
+rzpf_text_ppz
+  rotate: true
+  xy: 1798, 196
+  size: 281, 122
+  orig: 327, 142
+  offset: 23, 10
+  index: -1

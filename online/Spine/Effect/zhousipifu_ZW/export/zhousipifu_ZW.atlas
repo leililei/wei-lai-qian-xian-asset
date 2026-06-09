@@ -1,0 +1,153 @@
+
+zhousipifu_ZW.png
+size: 1648,616
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+images/fx_guanfangkuai_00
+  rotate: false
+  xy: 1610, 35
+  size: 20, 20
+  orig: 26, 26
+  offset: 3, 3
+  index: -1
+images/fx_guangdian
+  rotate: false
+  xy: 1595, 57
+  size: 22, 22
+  orig: 24, 24
+  offset: 1, 1
+  index: -1
+images/fx_sssd_00000
+  rotate: false
+  xy: 1541, 219
+  size: 87, 99
+  orig: 102, 102
+  offset: 10, 3
+  index: -1
+images/fx_sssd_00001
+  rotate: false
+  xy: 1541, 320
+  size: 91, 92
+  orig: 102, 102
+  offset: 7, 3
+  index: -1
+images/fx_sssd_00002
+  rotate: true
+  xy: 1541, 56
+  size: 79, 52
+  orig: 102, 102
+  offset: 10, 7
+  index: -1
+images/fx_sssd_00003
+  rotate: true
+  xy: 1541, 56
+  size: 79, 52
+  orig: 102, 102
+  offset: 10, 7
+  index: -1
+images/fx_sssd_00004
+  rotate: true
+  xy: 1595, 81
+  size: 54, 48
+  orig: 102, 102
+  offset: 15, 10
+  index: -1
+images/fx_sssd_00005
+  rotate: true
+  xy: 1541, 414
+  size: 95, 92
+  orig: 102, 102
+  offset: 7, 0
+  index: -1
+images/fx_sssd_00006
+  rotate: false
+  xy: 1541, 137
+  size: 71, 80
+  orig: 102, 102
+  offset: 10, 1
+  index: -1
+images/fx_sssd_00007
+  rotate: true
+  xy: 1541, 2
+  size: 52, 67
+  orig: 102, 102
+  offset: 13, 2
+  index: -1
+shenwang/shenwang_00000
+  rotate: false
+  xy: 2, 312
+  size: 307, 301
+  orig: 576, 576
+  offset: 139, 84
+  index: -1
+shenwang/shenwang_00001
+  rotate: false
+  xy: 311, 312
+  size: 307, 301
+  orig: 576, 576
+  offset: 139, 84
+  index: -1
+shenwang/shenwang_00002
+  rotate: false
+  xy: 620, 312
+  size: 307, 301
+  orig: 576, 576
+  offset: 139, 84
+  index: -1
+shenwang/shenwang_00003
+  rotate: false
+  xy: 929, 312
+  size: 307, 301
+  orig: 576, 576
+  offset: 139, 84
+  index: -1
+shenwang/shenwang_00004
+  rotate: true
+  xy: 1238, 306
+  size: 307, 301
+  orig: 576, 576
+  offset: 139, 84
+  index: -1
+shenwang/shenwang_00005
+  rotate: false
+  xy: 2, 9
+  size: 307, 301
+  orig: 576, 576
+  offset: 139, 84
+  index: -1
+shenwang/shenwang_00006
+  rotate: false
+  xy: 311, 9
+  size: 307, 301
+  orig: 576, 576
+  offset: 139, 84
+  index: -1
+shenwang/shenwang_00007
+  rotate: false
+  xy: 620, 9
+  size: 307, 301
+  orig: 576, 576
+  offset: 139, 84
+  index: -1
+shenwang/shenwang_00008
+  rotate: true
+  xy: 929, 3
+  size: 307, 301
+  orig: 576, 576
+  offset: 139, 84
+  index: -1
+shenwang/shenwang_00009
+  rotate: false
+  xy: 1232, 3
+  size: 307, 301
+  orig: 576, 576
+  offset: 139, 84
+  index: -1
+xian_00000
+  rotate: false
+  xy: 1541, 511
+  size: 102, 102
+  orig: 102, 102
+  offset: 0, 0
+  index: -1

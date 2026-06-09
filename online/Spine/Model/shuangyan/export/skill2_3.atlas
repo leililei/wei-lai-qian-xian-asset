@@ -1,0 +1,83 @@
+
+skill2_3.png
+size: 576,344
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+SK2/bingqiu
+  rotate: false
+  xy: 340, 184
+  size: 153, 155
+  orig: 153, 155
+  offset: 0, 0
+  index: -1
+SK2/huoquan3_012
+  rotate: false
+  xy: 510, 42
+  size: 61, 33
+  orig: 61, 33
+  offset: 0, 0
+  index: -1
+SK2/huoquan3_013
+  rotate: false
+  xy: 430, 148
+  size: 63, 34
+  orig: 63, 34
+  offset: 0, 0
+  index: -1
+SK2/huoquan3_014
+  rotate: true
+  xy: 430, 82
+  size: 64, 33
+  orig: 64, 33
+  offset: 0, 0
+  index: -1
+SK2/huoquan3_015
+  rotate: false
+  xy: 465, 88
+  size: 65, 32
+  orig: 65, 32
+  offset: 0, 0
+  index: -1
+SK2/huoquan3_016
+  rotate: false
+  xy: 510, 7
+  size: 59, 33
+  orig: 59, 33
+  offset: 0, 0
+  index: -1
+SK2/lizi104_1
+  rotate: true
+  xy: 532, 77
+  size: 43, 42
+  orig: 43, 42
+  offset: 0, 0
+  index: -1
+SK2/yun
+  rotate: false
+  xy: 430, 2
+  size: 78, 78
+  orig: 78, 78
+  offset: 0, 0
+  index: -1
+TX/guangyun
+  rotate: false
+  xy: 2, 3
+  size: 336, 336
+  orig: 336, 336
+  offset: 0, 0
+  index: -1
+buff/TX_dg322
+  rotate: true
+  xy: 340, 7
+  size: 175, 88
+  orig: 175, 88
+  offset: 0, 0
+  index: -1
+buff/yanlx_1
+  rotate: true
+  xy: 495, 122
+  size: 217, 58
+  orig: 217, 58
+  offset: 0, 0
+  index: -1

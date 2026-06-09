@@ -1,0 +1,118 @@
+
+dilei4.png
+size: 2036,904
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+4/14/14_00
+  rotate: true
+  xy: 291, 427
+  size: 476, 219
+  orig: 1136, 640
+  offset: 196, 114
+  index: -1
+4/14/14_01
+  rotate: true
+  xy: 0, 415
+  size: 488, 289
+  orig: 1136, 640
+  offset: 189, 110
+  index: -1
+4/14/14_02
+  rotate: true
+  xy: 1112, 450
+  size: 453, 293
+  orig: 1136, 640
+  offset: 189, 119
+  index: -1
+4/14/14_03
+  rotate: true
+  xy: 1191, 11
+  size: 437, 298
+  orig: 1136, 640
+  offset: 209, 120
+  index: -1
+4/14/14_04
+  rotate: true
+  xy: 590, 1
+  size: 439, 299
+  orig: 1136, 640
+  offset: 209, 120
+  index: -1
+4/14/14_05
+  rotate: true
+  xy: 891, 0
+  size: 445, 298
+  orig: 1136, 640
+  offset: 206, 124
+  index: -1
+4/14/14_06
+  rotate: true
+  xy: 811, 447
+  size: 456, 299
+  orig: 1136, 640
+  offset: 200, 129
+  index: -1
+4/14/14_07
+  rotate: true
+  xy: 512, 442
+  size: 461, 297
+  orig: 1136, 640
+  offset: 199, 134
+  index: -1
+4/14/14_08
+  rotate: true
+  xy: 291, 0
+  size: 425, 297
+  orig: 1136, 640
+  offset: 235, 137
+  index: -1
+4/14/14_09
+  rotate: true
+  xy: 0, 22
+  size: 391, 289
+  orig: 1136, 640
+  offset: 243, 145
+  index: -1
+4/14/14_10
+  rotate: true
+  xy: 1407, 512
+  size: 391, 237
+  orig: 1136, 640
+  offset: 244, 150
+  index: -1
+4/14/14_11
+  rotate: false
+  xy: 1646, 660
+  size: 390, 243
+  orig: 1136, 640
+  offset: 245, 146
+  index: -1
+4/14/14_12
+  rotate: false
+  xy: 1646, 442
+  size: 386, 216
+  orig: 1136, 640
+  offset: 249, 173
+  index: -1
+4/14/14_13
+  rotate: true
+  xy: 1491, 57
+  size: 383, 218
+  orig: 1136, 640
+  offset: 252, 171
+  index: -1
+4/4
+  rotate: true
+  xy: 1711, 176
+  size: 264, 265
+  orig: 720, 720
+  offset: 199, 98
+  index: -1
+fx_guanban1
+  rotate: false
+  xy: 1407, 460
+  size: 50, 50
+  orig: 64, 64
+  offset: 7, 7
+  index: -1

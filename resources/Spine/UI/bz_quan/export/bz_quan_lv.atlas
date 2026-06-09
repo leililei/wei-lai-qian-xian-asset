@@ -1,0 +1,27 @@
+
+bz_quan_lv.png
+size: 336,108
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+0000
+  rotate: true
+  xy: 271, 2
+  size: 104, 63
+  orig: 226, 140
+  offset: 64, 36
+  index: -1
+3000
+  rotate: true
+  xy: 178, 13
+  size: 93, 91
+  orig: 100, 100
+  offset: 1, 2
+  index: -1
+3001
+  rotate: false
+  xy: 2, 3
+  size: 174, 103
+  orig: 226, 140
+  offset: 26, 14
+  index: -1

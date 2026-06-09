@@ -1,0 +1,83 @@
+
+skill1_1.png
+size: 700,220
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+tx/gy2
+  rotate: false
+  xy: 593, 7
+  size: 30, 29
+  orig: 30, 29
+  offset: 0, 0
+  index: -1
+tx/quan3
+  rotate: false
+  xy: 2, 10
+  size: 209, 208
+  orig: 222, 214
+  offset: 4, 3
+  index: -1
+tx/xian2_014
+  rotate: true
+  xy: 593, 38
+  size: 53, 87
+  orig: 54, 90
+  offset: 1, 2
+  index: -1
+tx/xian2_015
+  rotate: false
+  xy: 634, 93
+  size: 64, 125
+  orig: 66, 128
+  offset: 2, 2
+  index: -1
+tx/xian2_016
+  rotate: true
+  xy: 413, 29
+  size: 65, 178
+  orig: 66, 181
+  offset: 1, 1
+  index: -1
+tx/xian2_017
+  rotate: true
+  xy: 213, 123
+  size: 47, 216
+  orig: 50, 220
+  offset: 2, 1
+  index: -1
+tx/xian2_018
+  rotate: true
+  xy: 213, 172
+  size: 46, 221
+  orig: 47, 222
+  offset: 1, 1
+  index: -1
+tx/xian2_019
+  rotate: true
+  xy: 213, 2
+  size: 52, 198
+  orig: 54, 201
+  offset: 1, 1
+  index: -1
+tx/xian2_020
+  rotate: true
+  xy: 431, 96
+  size: 59, 195
+  orig: 61, 199
+  offset: 0, 1
+  index: -1
+tx/xian2_021
+  rotate: true
+  xy: 436, 157
+  size: 61, 196
+  orig: 62, 199
+  offset: 0, 1
+  index: -1
+tx/xian2_022
+  rotate: true
+  xy: 213, 56
+  size: 65, 197
+  orig: 66, 199
+  offset: 0, 1
+  index: -1

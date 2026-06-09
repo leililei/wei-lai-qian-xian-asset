@@ -1,0 +1,20 @@
+
+qirizhisheng2.png
+size: 292,220
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+fx_hjy_00000
+  rotate: true
+  xy: 68, 2
+  size: 216, 219
+  orig: 256, 256
+  offset: 11, 13
+  index: -1
+fx_liz1
+  rotate: false
+  xy: 2, 154
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1

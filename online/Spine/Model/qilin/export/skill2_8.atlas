@@ -1,0 +1,48 @@
+
+skill2_8.png
+size: 736,344
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+tx/ld_6
+  rotate: true
+  xy: 2, 166
+  size: 176, 722
+  orig: 176, 722
+  offset: 0, 0
+  index: -1
+tx/qq
+  rotate: false
+  xy: 545, 54
+  size: 107, 110
+  orig: 107, 110
+  offset: 0, 0
+  index: -1
+tx/sd_h1
+  rotate: false
+  xy: 654, 2
+  size: 77, 162
+  orig: 77, 162
+  offset: 0, 0
+  index: -1
+tx/sd_l1
+  rotate: true
+  xy: 130, 2
+  size: 50, 282
+  orig: 50, 282
+  offset: 0, 0
+  index: -1
+tx/ssg
+  rotate: false
+  xy: 2, 52
+  size: 126, 112
+  orig: 126, 112
+  offset: 0, 0
+  index: -1
+tx/yanl_1
+  rotate: false
+  xy: 130, 54
+  size: 413, 110
+  orig: 413, 110
+  offset: 0, 0
+  index: -1

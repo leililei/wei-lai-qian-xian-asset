@@ -1,0 +1,83 @@
+
+skill1_3.png
+size: 872,564
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+eff/fenghuang/00001
+  rotate: false
+  xy: 2, 81
+  size: 204, 241
+  orig: 960, 960
+  offset: 358, 363
+  index: -1
+eff/fenghuang/00002
+  rotate: false
+  xy: 2, 324
+  size: 215, 237
+  orig: 960, 960
+  offset: 348, 361
+  index: -1
+eff/fenghuang/00003
+  rotate: false
+  xy: 219, 356
+  size: 221, 205
+  orig: 960, 960
+  offset: 347, 366
+  index: -1
+eff/fenghuang/00004
+  rotate: false
+  xy: 219, 189
+  size: 217, 165
+  orig: 960, 960
+  offset: 342, 379
+  index: -1
+eff/fenghuang/00005
+  rotate: false
+  xy: 423, 18
+  size: 212, 159
+  orig: 960, 960
+  offset: 346, 396
+  index: -1
+eff/fenghuang/00006
+  rotate: false
+  xy: 208, 2
+  size: 213, 185
+  orig: 960, 960
+  offset: 355, 403
+  index: -1
+eff/fenghuang/00007
+  rotate: false
+  xy: 655, 357
+  size: 210, 204
+  orig: 960, 960
+  offset: 363, 408
+  index: -1
+eff/fenghuang/00008
+  rotate: false
+  xy: 438, 179
+  size: 223, 172
+  orig: 960, 960
+  offset: 360, 439
+  index: -1
+eff/fenghuang/00009
+  rotate: false
+  xy: 663, 31
+  size: 196, 160
+  orig: 960, 960
+  offset: 401, 399
+  index: -1
+eff/fenghuang/00010
+  rotate: true
+  xy: 663, 193
+  size: 162, 205
+  orig: 960, 960
+  offset: 459, 304
+  index: -1
+eff/guangyun
+  rotate: false
+  xy: 442, 353
+  size: 211, 208
+  orig: 222, 222
+  offset: 4, 10
+  index: -1

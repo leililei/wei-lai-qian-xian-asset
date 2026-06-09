@@ -1,0 +1,13 @@
+
+skill2_10.png
+size: 60,44
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+images/effect/bzlzd
+  rotate: false
+  xy: 2, 2
+  size: 53, 39
+  orig: 64, 50
+  offset: 6, 6
+  index: -1

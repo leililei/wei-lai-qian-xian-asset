@@ -1,0 +1,104 @@
+
+qfdy.png
+size: 752,76
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+effect/00000
+  rotate: false
+  xy: 449, 2
+  size: 106, 34
+  orig: 140, 140
+  offset: 14, 53
+  index: -1
+effect/00001
+  rotate: false
+  xy: 675, 38
+  size: 74, 34
+  orig: 140, 140
+  offset: 14, 53
+  index: -1
+effect/00002
+  rotate: false
+  xy: 557, 2
+  size: 93, 34
+  orig: 140, 140
+  offset: 14, 53
+  index: -1
+effect/00003
+  rotate: false
+  xy: 115, 2
+  size: 109, 34
+  orig: 140, 140
+  offset: 14, 52
+  index: -1
+effect/00004
+  rotate: false
+  xy: 2, 3
+  size: 111, 33
+  orig: 140, 140
+  offset: 14, 52
+  index: -1
+effect/00005
+  rotate: false
+  xy: 340, 40
+  size: 111, 32
+  orig: 140, 140
+  offset: 15, 52
+  index: -1
+effect/00006
+  rotate: false
+  xy: 453, 38
+  size: 109, 34
+  orig: 140, 140
+  offset: 17, 52
+  index: -1
+effect/00007
+  rotate: false
+  xy: 340, 3
+  size: 107, 35
+  orig: 140, 140
+  offset: 19, 52
+  index: -1
+effect/00008
+  rotate: false
+  xy: 652, 2
+  size: 89, 34
+  orig: 140, 140
+  offset: 38, 53
+  index: -1
+effect/00009
+  rotate: false
+  xy: 115, 38
+  size: 110, 34
+  orig: 140, 140
+  offset: 17, 53
+  index: -1
+effect/00010
+  rotate: false
+  xy: 564, 38
+  size: 109, 34
+  orig: 140, 140
+  offset: 17, 53
+  index: -1
+effect/00011
+  rotate: false
+  xy: 227, 3
+  size: 109, 34
+  orig: 140, 140
+  offset: 17, 53
+  index: -1
+effect/00012
+  rotate: false
+  xy: 227, 39
+  size: 111, 33
+  orig: 140, 140
+  offset: 15, 54
+  index: -1
+effect/00013
+  rotate: false
+  xy: 2, 38
+  size: 111, 34
+  orig: 140, 140
+  offset: 14, 53
+  index: -1

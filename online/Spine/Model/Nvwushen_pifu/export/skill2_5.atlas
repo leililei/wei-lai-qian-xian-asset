@@ -1,0 +1,132 @@
+
+skill2_5.png
+size: 1012,556
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+effect/skill4/xinzang/6/6_00000
+  rotate: false
+  xy: 670, 470
+  size: 99, 84
+  orig: 120, 118
+  offset: 12, 20
+  index: -1
+effect/skill4/xinzang/6/6_00001
+  rotate: false
+  xy: 670, 384
+  size: 99, 84
+  orig: 120, 118
+  offset: 9, 17
+  index: -1
+effect/skill4/xinzang/6/6_00002
+  rotate: false
+  xy: 569, 456
+  size: 99, 98
+  orig: 120, 118
+  offset: 8, 10
+  index: -1
+effect/skill4/xinzang/6/6_00003
+  rotate: false
+  xy: 594, 3
+  size: 98, 105
+  orig: 120, 118
+  offset: 9, 6
+  index: -1
+effect/skill4/xinzang/6/6_00004
+  rotate: true
+  xy: 694, 8
+  size: 100, 95
+  orig: 120, 118
+  offset: 10, 12
+  index: -1
+effect/skill4/xinzang/6/6_00005
+  rotate: false
+  xy: 497, 2
+  size: 95, 101
+  orig: 120, 118
+  offset: 14, 8
+  index: -1
+effect/skill4/xinzang/6/6_00006
+  rotate: false
+  xy: 569, 361
+  size: 94, 93
+  orig: 120, 118
+  offset: 14, 13
+  index: -1
+effect/skill4/xinzang/fasan/fzqiliu_01
+  rotate: false
+  xy: 791, 380
+  size: 218, 174
+  orig: 800, 600
+  offset: 293, 231
+  index: -1
+effect/skill4/xinzang/fasan/fzqiliu_03
+  rotate: true
+  xy: 391, 105
+  size: 223, 168
+  orig: 800, 600
+  offset: 291, 238
+  index: -1
+effect/skill4/xinzang/fasan/fzqiliu_05
+  rotate: false
+  xy: 791, 204
+  size: 218, 174
+  orig: 800, 600
+  offset: 291, 234
+  index: -1
+effect/skill4/xinzang/fasan/fzqiliu_07
+  rotate: true
+  xy: 383, 330
+  size: 224, 184
+  orig: 800, 600
+  offset: 287, 227
+  index: -1
+effect/skill4/xinzang/fasan/fzqiliu_09
+  rotate: true
+  xy: 195, 330
+  size: 224, 186
+  orig: 800, 600
+  offset: 284, 222
+  index: -1
+effect/skill4/xinzang/fasan/fzqiliu_11
+  rotate: true
+  xy: 2, 82
+  size: 234, 190
+  orig: 800, 600
+  offset: 282, 218
+  index: -1
+effect/skill4/xinzang/fasan/fzqiliu_13
+  rotate: true
+  xy: 194, 83
+  size: 233, 195
+  orig: 800, 600
+  offset: 288, 219
+  index: -1
+effect/skill4/xinzang/fasan/fzqiliu_15
+  rotate: true
+  xy: 2, 318
+  size: 236, 191
+  orig: 800, 600
+  offset: 286, 227
+  index: -1
+effect/skill4/xinzang/fasan/fzqiliu_17
+  rotate: true
+  xy: 561, 110
+  size: 218, 195
+  orig: 800, 600
+  offset: 286, 227
+  index: -1
+effect/skill4/xinzang/fasan/fzqiliu_19
+  rotate: false
+  xy: 791, 12
+  size: 212, 190
+  orig: 800, 600
+  offset: 296, 231
+  index: -1
+effect/skill4/xinzang/guangyun/lizi
+  rotate: true
+  xy: 391, 2
+  size: 101, 104
+  orig: 111, 117
+  offset: 5, 6
+  index: -1

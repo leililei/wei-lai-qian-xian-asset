@@ -1,0 +1,565 @@
+
+skill1.png
+size: 2028,1008
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+0000
+  rotate: false
+  xy: 2, 973
+  size: 72, 33
+  orig: 76, 34
+  offset: 2, 1
+  index: -1
+skill1/010003
+  rotate: true
+  xy: 841, 833
+  size: 112, 204
+  orig: 768, 768
+  offset: 316, 245
+  index: -1
+skill1/010009
+  rotate: true
+  xy: 921, 682
+  size: 135, 211
+  orig: 768, 768
+  offset: 300, 244
+  index: -1
+skill1/010015
+  rotate: true
+  xy: 217, 708
+  size: 129, 221
+  orig: 768, 768
+  offset: 296, 244
+  index: -1
+skill1/010021
+  rotate: true
+  xy: 1652, 776
+  size: 125, 239
+  orig: 768, 768
+  offset: 285, 244
+  index: -1
+skill1/010027
+  rotate: true
+  xy: 440, 703
+  size: 130, 254
+  orig: 768, 768
+  offset: 282, 244
+  index: -1
+skill1/010033
+  rotate: true
+  xy: 2, 566
+  size: 140, 277
+  orig: 768, 768
+  offset: 272, 244
+  index: -1
+skill1/010039
+  rotate: true
+  xy: 281, 558
+  size: 143, 303
+  orig: 768, 768
+  offset: 261, 244
+  index: -1
+skill1/010069
+  rotate: true
+  xy: 1720, 271
+  size: 156, 251
+  orig: 768, 768
+  offset: 316, 244
+  index: -1
+skill1/010135
+  rotate: true
+  xy: 682, 39
+  size: 176, 221
+  orig: 768, 768
+  offset: 308, 243
+  index: -1
+skill1/010138
+  rotate: true
+  xy: 696, 701
+  size: 130, 223
+  orig: 768, 768
+  offset: 314, 243
+  index: -1
+skill1/010141
+  rotate: true
+  xy: 412, 839
+  size: 107, 217
+  orig: 768, 768
+  offset: 316, 243
+  index: -1
+skill1/010144
+  rotate: true
+  xy: 1453, 908
+  size: 98, 212
+  orig: 768, 768
+  offset: 320, 244
+  index: -1
+skill1/010150
+  rotate: true
+  xy: 631, 835
+  size: 111, 208
+  orig: 768, 768
+  offset: 325, 244
+  index: -1
+skill1/010156
+  rotate: true
+  xy: 1245, 790
+  size: 123, 206
+  orig: 768, 768
+  offset: 313, 244
+  index: -1
+skill1/010162
+  rotate: true
+  xy: 1532, 484
+  size: 150, 201
+  orig: 768, 768
+  offset: 304, 244
+  index: -1
+skill1/010168
+  rotate: true
+  xy: 1521, 318
+  size: 164, 197
+  orig: 768, 768
+  offset: 292, 244
+  index: -1
+skill1/010174
+  rotate: true
+  xy: 2, 413
+  size: 151, 196
+  orig: 768, 768
+  offset: 301, 244
+  index: -1
+skill1/010180
+  rotate: true
+  xy: 1453, 777
+  size: 129, 197
+  orig: 768, 768
+  offset: 314, 245
+  index: -1
+skill1/010186
+  rotate: true
+  xy: 2, 843
+  size: 105, 202
+  orig: 768, 768
+  offset: 322, 245
+  index: -1
+skill1/010189
+  rotate: true
+  xy: 206, 842
+  size: 105, 204
+  orig: 768, 768
+  offset: 321, 245
+  index: -1
+skill2_effect/duwu/00000
+  rotate: false
+  xy: 1547, 636
+  size: 231, 138
+  orig: 341, 253
+  offset: 35, 40
+  index: -1
+skill2_effect/duwu/00001
+  rotate: false
+  xy: 1780, 581
+  size: 238, 145
+  orig: 341, 253
+  offset: 47, 43
+  index: -1
+skill2_effect/duwu/00002
+  rotate: false
+  xy: 586, 553
+  size: 271, 146
+  orig: 341, 253
+  offset: 25, 43
+  index: -1
+skill2_effect/duwu/00003
+  rotate: false
+  xy: 1735, 429
+  size: 268, 150
+  orig: 341, 253
+  offset: 39, 40
+  index: -1
+skill2_effect/duwu/00004
+  rotate: false
+  xy: 859, 532
+  size: 249, 148
+  orig: 341, 253
+  offset: 57, 48
+  index: -1
+skill2_effect/duwu/00005
+  rotate: false
+  xy: 450, 76
+  size: 230, 160
+  orig: 341, 253
+  offset: 55, 44
+  index: -1
+skill2_effect/duwu/00006
+  rotate: false
+  xy: 219, 238
+  size: 254, 157
+  orig: 341, 253
+  offset: 51, 50
+  index: -1
+skill2_effect/duwu/00007
+  rotate: false
+  xy: 1041, 345
+  size: 262, 155
+  orig: 341, 253
+  offset: 48, 52
+  index: -1
+skill2_effect/duwu/00011
+  rotate: false
+  xy: 905, 2
+  size: 259, 168
+  orig: 341, 253
+  offset: 44, 43
+  index: -1
+skill2_effect/liuguang/00000
+  rotate: true
+  xy: 288, 949
+  size: 57, 105
+  orig: 341, 562
+  offset: 140, 227
+  index: -1
+skill2_effect/liuguang/00001
+  rotate: true
+  xy: 502, 948
+  size: 58, 104
+  orig: 341, 562
+  offset: 140, 228
+  index: -1
+skill2_effect/liuguang/00003
+  rotate: true
+  xy: 608, 948
+  size: 58, 104
+  orig: 341, 562
+  offset: 140, 228
+  index: -1
+skill2_effect/liuguang/00004
+  rotate: true
+  xy: 714, 948
+  size: 58, 105
+  orig: 341, 562
+  offset: 140, 227
+  index: -1
+skill2_effect/liuguang/00006
+  rotate: true
+  xy: 76, 950
+  size: 56, 104
+  orig: 341, 562
+  offset: 142, 227
+  index: -1
+skill2_effect/liuguang/00007
+  rotate: true
+  xy: 182, 950
+  size: 56, 104
+  orig: 341, 562
+  offset: 142, 228
+  index: -1
+skill2_effect/liuguang/00009
+  rotate: true
+  xy: 821, 948
+  size: 58, 102
+  orig: 341, 562
+  offset: 141, 227
+  index: -1
+skill2_effect/liuguang/00010
+  rotate: true
+  xy: 925, 947
+  size: 59, 102
+  orig: 341, 562
+  offset: 140, 227
+  index: -1
+skill2_effect/liuguang/00012
+  rotate: true
+  xy: 1029, 947
+  size: 59, 102
+  orig: 341, 562
+  offset: 139, 228
+  index: -1
+skill2_effect/liuguang/00013
+  rotate: true
+  xy: 1133, 947
+  size: 59, 104
+  orig: 341, 562
+  offset: 139, 228
+  index: -1
+skill2_effect/liuguang/00014
+  rotate: true
+  xy: 395, 949
+  size: 57, 105
+  orig: 341, 562
+  offset: 140, 228
+  index: -1
+skill2_effect/zhengqi_nor/00000
+  rotate: false
+  xy: 1667, 903
+  size: 135, 103
+  orig: 576, 410
+  offset: 211, 167
+  index: -1
+skill2_effect/zhengqi_nor/00001
+  rotate: true
+  xy: 1893, 728
+  size: 173, 130
+  orig: 576, 410
+  offset: 195, 145
+  index: -1
+skill2_effect/zhengqi_nor/00002
+  rotate: false
+  xy: 1134, 652
+  size: 189, 136
+  orig: 576, 410
+  offset: 188, 140
+  index: -1
+skill2_effect/zhengqi_nor/00003
+  rotate: false
+  xy: 1110, 502
+  size: 196, 148
+  orig: 576, 410
+  offset: 185, 131
+  index: -1
+skill2_effect/zhengqi_nor/00004
+  rotate: false
+  xy: 200, 404
+  size: 201, 152
+  orig: 576, 410
+  offset: 184, 127
+  index: -1
+skill2_effect/zhengqi_nor/00005
+  rotate: false
+  xy: 403, 397
+  size: 208, 154
+  orig: 576, 410
+  offset: 182, 125
+  index: -1
+skill2_effect/zhengqi_nor/00006
+  rotate: false
+  xy: 613, 397
+  size: 212, 154
+  orig: 576, 410
+  offset: 182, 124
+  index: -1
+skill2_effect/zhengqi_nor/00007
+  rotate: false
+  xy: 827, 376
+  size: 212, 154
+  orig: 576, 410
+  offset: 182, 123
+  index: -1
+skill2_effect/zhengqi_nor/00008
+  rotate: false
+  xy: 1305, 332
+  size: 214, 155
+  orig: 576, 410
+  offset: 182, 122
+  index: -1
+skill2_effect/zhengqi_nor/00009
+  rotate: false
+  xy: 2, 246
+  size: 215, 156
+  orig: 576, 410
+  offset: 182, 122
+  index: -1
+skill2_effect/zhengqi_nor/00010
+  rotate: false
+  xy: 475, 238
+  size: 216, 157
+  orig: 576, 410
+  offset: 182, 121
+  index: -1
+skill2_effect/zhengqi_nor/00011
+  rotate: false
+  xy: 919, 185
+  size: 217, 158
+  orig: 576, 410
+  offset: 182, 120
+  index: -1
+skill2_effect/zhengqi_nor/00012
+  rotate: false
+  xy: 1138, 172
+  size: 218, 158
+  orig: 576, 410
+  offset: 182, 121
+  index: -1
+skill2_effect/zhengqi_nor/00013
+  rotate: false
+  xy: 228, 77
+  size: 220, 159
+  orig: 576, 410
+  offset: 181, 121
+  index: -1
+skill2_effect/zhengqi_nor/00014
+  rotate: false
+  xy: 1358, 158
+  size: 220, 158
+  orig: 576, 410
+  offset: 181, 123
+  index: -1
+skill2_effect/zhengqi_nor/00015
+  rotate: false
+  xy: 1580, 111
+  size: 221, 158
+  orig: 576, 410
+  offset: 181, 124
+  index: -1
+skill2_effect/zhengqi_nor/00016
+  rotate: false
+  xy: 1803, 111
+  size: 222, 158
+  orig: 576, 410
+  offset: 181, 124
+  index: -1
+skill2_effect/zhengqi_nor/00017
+  rotate: false
+  xy: 2, 78
+  size: 224, 158
+  orig: 576, 410
+  offset: 180, 124
+  index: -1
+skill2_effect/zhengqi_nor/00018
+  rotate: false
+  xy: 693, 217
+  size: 224, 157
+  orig: 576, 410
+  offset: 180, 125
+  index: -1
+skill2_effect/zhengqi_nor/00019
+  rotate: false
+  xy: 1308, 489
+  size: 222, 148
+  orig: 576, 410
+  offset: 182, 126
+  index: -1
+skill2_effect/zhengqi_nor/00020
+  rotate: false
+  xy: 1325, 639
+  size: 220, 136
+  orig: 576, 410
+  offset: 183, 127
+  index: -1
+skill2_effect/zhengqi_nor/00021
+  rotate: false
+  xy: 2, 712
+  size: 213, 128
+  orig: 576, 410
+  offset: 184, 131
+  index: -1
+skill2_effect/zhengqi_nor/00022
+  rotate: false
+  xy: 1047, 819
+  size: 196, 114
+  orig: 576, 410
+  offset: 186, 143
+  index: -1
+skill2_effect/zhengqi_nor/00023
+  rotate: false
+  xy: 1804, 903
+  size: 190, 103
+  orig: 576, 410
+  offset: 192, 149
+  index: -1
+skill2_effect/zhengqi_nor/00024
+  rotate: false
+  xy: 1314, 915
+  size: 137, 91
+  orig: 576, 410
+  offset: 242, 160
+  index: -1
+skill2_effect/zhengqi_nor/00025
+  rotate: false
+  xy: 1239, 935
+  size: 73, 71
+  orig: 576, 410
+  offset: 275, 172
+  index: -1
+
+skill12.png
+size: 1216,600
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+skill1/010045
+  rotate: false
+  xy: 779, 286
+  size: 178, 310
+  orig: 768, 768
+  offset: 235, 244
+  index: -1
+skill1/010051
+  rotate: false
+  xy: 579, 281
+  size: 198, 315
+  orig: 768, 768
+  offset: 215, 244
+  index: -1
+skill1/010057
+  rotate: false
+  xy: 373, 279
+  size: 204, 317
+  orig: 768, 768
+  offset: 213, 244
+  index: -1
+skill1/010060
+  rotate: false
+  xy: 192, 276
+  size: 179, 320
+  orig: 768, 768
+  offset: 224, 244
+  index: -1
+skill1/010063
+  rotate: false
+  xy: 2, 273
+  size: 188, 323
+  orig: 768, 768
+  offset: 242, 244
+  index: -1
+skill1/010075
+  rotate: true
+  xy: 175, 11
+  size: 260, 216
+  orig: 768, 768
+  offset: 323, 244
+  index: -1
+skill1/010078
+  rotate: true
+  xy: 393, 2
+  size: 275, 254
+  orig: 768, 768
+  offset: 322, 244
+  index: -1
+skill1/010084
+  rotate: false
+  xy: 649, 22
+  size: 285, 257
+  orig: 768, 768
+  offset: 328, 244
+  index: -1
+skill1/010132
+  rotate: true
+  xy: 936, 11
+  size: 220, 219
+  orig: 768, 768
+  offset: 305, 244
+  index: -1
+skill2_effect/duwu/00008
+  rotate: true
+  xy: 2, 7
+  size: 264, 171
+  orig: 341, 253
+  offset: 54, 47
+  index: -1
+skill2_effect/duwu/00009
+  rotate: false
+  xy: 959, 410
+  size: 254, 186
+  orig: 341, 253
+  offset: 55, 44
+  index: -1
+skill2_effect/duwu/00010
+  rotate: false
+  xy: 959, 233
+  size: 244, 175
+  orig: 341, 253
+  offset: 55, 45
+  index: -1

@@ -1,0 +1,48 @@
+
+skill1_1.png
+size: 528,284
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+bzguang
+  rotate: true
+  xy: 457, 207
+  size: 74, 67
+  orig: 80, 80
+  offset: 3, 5
+  index: -1
+bzguang2
+  rotate: true
+  xy: 382, 8
+  size: 93, 100
+  orig: 102, 102
+  offset: 3, 2
+  index: -1
+faizhan
+  rotate: false
+  xy: 2, 5
+  size: 276, 276
+  orig: 320, 320
+  offset: 22, 22
+  index: -1
+faizhanwl
+  rotate: true
+  xy: 280, 103
+  size: 178, 175
+  orig: 205, 205
+  offset: 11, 15
+  index: -1
+guanban1
+  rotate: false
+  xy: 457, 142
+  size: 63, 63
+  orig: 80, 80
+  offset: 9, 8
+  index: -1
+guangquan
+  rotate: true
+  xy: 280, 2
+  size: 99, 100
+  orig: 102, 102
+  offset: 2, 1
+  index: -1

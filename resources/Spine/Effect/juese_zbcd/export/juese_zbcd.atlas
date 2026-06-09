@@ -1,0 +1,97 @@
+
+juese_zbcd.png
+size: 724,224
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+effect/00000
+  rotate: false
+  xy: 336, 7
+  size: 111, 110
+  orig: 122, 116
+  offset: 4, 4
+  index: -1
+effect/00001
+  rotate: false
+  xy: 562, 2
+  size: 113, 111
+  orig: 122, 116
+  offset: 3, 3
+  index: -1
+effect/00002
+  rotate: false
+  xy: 297, 123
+  size: 97, 97
+  orig: 122, 116
+  offset: 8, 12
+  index: -1
+effect/00003
+  rotate: false
+  xy: 615, 115
+  size: 106, 105
+  orig: 122, 116
+  offset: 4, 8
+  index: -1
+effect/00004
+  rotate: false
+  xy: 449, 4
+  size: 111, 110
+  orig: 122, 116
+  offset: 5, 4
+  index: -1
+effect/00005
+  rotate: false
+  xy: 111, 15
+  size: 111, 109
+  orig: 122, 116
+  offset: 6, 4
+  index: -1
+effect/00006
+  rotate: false
+  xy: 224, 12
+  size: 110, 109
+  orig: 122, 116
+  offset: 7, 4
+  index: -1
+effect/00007
+  rotate: false
+  xy: 2, 28
+  size: 107, 105
+  orig: 122, 116
+  offset: 10, 4
+  index: -1
+effect/00008
+  rotate: true
+  xy: 506, 116
+  size: 104, 107
+  orig: 122, 116
+  offset: 13, 4
+  index: -1
+effect/00009
+  rotate: true
+  xy: 396, 119
+  size: 101, 108
+  orig: 122, 116
+  offset: 15, 4
+  index: -1
+effect/00010
+  rotate: true
+  xy: 190, 126
+  size: 94, 105
+  orig: 122, 116
+  offset: 14, 9
+  index: -1
+effect/00011
+  rotate: false
+  xy: 92, 135
+  size: 96, 85
+  orig: 122, 116
+  offset: 13, 14
+  index: -1
+effect/00012
+  rotate: false
+  xy: 2, 136
+  size: 88, 84
+  orig: 122, 116
+  offset: 22, 13
+  index: -1

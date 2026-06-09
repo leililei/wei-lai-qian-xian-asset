@@ -1,0 +1,216 @@
+
+chuansongmen.png
+size: 768,636
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+chuansongmen/00000
+  rotate: true
+  xy: 129, 508
+  size: 124, 126
+  orig: 165, 162
+  offset: 19, 18
+  index: -1
+chuansongmen/00001
+  rotate: true
+  xy: 257, 508
+  size: 124, 126
+  orig: 165, 162
+  offset: 19, 18
+  index: -1
+chuansongmen/00002
+  rotate: true
+  xy: 385, 508
+  size: 124, 125
+  orig: 165, 162
+  offset: 19, 19
+  index: -1
+chuansongmen/00003
+  rotate: true
+  xy: 512, 508
+  size: 124, 125
+  orig: 165, 162
+  offset: 19, 19
+  index: -1
+chuansongmen/00004
+  rotate: false
+  xy: 2, 129
+  size: 125, 125
+  orig: 165, 162
+  offset: 18, 19
+  index: -1
+chuansongmen/00005
+  rotate: false
+  xy: 129, 129
+  size: 126, 125
+  orig: 165, 162
+  offset: 18, 19
+  index: -1
+chuansongmen/00006
+  rotate: false
+  xy: 257, 129
+  size: 126, 125
+  orig: 165, 162
+  offset: 18, 19
+  index: -1
+chuansongmen/00007
+  rotate: false
+  xy: 385, 129
+  size: 125, 125
+  orig: 165, 162
+  offset: 19, 19
+  index: -1
+chuansongmen/00008
+  rotate: true
+  xy: 639, 508
+  size: 124, 125
+  orig: 165, 162
+  offset: 19, 19
+  index: -1
+chuansongmen/00009
+  rotate: false
+  xy: 512, 129
+  size: 125, 125
+  orig: 165, 162
+  offset: 18, 19
+  index: -1
+chuansongmen/00010
+  rotate: false
+  xy: 639, 129
+  size: 125, 125
+  orig: 165, 162
+  offset: 18, 19
+  index: -1
+chuansongmen/00011
+  rotate: true
+  xy: 2, 382
+  size: 124, 125
+  orig: 165, 162
+  offset: 19, 19
+  index: -1
+chuansongmen/00012
+  rotate: true
+  xy: 129, 382
+  size: 124, 125
+  orig: 165, 162
+  offset: 19, 19
+  index: -1
+chuansongmen/00013
+  rotate: true
+  xy: 256, 382
+  size: 124, 125
+  orig: 165, 162
+  offset: 19, 19
+  index: -1
+chuansongmen/00014
+  rotate: true
+  xy: 383, 382
+  size: 124, 125
+  orig: 165, 162
+  offset: 19, 19
+  index: -1
+chuansongmen_red/00000
+  rotate: true
+  xy: 510, 382
+  size: 124, 126
+  orig: 165, 162
+  offset: 19, 18
+  index: -1
+chuansongmen_red/00001
+  rotate: true
+  xy: 638, 382
+  size: 124, 126
+  orig: 165, 162
+  offset: 19, 18
+  index: -1
+chuansongmen_red/00002
+  rotate: true
+  xy: 2, 256
+  size: 124, 125
+  orig: 165, 162
+  offset: 19, 19
+  index: -1
+chuansongmen_red/00003
+  rotate: true
+  xy: 129, 256
+  size: 124, 125
+  orig: 165, 162
+  offset: 19, 19
+  index: -1
+chuansongmen_red/00004
+  rotate: false
+  xy: 2, 2
+  size: 125, 125
+  orig: 165, 162
+  offset: 18, 19
+  index: -1
+chuansongmen_red/00005
+  rotate: false
+  xy: 129, 2
+  size: 126, 125
+  orig: 165, 162
+  offset: 18, 19
+  index: -1
+chuansongmen_red/00006
+  rotate: false
+  xy: 257, 2
+  size: 126, 125
+  orig: 165, 162
+  offset: 18, 19
+  index: -1
+chuansongmen_red/00007
+  rotate: false
+  xy: 385, 2
+  size: 125, 125
+  orig: 165, 162
+  offset: 19, 19
+  index: -1
+chuansongmen_red/00008
+  rotate: true
+  xy: 256, 256
+  size: 124, 125
+  orig: 165, 162
+  offset: 19, 19
+  index: -1
+chuansongmen_red/00009
+  rotate: false
+  xy: 512, 2
+  size: 125, 125
+  orig: 165, 162
+  offset: 18, 19
+  index: -1
+chuansongmen_red/00010
+  rotate: false
+  xy: 639, 2
+  size: 125, 125
+  orig: 165, 162
+  offset: 18, 19
+  index: -1
+chuansongmen_red/00011
+  rotate: true
+  xy: 383, 256
+  size: 124, 125
+  orig: 165, 162
+  offset: 19, 19
+  index: -1
+chuansongmen_red/00012
+  rotate: true
+  xy: 510, 256
+  size: 124, 125
+  orig: 165, 162
+  offset: 19, 19
+  index: -1
+chuansongmen_red/00013
+  rotate: true
+  xy: 637, 256
+  size: 124, 125
+  orig: 165, 162
+  offset: 19, 19
+  index: -1
+chuansongmen_red/00014
+  rotate: true
+  xy: 2, 508
+  size: 124, 125
+  orig: 165, 162
+  offset: 19, 19
+  index: -1

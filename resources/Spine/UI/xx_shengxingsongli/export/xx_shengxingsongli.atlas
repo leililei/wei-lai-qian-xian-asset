@@ -1,0 +1,104 @@
+
+xx_shengxingsongli.png
+size: 124,264
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+effect_2/00000
+  rotate: true
+  xy: 19, 245
+  size: 16, 22
+  orig: 102, 26
+  offset: 10, 2
+  index: -1
+effect_2/00001
+  rotate: false
+  xy: 68, 238
+  size: 23, 23
+  orig: 102, 26
+  offset: 10, 2
+  index: -1
+effect_2/00002
+  rotate: false
+  xy: 2, 219
+  size: 33, 24
+  orig: 102, 26
+  offset: 10, 2
+  index: -1
+effect_2/00003
+  rotate: false
+  xy: 37, 212
+  size: 43, 24
+  orig: 102, 26
+  offset: 10, 2
+  index: -1
+effect_2/00004
+  rotate: false
+  xy: 2, 186
+  size: 47, 24
+  orig: 102, 26
+  offset: 12, 2
+  index: -1
+effect_2/00005
+  rotate: false
+  xy: 51, 186
+  size: 53, 24
+  orig: 102, 26
+  offset: 19, 2
+  index: -1
+effect_2/00006
+  rotate: false
+  xy: 2, 160
+  size: 53, 24
+  orig: 102, 26
+  offset: 27, 2
+  index: -1
+effect_2/00007
+  rotate: false
+  xy: 57, 160
+  size: 46, 24
+  orig: 102, 26
+  offset: 39, 2
+  index: -1
+effect_2/00008
+  rotate: false
+  xy: 82, 212
+  size: 37, 24
+  orig: 102, 26
+  offset: 48, 2
+  index: -1
+effect_2/00009
+  rotate: false
+  xy: 93, 238
+  size: 29, 23
+  orig: 102, 26
+  offset: 57, 3
+  index: -1
+effect_2/00010
+  rotate: true
+  xy: 43, 240
+  size: 21, 23
+  orig: 102, 26
+  offset: 65, 3
+  index: -1
+effect_2/00011
+  rotate: true
+  xy: 2, 250
+  size: 11, 15
+  orig: 102, 26
+  offset: 75, 10
+  index: -1
+icon/00000
+  rotate: true
+  xy: 2, 2
+  size: 108, 117
+  orig: 108, 118
+  offset: 0, 1
+  index: -1
+icon/000001
+  rotate: false
+  xy: 2, 112
+  size: 118, 46
+  orig: 200, 200
+  offset: 41, 36
+  index: -1

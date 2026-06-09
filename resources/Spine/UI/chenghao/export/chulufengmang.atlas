@@ -1,0 +1,76 @@
+
+chulufengmang.png
+size: 764,156
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+chulufengmang/chulufengmang_00000
+  rotate: true
+  xy: 464, 2
+  size: 150, 73
+  orig: 275, 245
+  offset: 61, 102
+  index: -1
+chulufengmang/chulufengmang_00001
+  rotate: true
+  xy: 236, 2
+  size: 150, 74
+  orig: 275, 245
+  offset: 61, 102
+  index: -1
+chulufengmang/chulufengmang_00002
+  rotate: true
+  xy: 539, 2
+  size: 150, 73
+  orig: 275, 245
+  offset: 61, 102
+  index: -1
+chulufengmang/chulufengmang_00003
+  rotate: true
+  xy: 312, 2
+  size: 150, 74
+  orig: 275, 245
+  offset: 61, 101
+  index: -1
+chulufengmang/chulufengmang_00004
+  rotate: true
+  xy: 614, 2
+  size: 150, 73
+  orig: 275, 245
+  offset: 61, 102
+  index: -1
+chulufengmang/chulufengmang_00005
+  rotate: true
+  xy: 81, 2
+  size: 150, 76
+  orig: 275, 245
+  offset: 61, 102
+  index: -1
+chulufengmang/chulufengmang_00006
+  rotate: true
+  xy: 159, 2
+  size: 150, 75
+  orig: 275, 245
+  offset: 61, 102
+  index: -1
+chulufengmang/chulufengmang_00007
+  rotate: true
+  xy: 2, 2
+  size: 150, 77
+  orig: 275, 245
+  offset: 61, 102
+  index: -1
+chulufengmang/chulufengmang_00008
+  rotate: true
+  xy: 388, 2
+  size: 150, 74
+  orig: 275, 245
+  offset: 61, 102
+  index: -1
+chulufengmang/chulufengmang_00009
+  rotate: true
+  xy: 689, 2
+  size: 150, 73
+  orig: 275, 245
+  offset: 61, 102
+  index: -1

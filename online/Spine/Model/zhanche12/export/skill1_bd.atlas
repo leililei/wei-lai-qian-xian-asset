@@ -1,0 +1,76 @@
+
+skill1_bd.png
+size: 680,344
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+8/baohuoaaa_0000
+  rotate: false
+  xy: 2, 133
+  size: 167, 208
+  orig: 268, 268
+  offset: 36, 2
+  index: -1
+8/baohuoaaa_0002
+  rotate: false
+  xy: 171, 137
+  size: 163, 204
+  orig: 268, 268
+  offset: 42, 0
+  index: -1
+8/baohuoaaa_0004
+  rotate: true
+  xy: 189, 2
+  size: 133, 169
+  orig: 268, 268
+  offset: 63, 2
+  index: -1
+8/baohuoaaa_0006
+  rotate: false
+  xy: 336, 170
+  size: 124, 171
+  orig: 268, 268
+  offset: 61, 13
+  index: -1
+8/baohuoaaa_0008
+  rotate: true
+  xy: 2, 4
+  size: 127, 185
+  orig: 268, 268
+  offset: 62, 15
+  index: -1
+8/baohuoaaa_0010
+  rotate: false
+  xy: 360, 20
+  size: 130, 148
+  orig: 268, 268
+  offset: 63, 30
+  index: -1
+8/baohuoaaa_0012
+  rotate: false
+  xy: 462, 183
+  size: 116, 158
+  orig: 268, 268
+  offset: 66, 26
+  index: -1
+8/baohuoaaa_0014
+  rotate: false
+  xy: 580, 204
+  size: 97, 137
+  orig: 268, 268
+  offset: 75, 39
+  index: -1
+8/baohuoaaa_0016
+  rotate: false
+  xy: 492, 40
+  size: 98, 141
+  orig: 268, 268
+  offset: 75, 44
+  index: -1
+8/baohuoaaa_0018
+  rotate: false
+  xy: 592, 73
+  size: 73, 129
+  orig: 268, 268
+  offset: 86, 47
+  index: -1

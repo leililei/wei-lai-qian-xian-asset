@@ -1,0 +1,132 @@
+
+gun1.png
+size: 1172,152
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+png/gun1/baodian1/00000
+  rotate: true
+  xy: 778, 18
+  size: 94, 77
+  orig: 173, 127
+  offset: 26, 20
+  index: -1
+png/gun1/baodian1/00001
+  rotate: false
+  xy: 2, 2
+  size: 154, 106
+  orig: 173, 127
+  offset: 8, 5
+  index: -1
+png/gun1/baodian1/00002
+  rotate: false
+  xy: 158, 3
+  size: 163, 105
+  orig: 173, 127
+  offset: 10, 6
+  index: -1
+png/gun1/baodian1/00003
+  rotate: false
+  xy: 323, 4
+  size: 156, 105
+  orig: 173, 127
+  offset: 13, 7
+  index: -1
+png/gun1/baodian1/00004
+  rotate: false
+  xy: 481, 8
+  size: 152, 103
+  orig: 173, 127
+  offset: 17, 9
+  index: -1
+png/gun1/baodian1/00005
+  rotate: false
+  xy: 872, 13
+  size: 145, 101
+  orig: 173, 127
+  offset: 22, 9
+  index: -1
+png/gun1/baodian1/00006
+  rotate: false
+  xy: 635, 10
+  size: 141, 101
+  orig: 173, 127
+  offset: 26, 9
+  index: -1
+png/gun1/baodian1/00007
+  rotate: false
+  xy: 1019, 25
+  size: 73, 89
+  orig: 173, 127
+  offset: 88, 10
+  index: -1
+png/gun1/baodian1/00008
+  rotate: false
+  xy: 1094, 68
+  size: 73, 82
+  orig: 173, 127
+  offset: 88, 17
+  index: -1
+png/gun1/baodian1/00009
+  rotate: true
+  xy: 1094, 21
+  size: 45, 69
+  orig: 173, 127
+  offset: 110, 27
+  index: -1
+png/gun1/baodian1/00010
+  rotate: true
+  xy: 1094, 21
+  size: 45, 69
+  orig: 173, 127
+  offset: 110, 27
+  index: -1
+png/gun1/baodian1/00012
+  rotate: false
+  xy: 1056, 125
+  size: 20, 25
+  orig: 173, 127
+  offset: 117, 60
+  index: -1
+png/gun1/baodian1/00011
+  rotate: false
+  xy: 1056, 125
+  size: 20, 25
+  orig: 173, 127
+  offset: 117, 60
+  index: -1
+png/gun1/zidan/00000
+  rotate: true
+  xy: 2, 110
+  size: 40, 243
+  orig: 85, 259
+  offset: 22, 13
+  index: -1
+png/gun1/zidan/00001
+  rotate: true
+  xy: 247, 111
+  size: 39, 225
+  orig: 85, 259
+  offset: 23, 30
+  index: -1
+png/gun1/zidan/00002
+  rotate: true
+  xy: 474, 113
+  size: 37, 205
+  orig: 85, 259
+  offset: 24, 50
+  index: -1
+png/gun1/zidan/00003
+  rotate: true
+  xy: 681, 114
+  size: 36, 189
+  orig: 85, 259
+  offset: 24, 65
+  index: -1
+png/gun1/zidan/00004
+  rotate: true
+  xy: 872, 116
+  size: 34, 182
+  orig: 85, 259
+  offset: 25, 72
+  index: -1

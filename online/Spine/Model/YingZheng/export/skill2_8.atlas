@@ -1,0 +1,20 @@
+
+skill2_8.png
+size: 188,96
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+fx_baoqiu_guangquan2
+  rotate: false
+  xy: 2, 2
+  size: 92, 92
+  orig: 92, 92
+  offset: 0, 0
+  index: -1
+fx_guangcib
+  rotate: false
+  xy: 96, 2
+  size: 88, 92
+  orig: 92, 92
+  offset: 2, 0
+  index: -1

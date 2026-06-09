@@ -1,0 +1,97 @@
+
+wakuang.png
+size: 256,524
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+baodian/00004
+  rotate: true
+  xy: 2, 414
+  size: 105, 148
+  orig: 156, 216
+  offset: 28, 37
+  index: -1
+baodian/00005
+  rotate: false
+  xy: 152, 294
+  size: 100, 119
+  orig: 156, 216
+  offset: 28, 67
+  index: -1
+baodian/00006
+  rotate: true
+  xy: 2, 309
+  size: 103, 121
+  orig: 156, 216
+  offset: 27, 69
+  index: -1
+baodian/00007
+  rotate: false
+  xy: 152, 415
+  size: 101, 104
+  orig: 156, 216
+  offset: 27, 79
+  index: -1
+baodian/00008
+  rotate: false
+  xy: 2, 95
+  size: 104, 104
+  orig: 156, 216
+  offset: 26, 80
+  index: -1
+baodian/00009
+  rotate: false
+  xy: 112, 189
+  size: 107, 103
+  orig: 156, 216
+  offset: 25, 82
+  index: -1
+baodian/00010
+  rotate: true
+  xy: 171, 90
+  size: 97, 82
+  orig: 156, 216
+  offset: 36, 84
+  index: -1
+baodian/00011
+  rotate: true
+  xy: 2, 2
+  size: 91, 83
+  orig: 156, 216
+  offset: 43, 86
+  index: -1
+baodian/00012
+  rotate: true
+  xy: 87, 4
+  size: 89, 82
+  orig: 156, 216
+  offset: 42, 88
+  index: -1
+baodian/00013
+  rotate: false
+  xy: 171, 14
+  size: 75, 74
+  orig: 156, 216
+  offset: 42, 90
+  index: -1
+baodian/00014
+  rotate: false
+  xy: 108, 126
+  size: 61, 61
+  orig: 156, 216
+  offset: 42, 105
+  index: -1
+baodian/00015
+  rotate: true
+  xy: 125, 409
+  size: 3, 22
+  orig: 156, 216
+  offset: 99, 135
+  index: -1
+hezuichu
+  rotate: true
+  xy: 2, 201
+  size: 106, 108
+  orig: 106, 114
+  offset: 0, 6
+  index: -1

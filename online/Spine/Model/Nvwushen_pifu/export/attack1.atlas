@@ -1,0 +1,27 @@
+
+attack1.png
+size: 296,184
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+effect/hrs0001
+  rotate: true
+  xy: 2, 2
+  size: 78, 208
+  orig: 158, 246
+  offset: 39, 12
+  index: -1
+effect/hrs0003
+  rotate: true
+  xy: 2, 82
+  size: 100, 218
+  orig: 158, 246
+  offset: 18, 14
+  index: -1
+effect/hrs0005
+  rotate: false
+  xy: 222, 4
+  size: 71, 178
+  orig: 158, 246
+  offset: 42, 50
+  index: -1

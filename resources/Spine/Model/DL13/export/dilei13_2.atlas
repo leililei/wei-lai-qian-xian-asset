@@ -1,0 +1,118 @@
+
+dilei13_2.png
+size: 1552,212
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+13/dilei_00000
+  rotate: false
+  xy: 709, 110
+  size: 234, 100
+  orig: 256, 146
+  offset: 11, 13
+  index: -1
+13/dilei_00001
+  rotate: false
+  xy: 203, 13
+  size: 234, 103
+  orig: 256, 146
+  offset: 11, 13
+  index: -1
+13/dilei_00002
+  rotate: false
+  xy: 1091, 1
+  size: 234, 107
+  orig: 256, 146
+  offset: 11, 9
+  index: -1
+13/dilei_00003
+  rotate: false
+  xy: 642, 2
+  size: 230, 106
+  orig: 256, 146
+  offset: 13, 10
+  index: -1
+13/dilei_00004
+  rotate: false
+  xy: 1327, 0
+  size: 222, 107
+  orig: 256, 146
+  offset: 17, 9
+  index: -1
+13/dilei_00005
+  rotate: false
+  xy: 874, 2
+  size: 215, 106
+  orig: 256, 146
+  offset: 18, 10
+  index: -1
+13/dilei_00006
+  rotate: false
+  xy: 439, 7
+  size: 201, 105
+  orig: 256, 146
+  offset: 22, 12
+  index: -1
+13/dilei_00007
+  rotate: false
+  xy: 0, 40
+  size: 201, 103
+  orig: 256, 146
+  offset: 22, 13
+  index: -1
+13/dilei_00008
+  rotate: false
+  xy: 1351, 109
+  size: 201, 101
+  orig: 256, 146
+  offset: 22, 14
+  index: -1
+13/dilei_00009
+  rotate: false
+  xy: 945, 110
+  size: 201, 100
+  orig: 256, 146
+  offset: 22, 15
+  index: -1
+13/dilei_00010
+  rotate: false
+  xy: 1148, 110
+  size: 201, 100
+  orig: 256, 146
+  offset: 22, 17
+  index: -1
+13/dilei_00011
+  rotate: false
+  xy: 511, 114
+  size: 196, 96
+  orig: 256, 146
+  offset: 24, 20
+  index: -1
+13/dilei_00012
+  rotate: false
+  xy: 325, 118
+  size: 184, 92
+  orig: 256, 146
+  offset: 30, 20
+  index: -1
+13/dilei_00013
+  rotate: false
+  xy: 210, 132
+  size: 113, 78
+  orig: 256, 146
+  offset: 65, 29
+  index: -1
+13/dilei_00014
+  rotate: false
+  xy: 100, 145
+  size: 108, 65
+  orig: 256, 146
+  offset: 68, 34
+  index: -1
+13/dilei_00015
+  rotate: false
+  xy: 0, 158
+  size: 98, 52
+  orig: 256, 146
+  offset: 73, 36
+  index: -1

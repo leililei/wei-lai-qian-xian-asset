@@ -1,0 +1,174 @@
+
+zhanche1.png
+size: 840,144
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+000
+  rotate: false
+  xy: 185, 6
+  size: 51, 30
+  orig: 51, 30
+  offset: 0, 0
+  index: -1
+0000
+  rotate: false
+  xy: 286, 44
+  size: 468, 98
+  orig: 474, 102
+  offset: 3, 2
+  index: -1
+001
+  rotate: true
+  xy: 146, 5
+  size: 31, 37
+  orig: 31, 37
+  offset: 0, 0
+  index: -1
+0010
+  rotate: true
+  xy: 26, 24
+  size: 11, 13
+  orig: 11, 13
+  offset: 0, 0
+  index: -1
+0011
+  rotate: false
+  xy: 2, 3
+  size: 71, 18
+  orig: 71, 18
+  offset: 0, 0
+  index: -1
+0012
+  rotate: false
+  xy: 78, 38
+  size: 206, 104
+  orig: 206, 104
+  offset: 0, 0
+  index: -1
+0013
+  rotate: false
+  xy: 75, 3
+  size: 69, 32
+  orig: 69, 32
+  offset: 0, 0
+  index: -1
+0014
+  rotate: true
+  xy: 606, 6
+  size: 36, 51
+  orig: 36, 51
+  offset: 0, 0
+  index: -1
+0015
+  rotate: false
+  xy: 349, 3
+  size: 170, 39
+  orig: 170, 39
+  offset: 0, 0
+  index: -1
+0016
+  rotate: true
+  xy: 756, 44
+  size: 49, 58
+  orig: 49, 58
+  offset: 0, 0
+  index: -1
+0017
+  rotate: true
+  xy: 26, 37
+  size: 105, 50
+  orig: 105, 50
+  offset: 0, 0
+  index: -1
+0018
+  rotate: false
+  xy: 299, 2
+  size: 48, 40
+  orig: 48, 40
+  offset: 0, 0
+  index: -1
+0019
+  rotate: false
+  xy: 521, 4
+  size: 83, 38
+  orig: 83, 38
+  offset: 0, 0
+  index: -1
+002
+  rotate: true
+  xy: 756, 95
+  size: 47, 62
+  orig: 47, 62
+  offset: 0, 0
+  index: -1
+0020
+  rotate: true
+  xy: 820, 126
+  size: 16, 17
+  orig: 16, 17
+  offset: 0, 0
+  index: -1
+0021
+  rotate: true
+  xy: 659, 6
+  size: 36, 49
+  orig: 36, 49
+  offset: 0, 0
+  index: -1
+0022
+  rotate: false
+  xy: 730, 17
+  size: 62, 25
+  orig: 62, 25
+  offset: 0, 0
+  index: -1
+003
+  rotate: true
+  xy: 710, 15
+  size: 27, 18
+  orig: 27, 18
+  offset: 0, 0
+  index: -1
+004
+  rotate: false
+  xy: 41, 27
+  size: 14, 8
+  orig: 14, 8
+  offset: 0, 0
+  index: -1
+005
+  rotate: false
+  xy: 766, 6
+  size: 69, 9
+  orig: 69, 9
+  offset: 0, 0
+  index: -1
+006
+  rotate: true
+  xy: 2, 23
+  size: 119, 22
+  orig: 119, 22
+  offset: 0, 0
+  index: -1
+007
+  rotate: false
+  xy: 710, 3
+  size: 54, 10
+  orig: 54, 10
+  offset: 0, 0
+  index: -1
+008
+  rotate: false
+  xy: 57, 27
+  size: 14, 8
+  orig: 14, 8
+  offset: 0, 0
+  index: -1
+009
+  rotate: false
+  xy: 238, 8
+  size: 59, 28
+  orig: 59, 28
+  offset: 0, 0
+  index: -1

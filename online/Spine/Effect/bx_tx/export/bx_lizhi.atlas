@@ -1,0 +1,90 @@
+
+bx_lizhi.png
+size: 80,224
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+img/lizhi/00000
+  rotate: false
+  xy: 2, 190
+  size: 44, 29
+  orig: 64, 50
+  offset: 7, 14
+  index: -1
+img/lizhi/00001
+  rotate: false
+  xy: 2, 2
+  size: 36, 32
+  orig: 64, 50
+  offset: 15, 8
+  index: -1
+img/lizhi/00002
+  rotate: true
+  xy: 43, 15
+  size: 37, 33
+  orig: 64, 50
+  offset: 14, 7
+  index: -1
+img/lizhi/00003
+  rotate: true
+  xy: 44, 54
+  size: 37, 34
+  orig: 64, 50
+  offset: 14, 6
+  index: -1
+img/lizhi/00004
+  rotate: false
+  xy: 2, 124
+  size: 41, 33
+  orig: 64, 50
+  offset: 14, 6
+  index: -1
+img/lizhi/00005
+  rotate: true
+  xy: 45, 93
+  size: 39, 33
+  orig: 64, 50
+  offset: 17, 6
+  index: -1
+img/lizhi/00006
+  rotate: true
+  xy: 48, 179
+  size: 40, 30
+  orig: 64, 50
+  offset: 16, 7
+  index: -1
+img/lizhi/00007
+  rotate: false
+  xy: 2, 36
+  size: 39, 28
+  orig: 64, 50
+  offset: 16, 9
+  index: -1
+img/lizhi/00008
+  rotate: true
+  xy: 47, 134
+  size: 43, 29
+  orig: 64, 50
+  offset: 12, 8
+  index: -1
+img/lizhi/00009
+  rotate: false
+  xy: 2, 66
+  size: 40, 26
+  orig: 64, 50
+  offset: 7, 16
+  index: -1
+img/lizhi/00010
+  rotate: false
+  xy: 2, 94
+  size: 40, 28
+  orig: 64, 50
+  offset: 7, 16
+  index: -1
+img/lizhi/00011
+  rotate: false
+  xy: 2, 159
+  size: 43, 29
+  orig: 64, 50
+  offset: 7, 15
+  index: -1

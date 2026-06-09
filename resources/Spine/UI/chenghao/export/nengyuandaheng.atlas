@@ -1,0 +1,76 @@
+
+nengyuandaheng.png
+size: 1104,212
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+nengyuandaheng/nengyuandaheng_00000
+  rotate: false
+  xy: 882, 3
+  size: 218, 101
+  orig: 275, 245
+  offset: 27, 74
+  index: -1
+nengyuandaheng/nengyuandaheng_00001
+  rotate: false
+  xy: 442, 105
+  size: 218, 103
+  orig: 275, 245
+  offset: 27, 72
+  index: -1
+nengyuandaheng/nengyuandaheng_00002
+  rotate: false
+  xy: 2, 104
+  size: 218, 104
+  orig: 275, 245
+  offset: 27, 71
+  index: -1
+nengyuandaheng/nengyuandaheng_00003
+  rotate: false
+  xy: 2, 2
+  size: 218, 100
+  orig: 275, 245
+  offset: 27, 75
+  index: -1
+nengyuandaheng/nengyuandaheng_00004
+  rotate: false
+  xy: 222, 2
+  size: 218, 100
+  orig: 275, 245
+  offset: 27, 75
+  index: -1
+nengyuandaheng/nengyuandaheng_00005
+  rotate: false
+  xy: 442, 2
+  size: 218, 101
+  orig: 275, 245
+  offset: 27, 74
+  index: -1
+nengyuandaheng/nengyuandaheng_00006
+  rotate: false
+  xy: 662, 105
+  size: 218, 103
+  orig: 275, 245
+  offset: 27, 72
+  index: -1
+nengyuandaheng/nengyuandaheng_00007
+  rotate: false
+  xy: 222, 104
+  size: 218, 104
+  orig: 275, 245
+  offset: 27, 71
+  index: -1
+nengyuandaheng/nengyuandaheng_00008
+  rotate: false
+  xy: 662, 2
+  size: 218, 101
+  orig: 275, 245
+  offset: 27, 74
+  index: -1
+nengyuandaheng/nengyuandaheng_00009
+  rotate: false
+  xy: 882, 106
+  size: 218, 102
+  orig: 275, 245
+  offset: 27, 73
+  index: -1

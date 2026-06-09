@@ -1,0 +1,90 @@
+
+skill2_5.png
+size: 348,140
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+fx_fireslash_a
+  rotate: false
+  xy: 2, 7
+  size: 102, 34
+  orig: 102, 34
+  offset: 0, 0
+  index: -1
+fx_fireslash_b
+  rotate: false
+  xy: 106, 26
+  size: 102, 34
+  orig: 102, 34
+  offset: 0, 0
+  index: -1
+fx_fireslash_c
+  rotate: false
+  xy: 152, 102
+  size: 102, 34
+  orig: 102, 34
+  offset: 0, 0
+  index: -1
+fx_fireslash_d
+  rotate: false
+  xy: 152, 66
+  size: 102, 34
+  orig: 102, 34
+  offset: 0, 0
+  index: -1
+fx_guanzhidmci_a1
+  rotate: false
+  xy: 256, 104
+  size: 80, 32
+  orig: 80, 32
+  offset: 0, 0
+  index: -1
+fx_guanzhidmci_a2
+  rotate: false
+  xy: 256, 70
+  size: 80, 32
+  orig: 80, 32
+  offset: 0, 0
+  index: -1
+fx_guanzhidmci_a3
+  rotate: false
+  xy: 263, 36
+  size: 80, 32
+  orig: 80, 32
+  offset: 0, 0
+  index: -1
+fx_guanzhidmci_a4
+  rotate: false
+  xy: 263, 2
+  size: 80, 32
+  orig: 80, 32
+  offset: 0, 0
+  index: -1
+fx_line
+  rotate: false
+  xy: 106, 6
+  size: 81, 18
+  orig: 81, 18
+  offset: 0, 0
+  index: -1
+fx_line1
+  rotate: false
+  xy: 81, 62
+  size: 69, 74
+  orig: 69, 74
+  offset: 0, 0
+  index: -1
+fx_shitoui
+  rotate: true
+  xy: 2, 43
+  size: 93, 77
+  orig: 93, 77
+  offset: 0, 0
+  index: -1
+fx_wl
+  rotate: false
+  xy: 210, 13
+  size: 51, 51
+  orig: 51, 51
+  offset: 0, 0
+  index: -1

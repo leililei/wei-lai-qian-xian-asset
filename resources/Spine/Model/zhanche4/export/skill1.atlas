@@ -1,0 +1,181 @@
+
+skill1.png
+size: 540,276
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+effect/bao01
+  rotate: true
+  xy: 444, 53
+  size: 71, 53
+  orig: 98, 98
+  offset: 22, 19
+  index: -1
+effect/bao02
+  rotate: true
+  xy: 430, 126
+  size: 85, 70
+  orig: 98, 98
+  offset: 13, 11
+  index: -1
+effect/bao03
+  rotate: false
+  xy: 42, 3
+  size: 93, 74
+  orig: 98, 98
+  offset: 5, 12
+  index: -1
+effect/bao04
+  rotate: true
+  xy: 228, 7
+  size: 72, 81
+  orig: 98, 98
+  offset: 13, 8
+  index: -1
+effect/bao05
+  rotate: true
+  xy: 444, 213
+  size: 61, 86
+  orig: 98, 98
+  offset: 20, 6
+  index: -1
+effect/bao06
+  rotate: true
+  xy: 499, 62
+  size: 31, 38
+  orig: 98, 98
+  offset: 39, 27
+  index: -1
+effect/dian
+  rotate: true
+  xy: 137, 4
+  size: 73, 72
+  orig: 98, 98
+  offset: 13, 15
+  index: -1
+effect/dian01
+  rotate: false
+  xy: 499, 30
+  size: 30, 30
+  orig: 46, 46
+  offset: 8, 8
+  index: -1
+effect/ditu
+  rotate: true
+  xy: 364, 126
+  size: 148, 64
+  orig: 152, 76
+  offset: 1, 4
+  index: -1
+effect/ditu01
+  rotate: true
+  xy: 385, 3
+  size: 121, 57
+  orig: 152, 76
+  offset: 15, 7
+  index: -1
+effect/guang
+  rotate: true
+  xy: 2, 2
+  size: 75, 38
+  orig: 98, 49
+  offset: 10, 6
+  index: -1
+effect/guang_01
+  rotate: true
+  xy: 502, 95
+  size: 116, 34
+  orig: 198, 61
+  offset: 78, 12
+  index: -1
+effect/guang_02
+  rotate: true
+  xy: 280, 107
+  size: 167, 55
+  orig: 198, 61
+  offset: 28, 0
+  index: -1
+effect/guang_03
+  rotate: true
+  xy: 59, 79
+  size: 195, 53
+  orig: 198, 61
+  offset: 0, 4
+  index: -1
+effect/guang_04
+  rotate: true
+  xy: 155, 80
+  size: 194, 40
+  orig: 198, 61
+  offset: 0, 9
+  index: -1
+effect/guang_05
+  rotate: true
+  xy: 114, 79
+  size: 195, 39
+  orig: 198, 61
+  offset: 0, 11
+  index: -1
+effect/guang_06
+  rotate: true
+  xy: 2, 79
+  size: 195, 55
+  orig: 198, 61
+  offset: 0, 2
+  index: -1
+effect/guang_07
+  rotate: true
+  xy: 197, 80
+  size: 194, 26
+  orig: 198, 61
+  offset: 0, 18
+  index: -1
+effect/guang_08
+  rotate: true
+  xy: 225, 81
+  size: 193, 26
+  orig: 198, 61
+  offset: 0, 17
+  index: -1
+effect/guang_09
+  rotate: true
+  xy: 253, 81
+  size: 193, 25
+  orig: 198, 61
+  offset: 0, 16
+  index: -1
+effect/guang_10
+  rotate: true
+  xy: 337, 124
+  size: 150, 25
+  orig: 198, 61
+  offset: 27, 16
+  index: -1
+effect/guang_11
+  rotate: true
+  xy: 358, 2
+  size: 120, 25
+  orig: 198, 61
+  offset: 57, 16
+  index: -1
+effect/guang_12
+  rotate: true
+  xy: 358, 2
+  size: 120, 25
+  orig: 198, 61
+  offset: 57, 16
+  index: -1
+effect/tiao
+  rotate: false
+  xy: 211, 2
+  size: 15, 76
+  orig: 15, 76
+  offset: 0, 0
+  index: -1
+effect/yuan
+  rotate: true
+  xy: 311, 12
+  size: 93, 45
+  orig: 98, 49
+  offset: 3, 1
+  index: -1

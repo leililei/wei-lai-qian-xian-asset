@@ -1,0 +1,76 @@
+
+jinguang.png
+size: 464,176
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+img_add/00004
+  rotate: true
+  xy: 2, 31
+  size: 143, 142
+  orig: 248, 214
+  offset: 50, 41
+  index: -1
+img_add/00005
+  rotate: false
+  xy: 146, 81
+  size: 93, 93
+  orig: 248, 214
+  offset: 74, 68
+  index: -1
+img_add/00006
+  rotate: false
+  xy: 241, 93
+  size: 81, 81
+  orig: 248, 214
+  offset: 80, 74
+  index: -1
+img_add/00007
+  rotate: true
+  xy: 222, 4
+  size: 75, 72
+  orig: 248, 214
+  offset: 84, 77
+  index: -1
+img_add/00008
+  rotate: true
+  xy: 146, 2
+  size: 77, 74
+  orig: 248, 214
+  offset: 83, 76
+  index: -1
+img_add/00009
+  rotate: false
+  xy: 296, 11
+  size: 80, 80
+  orig: 248, 214
+  offset: 81, 73
+  index: -1
+img_add/00010
+  rotate: false
+  xy: 324, 94
+  size: 79, 80
+  orig: 248, 214
+  offset: 80, 73
+  index: -1
+img_add/00011
+  rotate: false
+  xy: 405, 57
+  size: 56, 61
+  orig: 248, 214
+  offset: 91, 86
+  index: -1
+img_add/00012
+  rotate: true
+  xy: 405, 120
+  size: 54, 57
+  orig: 248, 214
+  offset: 92, 88
+  index: -1
+img_add/00013
+  rotate: true
+  xy: 378, 4
+  size: 51, 55
+  orig: 248, 214
+  offset: 94, 90
+  index: -1

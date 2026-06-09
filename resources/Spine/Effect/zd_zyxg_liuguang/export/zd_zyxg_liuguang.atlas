@@ -1,0 +1,118 @@
+
+zd_zyxg_liuguang.png
+size: 416,100
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+effect/gg_zhenying_s5
+  rotate: true
+  xy: 210, 12
+  size: 36, 40
+  orig: 36, 40
+  offset: 0, 0
+  index: -1
+effect/liudong/00000
+  rotate: false
+  xy: 211, 50
+  size: 48, 48
+  orig: 72, 68
+  offset: 9, 6
+  index: -1
+effect/liudong/00001
+  rotate: true
+  xy: 312, 3
+  size: 46, 49
+  orig: 72, 68
+  offset: 9, 6
+  index: -1
+effect/liudong/00002
+  rotate: true
+  xy: 2, 2
+  size: 45, 50
+  orig: 72, 68
+  offset: 9, 6
+  index: -1
+effect/liudong/00003
+  rotate: true
+  xy: 108, 3
+  size: 45, 49
+  orig: 72, 68
+  offset: 10, 7
+  index: -1
+effect/liudong/00004
+  rotate: true
+  xy: 159, 4
+  size: 44, 49
+  orig: 72, 68
+  offset: 12, 6
+  index: -1
+effect/liudong/00005
+  rotate: true
+  xy: 363, 2
+  size: 44, 51
+  orig: 72, 68
+  offset: 13, 4
+  index: -1
+effect/liudong/00006
+  rotate: true
+  xy: 55, 3
+  size: 45, 51
+  orig: 72, 68
+  offset: 13, 3
+  index: -1
+effect/liudong/00007
+  rotate: false
+  xy: 367, 48
+  size: 47, 50
+  orig: 72, 68
+  offset: 12, 3
+  index: -1
+effect/liudong/00008
+  rotate: true
+  xy: 261, 2
+  size: 47, 49
+  orig: 72, 68
+  offset: 12, 3
+  index: -1
+effect/liudong/00009
+  rotate: false
+  xy: 160, 50
+  size: 49, 48
+  orig: 72, 68
+  offset: 11, 3
+  index: -1
+effect/liudong/00010
+  rotate: false
+  xy: 2, 49
+  size: 51, 49
+  orig: 72, 68
+  offset: 10, 3
+  index: -1
+effect/liudong/00011
+  rotate: false
+  xy: 55, 50
+  size: 51, 48
+  orig: 72, 68
+  offset: 10, 4
+  index: -1
+effect/liudong/00012
+  rotate: false
+  xy: 261, 51
+  size: 51, 47
+  orig: 72, 68
+  offset: 9, 5
+  index: -1
+effect/liudong/00013
+  rotate: false
+  xy: 314, 51
+  size: 51, 47
+  orig: 72, 68
+  offset: 9, 6
+  index: -1
+effect/liudong/00014
+  rotate: false
+  xy: 108, 50
+  size: 50, 48
+  orig: 72, 68
+  offset: 9, 6
+  index: -1

@@ -1,0 +1,139 @@
+
+skill1_7.png
+size: 456,216
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+TX/dian1_1
+  rotate: true
+  xy: 421, 179
+  size: 34, 33
+  orig: 34, 33
+  offset: 0, 0
+  index: -1
+TX/dian1_2
+  rotate: false
+  xy: 314, 66
+  size: 40, 40
+  orig: 40, 40
+  offset: 0, 0
+  index: -1
+TX/dian1_3
+  rotate: true
+  xy: 273, 64
+  size: 42, 39
+  orig: 42, 39
+  offset: 0, 0
+  index: -1
+TX/dian1_4
+  rotate: false
+  xy: 356, 66
+  size: 39, 40
+  orig: 39, 40
+  offset: 0, 0
+  index: -1
+TX/dian1_5
+  rotate: false
+  xy: 380, 127
+  size: 38, 38
+  orig: 38, 38
+  offset: 0, 0
+  index: -1
+TX/dian1_6
+  rotate: true
+  xy: 144, 2
+  size: 35, 39
+  orig: 35, 39
+  offset: 0, 0
+  index: -1
+TX/dian1_7
+  rotate: false
+  xy: 397, 87
+  size: 35, 38
+  orig: 35, 38
+  offset: 0, 0
+  index: -1
+TX/dian1_8
+  rotate: false
+  xy: 418, 51
+  size: 26, 34
+  orig: 26, 34
+  offset: 0, 0
+  index: -1
+TX/guangyun1
+  rotate: false
+  xy: 420, 131
+  size: 34, 34
+  orig: 34, 34
+  offset: 0, 0
+  index: -1
+TX/leiming_0001
+  rotate: true
+  xy: 300, 10
+  size: 52, 28
+  orig: 52, 28
+  offset: 0, 0
+  index: -1
+TX/leiming_0002
+  rotate: false
+  xy: 221, 9
+  size: 77, 52
+  orig: 77, 52
+  offset: 0, 0
+  index: -1
+TX/leiming_0003
+  rotate: false
+  xy: 380, 167
+  size: 39, 46
+  orig: 39, 46
+  offset: 0, 0
+  index: -1
+TX/leiming_0004
+  rotate: true
+  xy: 369, 14
+  size: 50, 47
+  orig: 50, 47
+  offset: 0, 0
+  index: -1
+TX/leiming_0005
+  rotate: true
+  xy: 330, 2
+  size: 62, 37
+  orig: 62, 37
+  offset: 0, 0
+  index: -1
+TX/leiming_0006
+  rotate: true
+  xy: 185, 2
+  size: 59, 34
+  orig: 59, 34
+  offset: 0, 0
+  index: -1
+TX/sg
+  rotate: false
+  xy: 273, 108
+  size: 105, 105
+  orig: 105, 105
+  offset: 0, 0
+  index: -1
+TX/smoke_18_00003
+  rotate: false
+  xy: 2, 2
+  size: 140, 35
+  orig: 170, 62
+  offset: 13, 9
+  index: -1
+TX/sparks_06_00002
+  rotate: true
+  xy: 177, 63
+  size: 150, 94
+  orig: 150, 94
+  offset: 0, 0
+  index: -1
+TX/vzs_sk2_bz0005
+  rotate: false
+  xy: 2, 39
+  size: 173, 174
+  orig: 173, 174
+  offset: 0, 0
+  index: -1

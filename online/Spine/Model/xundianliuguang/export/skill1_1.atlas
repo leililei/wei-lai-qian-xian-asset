@@ -1,0 +1,41 @@
+
+skill1_1.png
+size: 1176,264
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+effect/skill1/zidanmingzhongadd/sj020000
+  rotate: true
+  xy: 1013, 55
+  size: 204, 160
+  orig: 410, 410
+  offset: 102, 126
+  index: -1
+effect/skill1/zidanmingzhongadd/sj020006
+  rotate: false
+  xy: 275, 9
+  size: 266, 250
+  orig: 410, 410
+  offset: 73, 82
+  index: -1
+effect/skill1/zidanmingzhongadd/sj020007
+  rotate: false
+  xy: 2, 2
+  size: 271, 257
+  orig: 410, 410
+  offset: 74, 82
+  index: -1
+effect/skill1/zidanmingzhongadd/sj020008
+  rotate: false
+  xy: 543, 18
+  size: 273, 241
+  orig: 410, 410
+  offset: 78, 87
+  index: -1
+effect/skill1/zidanmingzhongadd/sj020014
+  rotate: true
+  xy: 818, 29
+  size: 230, 193
+  orig: 410, 410
+  offset: 91, 122
+  index: -1

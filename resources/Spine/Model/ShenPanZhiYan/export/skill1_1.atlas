@@ -1,0 +1,20 @@
+
+skill1_1.png
+size: 688,336
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+skill1_effect/00006
+  rotate: false
+  xy: 2, 138
+  size: 683, 193
+  orig: 800, 240
+  offset: 30, 19
+  index: -1
+skill1_effect/ground_effect2/suoxiao/00007
+  rotate: false
+  xy: 2, 2
+  size: 633, 134
+  orig: 1200, 165
+  offset: 525, 15
+  index: -1

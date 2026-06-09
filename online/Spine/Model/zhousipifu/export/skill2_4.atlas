@@ -1,0 +1,48 @@
+
+skill2_4.png
+size: 332,180
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+effect/TX_S1_szgh_0052
+  rotate: false
+  xy: 129, 12
+  size: 138, 111
+  orig: 138, 111
+  offset: 0, 0
+  index: -1
+effect/TX_sgq2_0000
+  rotate: false
+  xy: 269, 2
+  size: 59, 59
+  orig: 59, 59
+  offset: 0, 0
+  index: -1
+effect/guangqiu_gaoliang
+  rotate: false
+  xy: 269, 63
+  size: 60, 60
+  orig: 60, 60
+  offset: 0, 0
+  index: -1
+effect/lei
+  rotate: false
+  xy: 2, 15
+  size: 87, 162
+  orig: 87, 162
+  offset: 0, 0
+  index: -1
+effect/lei2
+  rotate: false
+  xy: 91, 15
+  size: 36, 162
+  orig: 36, 162
+  offset: 0, 0
+  index: -1
+effect/leid_1
+  rotate: true
+  xy: 129, 125
+  size: 52, 190
+  orig: 52, 190
+  offset: 0, 0
+  index: -1

@@ -1,0 +1,118 @@
+
+yiliao.png
+size: 1576,108
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+img/00000
+  rotate: true
+  xy: 1196, 9
+  size: 96, 93
+  orig: 138, 150
+  offset: 20, 15
+  index: -1
+img/00001
+  rotate: false
+  xy: 1002, 9
+  size: 96, 96
+  orig: 138, 150
+  offset: 20, 13
+  index: -1
+img/00002
+  rotate: false
+  xy: 615, 6
+  size: 96, 99
+  orig: 138, 150
+  offset: 20, 11
+  index: -1
+img/00003
+  rotate: false
+  xy: 421, 4
+  size: 96, 101
+  orig: 138, 150
+  offset: 19, 10
+  index: -1
+img/00004
+  rotate: false
+  xy: 129, 2
+  size: 96, 103
+  orig: 138, 150
+  offset: 20, 9
+  index: -1
+img/00005
+  rotate: false
+  xy: 227, 2
+  size: 95, 103
+  orig: 138, 150
+  offset: 21, 9
+  index: -1
+img/00006
+  rotate: false
+  xy: 519, 2
+  size: 94, 103
+  orig: 138, 150
+  offset: 21, 9
+  index: -1
+img/00007
+  rotate: false
+  xy: 324, 2
+  size: 95, 103
+  orig: 138, 150
+  offset: 21, 9
+  index: -1
+img/00008
+  rotate: false
+  xy: 810, 4
+  size: 94, 101
+  orig: 138, 150
+  offset: 21, 10
+  index: -1
+img/00009
+  rotate: false
+  xy: 713, 5
+  size: 95, 100
+  orig: 138, 150
+  offset: 21, 11
+  index: -1
+img/00010
+  rotate: false
+  xy: 906, 6
+  size: 94, 99
+  orig: 138, 150
+  offset: 21, 12
+  index: -1
+img/00011
+  rotate: true
+  xy: 1100, 10
+  size: 95, 94
+  orig: 138, 150
+  offset: 21, 14
+  index: -1
+img/00012
+  rotate: true
+  xy: 1385, 9
+  size: 96, 92
+  orig: 138, 150
+  offset: 21, 16
+  index: -1
+img/00013
+  rotate: true
+  xy: 1479, 9
+  size: 96, 92
+  orig: 138, 150
+  offset: 21, 16
+  index: -1
+img/00014
+  rotate: true
+  xy: 1291, 9
+  size: 96, 92
+  orig: 138, 150
+  offset: 21, 16
+  index: -1
+yuansu/a3
+  rotate: false
+  xy: 2, 2
+  size: 125, 103
+  orig: 256, 256
+  offset: 82, 102
+  index: -1

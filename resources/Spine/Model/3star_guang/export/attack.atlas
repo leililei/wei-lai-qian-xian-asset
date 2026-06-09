@@ -1,0 +1,237 @@
+
+attack.png
+size: 1968,840
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+0000
+  rotate: false
+  xy: 846, 329
+  size: 72, 33
+  orig: 76, 34
+  offset: 2, 1
+  index: -1
+attack/00000
+  rotate: false
+  xy: 1459, 368
+  size: 97, 175
+  orig: 800, 800
+  offset: 335, 250
+  index: -1
+attack/00003
+  rotate: true
+  xy: 1782, 280
+  size: 97, 182
+  orig: 800, 800
+  offset: 327, 250
+  index: -1
+attack/00005
+  rotate: false
+  xy: 1540, 171
+  size: 113, 195
+  orig: 800, 800
+  offset: 327, 249
+  index: -1
+attack/00008
+  rotate: true
+  xy: 1496, 3
+  size: 156, 168
+  orig: 800, 800
+  offset: 320, 252
+  index: -1
+attack/00011
+  rotate: false
+  xy: 1790, 24
+  size: 133, 133
+  orig: 800, 800
+  offset: 345, 251
+  index: -1
+attack/00014
+  rotate: true
+  xy: 1790, 159
+  size: 119, 136
+  orig: 800, 800
+  offset: 356, 248
+  index: -1
+attack/00016
+  rotate: false
+  xy: 1558, 373
+  size: 110, 170
+  orig: 800, 800
+  offset: 397, 249
+  index: -1
+attack/00018
+  rotate: false
+  xy: 1655, 184
+  size: 125, 187
+  orig: 800, 800
+  offset: 368, 249
+  index: -1
+attack/00020
+  rotate: false
+  xy: 1108, 364
+  size: 122, 146
+  orig: 800, 800
+  offset: 374, 251
+  index: -1
+attack/00023
+  rotate: false
+  xy: 1232, 364
+  size: 122, 146
+  orig: 800, 800
+  offset: 374, 251
+  index: -1
+attack/00026
+  rotate: false
+  xy: 1666, 32
+  size: 122, 150
+  orig: 800, 800
+  offset: 374, 251
+  index: -1
+attack/00029
+  rotate: false
+  xy: 1372, 2
+  size: 122, 157
+  orig: 800, 800
+  offset: 374, 250
+  index: -1
+attack/00032
+  rotate: true
+  xy: 1792, 484
+  size: 120, 160
+  orig: 800, 800
+  offset: 374, 250
+  index: -1
+attack/00035
+  rotate: false
+  xy: 1670, 379
+  size: 120, 164
+  orig: 800, 800
+  offset: 372, 249
+  index: -1
+attack/00038
+  rotate: true
+  xy: 1792, 606
+  size: 126, 167
+  orig: 800, 800
+  offset: 354, 250
+  index: -1
+attack/00041
+  rotate: true
+  xy: 1792, 734
+  size: 104, 169
+  orig: 800, 800
+  offset: 349, 252
+  index: -1
+attack/00044
+  rotate: true
+  xy: 1529, 545
+  size: 102, 186
+  orig: 800, 800
+  offset: 339, 250
+  index: -1
+attack/00047
+  rotate: false
+  xy: 1529, 649
+  size: 104, 189
+  orig: 800, 800
+  offset: 332, 249
+  index: -1
+attack/00050
+  rotate: false
+  xy: 1356, 364
+  size: 101, 179
+  orig: 800, 800
+  offset: 331, 250
+  index: -1
+attack_effect/attack_burst_nor/00000
+  rotate: true
+  xy: 1635, 650
+  size: 188, 155
+  orig: 346, 254
+  offset: 53, 40
+  index: -1
+attack_effect/attack_burst_nor/00001
+  rotate: true
+  xy: 654, 14
+  size: 309, 212
+  orig: 346, 254
+  offset: 16, 10
+  index: -1
+attack_effect/attack_burst_nor/00002
+  rotate: true
+  xy: 1108, 512
+  size: 326, 211
+  orig: 346, 254
+  offset: 20, 12
+  index: -1
+attack_effect/attack_burst_nor/00003
+  rotate: true
+  xy: 2, 5
+  size: 313, 213
+  orig: 346, 254
+  offset: 26, 13
+  index: -1
+attack_effect/attack_burst_nor/00004
+  rotate: true
+  xy: 1164, 57
+  size: 305, 206
+  orig: 346, 254
+  offset: 34, 18
+  index: -1
+attack_effect/attack_burst_nor/00005
+  rotate: true
+  xy: 1321, 545
+  size: 293, 206
+  orig: 346, 254
+  offset: 43, 17
+  index: -1
+attack_effect/attack_guiji/00000
+  rotate: true
+  xy: 217, 6
+  size: 312, 435
+  orig: 541, 474
+  offset: 13, 25
+  index: -1
+attack_effect/attack_guiji/00001
+  rotate: true
+  xy: 2, 320
+  size: 518, 445
+  orig: 541, 474
+  offset: 13, 19
+  index: -1
+attack_effect/attack_guiji/00002
+  rotate: true
+  xy: 449, 325
+  size: 513, 395
+  orig: 541, 474
+  offset: 16, 69
+  index: -1
+attack_effect/attack_guiji/00003
+  rotate: true
+  xy: 846, 364
+  size: 474, 260
+  orig: 541, 474
+  offset: 53, 200
+  index: -1
+attack_effect/attack_guiji/00004
+  rotate: true
+  xy: 920, 14
+  size: 348, 242
+  orig: 541, 474
+  offset: 177, 204
+  index: -1
+attack_effect/attack_guiji/00005
+  rotate: false
+  xy: 1372, 161
+  size: 166, 201
+  orig: 541, 474
+  offset: 357, 206
+  index: -1
+attack_effect/attack_guiji/00006
+  rotate: true
+  xy: 1164, 2
+  size: 53, 131
+  orig: 541, 474
+  offset: 441, 215
+  index: -1

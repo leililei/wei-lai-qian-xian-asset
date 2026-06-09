@@ -1,0 +1,181 @@
+
+buff_chenmo.png
+size: 468,96
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+idle/00011
+  rotate: false
+  xy: 108, 56
+  size: 49, 38
+  orig: 54, 44
+  offset: 2, 1
+  index: -1
+idle/00012
+  rotate: false
+  xy: 159, 56
+  size: 49, 38
+  orig: 54, 44
+  offset: 2, 1
+  index: -1
+idle/00013
+  rotate: false
+  xy: 210, 56
+  size: 49, 38
+  orig: 54, 44
+  offset: 2, 1
+  index: -1
+idle/00014
+  rotate: true
+  xy: 261, 45
+  size: 49, 38
+  orig: 54, 44
+  offset: 2, 1
+  index: -1
+idle/00015
+  rotate: true
+  xy: 57, 5
+  size: 49, 38
+  orig: 54, 44
+  offset: 2, 1
+  index: -1
+idle/00016
+  rotate: true
+  xy: 2, 2
+  size: 49, 38
+  orig: 54, 44
+  offset: 2, 1
+  index: -1
+idle/00017
+  rotate: true
+  xy: 97, 5
+  size: 49, 38
+  orig: 54, 44
+  offset: 2, 1
+  index: -1
+idle/00018
+  rotate: true
+  xy: 137, 5
+  size: 49, 38
+  orig: 54, 44
+  offset: 2, 1
+  index: -1
+idle/00019
+  rotate: true
+  xy: 177, 5
+  size: 49, 38
+  orig: 54, 44
+  offset: 2, 1
+  index: -1
+idle/00020
+  rotate: true
+  xy: 217, 5
+  size: 49, 38
+  orig: 54, 44
+  offset: 2, 1
+  index: -1
+idle/00021
+  rotate: false
+  xy: 257, 5
+  size: 49, 38
+  orig: 54, 44
+  offset: 2, 1
+  index: -1
+idle/00022
+  rotate: false
+  xy: 301, 56
+  size: 49, 38
+  orig: 54, 44
+  offset: 2, 1
+  index: -1
+idle/00023
+  rotate: true
+  xy: 308, 5
+  size: 49, 38
+  orig: 54, 44
+  offset: 2, 1
+  index: -1
+in/00000
+  rotate: true
+  xy: 42, 35
+  size: 16, 13
+  orig: 54, 44
+  offset: 14, 2
+  index: -1
+in/00001
+  rotate: false
+  xy: 2, 53
+  size: 53, 41
+  orig: 54, 44
+  offset: 0, 1
+  index: -1
+in/00002
+  rotate: true
+  xy: 348, 5
+  size: 49, 38
+  orig: 54, 44
+  offset: 2, 1
+  index: -1
+in/00003
+  rotate: true
+  xy: 348, 5
+  size: 49, 38
+  orig: 54, 44
+  offset: 2, 1
+  index: -1
+in/00004
+  rotate: false
+  xy: 352, 56
+  size: 49, 38
+  orig: 54, 44
+  offset: 2, 1
+  index: -1
+in/00005
+  rotate: false
+  xy: 352, 56
+  size: 49, 38
+  orig: 54, 44
+  offset: 2, 1
+  index: -1
+in/00006
+  rotate: true
+  xy: 388, 5
+  size: 49, 38
+  orig: 54, 44
+  offset: 2, 1
+  index: -1
+in/00007
+  rotate: false
+  xy: 403, 56
+  size: 49, 38
+  orig: 54, 44
+  offset: 2, 1
+  index: -1
+in/00008
+  rotate: true
+  xy: 428, 5
+  size: 49, 38
+  orig: 54, 44
+  offset: 2, 1
+  index: -1
+in/00009
+  rotate: true
+  xy: 428, 5
+  size: 49, 38
+  orig: 54, 44
+  offset: 2, 1
+  index: -1
+in/00010
+  rotate: false
+  xy: 57, 56
+  size: 49, 38
+  orig: 54, 44
+  offset: 2, 1
+  index: -1
+idle/00024
+  rotate: false
+  xy: 57, 56
+  size: 49, 38
+  orig: 54, 44
+  offset: 2, 1
+  index: -1

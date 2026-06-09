@@ -1,0 +1,160 @@
+
+skill1_2.png
+size: 1812,336
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+effect/skill2/yanwunor/shifa_00005
+  rotate: true
+  xy: 1687, 159
+  size: 175, 122
+  orig: 494, 337
+  offset: 166, 90
+  index: -1
+effect/skill2/yanwunor/shifa_00006
+  rotate: true
+  xy: 1558, 158
+  size: 176, 127
+  orig: 494, 337
+  offset: 166, 89
+  index: -1
+effect/skill2/yanwunor/shifa_00007
+  rotate: false
+  xy: 1497, 18
+  size: 177, 130
+  orig: 494, 337
+  offset: 165, 89
+  index: -1
+effect/skill2/yanwunor/shifa_00008
+  rotate: false
+  xy: 554, 6
+  size: 180, 133
+  orig: 494, 337
+  offset: 162, 89
+  index: -1
+effect/skill2/yanwunor/shifa_00009
+  rotate: false
+  xy: 371, 5
+  size: 181, 134
+  orig: 494, 337
+  offset: 160, 90
+  index: -1
+effect/skill2/yanwunor/shifa_00010
+  rotate: false
+  xy: 187, 3
+  size: 182, 136
+  orig: 494, 337
+  offset: 158, 91
+  index: -1
+effect/skill2/yanwunor/shifa_00011
+  rotate: false
+  xy: 2, 2
+  size: 183, 137
+  orig: 494, 337
+  offset: 156, 91
+  index: -1
+effect/skill2/yanwunor/shifa_00012
+  rotate: false
+  xy: 1310, 8
+  size: 185, 138
+  orig: 494, 337
+  offset: 155, 92
+  index: -1
+effect/skill2/yanwunor/shifa_00013
+  rotate: false
+  xy: 736, 2
+  size: 189, 138
+  orig: 494, 337
+  offset: 153, 93
+  index: -1
+effect/skill2/yanwunor/shifa_00014
+  rotate: false
+  xy: 927, 2
+  size: 190, 139
+  orig: 494, 337
+  offset: 153, 94
+  index: -1
+effect/skill2/yanwunor/shifa_00015
+  rotate: true
+  xy: 852, 143
+  size: 191, 140
+  orig: 494, 337
+  offset: 152, 94
+  index: -1
+effect/skill2/yanwunor/shifa_00016
+  rotate: true
+  xy: 428, 141
+  size: 193, 139
+  orig: 494, 337
+  offset: 151, 95
+  index: -1
+effect/skill2/yanwunor/shifa_00017
+  rotate: true
+  xy: 2, 141
+  size: 193, 140
+  orig: 494, 337
+  offset: 151, 95
+  index: -1
+effect/skill2/yanwunor/shifa_00018
+  rotate: true
+  xy: 144, 141
+  size: 193, 140
+  orig: 494, 337
+  offset: 151, 95
+  index: -1
+effect/skill2/yanwunor/shifa_00019
+  rotate: true
+  xy: 569, 141
+  size: 193, 139
+  orig: 494, 337
+  offset: 152, 96
+  index: -1
+effect/skill2/yanwunor/shifa_00020
+  rotate: true
+  xy: 286, 141
+  size: 193, 140
+  orig: 494, 337
+  offset: 152, 96
+  index: -1
+effect/skill2/yanwunor/shifa_00021
+  rotate: true
+  xy: 710, 142
+  size: 192, 140
+  orig: 494, 337
+  offset: 153, 96
+  index: -1
+effect/skill2/yanwunor/shifa_00022
+  rotate: true
+  xy: 994, 143
+  size: 191, 140
+  orig: 494, 337
+  offset: 154, 96
+  index: -1
+effect/skill2/yanwunor/shifa_00023
+  rotate: false
+  xy: 1119, 2
+  size: 189, 139
+  orig: 494, 337
+  offset: 155, 97
+  index: -1
+effect/skill2/yanwunor/shifa_00024
+  rotate: true
+  xy: 1136, 146
+  size: 188, 139
+  orig: 494, 337
+  offset: 156, 97
+  index: -1
+effect/skill2/yanwunor/shifa_00025
+  rotate: true
+  xy: 1277, 148
+  size: 186, 139
+  orig: 494, 337
+  offset: 157, 97
+  index: -1
+effect/skill2/yanwunor/shifa_00026
+  rotate: true
+  xy: 1418, 150
+  size: 184, 138
+  orig: 494, 337
+  offset: 159, 98
+  index: -1

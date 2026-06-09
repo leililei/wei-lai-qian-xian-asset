@@ -1,0 +1,13 @@
+
+skill1_heimu.png
+size: 56,56
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+tex_5
+  rotate: false
+  xy: 2, 2
+  size: 50, 50
+  orig: 50, 50
+  offset: 0, 0
+  index: -1

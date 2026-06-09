@@ -1,0 +1,41 @@
+
+skill2_1.png
+size: 352,208
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+effect/dimian
+  rotate: true
+  xy: 2, 9
+  size: 5, 228
+  orig: 5, 228
+  offset: 0, 0
+  index: -1
+effect/dimian01
+  rotate: true
+  xy: 2, 2
+  size: 5, 228
+  orig: 5, 228
+  offset: 0, 0
+  index: -1
+effect/guang
+  rotate: false
+  xy: 232, 14
+  size: 90, 90
+  orig: 98, 98
+  offset: 3, 4
+  index: -1
+effect/liudong
+  rotate: false
+  xy: 2, 16
+  size: 194, 189
+  orig: 194, 194
+  offset: 0, 1
+  index: -1
+effect/yun
+  rotate: false
+  xy: 198, 106
+  size: 152, 99
+  orig: 152, 152
+  offset: 0, 39
+  index: -1

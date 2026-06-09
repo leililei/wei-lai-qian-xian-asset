@@ -1,0 +1,111 @@
+
+zhanli.png
+size: 900,404
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+zhanli/00000
+  rotate: false
+  xy: 2, 79
+  size: 296, 79
+  orig: 308, 80
+  offset: 3, 0
+  index: -1
+zhanli/00001
+  rotate: false
+  xy: 2, 241
+  size: 297, 79
+  orig: 308, 80
+  offset: 3, 0
+  index: -1
+zhanli/00002
+  rotate: false
+  xy: 301, 323
+  size: 297, 79
+  orig: 308, 80
+  offset: 3, 0
+  index: -1
+zhanli/00003
+  rotate: false
+  xy: 2, 160
+  size: 297, 79
+  orig: 308, 80
+  offset: 3, 0
+  index: -1
+zhanli/00004
+  rotate: false
+  xy: 301, 242
+  size: 297, 79
+  orig: 308, 80
+  offset: 3, 0
+  index: -1
+zhanli/00005
+  rotate: false
+  xy: 600, 323
+  size: 297, 79
+  orig: 308, 80
+  offset: 3, 0
+  index: -1
+zhanli/00006
+  rotate: false
+  xy: 301, 84
+  size: 296, 76
+  orig: 308, 80
+  offset: 4, 0
+  index: -1
+zhanli/00007
+  rotate: false
+  xy: 600, 243
+  size: 296, 78
+  orig: 308, 80
+  offset: 4, 0
+  index: -1
+zhanli/00008
+  rotate: false
+  xy: 2, 322
+  size: 297, 80
+  orig: 308, 80
+  offset: 3, 0
+  index: -1
+zhanli/00009
+  rotate: false
+  xy: 301, 162
+  size: 297, 78
+  orig: 308, 80
+  offset: 3, 0
+  index: -1
+zhanli/00010
+  rotate: false
+  xy: 600, 86
+  size: 296, 76
+  orig: 308, 80
+  offset: 3, 0
+  index: -1
+zhanli/00011
+  rotate: false
+  xy: 600, 164
+  size: 296, 77
+  orig: 308, 80
+  offset: 3, 0
+  index: -1
+zhanli/00012
+  rotate: false
+  xy: 2, 3
+  size: 295, 74
+  orig: 308, 80
+  offset: 3, 0
+  index: -1
+zhanli/00013
+  rotate: false
+  xy: 300, 2
+  size: 294, 80
+  orig: 308, 80
+  offset: 3, 0
+  index: -1
+zhanli/00014
+  rotate: false
+  xy: 599, 6
+  size: 294, 78
+  orig: 308, 80
+  offset: 3, 0
+  index: -1

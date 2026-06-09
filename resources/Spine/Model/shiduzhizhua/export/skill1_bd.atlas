@@ -1,0 +1,111 @@
+
+skill1_bd.png
+size: 1168,544
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+effect/skill1/baodiannor/00
+  rotate: false
+  xy: 941, 431
+  size: 110, 110
+  orig: 288, 288
+  offset: 89, 89
+  index: -1
+effect/skill1/baodiannor/01
+  rotate: true
+  xy: 931, 176
+  size: 140, 136
+  orig: 288, 288
+  offset: 76, 76
+  index: -1
+effect/skill1/baodiannor/02
+  rotate: true
+  xy: 931, 59
+  size: 115, 110
+  orig: 288, 288
+  offset: 101, 89
+  index: -1
+effect/skill1/baodiannor/03
+  rotate: true
+  xy: 1043, 57
+  size: 117, 104
+  orig: 288, 288
+  offset: 99, 92
+  index: -1
+effect/skill1/baodiannor/04
+  rotate: false
+  xy: 941, 328
+  size: 113, 101
+  orig: 288, 288
+  offset: 103, 93
+  index: -1
+effect/skill1/baodiannor/05
+  rotate: true
+  xy: 1056, 334
+  size: 109, 98
+  orig: 288, 288
+  offset: 107, 95
+  index: -1
+effect/skill1/baodiannor/06
+  rotate: false
+  xy: 1053, 445
+  size: 113, 96
+  orig: 288, 288
+  offset: 103, 97
+  index: -1
+effect/skill1/lastnor/00
+  rotate: true
+  xy: 720, 318
+  size: 223, 219
+  orig: 578, 565
+  offset: 183, 173
+  index: -1
+effect/skill1/lastnor/01
+  rotate: false
+  xy: 2, 2
+  size: 263, 264
+  orig: 578, 565
+  offset: 162, 151
+  index: -1
+effect/skill1/lastnor/02
+  rotate: false
+  xy: 2, 268
+  size: 273, 273
+  orig: 578, 565
+  offset: 157, 146
+  index: -1
+effect/skill1/lastnor/03
+  rotate: false
+  xy: 267, 23
+  size: 224, 243
+  orig: 578, 565
+  offset: 204, 162
+  index: -1
+effect/skill1/lastnor/04
+  rotate: false
+  xy: 277, 300
+  size: 223, 241
+  orig: 578, 565
+  offset: 210, 166
+  index: -1
+effect/skill1/lastnor/05
+  rotate: false
+  xy: 493, 60
+  size: 218, 238
+  orig: 578, 565
+  offset: 215, 169
+  index: -1
+effect/skill1/lastnor/06
+  rotate: false
+  xy: 502, 310
+  size: 216, 231
+  orig: 578, 565
+  offset: 217, 172
+  index: -1
+effect/skill1/lastnor/07
+  rotate: false
+  xy: 713, 80
+  size: 216, 228
+  orig: 578, 565
+  offset: 217, 175
+  index: -1

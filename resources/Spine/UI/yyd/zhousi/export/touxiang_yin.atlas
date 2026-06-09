@@ -1,0 +1,118 @@
+
+touxiang_yin.png
+size: 1664,160
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+images/touxiang/3/00000
+  rotate: false
+  xy: 538, 9
+  size: 173, 149
+  orig: 240, 240
+  offset: 35, 78
+  index: -1
+images/touxiang/3/00001
+  rotate: false
+  xy: 2, 9
+  size: 178, 149
+  orig: 240, 240
+  offset: 33, 78
+  index: -1
+images/touxiang/3/00002
+  rotate: false
+  xy: 713, 9
+  size: 172, 149
+  orig: 240, 240
+  offset: 36, 78
+  index: -1
+images/touxiang/3/00003
+  rotate: false
+  xy: 1226, 9
+  size: 165, 149
+  orig: 240, 240
+  offset: 40, 78
+  index: -1
+images/touxiang/3/00004
+  rotate: false
+  xy: 362, 10
+  size: 174, 148
+  orig: 240, 240
+  offset: 35, 78
+  index: -1
+images/touxiang/3/00005
+  rotate: false
+  xy: 182, 10
+  size: 178, 148
+  orig: 240, 240
+  offset: 33, 78
+  index: -1
+images/touxiang/3/00006
+  rotate: false
+  xy: 887, 9
+  size: 168, 149
+  orig: 240, 240
+  offset: 37, 78
+  index: -1
+images/touxiang/3/00007
+  rotate: false
+  xy: 1057, 9
+  size: 167, 149
+  orig: 240, 240
+  offset: 38, 78
+  index: -1
+images/touxiang/4/00000
+  rotate: true
+  xy: 1496, 14
+  size: 83, 67
+  orig: 240, 240
+  offset: 76, 83
+  index: -1
+images/touxiang/4/00001
+  rotate: false
+  xy: 1580, 104
+  size: 82, 54
+  orig: 240, 240
+  offset: 77, 83
+  index: -1
+images/touxiang/4/00002
+  rotate: false
+  xy: 1489, 99
+  size: 89, 59
+  orig: 240, 240
+  offset: 77, 88
+  index: -1
+images/touxiang/4/00003
+  rotate: true
+  xy: 1565, 5
+  size: 92, 55
+  orig: 240, 240
+  offset: 76, 85
+  index: -1
+images/touxiang/4/00004
+  rotate: false
+  xy: 1393, 99
+  size: 94, 59
+  orig: 240, 240
+  offset: 74, 86
+  index: -1
+images/touxiang/4/00005
+  rotate: true
+  xy: 1449, 2
+  size: 95, 45
+  orig: 240, 240
+  offset: 74, 91
+  index: -1
+images/touxiang/4/00006
+  rotate: true
+  xy: 1393, 2
+  size: 95, 54
+  orig: 240, 240
+  offset: 75, 90
+  index: -1
+images/touxiang/4/00007
+  rotate: true
+  xy: 1622, 24
+  size: 78, 31
+  orig: 240, 240
+  offset: 75, 96
+  index: -1

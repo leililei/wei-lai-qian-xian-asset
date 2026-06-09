@@ -1,0 +1,171 @@
+
+hm_tx_jf.png
+size: 2020,864
+format: RGBA8888
+filter: Nearest,Nearest
+repeat: none
+huiju_add/00008
+  rotate: false
+  xy: 578, 44
+  size: 442, 437
+  orig: 720, 646
+  offset: 142, 115
+  index: -1
+huiju_add/00009
+  rotate: false
+  xy: 633, 566
+  size: 309, 297
+  orig: 720, 646
+  offset: 207, 182
+  index: -1
+huiju_add/00010
+  rotate: false
+  xy: 347, 598
+  size: 284, 265
+  orig: 720, 646
+  offset: 219, 199
+  index: -1
+huiju_add/00011
+  rotate: false
+  xy: 130, 651
+  size: 215, 212
+  orig: 720, 646
+  offset: 254, 226
+  index: -1
+huiju_add/00012
+  rotate: true
+  xy: 1, 745
+  size: 118, 127
+  orig: 720, 646
+  offset: 304, 269
+  index: -1
+huiju_add/00013
+  rotate: false
+  xy: 944, 483
+  size: 380, 380
+  orig: 720, 646
+  offset: 169, 152
+  index: -1
+huiju_add/00014
+  rotate: false
+  xy: 1022, 9
+  size: 450, 450
+  orig: 720, 646
+  offset: 127, 105
+  index: -1
+huiju_add/00018
+  rotate: false
+  xy: 1474, 1
+  size: 542, 458
+  orig: 720, 646
+  offset: 70, 76
+  index: -1
+huiju_add/00019
+  rotate: false
+  xy: 1326, 461
+  size: 552, 402
+  orig: 720, 646
+  offset: 52, 129
+  index: -1
+huiju_add/00020
+  rotate: false
+  xy: 1, 171
+  size: 575, 425
+  orig: 720, 646
+  offset: 38, 116
+  index: -1
+
+hm_tx_jf2.png
+size: 1828,616
+format: RGBA8888
+filter: Nearest,Nearest
+repeat: none
+huiju_add/00002
+  rotate: false
+  xy: 626, 12
+  size: 612, 600
+  orig: 720, 646
+  offset: 55, 30
+  index: -1
+huiju_add/00003
+  rotate: true
+  xy: 1240, 1
+  size: 611, 586
+  orig: 720, 646
+  offset: 59, 30
+  index: -1
+huiju_add/00004
+  rotate: true
+  xy: 1, 10
+  size: 602, 623
+  orig: 720, 646
+  offset: 71, 16
+  index: -1
+
+hm_tx_jf3.png
+size: 1676,596
+format: RGBA8888
+filter: Nearest,Nearest
+repeat: none
+huiju_add/00000
+  rotate: false
+  xy: 589, 6
+  size: 557, 589
+  orig: 720, 646
+  offset: 75, 40
+  index: -1
+huiju_add/00001
+  rotate: false
+  xy: 1, 1
+  size: 586, 594
+  orig: 720, 646
+  offset: 60, 34
+  index: -1
+huiju_add/00005
+  rotate: false
+  xy: 1148, 9
+  size: 524, 586
+  orig: 720, 646
+  offset: 93, 39
+  index: -1
+
+hm_tx_jf4.png
+size: 1564,968
+format: RGBA8888
+filter: Nearest,Nearest
+repeat: none
+huiju_add/00006
+  rotate: false
+  xy: 1, 397
+  size: 541, 567
+  orig: 720, 646
+  offset: 97, 46
+  index: -1
+huiju_add/00007
+  rotate: false
+  xy: 1068, 475
+  size: 495, 489
+  orig: 720, 646
+  offset: 118, 98
+  index: -1
+huiju_add/00015
+  rotate: false
+  xy: 544, 16
+  size: 504, 481
+  orig: 720, 646
+  offset: 117, 90
+  index: -1
+huiju_add/00016
+  rotate: false
+  xy: 1050, 1
+  size: 503, 472
+  orig: 720, 646
+  offset: 113, 92
+  index: -1
+huiju_add/00017
+  rotate: false
+  xy: 544, 499
+  size: 522, 465
+  orig: 720, 646
+  offset: 88, 87
+  index: -1

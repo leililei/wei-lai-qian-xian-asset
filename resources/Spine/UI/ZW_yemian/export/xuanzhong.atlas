@@ -1,0 +1,20 @@
+
+xuanzhong.png
+size: 196,168
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+images/gg_xajt01
+  rotate: true
+  xy: 165, 97
+  size: 66, 26
+  orig: 80, 30
+  offset: 7, 0
+  index: -1
+images/yszd_btn_xzk
+  rotate: false
+  xy: 2, 2
+  size: 161, 161
+  orig: 168, 168
+  offset: 3, 4
+  index: -1

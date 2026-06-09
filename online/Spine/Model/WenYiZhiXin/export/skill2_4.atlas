@@ -1,0 +1,76 @@
+
+skill2_4.png
+size: 844,108
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+fx_bo
+  rotate: true
+  xy: 693, 2
+  size: 102, 51
+  orig: 102, 51
+  offset: 0, 0
+  index: -1
+fx_bzwl_00000
+  rotate: false
+  xy: 2, 2
+  size: 102, 102
+  orig: 102, 102
+  offset: 0, 0
+  index: -1
+fx_bzwl_00001
+  rotate: false
+  xy: 106, 2
+  size: 102, 102
+  orig: 102, 102
+  offset: 0, 0
+  index: -1
+fx_bzwl_00002
+  rotate: false
+  xy: 210, 2
+  size: 102, 102
+  orig: 102, 102
+  offset: 0, 0
+  index: -1
+fx_bzwl_00003
+  rotate: false
+  xy: 314, 2
+  size: 102, 102
+  orig: 102, 102
+  offset: 0, 0
+  index: -1
+fx_fangshe
+  rotate: false
+  xy: 620, 28
+  size: 71, 76
+  orig: 71, 76
+  offset: 0, 0
+  index: -1
+fx_ffzz
+  rotate: true
+  xy: 522, 2
+  size: 102, 96
+  orig: 102, 96
+  offset: 0, 0
+  index: -1
+fx_guanban1
+  rotate: false
+  xy: 791, 53
+  size: 51, 51
+  orig: 51, 51
+  offset: 0, 0
+  index: -1
+fx_ksf
+  rotate: false
+  xy: 418, 2
+  size: 102, 102
+  orig: 102, 102
+  offset: 0, 0
+  index: -1
+fx_xzshui
+  rotate: true
+  xy: 746, 2
+  size: 102, 43
+  orig: 102, 43
+  offset: 0, 0
+  index: -1

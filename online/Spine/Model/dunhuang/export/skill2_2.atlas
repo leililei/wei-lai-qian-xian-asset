@@ -1,0 +1,41 @@
+
+skill2_2.png
+size: 784,420
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+tx/guangyun
+  rotate: false
+  xy: 2, 16
+  size: 401, 401
+  orig: 401, 401
+  offset: 0, 0
+  index: -1
+tx/mobile_effect_2130
+  rotate: false
+  xy: 573, 211
+  size: 206, 206
+  orig: 206, 206
+  offset: 0, 0
+  index: -1
+tx/quanxi
+  rotate: false
+  xy: 405, 2
+  size: 147, 147
+  orig: 147, 147
+  offset: 0, 0
+  index: -1
+tx/xingyun4
+  rotate: true
+  xy: 405, 151
+  size: 266, 166
+  orig: 266, 166
+  offset: 0, 0
+  index: -1
+tx/xinyue2
+  rotate: false
+  xy: 573, 43
+  size: 166, 166
+  orig: 166, 166
+  offset: 0, 0
+  index: -1

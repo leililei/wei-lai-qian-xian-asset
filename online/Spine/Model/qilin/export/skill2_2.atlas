@@ -1,0 +1,90 @@
+
+skill2_2.png
+size: 512,148
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+effect/TX_S1_szgh_0052
+  rotate: false
+  xy: 254, 55
+  size: 110, 89
+  orig: 110, 89
+  offset: 0, 0
+  index: -1
+effect/TX_sgq2_0000
+  rotate: false
+  xy: 366, 97
+  size: 47, 47
+  orig: 47, 47
+  offset: 0, 0
+  index: -1
+effect/anying
+  rotate: false
+  xy: 2, 8
+  size: 146, 136
+  orig: 146, 136
+  offset: 0, 0
+  index: -1
+effect/guangqiu_gaoliang
+  rotate: false
+  xy: 422, 96
+  size: 48, 48
+  orig: 48, 48
+  offset: 0, 0
+  index: -1
+effect/guangyun
+  rotate: false
+  xy: 150, 42
+  size: 102, 102
+  orig: 102, 102
+  offset: 0, 0
+  index: -1
+effect/leid_1
+  rotate: true
+  xy: 268, 11
+  size: 42, 152
+  orig: 42, 152
+  offset: 0, 0
+  index: -1
+effect/leiming_0001
+  rotate: false
+  xy: 150, 2
+  size: 57, 38
+  orig: 57, 38
+  offset: 0, 0
+  index: -1
+effect/leiming_0002
+  rotate: false
+  xy: 209, 2
+  size: 57, 38
+  orig: 57, 38
+  offset: 0, 0
+  index: -1
+effect/leiming_0003
+  rotate: true
+  xy: 472, 87
+  size: 57, 38
+  orig: 57, 38
+  offset: 0, 0
+  index: -1
+effect/leiming_0004
+  rotate: false
+  xy: 366, 56
+  size: 57, 38
+  orig: 57, 38
+  offset: 0, 0
+  index: -1
+effect/leiming_0005
+  rotate: true
+  xy: 425, 37
+  size: 57, 38
+  orig: 57, 38
+  offset: 0, 0
+  index: -1
+effect/leiming_0006
+  rotate: true
+  xy: 465, 28
+  size: 57, 38
+  orig: 57, 38
+  offset: 0, 0
+  index: -1

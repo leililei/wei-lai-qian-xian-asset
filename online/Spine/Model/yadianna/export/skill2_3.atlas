@@ -1,0 +1,62 @@
+
+skill2_3.png
+size: 1180,344
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+effect/chih1
+  rotate: true
+  xy: 2, 2
+  size: 340, 334
+  orig: 340, 334
+  offset: 0, 0
+  index: -1
+effect/guangyun
+  rotate: false
+  xy: 338, 6
+  size: 336, 336
+  orig: 336, 336
+  offset: 0, 0
+  index: -1
+effect/hy_q7
+  rotate: true
+  xy: 676, 22
+  size: 320, 288
+  orig: 320, 288
+  offset: 0, 0
+  index: -1
+effect/particle02
+  rotate: true
+  xy: 966, 138
+  size: 204, 195
+  orig: 204, 195
+  offset: 0, 0
+  index: -1
+effect/sdd1
+  rotate: false
+  xy: 966, 19
+  size: 34, 117
+  orig: 34, 117
+  offset: 0, 0
+  index: -1
+effect/sdd2
+  rotate: false
+  xy: 1002, 26
+  size: 57, 110
+  orig: 57, 110
+  offset: 0, 0
+  index: -1
+effect/sdd3
+  rotate: false
+  xy: 1061, 26
+  size: 42, 110
+  orig: 42, 110
+  offset: 0, 0
+  index: -1
+effect/sdd4
+  rotate: false
+  xy: 1105, 30
+  size: 70, 106
+  orig: 70, 106
+  offset: 0, 0
+  index: -1

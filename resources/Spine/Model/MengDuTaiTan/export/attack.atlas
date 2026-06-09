@@ -1,0 +1,377 @@
+
+attack.png
+size: 1984,980
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+0000
+  rotate: false
+  xy: 267, 425
+  size: 72, 33
+  orig: 76, 34
+  offset: 2, 1
+  index: -1
+skill2/010000
+  rotate: false
+  xy: 1302, 218
+  size: 168, 178
+  orig: 688, 688
+  offset: 273, 213
+  index: -1
+skill2/010036
+  rotate: false
+  xy: 1450, 620
+  size: 167, 178
+  orig: 688, 688
+  offset: 253, 215
+  index: -1
+skill2/010039
+  rotate: false
+  xy: 1472, 251
+  size: 158, 175
+  orig: 688, 688
+  offset: 277, 216
+  index: -1
+skill2/010042
+  rotate: true
+  xy: 1096, 361
+  size: 194, 151
+  orig: 688, 688
+  offset: 288, 217
+  index: -1
+skill2/010045
+  rotate: true
+  xy: 987, 106
+  size: 200, 147
+  orig: 688, 688
+  offset: 288, 217
+  index: -1
+skill2/010048
+  rotate: true
+  xy: 960, 777
+  size: 201, 153
+  orig: 688, 688
+  offset: 287, 217
+  index: -1
+skill2/010051
+  rotate: true
+  xy: 952, 557
+  size: 202, 155
+  orig: 688, 688
+  offset: 285, 217
+  index: -1
+skill2/010054
+  rotate: true
+  xy: 1109, 584
+  size: 191, 164
+  orig: 688, 688
+  offset: 277, 217
+  index: -1
+skill2/010057
+  rotate: true
+  xy: 1632, 271
+  size: 171, 167
+  orig: 688, 688
+  offset: 277, 217
+  index: -1
+skill2/010060
+  rotate: false
+  xy: 1249, 398
+  size: 143, 184
+  orig: 688, 688
+  offset: 285, 217
+  index: -1
+skill2/010063
+  rotate: false
+  xy: 1308, 40
+  size: 147, 176
+  orig: 688, 688
+  offset: 278, 216
+  index: -1
+skill2/010066
+  rotate: false
+  xy: 1136, 2
+  size: 170, 171
+  orig: 688, 688
+  offset: 270, 217
+  index: -1
+skill2/010069
+  rotate: false
+  xy: 1629, 78
+  size: 170, 171
+  orig: 688, 688
+  offset: 269, 217
+  index: -1
+skill2/010072
+  rotate: true
+  xy: 1801, 307
+  size: 169, 171
+  orig: 688, 688
+  offset: 269, 217
+  index: -1
+skill2/010075
+  rotate: true
+  xy: 1787, 478
+  size: 168, 172
+  orig: 688, 688
+  offset: 269, 217
+  index: -1
+skill2/010078
+  rotate: true
+  xy: 1807, 810
+  size: 168, 173
+  orig: 688, 688
+  offset: 269, 217
+  index: -1
+skill2/010081
+  rotate: false
+  xy: 1564, 444
+  size: 167, 174
+  orig: 688, 688
+  offset: 269, 217
+  index: -1
+skill2/010084
+  rotate: false
+  xy: 1619, 626
+  size: 166, 174
+  orig: 688, 688
+  offset: 270, 217
+  index: -1
+skill2/010087
+  rotate: false
+  xy: 1801, 139
+  size: 166, 166
+  orig: 688, 688
+  offset: 279, 218
+  index: -1
+skill2/010252
+  rotate: false
+  xy: 1284, 800
+  size: 177, 178
+  orig: 688, 688
+  offset: 268, 213
+  index: -1
+skill2/010255
+  rotate: true
+  xy: 1275, 608
+  size: 180, 173
+  orig: 688, 688
+  offset: 268, 213
+  index: -1
+skill2/010258
+  rotate: false
+  xy: 406, 2
+  size: 178, 171
+  orig: 688, 688
+  offset: 266, 213
+  index: -1
+skill2/010261
+  rotate: false
+  xy: 1633, 805
+  size: 172, 173
+  orig: 688, 688
+  offset: 268, 213
+  index: -1
+skill2/010264
+  rotate: false
+  xy: 1457, 41
+  size: 170, 175
+  orig: 688, 688
+  offset: 270, 213
+  index: -1
+skill2/010267
+  rotate: false
+  xy: 1463, 802
+  size: 168, 176
+  orig: 688, 688
+  offset: 272, 213
+  index: -1
+skill2/010270
+  rotate: false
+  xy: 1394, 428
+  size: 168, 178
+  orig: 688, 688
+  offset: 273, 213
+  index: -1
+skill2_effect/new_effect/baise/00047
+  rotate: false
+  xy: 1801, 23
+  size: 108, 114
+  orig: 382, 274
+  offset: 261, 75
+  index: -1
+skill2_effect/new_effect/baise/00048
+  rotate: true
+  xy: 1136, 175
+  size: 184, 164
+  orig: 382, 274
+  offset: 180, 59
+  index: -1
+skill2_effect/new_effect/baise/00049
+  rotate: true
+  xy: 412, 728
+  size: 250, 186
+  orig: 382, 274
+  offset: 106, 49
+  index: -1
+skill2_effect/new_effect/baise/00050
+  rotate: true
+  xy: 139, 115
+  size: 279, 182
+  orig: 382, 274
+  offset: 74, 46
+  index: -1
+skill2_effect/new_effect/baise/00051
+  rotate: true
+  xy: 469, 481
+  size: 245, 88
+  orig: 382, 274
+  offset: 46, 45
+  index: -1
+skill2_effect/new_effect/chongji/00000
+  rotate: true
+  xy: 559, 486
+  size: 240, 225
+  orig: 296, 274
+  offset: 32, 34
+  index: -1
+skill2_effect/new_effect/chongji/00001
+  rotate: true
+  xy: 600, 744
+  size: 234, 196
+  orig: 296, 274
+  offset: 33, 37
+  index: -1
+skill2_effect/new_effect/chongji/00002
+  rotate: true
+  xy: 267, 460
+  size: 252, 200
+  orig: 296, 274
+  offset: 12, 35
+  index: -1
+skill2_effect/new_effect/chongji/00003
+  rotate: true
+  xy: 323, 175
+  size: 248, 191
+  orig: 296, 274
+  offset: 9, 45
+  index: -1
+skill2_effect/new_effect/chongji/00004
+  rotate: true
+  xy: 746, 245
+  size: 239, 177
+  orig: 296, 274
+  offset: 13, 46
+  index: -1
+skill2_effect/new_effect/chongji/00005
+  rotate: true
+  xy: 586, 2
+  size: 233, 175
+  orig: 296, 274
+  offset: 8, 50
+  index: -1
+skill2_effect/new_effect/chongji/00006
+  rotate: true
+  xy: 786, 514
+  size: 228, 164
+  orig: 296, 274
+  offset: 0, 62
+  index: -1
+skill2_effect/new_effect/chongji/00007
+  rotate: true
+  xy: 798, 761
+  size: 217, 160
+  orig: 296, 274
+  offset: 0, 67
+  index: -1
+skill2_effect/new_effect/chongji/00008
+  rotate: false
+  xy: 1807, 648
+  size: 173, 160
+  orig: 296, 274
+  offset: 48, 66
+  index: -1
+skill2_effect/new_effect/hurt/00000
+  rotate: true
+  xy: 238, 714
+  size: 264, 172
+  orig: 363, 325
+  offset: 27, 82
+  index: -1
+skill2_effect/new_effect/hurt/00001
+  rotate: false
+  xy: 763, 9
+  size: 222, 234
+  orig: 363, 325
+  offset: 82, 44
+  index: -1
+skill2_effect/new_effect/hurt/00002
+  rotate: false
+  xy: 516, 237
+  size: 228, 242
+  orig: 363, 325
+  offset: 90, 42
+  index: -1
+skill2_effect/new_effect/hurt/00003
+  rotate: true
+  xy: 925, 308
+  size: 204, 169
+  orig: 363, 325
+  offset: 121, 86
+  index: -1
+skill2_effect/new_effect/hurt/00004
+  rotate: true
+  xy: 1115, 790
+  size: 188, 167
+  orig: 363, 325
+  offset: 137, 84
+  index: -1
+skill2_effect/new_effect/hurt/00005
+  rotate: false
+  xy: 2, 8
+  size: 121, 100
+  orig: 363, 325
+  offset: 208, 83
+  index: -1
+skill2_effect/new_effect/kuosan/00000
+  rotate: false
+  xy: 141, 406
+  size: 124, 278
+  orig: 202, 376
+  offset: 46, 48
+  index: -1
+skill2_effect/new_effect/kuosan/00001
+  rotate: false
+  xy: 2, 110
+  size: 135, 284
+  orig: 202, 376
+  offset: 33, 46
+  index: -1
+skill2_effect/new_effect/kuosan/00002
+  rotate: false
+  xy: 2, 686
+  size: 138, 292
+  orig: 202, 376
+  offset: 28, 46
+  index: -1
+skill2_effect/new_effect/kuosan/00003
+  rotate: false
+  xy: 2, 396
+  size: 137, 288
+  orig: 202, 376
+  offset: 27, 38
+  index: -1
+skill2_effect/new_effect/kuosan/00004
+  rotate: false
+  xy: 142, 703
+  size: 94, 275
+  orig: 202, 376
+  offset: 64, 39
+  index: -1
+skill2_effect/new_effect/kuosan/00005
+  rotate: true
+  xy: 125, 12
+  size: 96, 279
+  orig: 202, 376
+  offset: 61, 35
+  index: -1

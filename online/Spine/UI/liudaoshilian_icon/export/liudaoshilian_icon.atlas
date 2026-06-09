@@ -1,0 +1,111 @@
+
+liudaoshilian_icon.png
+size: 512,324
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+icon/00000
+  rotate: false
+  xy: 312, 117
+  size: 96, 101
+  orig: 110, 110
+  offset: 7, 3
+  index: -1
+icon/00001
+  rotate: false
+  xy: 211, 217
+  size: 98, 102
+  orig: 110, 110
+  offset: 5, 3
+  index: -1
+icon/00002
+  rotate: false
+  xy: 311, 8
+  size: 99, 103
+  orig: 110, 110
+  offset: 4, 3
+  index: -1
+icon/00003
+  rotate: false
+  xy: 209, 4
+  size: 100, 102
+  orig: 110, 110
+  offset: 3, 4
+  index: -1
+icon/00004
+  rotate: false
+  xy: 107, 217
+  size: 102, 102
+  orig: 110, 110
+  offset: 2, 4
+  index: -1
+icon/00005
+  rotate: true
+  xy: 2, 108
+  size: 104, 102
+  orig: 110, 110
+  offset: 2, 4
+  index: -1
+icon/00006
+  rotate: true
+  xy: 2, 2
+  size: 104, 102
+  orig: 110, 110
+  offset: 2, 4
+  index: -1
+icon/00007
+  rotate: true
+  xy: 2, 214
+  size: 105, 103
+  orig: 110, 110
+  offset: 2, 3
+  index: -1
+icon/00008
+  rotate: true
+  xy: 106, 108
+  size: 104, 102
+  orig: 110, 110
+  offset: 3, 4
+  index: -1
+icon/00009
+  rotate: true
+  xy: 106, 3
+  size: 103, 101
+  orig: 110, 110
+  offset: 4, 4
+  index: -1
+icon/00010
+  rotate: true
+  xy: 210, 113
+  size: 102, 100
+  orig: 110, 110
+  offset: 5, 4
+  index: -1
+icon/00011
+  rotate: false
+  xy: 311, 220
+  size: 99, 99
+  orig: 110, 110
+  offset: 7, 4
+  index: -1
+icon/00012
+  rotate: false
+  xy: 412, 222
+  size: 97, 97
+  orig: 110, 110
+  offset: 8, 4
+  index: -1
+icon/00013
+  rotate: false
+  xy: 412, 19
+  size: 97, 97
+  orig: 110, 110
+  offset: 7, 4
+  index: -1
+icon/00014
+  rotate: false
+  xy: 410, 118
+  size: 96, 100
+  orig: 110, 110
+  offset: 7, 3
+  index: -1

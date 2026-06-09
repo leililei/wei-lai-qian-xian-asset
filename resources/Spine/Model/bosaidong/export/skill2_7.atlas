@@ -1,0 +1,27 @@
+
+skill2_7.png
+size: 332,168
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+tx/shui012_penshe_6
+  rotate: true
+  xy: 147, 2
+  size: 71, 157
+  orig: 71, 157
+  offset: 0, 0
+  index: -1
+tx/shuidi_012
+  rotate: true
+  xy: 147, 75
+  size: 89, 181
+  orig: 89, 181
+  offset: 0, 0
+  index: -1
+tx/xingguang_duoge
+  rotate: true
+  xy: 2, 18
+  size: 146, 143
+  orig: 146, 143
+  offset: 0, 0
+  index: -1

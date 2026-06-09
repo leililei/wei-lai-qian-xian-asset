@@ -1,0 +1,27 @@
+
+effect_weibing.png
+size: 376,212
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+attack_bd/0001
+  rotate: false
+  xy: 247, 19
+  size: 124, 189
+  orig: 200, 300
+  offset: 41, 57
+  index: -1
+attack_bd/0002
+  rotate: false
+  xy: 2, 2
+  size: 127, 206
+  orig: 200, 300
+  offset: 38, 52
+  index: -1
+attack_bd/0003
+  rotate: false
+  xy: 131, 4
+  size: 114, 204
+  orig: 200, 300
+  offset: 47, 53
+  index: -1

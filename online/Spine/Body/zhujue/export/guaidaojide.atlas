@@ -1,0 +1,244 @@
+
+guaidaojide.png
+size: 1960,1248
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+000
+  rotate: false
+  xy: 233, 32
+  size: 113, 110
+  orig: 113, 110
+  offset: 0, 0
+  index: -1
+001
+  rotate: false
+  xy: 0, 17
+  size: 68, 131
+  orig: 68, 131
+  offset: 0, 0
+  index: -1
+0012
+  rotate: false
+  xy: 69, 19
+  size: 162, 115
+  orig: 162, 115
+  offset: 0, 0
+  index: -1
+0013
+  rotate: false
+  xy: 0, 598
+  size: 95, 228
+  orig: 97, 230
+  offset: 1, 1
+  index: -1
+0014
+  rotate: false
+  xy: 438, 259
+  size: 82, 143
+  orig: 93, 145
+  offset: 1, 1
+  index: -1
+0015
+  rotate: false
+  xy: 80, 178
+  size: 110, 76
+  orig: 110, 76
+  offset: 0, 0
+  index: -1
+0016
+  rotate: false
+  xy: 69, 3
+  size: 73, 72
+  orig: 73, 72
+  offset: 0, 0
+  index: -1
+0017
+  rotate: 270
+  xy: 588, 1
+  size: 265, 284
+  orig: 265, 284
+  offset: 0, 0
+  index: -1
+0018
+  rotate: false
+  xy: 238, 663
+  size: 52, 19
+  orig: 53, 19
+  offset: 1, 0
+  index: -1
+0019
+  rotate: false
+  xy: 209, 747
+  size: 111, 79
+  orig: 114, 81
+  offset: 2, 1
+  index: -1
+002
+  rotate: false
+  xy: 211, 587
+  size: 121, 76
+  orig: 121, 76
+  offset: 0, 0
+  index: -1
+0020
+  rotate: 270
+  xy: 1581, 79
+  size: 254, 377
+  orig: 254, 377
+  offset: 0, 0
+  index: -1
+0021
+  rotate: false
+  xy: 322, 761
+  size: 71, 65
+  orig: 73, 67
+  offset: 1, 1
+  index: -1
+0022
+  rotate: false
+  xy: 72, 125
+  size: 49, 40
+  orig: 49, 40
+  offset: 0, 0
+  index: -1
+0023
+  rotate: false
+  xy: 438, 409
+  size: 39, 108
+  orig: 41, 110
+  offset: 1, 1
+  index: -1
+0024
+  rotate: true
+  xy: 1185, 284
+  size: 264, 612
+  orig: 264, 612
+  offset: 0, 0
+  index: -1
+0025
+  rotate: false
+  xy: 97, 609
+  size: 113, 84
+  orig: 118, 91
+  offset: 4, 6
+  index: -1
+0027
+  rotate: 270
+  xy: 1152, 83
+  size: 281, 438
+  orig: 281, 438
+  offset: 0, 0
+  index: -1
+0028
+  rotate: 180
+  xy: 821, 4
+  size: 334, 341
+  orig: 334, 341
+  offset: 0, 0
+  index: -1
+0029
+  rotate: false
+  xy: 269, 299
+  size: 603, 570
+  orig: 603, 570
+  offset: 0, 0
+  index: -1
+003
+  rotate: false
+  xy: 438, 797
+  size: 53, 29
+  orig: 55, 32
+  offset: 1, 2
+  index: -1
+004
+  rotate: false
+  xy: 395, 786
+  size: 41, 40
+  orig: 44, 42
+  offset: 1, 1
+  index: -1
+005
+  rotate: false
+  xy: 395, 763
+  size: 36, 21
+  orig: 39, 23
+  offset: 1, 1
+  index: -1
+006
+  rotate: false
+  xy: 212, 684
+  size: 31, 61
+  orig: 33, 64
+  offset: 1, 2
+  index: -1
+007
+  rotate: false
+  xy: 493, 797
+  size: 48, 29
+  orig: 51, 31
+  offset: 2, 1
+  index: -1
+008
+  rotate: false
+  xy: 0, 150
+  size: 78, 104
+  orig: 80, 107
+  offset: 1, 1
+  index: -1
+009
+  rotate: true
+  xy: 268, 109
+  size: 269, 554
+  orig: 269, 554
+  offset: 0, 0
+  index: -1
+texiao/fx_yan
+  rotate: false
+  xy: 97, 695
+  size: 110, 131
+  orig: 128, 167
+  offset: 9, 27
+  index: -1
+texiao/shouji/shouji_00011
+  rotate: false
+  xy: 0, 256
+  size: 436, 329
+  orig: 773, 481
+  offset: 42, 116
+  index: -1
+texiao/shouji/shouji_00013
+  rotate: false
+  xy: 714, 871
+  size: 624, 374
+  orig: 773, 481
+  offset: 27, 54
+  index: -1
+texiao/shouji/shouji_00015
+  rotate: false
+  xy: 0, 828
+  size: 712, 417
+  orig: 773, 481
+  offset: 24, 17
+  index: -1
+texiao/shouji/shouji_00017
+  rotate: true
+  xy: 874, 260
+  size: 609, 309
+  orig: 773, 481
+  offset: 160, 30
+  index: -1
+texiao/shouji/shouji_00019
+  rotate: false
+  xy: 1340, 550
+  size: 615, 333
+  orig: 773, 481
+  offset: 154, 11
+  index: -1
+texiao/shouji/shouji_00021
+  rotate: false
+  xy: 1340, 885
+  size: 600, 360
+  orig: 773, 481
+  offset: 134, 0
+  index: -1

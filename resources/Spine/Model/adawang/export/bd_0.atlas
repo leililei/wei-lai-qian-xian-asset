@@ -1,0 +1,27 @@
+
+bd_0.png
+size: 360,176
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+eff/baodian/00000
+  rotate: true
+  xy: 251, 29
+  size: 143, 104
+  orig: 350, 350
+  offset: 141, 130
+  index: -1
+eff/baodian/00001
+  rotate: false
+  xy: 2, 2
+  size: 247, 170
+  orig: 350, 350
+  offset: 81, 109
+  index: -1
+eff/baodian/00008
+  rotate: false
+  xy: 251, 26
+  size: 1, 1
+  orig: 1, 1
+  offset: 0, 0
+  index: -1

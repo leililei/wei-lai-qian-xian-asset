@@ -1,0 +1,13 @@
+
+zy_kjh.png
+size: 72,28
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+kejihuo
+  rotate: false
+  xy: 2, 2
+  size: 65, 21
+  orig: 66, 22
+  offset: 0, 1
+  index: -1

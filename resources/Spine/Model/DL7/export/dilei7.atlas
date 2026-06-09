@@ -1,0 +1,132 @@
+
+dilei7.png
+size: 1764,416
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+7/7
+  rotate: true
+  xy: 0, 12
+  size: 402, 249
+  orig: 720, 720
+  offset: 128, 70
+  index: -1
+7/bingdong_00083
+  rotate: false
+  xy: 1527, 28
+  size: 232, 184
+  orig: 263, 222
+  offset: 14, 6
+  index: -1
+7/bingdong_00084
+  rotate: true
+  xy: 453, 166
+  size: 248, 196
+  orig: 263, 222
+  offset: 8, 7
+  index: -1
+7/bingdong_00085
+  rotate: true
+  xy: 251, 162
+  size: 252, 200
+  orig: 263, 222
+  offset: 5, 7
+  index: -1
+7/bingdong_00086
+  rotate: false
+  xy: 1539, 214
+  size: 224, 200
+  orig: 263, 222
+  offset: 14, 13
+  index: -1
+7/bingdong_00088
+  rotate: false
+  xy: 1089, 8
+  size: 228, 204
+  orig: 263, 222
+  offset: 14, 11
+  index: -1
+7/bingdong_00089
+  rotate: true
+  xy: 853, 182
+  size: 232, 204
+  orig: 263, 222
+  offset: 11, 10
+  index: -1
+7/bingdong_00091
+  rotate: false
+  xy: 1059, 214
+  size: 236, 200
+  orig: 263, 222
+  offset: 10, 14
+  index: -1
+7/bingdong_00092
+  rotate: true
+  xy: 651, 174
+  size: 240, 200
+  orig: 263, 222
+  offset: 10, 14
+  index: -1
+7/bingdong_00094
+  rotate: false
+  xy: 1297, 222
+  size: 240, 192
+  orig: 263, 222
+  offset: 9, 14
+  index: -1
+7/bingdong_00096
+  rotate: true
+  xy: 899, 4
+  size: 176, 188
+  orig: 263, 222
+  offset: 50, 15
+  index: -1
+7/bingdong_00098
+  rotate: true
+  xy: 588, 0
+  size: 164, 168
+  orig: 263, 222
+  offset: 56, 17
+  index: -1
+7/bingdong_00102
+  rotate: true
+  xy: 251, 9
+  size: 151, 164
+  orig: 263, 222
+  offset: 59, 25
+  index: -1
+7/bingdong_00106
+  rotate: true
+  xy: 417, 19
+  size: 141, 169
+  orig: 263, 222
+  offset: 56, 23
+  index: -1
+7/bingdong_00110
+  rotate: false
+  xy: 758, 6
+  size: 139, 166
+  orig: 263, 222
+  offset: 59, 27
+  index: -1
+7/bingdong_00116
+  rotate: false
+  xy: 1319, 104
+  size: 128, 116
+  orig: 263, 222
+  offset: 66, 30
+  index: -1
+7/bingdong_00122
+  rotate: false
+  xy: 1449, 127
+  size: 76, 93
+  orig: 263, 222
+  offset: 105, 46
+  index: -1
+fx_guanban1
+  rotate: false
+  xy: 1449, 75
+  size: 50, 50
+  orig: 64, 64
+  offset: 7, 7
+  index: -1

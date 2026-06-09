@@ -1,0 +1,272 @@
+
+zd_jineng.png
+size: 2004,460
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+hong_1/00006
+  rotate: false
+  xy: 1787, 200
+  size: 45, 46
+  orig: 400, 94
+  offset: 44, 18
+  index: -1
+hong_1/00007
+  rotate: false
+  xy: 1736, 85
+  size: 205, 79
+  orig: 400, 94
+  offset: 44, 1
+  index: -1
+hong_1/00008
+  rotate: true
+  xy: 1837, 184
+  size: 274, 80
+  orig: 400, 94
+  offset: 40, 1
+  index: -1
+hong_2/00010
+  rotate: false
+  xy: 701, 117
+  size: 343, 80
+  orig: 400, 94
+  offset: 41, 1
+  index: -1
+hong_2/00011
+  rotate: false
+  xy: 697, 35
+  size: 343, 80
+  orig: 400, 94
+  offset: 41, 1
+  index: -1
+hong_2/00012
+  rotate: false
+  xy: 2, 179
+  size: 349, 80
+  orig: 400, 94
+  offset: 35, 1
+  index: -1
+hong_2/00013
+  rotate: false
+  xy: 2, 15
+  size: 346, 80
+  orig: 400, 94
+  offset: 38, 1
+  index: -1
+hong_2/00014
+  rotate: false
+  xy: 351, 96
+  size: 344, 80
+  orig: 400, 94
+  offset: 40, 1
+  index: -1
+hong_2/00015
+  rotate: false
+  xy: 350, 14
+  size: 344, 80
+  orig: 400, 94
+  offset: 40, 1
+  index: -1
+hong_2/00016
+  rotate: false
+  xy: 2, 97
+  size: 347, 80
+  orig: 400, 94
+  offset: 37, 1
+  index: -1
+hong_2/00017
+  rotate: false
+  xy: 353, 178
+  size: 346, 80
+  orig: 400, 94
+  offset: 38, 1
+  index: -1
+hong_2/00018
+  rotate: false
+  xy: 1046, 100
+  size: 343, 80
+  orig: 400, 94
+  offset: 41, 1
+  index: -1
+hong_2/00019
+  rotate: false
+  xy: 1042, 18
+  size: 343, 80
+  orig: 400, 94
+  offset: 41, 1
+  index: -1
+hong_2/00020
+  rotate: false
+  xy: 1391, 84
+  size: 343, 80
+  orig: 400, 94
+  offset: 41, 1
+  index: -1
+hong_2/00021
+  rotate: false
+  xy: 1387, 2
+  size: 343, 80
+  orig: 400, 94
+  offset: 41, 1
+  index: -1
+hong_2/00022
+  rotate: false
+  xy: 1096, 182
+  size: 344, 80
+  orig: 400, 94
+  offset: 40, 1
+  index: -1
+hong_2/00023
+  rotate: false
+  xy: 1466, 248
+  size: 344, 80
+  orig: 400, 94
+  offset: 40, 1
+  index: -1
+hong_2/00024
+  rotate: false
+  xy: 1442, 166
+  size: 343, 80
+  orig: 400, 94
+  offset: 41, 1
+  index: -1
+hong_1/00009
+  rotate: false
+  xy: 1442, 166
+  size: 343, 80
+  orig: 400, 94
+  offset: 41, 1
+  index: -1
+lan_1/00006
+  rotate: true
+  xy: 1943, 113
+  size: 60, 57
+  orig: 400, 94
+  offset: 30, 17
+  index: -1
+lan_1/00007
+  rotate: false
+  xy: 1736, 20
+  size: 219, 63
+  orig: 400, 94
+  offset: 30, 11
+  index: -1
+lan_1/00008
+  rotate: true
+  xy: 1919, 175
+  size: 283, 63
+  orig: 400, 94
+  offset: 30, 11
+  index: -1
+lan_1/00009
+  rotate: false
+  xy: 1102, 329
+  size: 362, 63
+  orig: 400, 94
+  offset: 30, 11
+  index: -1
+lan_2/00024
+  rotate: false
+  xy: 1102, 329
+  size: 362, 63
+  orig: 400, 94
+  offset: 30, 11
+  index: -1
+lan_2/00010
+  rotate: false
+  xy: 1472, 395
+  size: 363, 63
+  orig: 400, 94
+  offset: 30, 11
+  index: -1
+lan_2/00011
+  rotate: false
+  xy: 737, 329
+  size: 363, 63
+  orig: 400, 94
+  offset: 30, 11
+  index: -1
+lan_2/00012
+  rotate: false
+  xy: 1107, 394
+  size: 363, 64
+  orig: 400, 94
+  offset: 30, 11
+  index: -1
+lan_2/00013
+  rotate: false
+  xy: 2, 328
+  size: 367, 65
+  orig: 400, 94
+  offset: 30, 11
+  index: -1
+lan_2/00014
+  rotate: false
+  xy: 369, 260
+  size: 363, 66
+  orig: 400, 94
+  offset: 30, 11
+  index: -1
+lan_2/00015
+  rotate: false
+  xy: 371, 328
+  size: 364, 65
+  orig: 400, 94
+  offset: 30, 11
+  index: -1
+lan_2/00016
+  rotate: false
+  xy: 2, 261
+  size: 365, 65
+  orig: 400, 94
+  offset: 30, 11
+  index: -1
+lan_2/00017
+  rotate: false
+  xy: 741, 394
+  size: 364, 64
+  orig: 400, 94
+  offset: 30, 11
+  index: -1
+lan_2/00018
+  rotate: false
+  xy: 374, 395
+  size: 365, 63
+  orig: 400, 94
+  offset: 30, 11
+  index: -1
+lan_2/00019
+  rotate: false
+  xy: 2, 395
+  size: 370, 63
+  orig: 400, 94
+  offset: 30, 11
+  index: -1
+lan_2/00020
+  rotate: false
+  xy: 1472, 330
+  size: 362, 63
+  orig: 400, 94
+  offset: 30, 11
+  index: -1
+lan_2/00021
+  rotate: false
+  xy: 734, 199
+  size: 360, 63
+  orig: 400, 94
+  offset: 30, 11
+  index: -1
+lan_2/00022
+  rotate: false
+  xy: 737, 264
+  size: 361, 63
+  orig: 400, 94
+  offset: 30, 11
+  index: -1
+lan_2/00023
+  rotate: false
+  xy: 1100, 264
+  size: 361, 63
+  orig: 400, 94
+  offset: 30, 11
+  index: -1

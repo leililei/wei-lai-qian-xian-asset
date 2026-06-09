@@ -1,0 +1,41 @@
+
+skill1_dibu.png
+size: 1524,260
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+00000
+  rotate: false
+  xy: 1347, 84
+  size: 172, 174
+  orig: 461, 461
+  offset: 148, 139
+  index: -1
+00003
+  rotate: false
+  xy: 1020, 25
+  size: 325, 233
+  orig: 461, 461
+  offset: 72, 121
+  index: -1
+00004
+  rotate: false
+  xy: 696, 2
+  size: 322, 256
+  orig: 461, 461
+  offset: 80, 109
+  index: -1
+00006
+  rotate: false
+  xy: 2, 4
+  size: 353, 254
+  orig: 461, 461
+  offset: 59, 104
+  index: -1
+00008
+  rotate: false
+  xy: 357, 14
+  size: 337, 244
+  orig: 461, 461
+  offset: 73, 112
+  index: -1

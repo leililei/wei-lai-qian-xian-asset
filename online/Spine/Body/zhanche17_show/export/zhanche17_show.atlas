@@ -1,0 +1,48 @@
+
+zhanche17_show.png
+size: 1408,460
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+1
+  rotate: true
+  xy: 942, 10
+  size: 188, 229
+  orig: 188, 229
+  offset: 0, 0
+  index: -1
+2
+  rotate: false
+  xy: 1173, 17
+  size: 135, 181
+  orig: 135, 181
+  offset: 0, 0
+  index: -1
+3
+  rotate: false
+  xy: 1297, 303
+  size: 106, 155
+  orig: 106, 155
+  offset: 0, 0
+  index: -1
+4
+  rotate: false
+  xy: 2, 8
+  size: 635, 450
+  orig: 638, 452
+  offset: 2, 1
+  index: -1
+5
+  rotate: false
+  xy: 639, 2
+  size: 301, 196
+  orig: 303, 198
+  offset: 1, 1
+  index: -1
+6
+  rotate: false
+  xy: 639, 200
+  size: 656, 258
+  orig: 672, 283
+  offset: 5, 13
+  index: -1

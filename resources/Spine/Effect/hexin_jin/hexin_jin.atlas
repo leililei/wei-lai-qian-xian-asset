@@ -1,0 +1,111 @@
+
+hexin_jin.png
+size: 236,388
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+img/00000
+  rotate: false
+  xy: 79, 310
+  size: 75, 75
+  orig: 108, 108
+  offset: 17, 17
+  index: -1
+img/00001
+  rotate: false
+  xy: 156, 157
+  size: 75, 74
+  orig: 108, 108
+  offset: 17, 17
+  index: -1
+img/00002
+  rotate: false
+  xy: 156, 81
+  size: 75, 74
+  orig: 108, 108
+  offset: 17, 17
+  index: -1
+img/00003
+  rotate: false
+  xy: 2, 80
+  size: 75, 74
+  orig: 108, 108
+  offset: 17, 17
+  index: -1
+img/00004
+  rotate: false
+  xy: 156, 310
+  size: 75, 75
+  orig: 108, 108
+  offset: 17, 17
+  index: -1
+img/00005
+  rotate: false
+  xy: 2, 233
+  size: 75, 75
+  orig: 108, 108
+  offset: 17, 17
+  index: -1
+img/00006
+  rotate: false
+  xy: 79, 233
+  size: 75, 75
+  orig: 108, 108
+  offset: 17, 17
+  index: -1
+img/00007
+  rotate: true
+  xy: 79, 80
+  size: 74, 75
+  orig: 108, 108
+  offset: 17, 17
+  index: -1
+img/00008
+  rotate: true
+  xy: 156, 5
+  size: 74, 75
+  orig: 108, 108
+  offset: 17, 17
+  index: -1
+img/00009
+  rotate: true
+  xy: 2, 5
+  size: 73, 76
+  orig: 108, 108
+  offset: 18, 16
+  index: -1
+img/00010
+  rotate: false
+  xy: 80, 2
+  size: 73, 76
+  orig: 108, 108
+  offset: 18, 16
+  index: -1
+img/00011
+  rotate: false
+  xy: 156, 233
+  size: 75, 75
+  orig: 108, 108
+  offset: 17, 17
+  index: -1
+img/00012
+  rotate: false
+  xy: 2, 156
+  size: 75, 75
+  orig: 108, 108
+  offset: 17, 17
+  index: -1
+img/00013
+  rotate: false
+  xy: 79, 156
+  size: 75, 75
+  orig: 108, 108
+  offset: 17, 17
+  index: -1
+img/00014
+  rotate: false
+  xy: 2, 310
+  size: 75, 75
+  orig: 108, 108
+  offset: 17, 17
+  index: -1

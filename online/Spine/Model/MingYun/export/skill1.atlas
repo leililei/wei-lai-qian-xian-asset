@@ -1,0 +1,307 @@
+
+skill1.png
+size: 1576,776
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+effect/new_effect/skill2/00000
+  rotate: false
+  xy: 1293, 576
+  size: 198, 198
+  orig: 288, 288
+  offset: 45, 45
+  index: -1
+effect/new_effect/skill2/100000
+  rotate: false
+  xy: 1000, 333
+  size: 168, 168
+  orig: 288, 288
+  offset: 60, 60
+  index: -1
+effect/new_effect/skill2/1100000
+  rotate: false
+  xy: 1073, 556
+  size: 218, 218
+  orig: 272, 272
+  offset: 27, 27
+  index: -1
+effect/new_effect/skill2/bd/100000
+  rotate: false
+  xy: 2, 333
+  size: 445, 441
+  orig: 576, 576
+  offset: 69, 68
+  index: -1
+effect/new_effect/skill2/guang_bao/00099
+  rotate: false
+  xy: 2, 72
+  size: 346, 259
+  orig: 542, 435
+  offset: 92, 92
+  index: -1
+effect/new_effect/skill2/kapai/second/00048
+  rotate: true
+  xy: 1296, 541
+  size: 33, 28
+  orig: 366, 133
+  offset: 173, 46
+  index: -1
+effect/new_effect/skill2/kapai/second/00049
+  rotate: false
+  xy: 245, 31
+  size: 85, 39
+  orig: 366, 133
+  offset: 144, 33
+  index: -1
+effect/new_effect/skill2/kapai/second/00050
+  rotate: false
+  xy: 1073, 503
+  size: 221, 51
+  orig: 366, 133
+  offset: 72, 31
+  index: -1
+effect/new_effect/skill2/kapai/second/00051
+  rotate: true
+  xy: 999, 112
+  size: 215, 51
+  orig: 366, 133
+  offset: 78, 33
+  index: -1
+effect/new_effect/skill2/kapai/second/00052
+  rotate: true
+  xy: 939, 115
+  size: 212, 58
+  orig: 366, 133
+  offset: 80, 34
+  index: -1
+effect/new_effect/skill2/kapai/second/00053
+  rotate: true
+  xy: 1493, 574
+  size: 200, 59
+  orig: 366, 133
+  offset: 88, 33
+  index: -1
+effect/new_effect/skill2/kapai/second/00054
+  rotate: false
+  xy: 757, 116
+  size: 177, 55
+  orig: 366, 133
+  offset: 100, 34
+  index: -1
+effect/new_effect/skill2/kapai/second/00055
+  rotate: false
+  xy: 754, 60
+  size: 169, 54
+  orig: 366, 133
+  offset: 96, 32
+  index: -1
+effect/new_effect/skill2/kapai/second/00056
+  rotate: false
+  xy: 969, 2
+  size: 171, 49
+  orig: 366, 133
+  offset: 98, 32
+  index: -1
+effect/new_effect/skill2/kapai/second/00057
+  rotate: false
+  xy: 1423, 278
+  size: 139, 27
+  orig: 366, 133
+  offset: 117, 41
+  index: -1
+effect/new_effect/skill2/kapai/second/00058
+  rotate: true
+  xy: 1554, 749
+  size: 25, 19
+  orig: 366, 133
+  offset: 174, 44
+  index: -1
+effect/new_effect/skill2/kapai/xuanzhuan/00014
+  rotate: true
+  xy: 1425, 307
+  size: 129, 141
+  orig: 211, 235
+  offset: 28, 18
+  index: -1
+effect/new_effect/skill2/kapai/xuanzhuan/00015
+  rotate: true
+  xy: 1160, 57
+  size: 128, 135
+  orig: 211, 235
+  offset: 27, 23
+  index: -1
+effect/new_effect/skill2/kapai/xuanzhuan/00016
+  rotate: true
+  xy: 1297, 53
+  size: 135, 126
+  orig: 211, 235
+  offset: 23, 25
+  index: -1
+effect/new_effect/skill2/kapai/xuanzhuan/00017
+  rotate: false
+  xy: 1295, 190
+  size: 126, 131
+  orig: 211, 235
+  offset: 26, 25
+  index: -1
+effect/new_effect/skill2/kapai/xuanzhuan/00018
+  rotate: false
+  xy: 1425, 13
+  size: 129, 126
+  orig: 211, 235
+  offset: 28, 25
+  index: -1
+effect/new_effect/skill2/kapai/xuanzhuan/00019
+  rotate: false
+  xy: 1160, 187
+  size: 133, 134
+  orig: 211, 235
+  offset: 25, 22
+  index: -1
+effect/new_effect/skill2/kapai/xuanzhuan/00020
+  rotate: false
+  xy: 402, 17
+  size: 137, 128
+  orig: 211, 235
+  offset: 23, 25
+  index: -1
+effect/new_effect/skill2/kapai/xuanzhuan/00021
+  rotate: false
+  xy: 1425, 141
+  size: 132, 135
+  orig: 211, 235
+  offset: 26, 20
+  index: -1
+effect/new_effect/skill2/kapai_zhuan/00000
+  rotate: false
+  xy: 1425, 438
+  size: 149, 134
+  orig: 400, 400
+  offset: 129, 133
+  index: -1
+effect/new_effect/skill2/kapai_zhuan/00001
+  rotate: false
+  xy: 449, 504
+  size: 206, 270
+  orig: 288, 288
+  offset: 41, 9
+  index: -1
+effect/new_effect/skill2/kapai_zhuan/100001
+  rotate: false
+  xy: 657, 504
+  size: 206, 270
+  orig: 288, 288
+  offset: 41, 9
+  index: -1
+effect/new_effect/skill2/kapai_zhuan/200001
+  rotate: false
+  xy: 865, 504
+  size: 206, 270
+  orig: 288, 288
+  offset: 41, 9
+  index: -1
+effect/new_effect/skill2/leiser_idle/100010
+  rotate: true
+  xy: 1377, 338
+  size: 236, 46
+  orig: 250, 78
+  offset: 10, 13
+  index: -1
+effect/new_effect/skill2/leiser_idle/png/00000
+  rotate: true
+  xy: 350, 95
+  size: 236, 50
+  orig: 250, 78
+  offset: 9, 15
+  index: -1
+effect/new_effect/skill2/leiser_idle/png/00001
+  rotate: true
+  xy: 1052, 108
+  size: 223, 53
+  orig: 250, 78
+  offset: 13, 10
+  index: -1
+effect/new_effect/skill2/leiser_idle/png/00002
+  rotate: false
+  xy: 754, 4
+  size: 213, 54
+  orig: 250, 78
+  offset: 22, 10
+  index: -1
+effect/new_effect/skill2/leiser_idle/png/00003
+  rotate: true
+  xy: 1107, 114
+  size: 217, 51
+  orig: 250, 78
+  offset: 20, 12
+  index: -1
+effect/new_effect/skill2/leiser_idle/png/00004
+  rotate: true
+  xy: 1326, 337
+  size: 237, 49
+  orig: 250, 78
+  offset: 6, 13
+  index: -1
+effect/new_effect/skill2/leiser_idle/png/00005
+  rotate: false
+  xy: 2, 22
+  size: 241, 48
+  orig: 250, 78
+  offset: 5, 15
+  index: -1
+effect/new_effect/skill2/light_idle/00000
+  rotate: false
+  xy: 402, 147
+  size: 168, 182
+  orig: 267, 275
+  offset: 55, 23
+  index: -1
+effect/new_effect/skill2/light_idle/00001
+  rotate: true
+  xy: 817, 329
+  size: 173, 181
+  orig: 267, 275
+  offset: 51, 23
+  index: -1
+effect/new_effect/skill2/light_idle/00002
+  rotate: true
+  xy: 449, 331
+  size: 171, 182
+  orig: 267, 275
+  offset: 53, 23
+  index: -1
+effect/new_effect/skill2/light_idle/00003
+  rotate: true
+  xy: 633, 330
+  size: 172, 182
+  orig: 267, 275
+  offset: 52, 23
+  index: -1
+effect/new_effect/skill2/light_idle/00004
+  rotate: true
+  xy: 572, 166
+  size: 162, 183
+  orig: 267, 275
+  offset: 62, 23
+  index: -1
+effect/new_effect/skill2/light_idle/00005
+  rotate: false
+  xy: 1170, 323
+  size: 154, 178
+  orig: 267, 275
+  offset: 70, 23
+  index: -1
+effect/new_effect/skill2/light_idle/00006
+  rotate: true
+  xy: 757, 173
+  size: 154, 180
+  orig: 267, 275
+  offset: 69, 23
+  index: -1
+effect/new_effect/skill2/light_idle/00007
+  rotate: true
+  xy: 572, 2
+  size: 162, 180
+  orig: 267, 275
+  offset: 60, 23
+  index: -1

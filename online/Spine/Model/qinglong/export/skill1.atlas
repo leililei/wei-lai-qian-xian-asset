@@ -1,0 +1,160 @@
+
+skill1.png
+size: 1928,736
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+0000
+  rotate: false
+  xy: 1054, 55
+  size: 122, 56
+  orig: 126, 58
+  offset: 3, 2
+  index: -1
+attack/00000
+  rotate: true
+  xy: 1231, 8
+  size: 162, 204
+  orig: 728, 728
+  offset: 252, 227
+  index: -1
+attack/00011
+  rotate: false
+  xy: 1667, 508
+  size: 255, 224
+  orig: 728, 728
+  offset: 185, 228
+  index: -1
+attack/00143
+  rotate: true
+  xy: 1230, 451
+  size: 281, 194
+  orig: 728, 728
+  offset: 231, 232
+  index: -1
+attack/00152
+  rotate: true
+  xy: 1444, 8
+  size: 211, 243
+  orig: 728, 728
+  offset: 284, 232
+  index: -1
+attack/00158
+  rotate: true
+  xy: 1019, 410
+  size: 322, 209
+  orig: 728, 728
+  offset: 314, 229
+  index: -1
+attack/00166
+  rotate: true
+  xy: 417, 364
+  size: 368, 208
+  orig: 728, 728
+  offset: 149, 224
+  index: -1
+attack/00170
+  rotate: true
+  xy: 2, 359
+  size: 373, 207
+  orig: 728, 728
+  offset: 144, 228
+  index: -1
+attack/00174
+  rotate: true
+  xy: 211, 359
+  size: 373, 204
+  orig: 728, 728
+  offset: 143, 229
+  index: -1
+skill1/00009
+  rotate: false
+  xy: 1689, 57
+  size: 237, 197
+  orig: 728, 728
+  offset: 230, 224
+  index: -1
+skill1/00015
+  rotate: true
+  xy: 1444, 221
+  size: 241, 214
+  orig: 728, 728
+  offset: 233, 228
+  index: -1
+skill1/00025
+  rotate: true
+  xy: 1231, 172
+  size: 277, 211
+  orig: 728, 728
+  offset: 213, 232
+  index: -1
+skill1/00030
+  rotate: true
+  xy: 1667, 256
+  size: 250, 252
+  orig: 728, 728
+  offset: 219, 230
+  index: -1
+skill1/00033
+  rotate: false
+  xy: 1054, 113
+  size: 175, 295
+  orig: 728, 728
+  offset: 320, 230
+  index: -1
+skill1/00037
+  rotate: true
+  xy: 641, 20
+  size: 355, 189
+  orig: 728, 728
+  offset: 304, 224
+  index: -1
+skill1/00039
+  rotate: true
+  xy: 627, 377
+  size: 355, 191
+  orig: 728, 728
+  offset: 304, 225
+  index: -1
+skill1/00041
+  rotate: true
+  xy: 820, 378
+  size: 354, 197
+  orig: 728, 728
+  offset: 304, 225
+  index: -1
+skill1/00043
+  rotate: true
+  xy: 432, 7
+  size: 355, 207
+  orig: 728, 728
+  offset: 304, 225
+  index: -1
+skill1/00045
+  rotate: true
+  xy: 2, 2
+  size: 355, 213
+  orig: 728, 728
+  offset: 304, 225
+  index: -1
+skill1/00048
+  rotate: true
+  xy: 217, 2
+  size: 355, 213
+  orig: 728, 728
+  offset: 304, 225
+  index: -1
+skill1/00054
+  rotate: true
+  xy: 832, 36
+  size: 340, 220
+  orig: 728, 728
+  offset: 272, 226
+  index: -1
+skill1/00057
+  rotate: true
+  xy: 1426, 464
+  size: 268, 239
+  orig: 728, 728
+  offset: 287, 228
+  index: -1

@@ -1,0 +1,55 @@
+
+shishen_tx_zhongjian.png
+size: 328,100
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+shishen_tx/zhongjian/00014_00000
+  rotate: true
+  xy: 250, 3
+  size: 93, 45
+  orig: 116, 162
+  offset: 11, 8
+  index: -1
+shishen_tx/zhongjian/00014_00001
+  rotate: true
+  xy: 2, 3
+  size: 93, 86
+  orig: 116, 162
+  offset: 11, 21
+  index: -1
+shishen_tx/zhongjian/00014_00002
+  rotate: true
+  xy: 90, 3
+  size: 93, 86
+  orig: 116, 162
+  offset: 11, 57
+  index: -1
+shishen_tx/zhongjian/00014_00003
+  rotate: true
+  xy: 178, 3
+  size: 93, 70
+  orig: 116, 162
+  offset: 11, 83
+  index: -1
+shishen_tx/zhongjian/00014_00004
+  rotate: false
+  xy: 297, 47
+  size: 23, 49
+  orig: 116, 162
+  offset: 46, 104
+  index: -1
+shishen_tx/zhongjian/00014_00005
+  rotate: true
+  xy: 297, 23
+  size: 22, 27
+  orig: 116, 162
+  offset: 46, 126
+  index: -1
+shishen_tx/zhongjian/00014_00006
+  rotate: true
+  xy: 297, 2
+  size: 19, 15
+  orig: 116, 162
+  offset: 48, 138
+  index: -1

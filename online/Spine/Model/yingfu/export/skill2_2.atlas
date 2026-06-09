@@ -1,0 +1,370 @@
+
+skill2_2.png
+size: 1672,780
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+10_lanziguangxian
+  rotate: false
+  xy: 1288, 630
+  size: 264, 148
+  orig: 576, 1024
+  offset: 156, 438
+  index: -1
+12_yumao
+  rotate: true
+  xy: 1234, 525
+  size: 60, 39
+  orig: 576, 576
+  offset: 256, 263
+  index: -1
+13shouji_0000
+  rotate: false
+  xy: 660, 286
+  size: 221, 233
+  orig: 640, 640
+  offset: 211, 24
+  index: -1
+13shouji_0001
+  rotate: false
+  xy: 2, 201
+  size: 205, 577
+  orig: 640, 640
+  offset: 219, 44
+  index: -1
+13shouji_0002
+  rotate: false
+  xy: 209, 244
+  size: 225, 534
+  orig: 640, 640
+  offset: 208, 87
+  index: -1
+13shouji_0003
+  rotate: false
+  xy: 436, 252
+  size: 222, 526
+  orig: 640, 640
+  offset: 211, 87
+  index: -1
+13shouji_0004
+  rotate: true
+  xy: 918, 587
+  size: 69, 365
+  orig: 640, 640
+  offset: 293, 255
+  index: -1
+13shouji_0005
+  rotate: true
+  xy: 1254, 395
+  size: 84, 226
+  orig: 640, 640
+  offset: 288, 386
+  index: -1
+14guang_0000
+  rotate: false
+  xy: 1554, 495
+  size: 114, 113
+  orig: 576, 576
+  offset: 231, 232
+  index: -1
+14guang_0001
+  rotate: false
+  xy: 681, 98
+  size: 186, 186
+  orig: 576, 576
+  offset: 195, 195
+  index: -1
+14guang_0002
+  rotate: false
+  xy: 457, 28
+  size: 222, 222
+  orig: 576, 576
+  offset: 177, 177
+  index: -1
+14guang_0003
+  rotate: false
+  xy: 660, 521
+  size: 256, 257
+  orig: 576, 576
+  offset: 160, 160
+  index: -1
+14guang_0004
+  rotate: false
+  xy: 1358, 146
+  size: 149, 53
+  orig: 576, 576
+  offset: 217, 242
+  index: -1
+1_andi
+  rotate: true
+  xy: 1254, 481
+  size: 40, 290
+  orig: 576, 1024
+  offset: 268, 367
+  index: -1
+2_yidongdi_0001
+  rotate: true
+  xy: 1048, 282
+  size: 28, 39
+  orig: 576, 1024
+  offset: 332, 486
+  index: -1
+2_yidongdi_0002
+  rotate: true
+  xy: 1428, 249
+  size: 144, 75
+  orig: 576, 1024
+  offset: 216, 475
+  index: -1
+2_yidongdi_0003
+  rotate: false
+  xy: 1212, 147
+  size: 144, 62
+  orig: 576, 1024
+  offset: 216, 472
+  index: -1
+2_yidongdi_0004
+  rotate: true
+  xy: 1505, 260
+  size: 144, 63
+  orig: 576, 1024
+  offset: 216, 470
+  index: -1
+2_yidongdi_0005
+  rotate: false
+  xy: 1176, 10
+  size: 144, 71
+  orig: 576, 1024
+  offset: 216, 471
+  index: -1
+2_yidongdi_0006
+  rotate: true
+  xy: 1570, 260
+  size: 144, 56
+  orig: 576, 1024
+  offset: 216, 485
+  index: -1
+2_yidongdi_0007
+  rotate: false
+  xy: 1505, 201
+  size: 144, 57
+  orig: 576, 1024
+  offset: 216, 486
+  index: -1
+2_yidongdi_0008
+  rotate: false
+  xy: 1509, 146
+  size: 144, 53
+  orig: 576, 1024
+  offset: 216, 485
+  index: -1
+2_yidongdi_0009
+  rotate: false
+  xy: 1322, 27
+  size: 144, 54
+  orig: 576, 1024
+  offset: 216, 484
+  index: -1
+2_yidongdi_0010
+  rotate: false
+  xy: 1495, 92
+  size: 144, 52
+  orig: 576, 1024
+  offset: 216, 484
+  index: -1
+2_yidongdi_0011
+  rotate: false
+  xy: 1556, 38
+  size: 112, 52
+  orig: 576, 1024
+  offset: 216, 484
+  index: -1
+3_yueliangdi
+  rotate: false
+  xy: 883, 168
+  size: 163, 142
+  orig: 576, 1024
+  offset: 212, 443
+  index: -1
+4_yueliang
+  rotate: false
+  xy: 2, 11
+  size: 201, 188
+  orig: 576, 1024
+  offset: 195, 424
+  index: -1
+5_yuelianggaoliang
+  rotate: true
+  xy: 209, 2
+  size: 240, 246
+  orig: 576, 1024
+  offset: 168, 395
+  index: -1
+6_kuosan
+  rotate: false
+  xy: 883, 312
+  size: 206, 206
+  orig: 576, 1024
+  offset: 185, 409
+  index: -1
+7_yun1
+  rotate: false
+  xy: 918, 658
+  size: 368, 120
+  orig: 576, 1024
+  offset: 112, 462
+  index: -1
+7_yun2
+  rotate: false
+  xy: 1048, 207
+  size: 150, 71
+  orig: 576, 1024
+  offset: 281, 479
+  index: -1
+7_yun3
+  rotate: false
+  xy: 1200, 211
+  size: 148, 56
+  orig: 576, 1024
+  offset: 208, 498
+  index: -1
+8_shexian1
+  rotate: true
+  xy: 918, 520
+  size: 65, 314
+  orig: 576, 1024
+  offset: 260, 510
+  index: -1
+9_danwuya_0005
+  rotate: false
+  xy: 1115, 2
+  size: 59, 87
+  orig: 576, 1024
+  offset: 336, 366
+  index: -1
+9_danwuya_0006
+  rotate: false
+  xy: 869, 2
+  size: 146, 103
+  orig: 576, 1024
+  offset: 259, 392
+  index: -1
+9_danwuya_0007
+  rotate: false
+  xy: 1254, 269
+  size: 172, 124
+  orig: 576, 1024
+  offset: 202, 434
+  index: -1
+9_danwuya_0008
+  rotate: true
+  xy: 1482, 406
+  size: 73, 88
+  orig: 576, 1024
+  offset: 235, 466
+  index: -1
+9_danwuya_0009
+  rotate: false
+  xy: 1017, 2
+  size: 96, 87
+  orig: 576, 1024
+  offset: 202, 495
+  index: -1
+9_danwuya_0010
+  rotate: true
+  xy: 1554, 610
+  size: 168, 116
+  orig: 576, 1024
+  offset: 111, 542
+  index: -1
+9_danwuya_0011
+  rotate: true
+  xy: 1572, 426
+  size: 67, 89
+  orig: 576, 1024
+  offset: 146, 578
+  index: -1
+9_danwuya_0012
+  rotate: false
+  xy: 1495, 2
+  size: 59, 88
+  orig: 576, 1024
+  offset: 124, 609
+  index: -1
+9_qunwuya_0000
+  rotate: true
+  xy: 1628, 288
+  size: 136, 38
+  orig: 576, 1024
+  offset: 226, 474
+  index: -1
+9_qunwuya_0001
+  rotate: false
+  xy: 1358, 201
+  size: 145, 46
+  orig: 576, 1024
+  offset: 220, 472
+  index: -1
+9_qunwuya_0002
+  rotate: false
+  xy: 1048, 149
+  size: 162, 56
+  orig: 576, 1024
+  offset: 206, 475
+  index: -1
+9_qunwuya_0003
+  rotate: false
+  xy: 1349, 83
+  size: 144, 61
+  orig: 576, 1024
+  offset: 216, 472
+  index: -1
+9_qunwuya_0004
+  rotate: false
+  xy: 1034, 91
+  size: 163, 56
+  orig: 576, 1024
+  offset: 212, 472
+  index: -1
+9_qunwuya_0005
+  rotate: false
+  xy: 1091, 280
+  size: 161, 52
+  orig: 576, 1024
+  offset: 217, 468
+  index: -1
+9_qunwuya_0006
+  rotate: false
+  xy: 1199, 83
+  size: 148, 62
+  orig: 576, 1024
+  offset: 220, 469
+  index: -1
+9_qunwuya_0007
+  rotate: false
+  xy: 681, 36
+  size: 163, 60
+  orig: 576, 1024
+  offset: 209, 472
+  index: -1
+9_qunwuya_0008
+  rotate: false
+  xy: 869, 107
+  size: 163, 59
+  orig: 576, 1024
+  offset: 205, 475
+  index: -1
+batbiao
+  rotate: false
+  xy: 1285, 523
+  size: 267, 105
+  orig: 267, 105
+  offset: 0, 0
+  index: -1
+huang_1
+  rotate: true
+  xy: 1091, 334
+  size: 184, 161
+  orig: 576, 1024
+  offset: 195, 443
+  index: -1

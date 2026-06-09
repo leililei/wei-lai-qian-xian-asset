@@ -1,0 +1,146 @@
+
+skill1_4.png
+size: 1040,272
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+images/effect/bklz1
+  rotate: false
+  xy: 795, 29
+  size: 50, 32
+  orig: 65, 36
+  offset: 13, 2
+  index: -1
+images/effect/bzlzd
+  rotate: false
+  xy: 953, 35
+  size: 42, 31
+  orig: 51, 40
+  offset: 5, 5
+  index: -1
+images/effect/jlc0001
+  rotate: false
+  xy: 740, 14
+  size: 53, 47
+  orig: 55, 49
+  offset: 1, 1
+  index: -1
+images/effect/jlc0002
+  rotate: true
+  xy: 964, 68
+  size: 84, 72
+  orig: 86, 76
+  offset: 1, 2
+  index: -1
+images/effect/jnbc0000
+  rotate: false
+  xy: 295, 16
+  size: 141, 90
+  orig: 222, 142
+  offset: 41, 9
+  index: -1
+images/effect/jnbc0001
+  rotate: false
+  xy: 2, 16
+  size: 181, 117
+  orig: 222, 142
+  offset: 21, 0
+  index: -1
+images/effect/jnbc0002
+  rotate: false
+  xy: 2, 135
+  size: 221, 135
+  orig: 222, 142
+  offset: 1, 0
+  index: -1
+images/effect/jnbc020002
+  rotate: false
+  xy: 225, 108
+  size: 188, 162
+  orig: 210, 191
+  offset: 7, 16
+  index: -1
+images/effect/jnbc050000
+  rotate: true
+  xy: 875, 154
+  size: 116, 148
+  orig: 121, 158
+  offset: 3, 6
+  index: -1
+images/effect/jnbc1
+  rotate: true
+  xy: 725, 154
+  size: 116, 148
+  orig: 121, 158
+  offset: 3, 6
+  index: -1
+images/effect/jnjc0001
+  rotate: true
+  xy: 862, 71
+  size: 81, 100
+  orig: 178, 162
+  offset: 50, 6
+  index: -1
+images/effect/jnjc0002
+  rotate: false
+  xy: 585, 143
+  size: 138, 127
+  orig: 178, 162
+  offset: 21, 6
+  index: -1
+images/effect/jnjc0005
+  rotate: false
+  xy: 415, 114
+  size: 168, 156
+  orig: 178, 162
+  offset: 5, 6
+  index: -1
+images/effect/jnksyw0004
+  rotate: false
+  xy: 593, 23
+  size: 145, 118
+  orig: 158, 121
+  offset: 3, 1
+  index: -1
+images/effect/jnsg0000
+  rotate: false
+  xy: 862, 2
+  size: 89, 67
+  orig: 90, 70
+  offset: 1, 3
+  index: -1
+images/effect/jnstjs0014
+  rotate: false
+  xy: 438, 32
+  size: 153, 80
+  orig: 242, 183
+  offset: 16, 28
+  index: -1
+images/effect/jnxt0004
+  rotate: true
+  xy: 185, 2
+  size: 104, 108
+  orig: 118, 144
+  offset: 7, 34
+  index: -1
+images/effect/jnyw040004
+  rotate: false
+  xy: 740, 63
+  size: 120, 89
+  orig: 148, 106
+  offset: 16, 7
+  index: -1
+images/effect/st1
+  rotate: false
+  xy: 185, 113
+  size: 36, 20
+  orig: 36, 20
+  offset: 0, 0
+  index: -1
+images/effect/st2
+  rotate: true
+  xy: 997, 34
+  size: 32, 38
+  orig: 32, 38
+  offset: 0, 0
+  index: -1

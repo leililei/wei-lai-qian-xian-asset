@@ -1,0 +1,20 @@
+
+skill1_1.png
+size: 463,50
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+images/fx/daodan2
+  rotate: false
+  xy: 304, 11
+  size: 157, 37
+  orig: 200, 64
+  offset: 30, 13
+  index: -1
+images/fx/yan2_04
+  rotate: false
+  xy: 2, 2
+  size: 300, 46
+  orig: 300, 90
+  offset: 0, 23
+  index: -1

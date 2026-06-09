@@ -1,0 +1,155 @@
+
+hm_tx_cz.png
+size: 1716,600
+format: RGBA8888
+filter: Nearest,Nearest
+repeat: none
+changzhu_add/bg/00008
+  rotate: false
+  xy: 482, 1
+  size: 615, 595
+  orig: 720, 660
+  offset: 58, 41
+  index: -1
+changzhu_add/bg/00009
+  rotate: false
+  xy: 1099, 1
+  size: 616, 595
+  orig: 720, 660
+  offset: 57, 42
+  index: -1
+changzhu_add/fuwen
+  rotate: true
+  xy: 223, 561
+  size: 35, 257
+  orig: 40, 262
+  offset: 3, 1
+  index: -1
+changzhu_add/fuwen2
+  rotate: true
+  xy: 1, 564
+  size: 32, 220
+  orig: 40, 226
+  offset: 4, 1
+  index: -1
+
+hm_tx_cz2.png
+size: 1860,608
+format: RGBA8888
+filter: Nearest,Nearest
+repeat: none
+changzhu_add/bg/00010
+  rotate: false
+  xy: 1, 9
+  size: 618, 595
+  orig: 720, 660
+  offset: 56, 43
+  index: -1
+changzhu_add/bg/00011
+  rotate: false
+  xy: 621, 6
+  size: 618, 598
+  orig: 720, 660
+  offset: 56, 41
+  index: -1
+changzhu_add/bg/00012
+  rotate: false
+  xy: 1241, 1
+  size: 616, 603
+  orig: 720, 660
+  offset: 58, 37
+  index: -1
+
+hm_tx_cz3.png
+size: 1860,616
+format: RGBA8888
+filter: Nearest,Nearest
+repeat: none
+changzhu_add/bg/00006
+  rotate: true
+  xy: 1241, 1
+  size: 612, 618
+  orig: 720, 660
+  offset: 59, 24
+  index: -1
+changzhu_add/bg/00013
+  rotate: false
+  xy: 1, 6
+  size: 617, 607
+  orig: 720, 660
+  offset: 58, 34
+  index: -1
+changzhu_add/bg/00014
+  rotate: false
+  xy: 620, 2
+  size: 619, 611
+  orig: 720, 660
+  offset: 57, 31
+  index: -1
+
+hm_tx_cz4.png
+size: 1860,620
+format: RGBA8888
+filter: Nearest,Nearest
+repeat: none
+changzhu_add/bg/00000
+  rotate: false
+  xy: 1239, 1
+  size: 620, 615
+  orig: 720, 660
+  offset: 56, 28
+  index: -1
+changzhu_add/bg/00005
+  rotate: true
+  xy: 1, 3
+  size: 613, 618
+  orig: 720, 660
+  offset: 59, 24
+  index: -1
+changzhu_add/bg/00007
+  rotate: true
+  xy: 621, 3
+  size: 613, 616
+  orig: 720, 660
+  offset: 59, 24
+  index: -1
+
+hm_tx_cz5.png
+size: 1856,620
+format: RGBA8888
+filter: Nearest,Nearest
+repeat: none
+changzhu_add/bg/00002
+  rotate: true
+  xy: 1, 2
+  size: 615, 616
+  orig: 720, 660
+  offset: 60, 26
+  index: -1
+changzhu_add/bg/00003
+  rotate: true
+  xy: 619, 2
+  size: 615, 616
+  orig: 720, 660
+  offset: 59, 26
+  index: -1
+changzhu_add/bg/00004
+  rotate: true
+  xy: 1237, 1
+  size: 616, 617
+  orig: 720, 660
+  offset: 58, 25
+  index: -1
+
+hm_tx_cz6.png
+size: 620,620
+format: RGBA8888
+filter: Nearest,Nearest
+repeat: none
+changzhu_add/bg/00001
+  rotate: false
+  xy: 1, 1
+  size: 618, 618
+  orig: 720, 660
+  offset: 58, 25
+  index: -1

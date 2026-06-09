@@ -1,0 +1,160 @@
+
+skill2_2.png
+size: 576,1064
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+bw1/bw1_0006
+  rotate: true
+  xy: 211, 518
+  size: 137, 160
+  orig: 184, 186
+  offset: 12, 17
+  index: -1
+bw1/bw1_0008
+  rotate: false
+  xy: 211, 657
+  size: 144, 161
+  orig: 184, 186
+  offset: 10, 15
+  index: -1
+bw1/bw1_0010
+  rotate: true
+  xy: 145, 3
+  size: 149, 163
+  orig: 184, 186
+  offset: 8, 13
+  index: -1
+bw1/bw1_0012
+  rotate: false
+  xy: 357, 674
+  size: 149, 161
+  orig: 184, 186
+  offset: 9, 14
+  index: -1
+bw1/bw1_0014
+  rotate: false
+  xy: 198, 367
+  size: 142, 149
+  orig: 184, 186
+  offset: 14, 15
+  index: -1
+bw1/bw1_0016
+  rotate: false
+  xy: 310, 70
+  size: 139, 146
+  orig: 184, 186
+  offset: 17, 14
+  index: -1
+dici1
+  rotate: false
+  xy: 458, 854
+  size: 94, 94
+  orig: 94, 94
+  offset: 0, 0
+  index: -1
+glow
+  rotate: false
+  xy: 230, 837
+  size: 226, 225
+  orig: 266, 257
+  offset: 17, 15
+  index: -1
+glowquan1
+  rotate: false
+  xy: 451, 105
+  size: 123, 123
+  orig: 153, 155
+  offset: 14, 17
+  index: -1
+kb1/kb1_0006
+  rotate: true
+  xy: 477, 442
+  size: 81, 76
+  orig: 194, 178
+  offset: 58, 49
+  index: -1
+kb1/kb1_0008
+  rotate: false
+  xy: 458, 950
+  size: 118, 112
+  orig: 194, 178
+  offset: 39, 31
+  index: -1
+kb1/kb1_0010
+  rotate: true
+  xy: 434, 230
+  size: 139, 130
+  orig: 194, 178
+  offset: 28, 22
+  index: -1
+kb1/kb1_0012
+  rotate: false
+  xy: 0, 0
+  size: 143, 127
+  orig: 194, 178
+  offset: 26, 23
+  index: -1
+kb1/kb1_0014
+  rotate: true
+  xy: 342, 371
+  size: 145, 133
+  orig: 194, 178
+  offset: 24, 20
+  index: -1
+kb1/kb1_0016
+  rotate: true
+  xy: 373, 525
+  size: 147, 138
+  orig: 194, 178
+  offset: 23, 18
+  index: -1
+kb1/kb1_0018
+  rotate: true
+  xy: 289, 218
+  size: 147, 143
+  orig: 194, 178
+  offset: 25, 15
+  index: -1
+kuoci1
+  rotate: true
+  xy: 0, 129
+  size: 219, 137
+  orig: 265, 167
+  offset: 24, 12
+  index: -1
+upci/upci1_0066
+  rotate: true
+  xy: 451, 18
+  size: 85, 95
+  orig: 239, 275
+  offset: 120, 9
+  index: -1
+upci/upci1_0068
+  rotate: true
+  xy: 139, 154
+  size: 194, 148
+  orig: 239, 275
+  offset: 21, 9
+  index: -1
+upci/upci1_0070
+  rotate: true
+  xy: 0, 350
+  size: 214, 196
+  orig: 239, 275
+  offset: 9, 9
+  index: -1
+upci/upci1_0072
+  rotate: false
+  xy: 0, 820
+  size: 228, 242
+  orig: 239, 275
+  offset: 3, 10
+  index: -1
+upci/upci1_0074
+  rotate: false
+  xy: 0, 566
+  size: 209, 252
+  orig: 239, 275
+  offset: 23, 15
+  index: -1

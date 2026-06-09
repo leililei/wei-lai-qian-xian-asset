@@ -1,0 +1,76 @@
+
+skill1_2.png
+size: 640,240
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+effect/f04
+  rotate: true
+  xy: 238, 125
+  size: 113, 93
+  orig: 113, 93
+  offset: 0, 0
+  index: -1
+effect/f05
+  rotate: true
+  xy: 238, 10
+  size: 113, 93
+  orig: 113, 93
+  offset: 0, 0
+  index: -1
+effect/f06
+  rotate: true
+  xy: 333, 125
+  size: 113, 93
+  orig: 113, 93
+  offset: 0, 0
+  index: -1
+effect/f07
+  rotate: true
+  xy: 333, 10
+  size: 113, 93
+  orig: 113, 93
+  offset: 0, 0
+  index: -1
+effect/f08
+  rotate: false
+  xy: 428, 145
+  size: 113, 93
+  orig: 113, 93
+  offset: 0, 0
+  index: -1
+effect/f09
+  rotate: true
+  xy: 543, 125
+  size: 113, 93
+  orig: 113, 93
+  offset: 0, 0
+  index: -1
+effect/f10
+  rotate: false
+  xy: 428, 50
+  size: 113, 93
+  orig: 113, 93
+  offset: 0, 0
+  index: -1
+effect/f11
+  rotate: true
+  xy: 543, 10
+  size: 113, 93
+  orig: 113, 93
+  offset: 0, 0
+  index: -1
+effect/guangyun
+  rotate: false
+  xy: 2, 4
+  size: 234, 234
+  orig: 234, 234
+  offset: 0, 0
+  index: -1
+effect/huoxin
+  rotate: false
+  xy: 428, 2
+  size: 68, 46
+  orig: 68, 46
+  offset: 0, 0
+  index: -1

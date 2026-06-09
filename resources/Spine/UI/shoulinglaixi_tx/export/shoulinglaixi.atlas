@@ -1,0 +1,76 @@
+
+shoulinglaixi.png
+size: 1916,488
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+UI/CAUTION DANGER
+  rotate: true
+  xy: 1780, 277
+  size: 208, 14
+  orig: 208, 14
+  offset: 0, 0
+  index: -1
+UI/SLLX
+  rotate: false
+  xy: 2, 31
+  size: 416, 116
+  orig: 418, 118
+  offset: 1, 1
+  index: -1
+UI/WARNING
+  rotate: false
+  xy: 420, 95
+  size: 400, 52
+  orig: 400, 52
+  offset: 0, 0
+  index: -1
+UI/di
+  rotate: false
+  xy: 336, 179
+  size: 720, 306
+  orig: 720, 308
+  offset: 0, 2
+  index: -1
+UI/dragon
+  rotate: false
+  xy: 1726, 15
+  size: 186, 190
+  orig: 204, 202
+  offset: 9, 3
+  index: -1
+UI/jingshixian_da
+  rotate: false
+  xy: 1058, 13
+  size: 666, 192
+  orig: 666, 192
+  offset: 0, 0
+  index: -1
+UI/jingshixian_xiao
+  rotate: false
+  xy: 2, 2
+  size: 709, 27
+  orig: 709, 27
+  offset: 0, 0
+  index: -1
+UI/sanjiao
+  rotate: true
+  xy: 2, 154
+  size: 331, 332
+  orig: 376, 370
+  offset: 22, 29
+  index: -1
+UI/zhezhao
+  rotate: false
+  xy: 1058, 207
+  size: 720, 278
+  orig: 720, 279
+  offset: 0, 0
+  index: -1
+UI/zhezhao2
+  rotate: false
+  xy: 336, 149
+  size: 720, 28
+  orig: 720, 28
+  offset: 0, 0
+  index: -1

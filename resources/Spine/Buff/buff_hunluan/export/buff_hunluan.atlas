@@ -1,0 +1,111 @@
+
+buff_hunluan.png
+size: 808,92
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+effect/00000
+  rotate: true
+  xy: 275, 3
+  size: 86, 51
+  orig: 100, 62
+  offset: 7, 4
+  index: -1
+effect/00001
+  rotate: true
+  xy: 60, 2
+  size: 87, 52
+  orig: 100, 62
+  offset: 7, 4
+  index: -1
+effect/00002
+  rotate: true
+  xy: 114, 2
+  size: 87, 52
+  orig: 100, 62
+  offset: 7, 4
+  index: -1
+effect/00003
+  rotate: true
+  xy: 2, 2
+  size: 87, 56
+  orig: 100, 62
+  offset: 7, 4
+  index: -1
+effect/00004
+  rotate: true
+  xy: 168, 3
+  size: 86, 52
+  orig: 100, 62
+  offset: 7, 4
+  index: -1
+effect/00005
+  rotate: true
+  xy: 328, 3
+  size: 86, 51
+  orig: 100, 62
+  offset: 7, 4
+  index: -1
+effect/00006
+  rotate: true
+  xy: 381, 3
+  size: 86, 51
+  orig: 100, 62
+  offset: 7, 4
+  index: -1
+effect/00007
+  rotate: true
+  xy: 434, 3
+  size: 86, 51
+  orig: 100, 62
+  offset: 7, 4
+  index: -1
+effect/00008
+  rotate: true
+  xy: 487, 3
+  size: 86, 51
+  orig: 100, 62
+  offset: 7, 4
+  index: -1
+effect/00009
+  rotate: true
+  xy: 540, 3
+  size: 86, 51
+  orig: 100, 62
+  offset: 7, 4
+  index: -1
+effect/00010
+  rotate: true
+  xy: 593, 3
+  size: 86, 51
+  orig: 100, 62
+  offset: 7, 4
+  index: -1
+effect/00011
+  rotate: true
+  xy: 646, 3
+  size: 86, 51
+  orig: 100, 62
+  offset: 7, 4
+  index: -1
+effect/00012
+  rotate: true
+  xy: 699, 3
+  size: 86, 51
+  orig: 100, 62
+  offset: 7, 4
+  index: -1
+effect/00013
+  rotate: true
+  xy: 752, 3
+  size: 86, 51
+  orig: 100, 62
+  offset: 7, 4
+  index: -1
+effect/00014
+  rotate: true
+  xy: 222, 3
+  size: 86, 51
+  orig: 100, 62
+  offset: 7, 4
+  index: -1

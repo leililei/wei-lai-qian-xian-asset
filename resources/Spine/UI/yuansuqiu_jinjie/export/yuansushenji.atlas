@@ -1,0 +1,146 @@
+
+yuansushenji.png
+size: 584,204
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+fangkuai
+  rotate: false
+  xy: 536, 63
+  size: 32, 32
+  orig: 32, 32
+  offset: 0, 0
+  index: -1
+fangkuai_blue
+  rotate: false
+  xy: 536, 29
+  size: 32, 32
+  orig: 32, 32
+  offset: 0, 0
+  index: -1
+fangkuai_green
+  rotate: false
+  xy: 331, 5
+  size: 32, 32
+  orig: 32, 32
+  offset: 0, 0
+  index: -1
+fangkuai_huo
+  rotate: false
+  xy: 365, 9
+  size: 32, 32
+  orig: 32, 32
+  offset: 0, 0
+  index: -1
+fangkuai_mo
+  rotate: false
+  xy: 399, 9
+  size: 32, 32
+  orig: 32, 32
+  offset: 0, 0
+  index: -1
+fx_guanban1
+  rotate: false
+  xy: 471, 32
+  size: 63, 63
+  orig: 63, 63
+  offset: 0, 0
+  index: -1
+fx_ksquan_a2
+  rotate: false
+  xy: 355, 80
+  size: 114, 120
+  orig: 128, 128
+  offset: 8, 4
+  index: -1
+fx_lizidian
+  rotate: false
+  xy: 433, 17
+  size: 24, 24
+  orig: 32, 32
+  offset: 4, 4
+  index: -1
+fx_lizidian_blue
+  rotate: false
+  xy: 459, 6
+  size: 24, 24
+  orig: 32, 32
+  offset: 4, 4
+  index: -1
+fx_lizidian_green
+  rotate: false
+  xy: 485, 6
+  size: 24, 24
+  orig: 32, 32
+  offset: 4, 4
+  index: -1
+fx_lizidian_huo
+  rotate: false
+  xy: 511, 3
+  size: 24, 24
+  orig: 32, 32
+  offset: 4, 4
+  index: -1
+fx_lizidian_mo
+  rotate: false
+  xy: 537, 3
+  size: 24, 24
+  orig: 32, 32
+  offset: 4, 4
+  index: -1
+fx_xtt
+  rotate: false
+  xy: 471, 97
+  size: 35, 103
+  orig: 40, 109
+  offset: 4, 3
+  index: -1
+fx_xtt_blue
+  rotate: false
+  xy: 508, 97
+  size: 35, 103
+  orig: 40, 109
+  offset: 4, 3
+  index: -1
+fx_xtt_green
+  rotate: false
+  xy: 545, 97
+  size: 35, 103
+  orig: 40, 109
+  offset: 4, 3
+  index: -1
+fx_xtt_huo
+  rotate: true
+  xy: 356, 43
+  size: 35, 103
+  orig: 40, 109
+  offset: 4, 3
+  index: -1
+fx_xtt_mo
+  rotate: true
+  xy: 226, 2
+  size: 35, 103
+  orig: 40, 109
+  offset: 4, 3
+  index: -1
+fx_xxxs
+  rotate: true
+  xy: 2, 11
+  size: 189, 222
+  orig: 253, 253
+  offset: 32, 16
+  index: -1
+fx_yanwu
+  rotate: false
+  xy: 226, 73
+  size: 127, 127
+  orig: 127, 127
+  offset: 0, 0
+  index: -1
+xian_00000
+  rotate: true
+  xy: 226, 39
+  size: 32, 128
+  orig: 32, 128
+  offset: 0, 0
+  index: -1

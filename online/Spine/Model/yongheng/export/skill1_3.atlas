@@ -1,0 +1,160 @@
+
+skill1_3.png
+size: 460,520
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+effect/3chen
+  rotate: false
+  xy: 231, 379
+  size: 123, 68
+  orig: 123, 68
+  offset: 0, 0
+  index: -1
+effect/diguang
+  rotate: true
+  xy: 190, 114
+  size: 241, 57
+  orig: 241, 57
+  offset: 0, 0
+  index: -1
+effect/guang
+  rotate: false
+  xy: 2, 169
+  size: 186, 186
+  orig: 186, 186
+  offset: 0, 0
+  index: -1
+effect/hei
+  rotate: true
+  xy: 349, 369
+  size: 8, 5
+  orig: 8, 5
+  offset: 0, 0
+  index: -1
+effect/heiyan
+  rotate: true
+  xy: 249, 259
+  size: 118, 98
+  orig: 118, 98
+  offset: 0, 0
+  index: -1
+effect/leiming_0001
+  rotate: false
+  xy: 63, 16
+  size: 51, 28
+  orig: 51, 28
+  offset: 0, 0
+  index: -1
+effect/leiming_0002
+  rotate: true
+  xy: 129, 91
+  size: 76, 52
+  orig: 76, 52
+  offset: 0, 0
+  index: -1
+effect/leiming_0003
+  rotate: false
+  xy: 197, 18
+  size: 39, 46
+  orig: 39, 46
+  offset: 0, 0
+  index: -1
+effect/leiming_0004
+  rotate: false
+  xy: 197, 66
+  size: 48, 46
+  orig: 48, 46
+  offset: 0, 0
+  index: -1
+effect/leiming_0005
+  rotate: true
+  xy: 411, 458
+  size: 60, 36
+  orig: 60, 36
+  offset: 0, 0
+  index: -1
+effect/leiming_0006
+  rotate: false
+  xy: 2, 11
+  size: 59, 33
+  orig: 59, 33
+  offset: 0, 0
+  index: -1
+effect/q2c1
+  rotate: true
+  xy: 249, 133
+  size: 124, 121
+  orig: 124, 121
+  offset: 0, 0
+  index: -1
+effect/q2c2
+  rotate: false
+  xy: 2, 46
+  size: 125, 121
+  orig: 125, 121
+  offset: 0, 0
+  index: -1
+effect/q2c3
+  rotate: false
+  xy: 249, 9
+  size: 124, 122
+  orig: 124, 122
+  offset: 0, 0
+  index: -1
+effect/q2c4
+  rotate: false
+  xy: 356, 341
+  size: 102, 106
+  orig: 102, 106
+  offset: 0, 0
+  index: -1
+effect/s2_leidian1
+  rotate: false
+  xy: 2, 357
+  size: 227, 161
+  orig: 227, 161
+  offset: 0, 0
+  index: -1
+effect/wqfm_l2
+  rotate: true
+  xy: 349, 273
+  size: 66, 87
+  orig: 66, 87
+  offset: 0, 0
+  index: -1
+effect/wqfm_l4
+  rotate: false
+  xy: 372, 184
+  size: 66, 87
+  orig: 66, 87
+  offset: 0, 0
+  index: -1
+effect/wqfm_l5
+  rotate: false
+  xy: 129, 2
+  size: 66, 87
+  orig: 66, 87
+  offset: 0, 0
+  index: -1
+effect/wqfm_l6
+  rotate: false
+  xy: 375, 95
+  size: 66, 87
+  orig: 66, 87
+  offset: 0, 0
+  index: -1
+effect/wqfm_l7
+  rotate: false
+  xy: 375, 27
+  size: 51, 66
+  orig: 51, 66
+  offset: 0, 0
+  index: -1
+effect/zbt_d1
+  rotate: true
+  xy: 231, 449
+  size: 69, 178
+  orig: 69, 178
+  offset: 0, 0
+  index: -1

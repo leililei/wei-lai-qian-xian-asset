@@ -1,0 +1,41 @@
+
+skill1_6.png
+size: 1052,168
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+eft/skill1/yzzl_skill1_hs1/yzzl_skill1_hs1_00000
+  rotate: false
+  xy: 2, 2
+  size: 208, 162
+  orig: 208, 162
+  offset: 0, 0
+  index: -1
+eft/skill1/yzzl_skill1_hs1/yzzl_skill1_hs1_00002
+  rotate: false
+  xy: 212, 2
+  size: 208, 162
+  orig: 208, 162
+  offset: 0, 0
+  index: -1
+eft/skill1/yzzl_skill1_hs1/yzzl_skill1_hs1_00005
+  rotate: false
+  xy: 422, 2
+  size: 208, 162
+  orig: 208, 162
+  offset: 0, 0
+  index: -1
+eft/skill1/yzzl_skill1_hs1/yzzl_skill1_hs1_00009
+  rotate: false
+  xy: 632, 2
+  size: 208, 162
+  orig: 208, 162
+  offset: 0, 0
+  index: -1
+eft/skill1/yzzl_skill1_hs1/yzzl_skill1_hs1_00013
+  rotate: false
+  xy: 842, 2
+  size: 208, 162
+  orig: 208, 162
+  offset: 0, 0
+  index: -1

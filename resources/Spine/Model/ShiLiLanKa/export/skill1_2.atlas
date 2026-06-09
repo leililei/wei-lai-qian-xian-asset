@@ -1,0 +1,111 @@
+
+skill1_2.png
+size: 1848,452
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+1attack/2xiangjia/xj_03
+  rotate: false
+  xy: 1013, 37
+  size: 44, 61
+  orig: 520, 240
+  offset: 336, 55
+  index: -1
+1attack/2xiangjia/xj_05
+  rotate: false
+  xy: 1674, 300
+  size: 162, 147
+  orig: 520, 240
+  offset: 223, 72
+  index: -1
+1attack/2xiangjia/xj_07
+  rotate: true
+  xy: 1649, 27
+  size: 160, 195
+  orig: 520, 240
+  offset: 214, 21
+  index: -1
+1attack/2xiangjia/xj_09
+  rotate: false
+  xy: 856, 268
+  size: 390, 179
+  orig: 520, 240
+  offset: 130, 18
+  index: -1
+1attack/2xiangjia/xj_11
+  rotate: false
+  xy: 856, 100
+  size: 397, 166
+  orig: 520, 240
+  offset: 123, 28
+  index: -1
+1attack/2xiangjia/xj_13
+  rotate: false
+  xy: 1255, 153
+  size: 390, 148
+  orig: 520, 240
+  offset: 130, 40
+  index: -1
+1attack/2xiangjia/xj_15
+  rotate: false
+  xy: 1255, 32
+  size: 392, 119
+  orig: 520, 240
+  offset: 128, 46
+  index: -1
+1attack/2xiangjia/xj_17
+  rotate: false
+  xy: 423, 24
+  size: 391, 105
+  orig: 520, 240
+  offset: 129, 60
+  index: -1
+1attack/2xiangjia/xj_19
+  rotate: false
+  xy: 459, 131
+  size: 392, 93
+  orig: 520, 240
+  offset: 128, 61
+  index: -1
+1attack/2xiangjia/xj_21
+  rotate: false
+  xy: 459, 226
+  size: 395, 221
+  orig: 520, 240
+  offset: 125, 0
+  index: -1
+1attack/2xiangjia/xj_23
+  rotate: false
+  xy: 2, 221
+  size: 455, 226
+  orig: 520, 240
+  offset: 3, 0
+  index: -1
+1attack/2xiangjia/xj_25
+  rotate: false
+  xy: 2, 2
+  size: 419, 217
+  orig: 520, 240
+  offset: 55, 0
+  index: -1
+1attack/2xiangjia/xj_27
+  rotate: false
+  xy: 1248, 303
+  size: 424, 144
+  orig: 520, 240
+  offset: 61, 48
+  index: -1
+1attack/2xiangjia/xj_29
+  rotate: false
+  xy: 1647, 189
+  size: 196, 109
+  orig: 520, 240
+  offset: 296, 64
+  index: -1
+1attack/2xiangjia/xj_31
+  rotate: false
+  xy: 816, 2
+  size: 195, 96
+  orig: 520, 240
+  offset: 302, 74
+  index: -1

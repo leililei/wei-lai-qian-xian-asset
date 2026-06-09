@@ -1,0 +1,118 @@
+
+attack.png
+size: 1640,532
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+0000
+  rotate: false
+  xy: 1350, 339
+  size: 72, 33
+  orig: 76, 34
+  offset: 2, 1
+  index: -1
+attack/010000
+  rotate: true
+  xy: 1457, 72
+  size: 145, 170
+  orig: 789, 789
+  offset: 304, 249
+  index: -1
+attack/010033
+  rotate: true
+  xy: 247, 3
+  size: 175, 160
+  orig: 789, 789
+  offset: 331, 258
+  index: -1
+attack/010036
+  rotate: true
+  xy: 1179, 231
+  size: 299, 169
+  orig: 789, 789
+  offset: 341, 266
+  index: -1
+attack/010039
+  rotate: true
+  xy: 2, 2
+  size: 176, 243
+  orig: 789, 789
+  offset: 317, 265
+  index: -1
+attack/010042
+  rotate: true
+  xy: 1063, 30
+  size: 174, 228
+  orig: 789, 789
+  offset: 303, 278
+  index: -1
+attack/010066
+  rotate: true
+  xy: 1293, 15
+  size: 214, 162
+  orig: 789, 789
+  offset: 302, 268
+  index: -1
+attack/010069
+  rotate: false
+  xy: 793, 12
+  size: 268, 179
+  orig: 789, 789
+  offset: 247, 253
+  index: -1
+attack/010075
+  rotate: true
+  xy: 987, 206
+  size: 324, 190
+  orig: 789, 789
+  offset: 188, 246
+  index: -1
+attack/010084
+  rotate: false
+  xy: 580, 8
+  size: 211, 180
+  orig: 789, 789
+  offset: 280, 254
+  index: -1
+attack/010090
+  rotate: false
+  xy: 409, 7
+  size: 169, 181
+  orig: 789, 789
+  offset: 316, 247
+  index: -1
+attack/010099
+  rotate: true
+  xy: 1457, 219
+  size: 153, 170
+  orig: 789, 789
+  offset: 315, 250
+  index: -1
+attack_effect/daoguang1/00000
+  rotate: false
+  xy: 1350, 374
+  size: 285, 156
+  orig: 422, 363
+  offset: 99, 9
+  index: -1
+attack_effect/daoguang1/00002
+  rotate: false
+  xy: 2, 180
+  size: 329, 350
+  orig: 422, 363
+  offset: 93, 13
+  index: -1
+attack_effect/daoguang1/00004
+  rotate: true
+  xy: 656, 193
+  size: 337, 329
+  orig: 422, 363
+  offset: 85, 27
+  index: -1
+attack_effect/daoguang1/00005
+  rotate: true
+  xy: 333, 190
+  size: 340, 321
+  orig: 422, 363
+  offset: 82, 34
+  index: -1

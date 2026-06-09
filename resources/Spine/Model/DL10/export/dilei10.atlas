@@ -1,0 +1,430 @@
+
+dilei10.png
+size: 1992,984
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+10/10
+  rotate: false
+  xy: 442, 729
+  size: 317, 185
+  orig: 720, 720
+  offset: 200, 132
+  index: -1
+10/skill/13/yanquan_00000
+  rotate: false
+  xy: 591, 916
+  size: 176, 68
+  orig: 225, 113
+  offset: 17, 12
+  index: -1
+10/skill/13/yanquan_00002
+  rotate: false
+  xy: 412, 918
+  size: 177, 66
+  orig: 225, 113
+  offset: 18, 12
+  index: -1
+10/skill/13/yanquan_00004
+  rotate: false
+  xy: 231, 921
+  size: 179, 63
+  orig: 225, 113
+  offset: 18, 13
+  index: -1
+10/skill/13/yanquan_00006
+  rotate: false
+  xy: 52, 927
+  size: 177, 57
+  orig: 225, 113
+  offset: 18, 16
+  index: -1
+10/skill/15/cizhuangglow_00001
+  rotate: false
+  xy: 1539, 801
+  size: 183, 183
+  orig: 225, 225
+  offset: 22, 21
+  index: -1
+10/skill/17/canliuqi_00001
+  rotate: false
+  xy: 1461, 578
+  size: 420, 220
+  orig: 600, 300
+  offset: 87, 31
+  index: -1
+10/skill/17/canliuqi_00003
+  rotate: false
+  xy: 458, 154
+  size: 456, 240
+  orig: 600, 300
+  offset: 71, 28
+  index: -1
+10/skill/17/canliuqi_00007
+  rotate: false
+  xy: 1383, 98
+  size: 468, 244
+  orig: 600, 300
+  offset: 70, 26
+  index: -1
+10/skill/17/canliuqi_00011
+  rotate: false
+  xy: 916, 134
+  size: 465, 241
+  orig: 600, 300
+  offset: 72, 27
+  index: -1
+10/skill/17/canliuqi_00013
+  rotate: false
+  xy: 0, 250
+  size: 456, 236
+  orig: 600, 300
+  offset: 78, 31
+  index: -1
+10/skill/17/canliuqi_00015
+  rotate: false
+  xy: 1433, 344
+  size: 444, 232
+  orig: 600, 300
+  offset: 82, 30
+  index: -1
+10/skill/17/canliuqi_00017
+  rotate: false
+  xy: 1031, 603
+  size: 428, 200
+  orig: 600, 300
+  offset: 86, 40
+  index: -1
+10/skill/6/guangdian_00002
+  rotate: false
+  xy: 769, 909
+  size: 104, 75
+  orig: 113, 75
+  offset: 4, 0
+  index: -1
+10/skill/baozha/baozha_00050
+  rotate: false
+  xy: 0, 737
+  size: 200, 188
+  orig: 610, 506
+  offset: 205, 122
+  index: -1
+10/skill/baozha/baozha_00074
+  rotate: true
+  xy: 710, 396
+  size: 269, 299
+  orig: 610, 506
+  offset: 136, 178
+  index: -1
+10/skill/baozha/baozha_00076
+  rotate: true
+  xy: 412, 488
+  size: 239, 296
+  orig: 610, 506
+  offset: 142, 180
+  index: -1
+10/skill/baozha_add/baozha_add_00052
+  rotate: false
+  xy: 875, 855
+  size: 214, 129
+  orig: 518, 338
+  offset: 156, 42
+  index: -1
+10/skill/baozha_add/baozha_add_00064
+  rotate: false
+  xy: 0, 0
+  size: 411, 248
+  orig: 518, 338
+  offset: 45, 46
+  index: -1
+10/skill/baozha_add/baozha_add_00068
+  rotate: false
+  xy: 1011, 377
+  size: 420, 224
+  orig: 518, 338
+  offset: 39, 38
+  index: -1
+10/skill/baozha_add/baozha_add_00070
+  rotate: false
+  xy: 0, 509
+  size: 410, 221
+  orig: 518, 338
+  offset: 41, 26
+  index: -1
+10/skill/baozha_add/baozha_add_00072
+  rotate: false
+  xy: 1724, 800
+  size: 265, 184
+  orig: 518, 338
+  offset: 150, 47
+  index: -1
+10/skill/baozha_add/baozha_add_00074
+  rotate: false
+  xy: 761, 667
+  size: 268, 186
+  orig: 518, 338
+  offset: 143, 47
+  index: -1
+10/skill/baozha_add/baozha_add_00076
+  rotate: false
+  xy: 202, 732
+  size: 238, 184
+  orig: 518, 338
+  offset: 143, 48
+  index: -1
+10/skill/baozha_add/baozha_add_00078
+  rotate: false
+  xy: 1300, 805
+  size: 237, 179
+  orig: 518, 338
+  offset: 143, 51
+  index: -1
+10/skill/baozha_add/baozha_add_00080
+  rotate: false
+  xy: 1091, 832
+  size: 207, 152
+  orig: 518, 338
+  offset: 153, 77
+  index: -1
+fx_guanban1
+  rotate: false
+  xy: 0, 934
+  size: 50, 50
+  orig: 64, 64
+  offset: 7, 7
+  index: -1
+
+dilei102.png
+size: 2028,844
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+10/skill/17/canliuqi_00005
+  rotate: false
+  xy: 473, 592
+  size: 476, 249
+  orig: 600, 300
+  offset: 65, 26
+  index: -1
+10/skill/17/canliuqi_00009
+  rotate: false
+  xy: 0, 597
+  size: 471, 244
+  orig: 600, 300
+  offset: 69, 26
+  index: -1
+10/skill/baozha/baozha_00070
+  rotate: false
+  xy: 1177, 8
+  size: 335, 303
+  orig: 610, 506
+  offset: 134, 176
+  index: -1
+10/skill/baozha/baozha_00072
+  rotate: false
+  xy: 1514, 0
+  size: 333, 303
+  orig: 610, 506
+  offset: 136, 177
+  index: -1
+10/skill/baozha_add/baozha_add_00054
+  rotate: false
+  xy: 1234, 313
+  size: 449, 271
+  orig: 518, 338
+  offset: 35, 8
+  index: -1
+10/skill/baozha_add/baozha_add_00056
+  rotate: false
+  xy: 0, 328
+  size: 466, 267
+  orig: 518, 338
+  offset: 26, 38
+  index: -1
+10/skill/baozha_add/baozha_add_00058
+  rotate: false
+  xy: 468, 324
+  size: 478, 266
+  orig: 518, 338
+  offset: 20, 41
+  index: -1
+10/skill/baozha_add/baozha_add_00060
+  rotate: false
+  xy: 0, 54
+  size: 427, 272
+  orig: 518, 338
+  offset: 16, 40
+  index: -1
+10/skill/baozha_add/baozha_add_00062
+  rotate: false
+  xy: 1372, 586
+  size: 437, 255
+  orig: 518, 338
+  offset: 13, 42
+  index: -1
+10/skill/baozha_add/baozha_add_00066
+  rotate: false
+  xy: 951, 592
+  size: 419, 249
+  orig: 518, 338
+  offset: 40, 44
+  index: -1
+10/skill/boom_013
+  rotate: false
+  xy: 795, 13
+  size: 380, 300
+  orig: 525, 353
+  offset: 75, 38
+  index: -1
+10/skill/boom_015
+  rotate: false
+  xy: 429, 30
+  size: 364, 292
+  orig: 525, 353
+  offset: 80, 46
+  index: -1
+10/skill/boom_017
+  rotate: false
+  xy: 1685, 305
+  size: 340, 279
+  orig: 525, 353
+  offset: 95, 56
+  index: -1
+10/skill/boom_019
+  rotate: false
+  xy: 948, 315
+  size: 284, 275
+  orig: 525, 353
+  offset: 125, 57
+  index: -1
+
+dilei103.png
+size: 1968,892
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+10/skill/baozha/baozha_00052
+  rotate: true
+  xy: 0, 19
+  size: 441, 388
+  orig: 610, 506
+  offset: 89, 67
+  index: -1
+10/skill/baozha/baozha_00054
+  rotate: false
+  xy: 0, 462
+  size: 504, 428
+  orig: 610, 506
+  offset: 56, 35
+  index: -1
+10/skill/baozha/baozha_00056
+  rotate: true
+  xy: 1547, 378
+  size: 512, 420
+  orig: 610, 506
+  offset: 52, 43
+  index: -1
+10/skill/baozha/baozha_00058
+  rotate: false
+  xy: 506, 470
+  size: 516, 420
+  orig: 610, 506
+  offset: 49, 47
+  index: -1
+10/skill/baozha/baozha_00060
+  rotate: false
+  xy: 1024, 482
+  size: 521, 408
+  orig: 610, 506
+  offset: 51, 64
+  index: -1
+10/skill/baozha/baozha_00062
+  rotate: true
+  xy: 1024, 0
+  size: 480, 406
+  orig: 610, 506
+  offset: 70, 72
+  index: -1
+10/skill/baozha/baozha_00064
+  rotate: true
+  xy: 506, 17
+  size: 451, 396
+  orig: 610, 506
+  offset: 77, 87
+  index: -1
+10/skill/boom_003
+  rotate: false
+  xy: 1432, 23
+  size: 456, 353
+  orig: 525, 353
+  offset: 37, 0
+  index: -1
+
+dilei104.png
+size: 1952,664
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+10/skill/baozha/baozha_00066
+  rotate: false
+  xy: 1254, 351
+  size: 457, 311
+  orig: 610, 506
+  offset: 72, 175
+  index: -1
+10/skill/baozha/baozha_00068
+  rotate: false
+  xy: 454, 0
+  size: 406, 310
+  orig: 610, 506
+  offset: 69, 175
+  index: -1
+10/skill/boom_001
+  rotate: false
+  xy: 0, 0
+  size: 372, 307
+  orig: 525, 353
+  offset: 87, 0
+  index: -1
+10/skill/boom_002
+  rotate: false
+  xy: 454, 312
+  size: 400, 350
+  orig: 525, 353
+  offset: 64, 0
+  index: -1
+10/skill/boom_005
+  rotate: false
+  xy: 0, 309
+  size: 452, 353
+  orig: 525, 353
+  offset: 38, 0
+  index: -1
+10/skill/boom_007
+  rotate: false
+  xy: 856, 323
+  size: 396, 339
+  orig: 525, 353
+  offset: 59, 14
+  index: -1
+10/skill/boom_009
+  rotate: false
+  xy: 1254, 27
+  size: 392, 322
+  orig: 525, 353
+  offset: 69, 31
+  index: -1
+10/skill/boom_011
+  rotate: false
+  xy: 862, 17
+  size: 388, 304
+  orig: 525, 353
+  offset: 71, 39
+  index: -1
+10/skill/boom_021
+  rotate: true
+  xy: 1648, 35
+  size: 314, 303
+  orig: 588, 397
+  offset: 138, 60
+  index: -1

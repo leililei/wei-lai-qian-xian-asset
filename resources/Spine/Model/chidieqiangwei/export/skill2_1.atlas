@@ -1,0 +1,125 @@
+
+skill2_1.png
+size: 584,144
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+effect/cihong
+  rotate: false
+  xy: 315, 28
+  size: 193, 35
+  orig: 205, 40
+  offset: 5, 3
+  index: -1
+effect/dise
+  rotate: false
+  xy: 240, 3
+  size: 4, 4
+  orig: 4, 4
+  offset: 0, 0
+  index: -1
+effect/hongshandian_00
+  rotate: false
+  xy: 224, 65
+  size: 73, 77
+  orig: 98, 98
+  offset: 12, 10
+  index: -1
+effect/hongshandian_01
+  rotate: false
+  xy: 299, 65
+  size: 64, 77
+  orig: 98, 98
+  offset: 17, 8
+  index: -1
+effect/hongshandian_02
+  rotate: false
+  xy: 2, 57
+  size: 65, 85
+  orig: 98, 98
+  offset: 22, 7
+  index: -1
+effect/hongshandian_03
+  rotate: true
+  xy: 240, 9
+  size: 54, 73
+  orig: 98, 98
+  offset: 21, 14
+  index: -1
+effect/hongzhuanjiao_00
+  rotate: true
+  xy: 2, 2
+  size: 53, 75
+  orig: 88, 96
+  offset: 11, 11
+  index: -1
+effect/hongzhuanjiao_01
+  rotate: true
+  xy: 510, 4
+  size: 65, 69
+  orig: 88, 96
+  offset: 10, 16
+  index: -1
+effect/hongzhuanjiao_02
+  rotate: false
+  xy: 133, 5
+  size: 66, 55
+  orig: 88, 96
+  offset: 13, 25
+  index: -1
+effect/hongzhuanjiao_03
+  rotate: true
+  xy: 201, 3
+  size: 59, 37
+  orig: 88, 96
+  offset: 19, 32
+  index: -1
+effect/huomiao_00
+  rotate: true
+  xy: 69, 62
+  size: 80, 74
+  orig: 100, 96
+  offset: 12, 8
+  index: -1
+effect/huomiao_01
+  rotate: true
+  xy: 145, 64
+  size: 78, 77
+  orig: 100, 96
+  offset: 15, 11
+  index: -1
+effect/huomiao_02
+  rotate: false
+  xy: 365, 69
+  size: 73, 73
+  orig: 100, 96
+  offset: 21, 16
+  index: -1
+effect/huomiao_03
+  rotate: false
+  xy: 513, 77
+  size: 65, 65
+  orig: 100, 96
+  offset: 27, 19
+  index: -1
+effect/huomiao_04
+  rotate: false
+  xy: 440, 71
+  size: 71, 71
+  orig: 100, 96
+  offset: 15, 14
+  index: -1
+effect/huomiao_05
+  rotate: true
+  xy: 79, 4
+  size: 56, 52
+  orig: 100, 96
+  offset: 33, 37
+  index: -1
+effect/huomiao_06
+  rotate: false
+  xy: 315, 12
+  size: 11, 14
+  orig: 100, 96
+  offset: 79, 77
+  index: -1

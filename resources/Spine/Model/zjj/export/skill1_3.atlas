@@ -1,0 +1,83 @@
+
+skill1_3.png
+size: 1724,288
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+atk/baokaikuosan_19
+  rotate: false
+  xy: 1076, 37
+  size: 291, 113
+  orig: 374, 187
+  offset: 47, 35
+  index: -1
+atk/baokaikuosan_20
+  rotate: false
+  xy: 2, 148
+  size: 356, 138
+  orig: 374, 187
+  offset: 14, 20
+  index: -1
+atk/baokaikuosan_21
+  rotate: false
+  xy: 2, 8
+  size: 356, 138
+  orig: 374, 187
+  offset: 14, 20
+  index: -1
+atk/baokaikuosan_22
+  rotate: false
+  xy: 360, 148
+  size: 356, 138
+  orig: 374, 187
+  offset: 14, 20
+  index: -1
+atk/baokaikuosan_23
+  rotate: false
+  xy: 360, 8
+  size: 356, 138
+  orig: 374, 187
+  offset: 14, 20
+  index: -1
+atk/baokaikuosan_24
+  rotate: false
+  xy: 718, 148
+  size: 356, 138
+  orig: 374, 187
+  offset: 14, 20
+  index: -1
+atk/baokaikuosan_25
+  rotate: false
+  xy: 718, 9
+  size: 356, 137
+  orig: 374, 187
+  offset: 14, 20
+  index: -1
+atk/baokaikuosan_26
+  rotate: false
+  xy: 1076, 152
+  size: 354, 134
+  orig: 374, 187
+  offset: 14, 23
+  index: -1
+atk/dilie_19
+  rotate: false
+  xy: 1369, 2
+  size: 327, 82
+  orig: 346, 99
+  offset: 7, 1
+  index: -1
+atk/liangdilie_19
+  rotate: false
+  xy: 1634, 202
+  size: 85, 84
+  orig: 374, 187
+  offset: 140, 51
+  index: -1
+atk/shoujiyun_19
+  rotate: false
+  xy: 1432, 86
+  size: 200, 200
+  orig: 200, 200
+  offset: 0, 0
+  index: -1

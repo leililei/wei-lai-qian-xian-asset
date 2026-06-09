@@ -1,0 +1,188 @@
+
+skill1_1.png
+size: 1356,292
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+skill2_effect/dian1/00000
+  rotate: true
+  xy: 410, 124
+  size: 166, 134
+  orig: 179, 222
+  offset: 8, 6
+  index: -1
+skill2_effect/dian1/00001
+  rotate: false
+  xy: 2, 72
+  size: 157, 218
+  orig: 179, 222
+  offset: 10, 4
+  index: -1
+skill2_effect/dian1/00002
+  rotate: false
+  xy: 269, 115
+  size: 139, 175
+  orig: 179, 222
+  offset: 13, 9
+  index: -1
+skill2_effect/dian1/00003
+  rotate: false
+  xy: 161, 109
+  size: 106, 181
+  orig: 179, 222
+  offset: 14, 10
+  index: -1
+skill2_effect/dian1/00004
+  rotate: true
+  xy: 1225, 67
+  size: 113, 121
+  orig: 179, 222
+  offset: 18, 71
+  index: -1
+skill2_effect/dian1/00005
+  rotate: true
+  xy: 529, 6
+  size: 116, 124
+  orig: 179, 222
+  offset: 25, 68
+  index: -1
+skill2_effect/dian2/00000
+  rotate: true
+  xy: 1161, 50
+  size: 32, 56
+  orig: 157, 144
+  offset: 61, 41
+  index: -1
+skill2_effect/dian2/00001
+  rotate: true
+  xy: 799, 7
+  size: 127, 124
+  orig: 157, 144
+  offset: 16, 2
+  index: -1
+skill2_effect/dian2/00002
+  rotate: true
+  xy: 655, 3
+  size: 130, 142
+  orig: 157, 144
+  offset: 13, 2
+  index: -1
+skill2_effect/dian2/00003
+  rotate: true
+  xy: 925, 4
+  size: 135, 144
+  orig: 157, 144
+  offset: 10, 0
+  index: -1
+skill2_effect/dian2/00004
+  rotate: true
+  xy: 971, 143
+  size: 147, 143
+  orig: 157, 144
+  offset: 6, 0
+  index: -1
+skill2_effect/dian2/00005
+  rotate: true
+  xy: 832, 141
+  size: 149, 137
+  orig: 157, 144
+  offset: 8, 0
+  index: -1
+skill2_effect/dian2/00006
+  rotate: true
+  xy: 546, 135
+  size: 155, 141
+  orig: 157, 144
+  offset: 2, 1
+  index: -1
+skill2_effect/dian2/00007
+  rotate: true
+  xy: 689, 136
+  size: 154, 141
+  orig: 157, 144
+  offset: 2, 0
+  index: -1
+skill2_effect/dian2/00008
+  rotate: false
+  xy: 307, 4
+  size: 125, 109
+  orig: 157, 144
+  offset: 19, 0
+  index: -1
+skill2_effect/dian2/00009
+  rotate: false
+  xy: 1071, 3
+  size: 88, 138
+  orig: 157, 144
+  offset: 55, 3
+  index: -1
+skill2_effect/dian2/00010
+  rotate: false
+  xy: 1116, 150
+  size: 107, 140
+  orig: 157, 144
+  offset: 30, 0
+  index: -1
+skill2_effect/dian2/00011
+  rotate: true
+  xy: 1225, 182
+  size: 108, 126
+  orig: 157, 144
+  offset: 26, 0
+  index: -1
+skill2_effect/dian2/00012
+  rotate: true
+  xy: 185, 4
+  size: 103, 120
+  orig: 157, 144
+  offset: 34, 2
+  index: -1
+skill2_effect/dian2/00013
+  rotate: false
+  xy: 434, 5
+  size: 93, 117
+  orig: 157, 144
+  offset: 44, 0
+  index: -1
+skill2_effect/dian2/00014
+  rotate: true
+  xy: 2, 2
+  size: 68, 111
+  orig: 157, 144
+  offset: 44, 6
+  index: -1
+skill2_effect/dian2/00015
+  rotate: true
+  xy: 1161, 84
+  size: 64, 58
+  orig: 157, 144
+  offset: 48, 38
+  index: -1
+skill2_effect/dian2/00016
+  rotate: false
+  xy: 1219, 10
+  size: 53, 55
+  orig: 157, 144
+  offset: 56, 40
+  index: -1
+skill2_effect/dian2/00017
+  rotate: false
+  xy: 115, 2
+  size: 68, 68
+  orig: 157, 144
+  offset: 41, 26
+  index: -1
+skill2_effect/dian2/00018
+  rotate: false
+  xy: 1274, 17
+  size: 66, 48
+  orig: 157, 144
+  offset: 42, 29
+  index: -1
+skill2_effect/dian2/00019
+  rotate: true
+  xy: 1161, 9
+  size: 39, 55
+  orig: 157, 144
+  offset: 43, 30
+  index: -1

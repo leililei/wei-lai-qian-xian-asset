@@ -1,0 +1,132 @@
+
+skill1_2.png
+size: 252,524
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+effect/TX_S2_ctbz_0070
+  rotate: false
+  xy: 2, 212
+  size: 90, 102
+  orig: 90, 102
+  offset: 0, 0
+  index: -1
+effect/TX_S2_ctbz_0072
+  rotate: false
+  xy: 109, 318
+  size: 91, 100
+  orig: 91, 100
+  offset: 0, 0
+  index: -1
+effect/TX_S2_ctbz_0077
+  rotate: false
+  xy: 28, 112
+  size: 90, 98
+  orig: 90, 98
+  offset: 0, 0
+  index: -1
+effect/TX_S_quan1_0039
+  rotate: true
+  xy: 120, 137
+  size: 83, 82
+  orig: 83, 82
+  offset: 0, 0
+  index: -1
+effect/TX_gq01_0000
+  rotate: true
+  xy: 158, 229
+  size: 87, 86
+  orig: 87, 86
+  offset: 0, 0
+  index: -1
+effect/attack0001
+  rotate: false
+  xy: 2, 316
+  size: 105, 102
+  orig: 105, 102
+  offset: 0, 0
+  index: -1
+effect/attack0003
+  rotate: false
+  xy: 2, 420
+  size: 106, 102
+  orig: 106, 102
+  offset: 0, 0
+  index: -1
+effect/attack0005
+  rotate: false
+  xy: 110, 420
+  size: 105, 102
+  orig: 105, 102
+  offset: 0, 0
+  index: -1
+effect/attack0007
+  rotate: true
+  xy: 28, 24
+  size: 86, 90
+  orig: 86, 90
+  offset: 0, 0
+  index: -1
+effect/guiji
+  rotate: true
+  xy: 2, 44
+  size: 166, 24
+  orig: 166, 24
+  offset: 0, 0
+  index: -1
+effect/leiming_0001
+  rotate: true
+  xy: 120, 2
+  size: 62, 34
+  orig: 62, 34
+  offset: 0, 0
+  index: -1
+effect/leiming_0002
+  rotate: true
+  xy: 94, 222
+  size: 92, 62
+  orig: 92, 62
+  offset: 0, 0
+  index: -1
+effect/leiming_0003
+  rotate: false
+  xy: 191, 79
+  size: 46, 56
+  orig: 46, 56
+  offset: 0, 0
+  index: -1
+effect/leiming_0004
+  rotate: true
+  xy: 156, 6
+  size: 58, 56
+  orig: 58, 56
+  offset: 0, 0
+  index: -1
+effect/leiming_0005
+  rotate: true
+  xy: 204, 154
+  size: 73, 43
+  orig: 73, 43
+  offset: 0, 0
+  index: -1
+effect/leiming_0006
+  rotate: true
+  xy: 2, 6
+  size: 36, 22
+  orig: 36, 22
+  offset: 0, 0
+  index: -1
+effect/vzs_sk2_bz0003
+  rotate: false
+  xy: 120, 66
+  size: 69, 69
+  orig: 69, 69
+  offset: 0, 0
+  index: -1
+effect/yc_1
+  rotate: true
+  xy: 202, 321
+  size: 97, 48
+  orig: 97, 48
+  offset: 0, 0
+  index: -1

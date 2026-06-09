@@ -1,0 +1,90 @@
+
+attack_2.png
+size: 1348,440
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+daoguang/daoguang1/00000
+  rotate: true
+  xy: 1247, 65
+  size: 154, 38
+  orig: 368, 288
+  offset: 142, 41
+  index: -1
+daoguang/daoguang1/00001
+  rotate: false
+  xy: 567, 237
+  size: 278, 201
+  orig: 368, 288
+  offset: 51, 34
+  index: -1
+daoguang/daoguang1/00002
+  rotate: false
+  xy: 2, 6
+  size: 267, 219
+  orig: 368, 288
+  offset: 57, 34
+  index: -1
+daoguang/daoguang1/00003
+  rotate: false
+  xy: 2, 227
+  size: 292, 211
+  orig: 368, 288
+  offset: 54, 34
+  index: -1
+daoguang/daoguang1/00004
+  rotate: false
+  xy: 271, 10
+  size: 259, 214
+  orig: 368, 288
+  offset: 61, 38
+  index: -1
+daoguang/daoguang1/00005
+  rotate: false
+  xy: 730, 22
+  size: 253, 213
+  orig: 368, 288
+  offset: 60, 37
+  index: -1
+daoguang/daoguang1/00006
+  rotate: false
+  xy: 296, 226
+  size: 269, 212
+  orig: 368, 288
+  offset: 63, 34
+  index: -1
+daoguang/daoguang1/00007
+  rotate: false
+  xy: 1122, 221
+  size: 221, 217
+  orig: 368, 288
+  offset: 85, 34
+  index: -1
+daoguang/daoguang1/00008
+  rotate: false
+  xy: 985, 10
+  size: 260, 209
+  orig: 368, 288
+  offset: 93, 34
+  index: -1
+daoguang/daoguang1/00009
+  rotate: false
+  xy: 847, 239
+  size: 273, 199
+  orig: 368, 288
+  offset: 79, 40
+  index: -1
+daoguang/daoguang1/00010
+  rotate: true
+  xy: 532, 2
+  size: 217, 196
+  orig: 368, 288
+  offset: 96, 38
+  index: -1
+daoguang/daoguang1/00011
+  rotate: true
+  xy: 1287, 116
+  size: 103, 44
+  orig: 368, 288
+  offset: 134, 186
+  index: -1

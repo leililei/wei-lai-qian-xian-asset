@@ -1,0 +1,118 @@
+
+yang.png
+size: 788,556
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+png/yang/down/00000
+  rotate: true
+  xy: 2, 355
+  size: 199, 181
+  orig: 640, 640
+  offset: 217, 236
+  index: -1
+png/yang/down/00001
+  rotate: true
+  xy: 2, 155
+  size: 198, 182
+  orig: 640, 640
+  offset: 219, 236
+  index: -1
+png/yang/down/00002
+  rotate: true
+  xy: 185, 357
+  size: 197, 185
+  orig: 640, 640
+  offset: 220, 237
+  index: -1
+png/yang/down/00003
+  rotate: true
+  xy: 372, 361
+  size: 193, 186
+  orig: 640, 640
+  offset: 222, 236
+  index: -1
+png/yang/down/00004
+  rotate: true
+  xy: 555, 166
+  size: 193, 186
+  orig: 640, 640
+  offset: 223, 236
+  index: -1
+png/yang/down/00005
+  rotate: true
+  xy: 560, 361
+  size: 193, 184
+  orig: 640, 640
+  offset: 224, 237
+  index: -1
+png/yang/down/00006
+  rotate: true
+  xy: 371, 161
+  size: 194, 182
+  orig: 640, 640
+  offset: 223, 237
+  index: -1
+png/yang/down/00007
+  rotate: true
+  xy: 186, 161
+  size: 194, 183
+  orig: 640, 640
+  offset: 221, 236
+  index: -1
+png/yang/up/00000
+  rotate: true
+  xy: 109, 15
+  size: 138, 109
+  orig: 640, 640
+  offset: 243, 262
+  index: -1
+png/yang/up/00001
+  rotate: true
+  xy: 694, 26
+  size: 138, 89
+  orig: 640, 640
+  offset: 243, 261
+  index: -1
+png/yang/up/00002
+  rotate: true
+  xy: 2, 6
+  size: 147, 105
+  orig: 640, 640
+  offset: 243, 262
+  index: -1
+png/yang/up/00003
+  rotate: true
+  xy: 512, 7
+  size: 152, 93
+  orig: 640, 640
+  offset: 242, 261
+  index: -1
+png/yang/up/00004
+  rotate: true
+  xy: 323, 3
+  size: 156, 103
+  orig: 640, 640
+  offset: 239, 261
+  index: -1
+png/yang/up/00005
+  rotate: true
+  xy: 607, 6
+  size: 158, 85
+  orig: 640, 640
+  offset: 238, 264
+  index: -1
+png/yang/up/00006
+  rotate: true
+  xy: 220, 2
+  size: 157, 101
+  orig: 640, 640
+  offset: 240, 261
+  index: -1
+png/yang/up/00007
+  rotate: true
+  xy: 428, 5
+  size: 154, 82
+  orig: 640, 640
+  offset: 241, 264
+  index: -1

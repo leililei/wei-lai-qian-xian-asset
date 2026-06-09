@@ -1,0 +1,153 @@
+
+chaotianniu.png
+size: 848,532
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+images/000001
+  rotate: false
+  xy: 356, 1
+  size: 65, 35
+  orig: 68, 36
+  offset: 1, 1
+  index: -1
+images/z_00
+  rotate: false
+  xy: 137, 199
+  size: 140, 165
+  orig: 256, 256
+  offset: 56, 53
+  index: -1
+images/z_01
+  rotate: false
+  xy: 1, 198
+  size: 135, 166
+  orig: 256, 256
+  offset: 58, 52
+  index: -1
+images/z_02
+  rotate: false
+  xy: 549, 204
+  size: 128, 163
+  orig: 256, 256
+  offset: 60, 55
+  index: -1
+images/z_03
+  rotate: true
+  xy: 679, 409
+  size: 122, 161
+  orig: 256, 256
+  offset: 60, 57
+  index: -1
+images/z_04
+  rotate: false
+  xy: 726, 13
+  size: 118, 148
+  orig: 256, 256
+  offset: 60, 70
+  index: -1
+images/z_05
+  rotate: false
+  xy: 605, 4
+  size: 120, 157
+  orig: 256, 256
+  offset: 60, 61
+  index: -1
+images/z_06
+  rotate: true
+  xy: 678, 162
+  size: 127, 157
+  orig: 256, 256
+  offset: 60, 61
+  index: -1
+images/z_07
+  rotate: false
+  xy: 278, 202
+  size: 131, 164
+  orig: 256, 256
+  offset: 60, 54
+  index: -1
+images/z_08
+  rotate: false
+  xy: 415, 368
+  size: 134, 163
+  orig: 256, 256
+  offset: 60, 55
+  index: -1
+images/z_09
+  rotate: false
+  xy: 278, 367
+  size: 136, 164
+  orig: 256, 256
+  offset: 60, 53
+  index: -1
+images/z_10
+  rotate: false
+  xy: 138, 366
+  size: 139, 165
+  orig: 256, 256
+  offset: 56, 53
+  index: -1
+images/z_11
+  rotate: false
+  xy: 1, 365
+  size: 136, 166
+  orig: 256, 256
+  offset: 54, 52
+  index: -1
+images/z_12
+  rotate: false
+  xy: 550, 368
+  size: 128, 163
+  orig: 256, 256
+  offset: 53, 55
+  index: -1
+images/z_13
+  rotate: true
+  xy: 679, 290
+  size: 118, 159
+  orig: 256, 256
+  offset: 57, 59
+  index: -1
+images/z_14
+  rotate: false
+  xy: 356, 37
+  size: 118, 164
+  orig: 256, 256
+  offset: 60, 54
+  index: -1
+images/z_15
+  rotate: false
+  xy: 237, 33
+  size: 118, 165
+  orig: 256, 256
+  offset: 60, 53
+  index: -1
+images/z_16
+  rotate: false
+  xy: 120, 31
+  size: 116, 166
+  orig: 256, 256
+  offset: 60, 52
+  index: -1
+images/z_17
+  rotate: false
+  xy: 1, 31
+  size: 118, 166
+  orig: 256, 256
+  offset: 60, 52
+  index: -1
+images/z_18
+  rotate: false
+  xy: 475, 39
+  size: 129, 163
+  orig: 256, 256
+  offset: 60, 55
+  index: -1
+images/z_19
+  rotate: false
+  xy: 410, 203
+  size: 138, 163
+  orig: 256, 256
+  offset: 57, 55
+  index: -1

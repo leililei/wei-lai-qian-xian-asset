@@ -1,0 +1,13 @@
+
+richangfuben.png
+size: 156,60
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+rcfb_icon_xz
+  rotate: false
+  xy: 2, 2
+  size: 150, 56
+  orig: 150, 56
+  offset: 0, 0
+  index: -1

@@ -1,0 +1,146 @@
+
+skill1_8.png
+size: 564,276
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+images/fazhen_skill0/effect/glow_01
+  rotate: false
+  xy: 450, 106
+  size: 24, 24
+  orig: 30, 30
+  offset: 3, 3
+  index: -1
+images/fazhen_skill0/effect/skill01/dqf/mpql_01
+  rotate: true
+  xy: 207, 5
+  size: 57, 32
+  orig: 57, 32
+  offset: 0, 0
+  index: -1
+images/fazhen_skill0/effect/skill01/dqf/mpql_03
+  rotate: true
+  xy: 241, 6
+  size: 57, 32
+  orig: 57, 32
+  offset: 0, 0
+  index: -1
+images/fazhen_skill0/effect/skill01/dqf/mpql_05
+  rotate: true
+  xy: 275, 7
+  size: 57, 32
+  orig: 57, 32
+  offset: 0, 0
+  index: -1
+images/fazhen_skill0/effect/skill01/dqf/mpql_07
+  rotate: true
+  xy: 309, 7
+  size: 57, 32
+  orig: 57, 32
+  offset: 0, 0
+  index: -1
+images/fazhen_skill0/effect/skill01/dqf/mpql_09
+  rotate: true
+  xy: 343, 8
+  size: 57, 32
+  orig: 57, 32
+  offset: 0, 0
+  index: -1
+images/fazhen_skill0/effect/skill01/dqf/mpql_11
+  rotate: true
+  xy: 377, 9
+  size: 57, 32
+  orig: 57, 32
+  offset: 0, 0
+  index: -1
+images/fazhen_skill0/effect/skill01/dqf/mpql_13
+  rotate: true
+  xy: 411, 11
+  size: 57, 32
+  orig: 57, 32
+  offset: 0, 0
+  index: -1
+images/fazhen_skill0/effect/skill01/dqf/mpql_15
+  rotate: true
+  xy: 445, 11
+  size: 57, 32
+  orig: 57, 32
+  offset: 0, 0
+  index: -1
+images/fazhen_skill0/effect/skill01/lg/lg_01
+  rotate: true
+  xy: 167, 64
+  size: 210, 45
+  orig: 227, 57
+  offset: 9, 12
+  index: -1
+images/fazhen_skill0/effect/skill01/lg/lg_03
+  rotate: true
+  xy: 371, 68
+  size: 206, 29
+  orig: 227, 57
+  offset: 12, 28
+  index: -1
+images/fazhen_skill0/effect/skill01/lg/lg_05
+  rotate: true
+  xy: 402, 70
+  size: 204, 46
+  orig: 227, 57
+  offset: 13, 11
+  index: -1
+images/fazhen_skill0/effect/skill01/lg/lg_07
+  rotate: false
+  xy: 2, 2
+  size: 203, 51
+  orig: 227, 57
+  offset: 12, 6
+  index: -1
+images/fazhen_skill0/effect/skill01/lg/lg_09
+  rotate: true
+  xy: 269, 66
+  size: 208, 53
+  orig: 227, 57
+  offset: 10, 4
+  index: -1
+images/fazhen_skill0/effect/skill01/lg/lg_11
+  rotate: true
+  xy: 132, 63
+  size: 211, 33
+  orig: 227, 57
+  offset: 8, 24
+  index: -1
+images/fazhen_skill0/effect/skill01/lg/lg_13
+  rotate: true
+  xy: 214, 65
+  size: 209, 53
+  orig: 227, 57
+  offset: 8, 4
+  index: -1
+images/fazhen_skill0/effect/skill01/lg/lg_15
+  rotate: true
+  xy: 324, 67
+  size: 207, 45
+  orig: 227, 57
+  offset: 10, 12
+  index: -1
+images/fazhen_skill0/effect/skill01/lizi_02/lizi
+  rotate: true
+  xy: 450, 132
+  size: 142, 92
+  orig: 164, 117
+  offset: 10, 16
+  index: -1
+images/fazhen_skill0/effect/skill01/lizi_02/lizi_02
+  rotate: true
+  xy: 479, 6
+  size: 124, 80
+  orig: 141, 94
+  offset: 9, 7
+  index: -1
+images/fazhen_skill0/effect/skill01/uv02/uv
+  rotate: true
+  xy: 2, 55
+  size: 219, 128
+  orig: 227, 128
+  offset: 8, 0
+  index: -1

@@ -1,0 +1,146 @@
+
+attack_1.png
+size: 908,320
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+effect/bz_6
+  rotate: false
+  xy: 481, 166
+  size: 142, 152
+  orig: 142, 152
+  offset: 0, 0
+  index: -1
+effect/f1
+  rotate: false
+  xy: 625, 238
+  size: 98, 80
+  orig: 98, 80
+  offset: 0, 0
+  index: -1
+effect/f2
+  rotate: false
+  xy: 725, 238
+  size: 98, 80
+  orig: 98, 80
+  offset: 0, 0
+  index: -1
+effect/f3
+  rotate: false
+  xy: 625, 156
+  size: 98, 80
+  orig: 98, 80
+  offset: 0, 0
+  index: -1
+effect/f4
+  rotate: false
+  xy: 725, 156
+  size: 98, 80
+  orig: 98, 80
+  offset: 0, 0
+  index: -1
+effect/f5
+  rotate: true
+  xy: 825, 220
+  size: 98, 80
+  orig: 98, 80
+  offset: 0, 0
+  index: -1
+effect/f6
+  rotate: false
+  xy: 481, 84
+  size: 98, 80
+  orig: 98, 80
+  offset: 0, 0
+  index: -1
+effect/f7
+  rotate: false
+  xy: 458, 2
+  size: 98, 80
+  orig: 98, 80
+  offset: 0, 0
+  index: -1
+effect/f8
+  rotate: false
+  xy: 558, 2
+  size: 98, 80
+  orig: 98, 80
+  offset: 0, 0
+  index: -1
+effect/guangyun
+  rotate: false
+  xy: 2, 12
+  size: 306, 306
+  orig: 306, 306
+  offset: 0, 0
+  index: -1
+effect/h001
+  rotate: false
+  xy: 581, 85
+  size: 63, 69
+  orig: 63, 69
+  offset: 0, 0
+  index: -1
+effect/h002
+  rotate: false
+  xy: 825, 148
+  size: 80, 70
+  orig: 80, 70
+  offset: 0, 0
+  index: -1
+effect/h003
+  rotate: true
+  xy: 750, 62
+  size: 92, 71
+  orig: 92, 71
+  offset: 0, 0
+  index: -1
+effect/h004
+  rotate: false
+  xy: 658, 80
+  size: 90, 74
+  orig: 90, 74
+  offset: 0, 0
+  index: -1
+effect/h005
+  rotate: false
+  xy: 658, 4
+  size: 90, 74
+  orig: 90, 74
+  offset: 0, 0
+  index: -1
+effect/h006
+  rotate: true
+  xy: 823, 58
+  size: 88, 74
+  orig: 88, 74
+  offset: 0, 0
+  index: -1
+effect/h007
+  rotate: true
+  xy: 310, 2
+  size: 86, 74
+  orig: 86, 74
+  offset: 0, 0
+  index: -1
+effect/h008
+  rotate: true
+  xy: 386, 6
+  size: 82, 70
+  orig: 82, 70
+  offset: 0, 0
+  index: -1
+effect/lizi
+  rotate: false
+  xy: 310, 154
+  size: 169, 164
+  orig: 169, 164
+  offset: 0, 0
+  index: -1
+effect/yc_1
+  rotate: false
+  xy: 310, 90
+  size: 123, 62
+  orig: 123, 62
+  offset: 0, 0
+  index: -1

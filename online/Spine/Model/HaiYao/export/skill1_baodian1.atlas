@@ -1,0 +1,76 @@
+
+skill1_baodian1.png
+size: 1284,152
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+new_effect/1_00
+  rotate: true
+  xy: 1202, 52
+  size: 97, 78
+  orig: 239, 239
+  offset: 75, 79
+  index: -1
+new_effect/1_02
+  rotate: false
+  xy: 2, 13
+  size: 175, 136
+  orig: 239, 239
+  offset: 42, 61
+  index: -1
+new_effect/1_04
+  rotate: true
+  xy: 843, 10
+  size: 139, 119
+  orig: 239, 239
+  offset: 59, 58
+  index: -1
+new_effect/1_06
+  rotate: true
+  xy: 589, 6
+  size: 143, 124
+  orig: 239, 239
+  offset: 58, 54
+  index: -1
+new_effect/1_08
+  rotate: true
+  xy: 964, 16
+  size: 133, 121
+  orig: 239, 239
+  offset: 54, 62
+  index: -1
+new_effect/1_10
+  rotate: true
+  xy: 715, 14
+  size: 135, 126
+  orig: 239, 239
+  offset: 53, 58
+  index: -1
+new_effect/1_12
+  rotate: true
+  xy: 456, 10
+  size: 139, 131
+  orig: 239, 239
+  offset: 55, 57
+  index: -1
+new_effect/1_14
+  rotate: true
+  xy: 318, 6
+  size: 143, 136
+  orig: 239, 239
+  offset: 56, 53
+  index: -1
+new_effect/1_16
+  rotate: true
+  xy: 179, 2
+  size: 147, 137
+  orig: 239, 239
+  offset: 53, 53
+  index: -1
+new_effect/1_18
+  rotate: true
+  xy: 1087, 20
+  size: 129, 113
+  orig: 239, 239
+  offset: 62, 58
+  index: -1

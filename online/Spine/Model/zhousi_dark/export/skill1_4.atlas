@@ -1,0 +1,139 @@
+
+skill1_4.png
+size: 508,1008
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+effect/ci4
+  rotate: true
+  xy: 446, 671
+  size: 207, 56
+  orig: 217, 60
+  offset: 4, 2
+  index: -1
+effect/ci5_00000
+  rotate: false
+  xy: 310, 799
+  size: 134, 79
+  orig: 312, 249
+  offset: 86, 0
+  index: -1
+effect/ci5_00001
+  rotate: false
+  xy: 2, 548
+  size: 300, 221
+  orig: 312, 249
+  offset: 7, 3
+  index: -1
+effect/ci5_00002
+  rotate: false
+  xy: 2, 771
+  size: 306, 233
+  orig: 312, 249
+  offset: 3, 4
+  index: -1
+effect/ci5_00003
+  rotate: false
+  xy: 2, 307
+  size: 258, 239
+  orig: 312, 249
+  offset: 34, 7
+  index: -1
+effect/ci5_00004
+  rotate: false
+  xy: 2, 104
+  size: 256, 201
+  orig: 312, 249
+  offset: 35, 26
+  index: -1
+effect/gy7
+  rotate: false
+  xy: 461, 928
+  size: 35, 35
+  orig: 44, 44
+  offset: 5, 4
+  index: -1
+effect/kuosan
+  rotate: false
+  xy: 2, 2
+  size: 100, 100
+  orig: 102, 102
+  offset: 1, 1
+  index: -1
+effect/lz
+  rotate: false
+  xy: 461, 965
+  size: 42, 39
+  orig: 50, 46
+  offset: 4, 3
+  index: -1
+effect/sand_00000
+  rotate: true
+  xy: 262, 395
+  size: 69, 208
+  orig: 131, 215
+  offset: 19, 3
+  index: -1
+effect/sand_00001
+  rotate: true
+  xy: 260, 218
+  size: 82, 204
+  orig: 131, 215
+  offset: 11, 5
+  index: -1
+effect/sand_00002
+  rotate: false
+  xy: 310, 595
+  size: 117, 202
+  orig: 131, 215
+  offset: 5, 9
+  index: -1
+effect/sand_00003
+  rotate: false
+  xy: 429, 466
+  size: 76, 203
+  orig: 131, 215
+  offset: 28, 6
+  index: -1
+effect/sand_00004
+  rotate: true
+  xy: 262, 302
+  size: 91, 205
+  orig: 131, 215
+  offset: 15, 6
+  index: -1
+effect/sand_00005
+  rotate: true
+  xy: 310, 880
+  size: 124, 149
+  orig: 131, 215
+  offset: 2, 7
+  index: -1
+effect/sand_00006
+  rotate: false
+  xy: 304, 495
+  size: 108, 98
+  orig: 131, 215
+  offset: 0, 11
+  index: -1
+effect/sand_00007
+  rotate: false
+  xy: 104, 7
+  size: 83, 95
+  orig: 131, 215
+  offset: 5, 14
+  index: -1
+effect/shitou
+  rotate: false
+  xy: 461, 906
+  size: 33, 20
+  orig: 35, 23
+  offset: 1, 1
+  index: -1
+effect/shizishan
+  rotate: true
+  xy: 260, 13
+  size: 203, 198
+  orig: 205, 205
+  offset: 2, 3
+  index: -1

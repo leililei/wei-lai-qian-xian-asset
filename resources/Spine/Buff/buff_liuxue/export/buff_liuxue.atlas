@@ -1,0 +1,111 @@
+
+buff_liuxue.png
+size: 924,264
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+effect/00000
+  rotate: true
+  xy: 550, 5
+  size: 115, 133
+  orig: 184, 186
+  offset: 21, 16
+  index: -1
+effect/00001
+  rotate: false
+  xy: 591, 124
+  size: 114, 138
+  orig: 184, 186
+  offset: 22, 11
+  index: -1
+effect/00002
+  rotate: false
+  xy: 377, 122
+  size: 114, 140
+  orig: 184, 186
+  offset: 23, 9
+  index: -1
+effect/00003
+  rotate: false
+  xy: 493, 122
+  size: 96, 140
+  orig: 184, 186
+  offset: 40, 9
+  index: -1
+effect/00004
+  rotate: false
+  xy: 810, 2
+  size: 93, 135
+  orig: 184, 186
+  offset: 43, 14
+  index: -1
+effect/00005
+  rotate: false
+  xy: 707, 125
+  size: 92, 137
+  orig: 184, 186
+  offset: 44, 11
+  index: -1
+effect/00006
+  rotate: true
+  xy: 2, 7
+  size: 96, 143
+  orig: 184, 186
+  offset: 42, 5
+  index: -1
+effect/00007
+  rotate: false
+  xy: 137, 110
+  size: 112, 152
+  orig: 184, 186
+  offset: 39, 6
+  index: -1
+effect/00008
+  rotate: false
+  xy: 2, 105
+  size: 133, 157
+  orig: 184, 186
+  offset: 20, 7
+  index: -1
+effect/00009
+  rotate: true
+  xy: 271, 2
+  size: 115, 136
+  orig: 184, 186
+  offset: 40, 30
+  index: -1
+effect/00010
+  rotate: true
+  xy: 409, 3
+  size: 117, 139
+  orig: 184, 186
+  offset: 40, 30
+  index: -1
+effect/00011
+  rotate: false
+  xy: 251, 119
+  size: 124, 143
+  orig: 184, 186
+  offset: 32, 28
+  index: -1
+effect/00012
+  rotate: true
+  xy: 147, 3
+  size: 105, 122
+  orig: 184, 186
+  offset: 26, 27
+  index: -1
+effect/00013
+  rotate: false
+  xy: 810, 139
+  size: 111, 123
+  orig: 184, 186
+  offset: 22, 26
+  index: -1
+effect/00014
+  rotate: true
+  xy: 685, 11
+  size: 111, 123
+  orig: 184, 186
+  offset: 22, 26
+  index: -1

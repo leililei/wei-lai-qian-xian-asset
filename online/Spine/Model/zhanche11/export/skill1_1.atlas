@@ -1,0 +1,27 @@
+
+skill1_1.png
+size: 376,244
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+skill1_3/qf_js_nu_jn2_rdjj_mz/qf_js_nu_jn2_rdjj_mz_a
+  rotate: true
+  xy: 207, 76
+  size: 166, 167
+  orig: 174, 173
+  offset: 4, 3
+  index: -1
+skill1_3/qf_js_nu_jn2_rdjj_mz/qf_js_nu_jn2_rdjj_mz_b
+  rotate: false
+  xy: 207, 2
+  size: 72, 72
+  orig: 79, 78
+  offset: 4, 3
+  index: -1
+skill1_3/qf_js_nu_jn2_rdjj_mz/qf_js_nu_jn2_rdjj_mz_c
+  rotate: false
+  xy: 2, 39
+  size: 203, 203
+  orig: 207, 207
+  offset: 2, 2
+  index: -1

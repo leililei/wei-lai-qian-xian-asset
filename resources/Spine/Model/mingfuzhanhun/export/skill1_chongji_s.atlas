@@ -1,0 +1,90 @@
+
+skill1_chongji_s.png
+size: 504,276
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+fx_guanban1
+  rotate: false
+  xy: 398, 129
+  size: 40, 40
+  orig: 51, 51
+  offset: 6, 5
+  index: -1
+fx_jianshe_a1
+  rotate: true
+  xy: 164, 103
+  size: 170, 102
+  orig: 170, 102
+  offset: 0, 0
+  index: -1
+fx_quanwl_a1
+  rotate: true
+  xy: 161, 5
+  size: 90, 88
+  orig: 90, 88
+  offset: 0, 0
+  index: -1
+fx_saber_ring1
+  rotate: true
+  xy: 251, 2
+  size: 99, 56
+  orig: 99, 56
+  offset: 0, 0
+  index: -1
+fx_saber_ring2
+  rotate: true
+  xy: 309, 19
+  size: 83, 56
+  orig: 83, 56
+  offset: 0, 0
+  index: -1
+fx_saber_ring3
+  rotate: true
+  xy: 441, 102
+  size: 67, 56
+  orig: 67, 56
+  offset: 0, 0
+  index: -1
+fx_sguang
+  rotate: false
+  xy: 2, 97
+  size: 160, 176
+  orig: 160, 176
+  offset: 0, 0
+  index: -1
+fx_shitou_00000
+  rotate: true
+  xy: 268, 129
+  size: 144, 128
+  orig: 144, 128
+  offset: 0, 0
+  index: -1
+fx_shuimodm
+  rotate: true
+  xy: 367, 21
+  size: 106, 72
+  orig: 110, 78
+  offset: 1, 1
+  index: -1
+fx_wl
+  rotate: false
+  xy: 398, 171
+  size: 102, 102
+  orig: 102, 102
+  offset: 0, 0
+  index: -1
+fx_xianguang
+  rotate: false
+  xy: 268, 104
+  size: 51, 23
+  orig: 51, 32
+  offset: 0, 5
+  index: -1
+fx_zhouyujia01
+  rotate: false
+  xy: 2, 2
+  size: 157, 93
+  orig: 160, 95
+  offset: 2, 0
+  index: -1

@@ -1,0 +1,13 @@
+
+body.png
+size: 756,828
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+images/1
+  rotate: false
+  xy: 2, 2
+  size: 751, 823
+  orig: 1082, 1082
+  offset: 121, 144
+  index: -1

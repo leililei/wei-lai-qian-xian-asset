@@ -1,0 +1,97 @@
+
+eff_nangua.png
+size: 1332,444
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+eff/00002
+  rotate: true
+  xy: 1218, 61
+  size: 140, 92
+  orig: 720, 1560
+  offset: 427, 465
+  index: -1
+eff/g/00000
+  rotate: false
+  xy: 244, 4
+  size: 243, 191
+  orig: 720, 1560
+  offset: 0, 390
+  index: -1
+eff/g/00001
+  rotate: false
+  xy: 976, 8
+  size: 240, 190
+  orig: 720, 1560
+  offset: 0, 390
+  index: -1
+eff/g/00002
+  rotate: false
+  xy: 2, 2
+  size: 240, 192
+  orig: 720, 1560
+  offset: 0, 390
+  index: -1
+eff/g/00003
+  rotate: false
+  xy: 733, 6
+  size: 241, 190
+  orig: 720, 1560
+  offset: 0, 391
+  index: -1
+eff/g/00004
+  rotate: true
+  xy: 385, 197
+  size: 244, 188
+  orig: 720, 1560
+  offset: 0, 392
+  index: -1
+eff/g/00005
+  rotate: true
+  xy: 954, 200
+  size: 241, 187
+  orig: 720, 1560
+  offset: 0, 393
+  index: -1
+eff/g/00006
+  rotate: true
+  xy: 575, 198
+  size: 243, 186
+  orig: 720, 1560
+  offset: 0, 394
+  index: -1
+eff/g/00007
+  rotate: true
+  xy: 1143, 203
+  size: 238, 186
+  orig: 720, 1560
+  offset: 0, 394
+  index: -1
+eff/g/00008
+  rotate: true
+  xy: 763, 200
+  size: 241, 189
+  orig: 720, 1560
+  offset: 0, 391
+  index: -1
+eff/g/00009
+  rotate: true
+  xy: 193, 197
+  size: 244, 190
+  orig: 720, 1560
+  offset: 0, 390
+  index: -1
+eff/g/00010
+  rotate: false
+  xy: 489, 5
+  size: 242, 190
+  orig: 720, 1560
+  offset: 0, 390
+  index: -1
+eff/g/00011
+  rotate: true
+  xy: 2, 196
+  size: 245, 189
+  orig: 720, 1560
+  offset: 0, 390
+  index: -1

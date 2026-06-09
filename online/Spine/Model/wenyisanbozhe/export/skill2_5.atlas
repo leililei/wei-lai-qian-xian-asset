@@ -1,0 +1,13 @@
+
+skill2_5.png
+size: 228,208
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+tx/quan_add
+  rotate: false
+  xy: 2, 2
+  size: 223, 204
+  orig: 223, 204
+  offset: 0, 0
+  index: -1

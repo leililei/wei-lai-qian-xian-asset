@@ -1,0 +1,27 @@
+
+skill2_6.png
+size: 740,288
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+TX/chih1
+  rotate: true
+  xy: 286, 28
+  size: 257, 254
+  orig: 257, 254
+  offset: 0, 0
+  index: -1
+TX/guangyun
+  rotate: true
+  xy: 2, 2
+  size: 283, 282
+  orig: 283, 282
+  offset: 0, 0
+  index: -1
+TX/particle02
+  rotate: true
+  xy: 542, 81
+  size: 204, 196
+  orig: 204, 196
+  offset: 0, 0
+  index: -1

@@ -1,0 +1,160 @@
+
+attack.png
+size: 1652,284
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+00000
+  rotate: false
+  xy: 1331, 10
+  size: 108, 169
+  orig: 720, 720
+  offset: 297, 232
+  index: -1
+00001
+  rotate: false
+  xy: 1538, 114
+  size: 109, 167
+  orig: 720, 720
+  offset: 296, 236
+  index: -1
+00002
+  rotate: true
+  xy: 1441, 3
+  size: 109, 165
+  orig: 720, 720
+  offset: 296, 240
+  index: -1
+00003
+  rotate: true
+  xy: 313, 149
+  size: 132, 166
+  orig: 720, 720
+  offset: 297, 242
+  index: -1
+00004
+  rotate: false
+  xy: 2, 115
+  size: 139, 166
+  orig: 720, 720
+  offset: 295, 242
+  index: -1
+00005
+  rotate: true
+  xy: 143, 150
+  size: 131, 168
+  orig: 720, 720
+  offset: 296, 240
+  index: -1
+00006
+  rotate: true
+  xy: 722, 26
+  size: 122, 176
+  orig: 720, 720
+  offset: 296, 238
+  index: -1
+00007
+  rotate: true
+  xy: 2, 2
+  size: 111, 189
+  orig: 720, 720
+  offset: 295, 235
+  index: -1
+00008
+  rotate: true
+  xy: 193, 9
+  size: 107, 195
+  orig: 720, 720
+  offset: 294, 232
+  index: -1
+00009
+  rotate: true
+  xy: 978, 177
+  size: 104, 196
+  orig: 720, 720
+  offset: 296, 229
+  index: -1
+00010
+  rotate: true
+  xy: 1176, 181
+  size: 100, 191
+  orig: 720, 720
+  offset: 305, 230
+  index: -1
+00011
+  rotate: true
+  xy: 1369, 185
+  size: 96, 167
+  orig: 720, 720
+  offset: 316, 229
+  index: -1
+00027
+  rotate: true
+  xy: 900, 20
+  size: 129, 163
+  orig: 720, 720
+  offset: 269, 228
+  index: -1
+00028
+  rotate: true
+  xy: 813, 151
+  size: 130, 163
+  orig: 720, 720
+  offset: 268, 228
+  index: -1
+00029
+  rotate: true
+  xy: 647, 150
+  size: 131, 164
+  orig: 720, 720
+  offset: 267, 228
+  index: -1
+00030
+  rotate: true
+  xy: 390, 15
+  size: 132, 164
+  orig: 720, 720
+  offset: 266, 228
+  index: -1
+00031
+  rotate: true
+  xy: 481, 149
+  size: 132, 164
+  orig: 720, 720
+  offset: 267, 228
+  index: -1
+00032
+  rotate: true
+  xy: 556, 15
+  size: 132, 164
+  orig: 720, 720
+  offset: 267, 228
+  index: -1
+00033
+  rotate: false
+  xy: 1065, 18
+  size: 132, 157
+  orig: 720, 720
+  offset: 265, 228
+  index: -1
+00034
+  rotate: false
+  xy: 1199, 27
+  size: 130, 152
+  orig: 720, 720
+  offset: 266, 228
+  index: -1
+dibuyinying
+  rotate: false
+  xy: 1441, 150
+  size: 72, 33
+  orig: 76, 34
+  offset: 2, 1
+  index: -1
+xialuo
+  rotate: true
+  xy: 143, 118
+  size: 30, 144
+  orig: 200, 640
+  offset: 85, 244
+  index: -1

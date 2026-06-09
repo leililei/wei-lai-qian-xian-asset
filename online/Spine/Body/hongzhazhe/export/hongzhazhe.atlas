@@ -1,0 +1,230 @@
+
+hongzhazhe.png
+size: 1604,524
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+000
+  rotate: true
+  xy: 783, 2
+  size: 26, 186
+  orig: 26, 186
+  offset: 0, 0
+  index: -1
+001
+  rotate: false
+  xy: 1579, 499
+  size: 23, 23
+  orig: 25, 25
+  offset: 1, 1
+  index: -1
+0010
+  rotate: false
+  xy: 1117, 35
+  size: 159, 90
+  orig: 159, 90
+  offset: 0, 0
+  index: -1
+0011
+  rotate: false
+  xy: 971, 127
+  size: 233, 62
+  orig: 233, 62
+  offset: 0, 0
+  index: -1
+0012
+  rotate: false
+  xy: 1334, 5
+  size: 47, 126
+  orig: 49, 129
+  offset: 1, 1
+  index: -1
+0013
+  rotate: false
+  xy: 1383, 5
+  size: 47, 126
+  orig: 49, 128
+  offset: 1, 1
+  index: -1
+0014
+  rotate: false
+  xy: 402, 25
+  size: 167, 153
+  orig: 169, 155
+  offset: 1, 1
+  index: -1
+0015
+  rotate: true
+  xy: 1197, 195
+  size: 143, 94
+  orig: 145, 97
+  offset: 1, 2
+  index: -1
+0016
+  rotate: false
+  xy: 499, 190
+  size: 470, 332
+  orig: 472, 334
+  offset: 1, 1
+  index: -1
+0017
+  rotate: false
+  xy: 2, 180
+  size: 495, 342
+  orig: 497, 344
+  offset: 1, 1
+  index: -1
+0018
+  rotate: false
+  xy: 955, 30
+  size: 160, 95
+  orig: 162, 97
+  offset: 1, 1
+  index: -1
+0019
+  rotate: false
+  xy: 227, 25
+  size: 173, 153
+  orig: 175, 155
+  offset: 1, 1
+  index: -1
+002
+  rotate: true
+  xy: 1345, 133
+  size: 64, 76
+  orig: 67, 79
+  offset: 1, 2
+  index: -1
+0020
+  rotate: false
+  xy: 1432, 91
+  size: 103, 52
+  orig: 105, 54
+  offset: 1, 1
+  index: -1
+0021
+  rotate: false
+  xy: 1293, 199
+  size: 138, 157
+  orig: 140, 159
+  offset: 1, 1
+  index: -1
+0022
+  rotate: true
+  xy: 1278, 18
+  size: 113, 54
+  orig: 113, 54
+  offset: 0, 0
+  index: -1
+0023
+  rotate: true
+  xy: 971, 191
+  size: 147, 224
+  orig: 151, 226
+  offset: 2, 1
+  index: -1
+0024
+  rotate: false
+  xy: 1491, 18
+  size: 63, 71
+  orig: 65, 73
+  offset: 1, 1
+  index: -1
+0025
+  rotate: false
+  xy: 1556, 82
+  size: 46, 61
+  orig: 48, 63
+  offset: 1, 1
+  index: -1
+0026
+  rotate: false
+  xy: 971, 340
+  size: 287, 182
+  orig: 287, 182
+  offset: 0, 0
+  index: -1
+0027
+  rotate: false
+  xy: 1556, 19
+  size: 46, 61
+  orig: 49, 63
+  offset: 1, 1
+  index: -1
+0028
+  rotate: false
+  xy: 783, 50
+  size: 170, 138
+  orig: 170, 138
+  offset: 0, 0
+  index: -1
+0029
+  rotate: true
+  xy: 2, 8
+  size: 170, 223
+  orig: 172, 225
+  offset: 1, 1
+  index: -1
+003
+  rotate: false
+  xy: 1486, 317
+  size: 91, 205
+  orig: 93, 207
+  offset: 1, 1
+  index: -1
+0030
+  rotate: true
+  xy: 1260, 358
+  size: 164, 224
+  orig: 166, 227
+  offset: 1, 2
+  index: -1
+0031
+  rotate: true
+  xy: 571, 11
+  size: 177, 210
+  orig: 180, 212
+  offset: 2, 1
+  index: -1
+004
+  rotate: true
+  xy: 499, 180
+  size: 8, 58
+  orig: 10, 61
+  offset: 1, 2
+  index: -1
+005
+  rotate: true
+  xy: 783, 30
+  size: 18, 59
+  orig: 20, 61
+  offset: 1, 1
+  index: -1
+006
+  rotate: false
+  xy: 1432, 8
+  size: 57, 81
+  orig: 59, 83
+  offset: 1, 1
+  index: -1
+007
+  rotate: true
+  xy: 1433, 180
+  size: 135, 139
+  orig: 137, 142
+  offset: 1, 1
+  index: -1
+008
+  rotate: true
+  xy: 1206, 133
+  size: 60, 137
+  orig: 62, 141
+  offset: 1, 2
+  index: -1
+009
+  rotate: true
+  xy: 1423, 145
+  size: 33, 141
+  orig: 35, 143
+  offset: 1, 1
+  index: -1

@@ -1,0 +1,62 @@
+
+skill1_2.png
+size: 284,484
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+effect/skill/xulishandian/xulishandian_00000
+  rotate: false
+  xy: 2, 229
+  size: 175, 127
+  orig: 403, 304
+  offset: 106, 87
+  index: -1
+effect/skill/xulishandian/xulishandian_00001
+  rotate: false
+  xy: 2, 358
+  size: 182, 124
+  orig: 403, 304
+  offset: 115, 97
+  index: -1
+effect/skill/xulishandian/xulishandian_00002
+  rotate: false
+  xy: 2, 109
+  size: 134, 118
+  orig: 403, 304
+  offset: 132, 82
+  index: -1
+effect/skill/xulishandian/xulishandian_00003
+  rotate: false
+  xy: 138, 8
+  size: 137, 107
+  orig: 403, 304
+  offset: 150, 112
+  index: -1
+effect/skill/xulishandian/xulishandian_00004
+  rotate: false
+  xy: 179, 249
+  size: 103, 107
+  orig: 403, 304
+  offset: 153, 108
+  index: -1
+effect/skill/xulishandian/xulishandian_00005
+  rotate: false
+  xy: 138, 117
+  size: 138, 110
+  orig: 403, 304
+  offset: 141, 103
+  index: -1
+effect/skill/xulishandian/xulishandian_00007
+  rotate: false
+  xy: 2, 2
+  size: 118, 105
+  orig: 403, 304
+  offset: 140, 110
+  index: -1
+effect/skill/xulishandian/xulishandian_00009
+  rotate: false
+  xy: 186, 379
+  size: 82, 103
+  orig: 403, 304
+  offset: 141, 109
+  index: -1

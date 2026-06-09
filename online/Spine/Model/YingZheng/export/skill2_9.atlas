@@ -1,0 +1,34 @@
+
+skill2_9.png
+size: 192,96
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+fx_fan
+  rotate: true
+  xy: 96, 2
+  size: 92, 46
+  orig: 92, 46
+  offset: 0, 0
+  index: -1
+fx_guanban1
+  rotate: false
+  xy: 144, 13
+  size: 36, 36
+  orig: 46, 46
+  offset: 5, 5
+  index: -1
+fx_quanyun
+  rotate: false
+  xy: 144, 51
+  size: 43, 43
+  orig: 43, 43
+  offset: 0, 0
+  index: -1
+fx_yanwu_a
+  rotate: false
+  xy: 2, 2
+  size: 92, 92
+  orig: 92, 92
+  offset: 0, 0
+  index: -1

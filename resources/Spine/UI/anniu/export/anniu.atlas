@@ -1,0 +1,13 @@
+
+anniu.png
+size: 80,16
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+img/xian
+  rotate: false
+  xy: 0, 0
+  size: 80, 2
+  orig: 80, 80
+  offset: 0, 40
+  index: -1

@@ -1,0 +1,118 @@
+
+skill2_7.png
+size: 224,520
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+texiao/skill1/huo1_add/huo_000
+  rotate: false
+  xy: 176, 85
+  size: 44, 45
+  orig: 99, 105
+  offset: 24, 16
+  index: -1
+texiao/skill1/huo1_add/huo_002
+  rotate: false
+  xy: 107, 58
+  size: 67, 72
+  orig: 99, 105
+  offset: 15, 11
+  index: -1
+texiao/skill1/huo1_add/huo_004
+  rotate: false
+  xy: 115, 207
+  size: 83, 81
+  orig: 99, 105
+  offset: 10, 10
+  index: -1
+texiao/skill1/huo1_add/huo_006
+  rotate: false
+  xy: 125, 436
+  size: 88, 82
+  orig: 99, 105
+  offset: 10, 15
+  index: -1
+texiao/skill1/huo1_add/huo_008
+  rotate: false
+  xy: 125, 360
+  size: 90, 74
+  orig: 99, 105
+  offset: 9, 25
+  index: -1
+texiao/skill1/huo1_add/huo_010
+  rotate: false
+  xy: 113, 132
+  size: 76, 73
+  orig: 99, 105
+  offset: 13, 22
+  index: -1
+texiao/skill1/huo1_add/huo_012
+  rotate: true
+  xy: 107, 7
+  size: 49, 50
+  orig: 99, 105
+  offset: 29, 26
+  index: -1
+texiao/skill1/zhyj_add/dh_add/dh_0001
+  rotate: false
+  xy: 2, 231
+  size: 111, 92
+  orig: 140, 101
+  offset: 3, 2
+  index: -1
+texiao/skill1/zhyj_add/dh_add/dh_0002
+  rotate: false
+  xy: 2, 325
+  size: 112, 94
+  orig: 140, 101
+  offset: 6, 1
+  index: -1
+texiao/skill1/zhyj_add/dh_add/dh_0004
+  rotate: false
+  xy: 2, 421
+  size: 121, 97
+  orig: 140, 101
+  offset: 13, 2
+  index: -1
+texiao/skill1/zhyj_add/dh_add/dh_0006
+  rotate: false
+  xy: 2, 138
+  size: 109, 91
+  orig: 140, 101
+  offset: 24, 7
+  index: -1
+texiao/skill1/zhyj_add/dh_add/dh_0008
+  rotate: false
+  xy: 2, 49
+  size: 103, 87
+  orig: 140, 101
+  offset: 29, 11
+  index: -1
+texiao/skill1/zhyj_add/dh_add/dh_0010
+  rotate: false
+  xy: 116, 290
+  size: 100, 68
+  orig: 140, 101
+  offset: 33, 28
+  index: -1
+texiao/skill1/zhyj_add/dh_add/dh_0012
+  rotate: false
+  xy: 2, 2
+  size: 94, 45
+  orig: 140, 101
+  offset: 38, 44
+  index: -1
+texiao/skill1/zhyj_add/dh_add/dh_0014
+  rotate: true
+  xy: 176, 49
+  size: 34, 37
+  orig: 140, 101
+  offset: 98, 49
+  index: -1
+texiao/skill1/zhyj_add/dh_add/dh_0016
+  rotate: false
+  xy: 200, 262
+  size: 19, 26
+  orig: 140, 101
+  offset: 111, 50
+  index: -1

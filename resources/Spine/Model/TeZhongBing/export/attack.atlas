@@ -1,0 +1,251 @@
+
+attack.png
+size: 1424,528
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+attack/00000
+  rotate: false
+  xy: 220, 197
+  size: 95, 168
+  orig: 700, 700
+  offset: 332, 224
+  index: -1
+attack/00002
+  rotate: true
+  xy: 638, 292
+  size: 94, 168
+  orig: 700, 700
+  offset: 332, 224
+  index: -1
+attack/00005
+  rotate: true
+  xy: 609, 87
+  size: 95, 167
+  orig: 700, 700
+  offset: 332, 224
+  index: -1
+attack/00009
+  rotate: true
+  xy: 808, 130
+  size: 101, 166
+  orig: 700, 700
+  offset: 338, 221
+  index: -1
+attack/00012
+  rotate: true
+  xy: 478, 251
+  size: 131, 158
+  orig: 700, 700
+  offset: 338, 221
+  index: -1
+attack/00014
+  rotate: false
+  xy: 322, 68
+  size: 140, 155
+  orig: 700, 700
+  offset: 338, 221
+  index: -1
+attack/00016
+  rotate: true
+  xy: 1264, 87
+  size: 141, 153
+  orig: 700, 700
+  offset: 338, 221
+  index: -1
+attack/00018
+  rotate: false
+  xy: 808, 233
+  size: 142, 153
+  orig: 700, 700
+  offset: 338, 221
+  index: -1
+attack/00021
+  rotate: false
+  xy: 1278, 373
+  size: 143, 153
+  orig: 700, 700
+  offset: 338, 221
+  index: -1
+attack/00024
+  rotate: false
+  xy: 317, 225
+  size: 143, 153
+  orig: 700, 700
+  offset: 338, 221
+  index: -1
+attack/00028
+  rotate: false
+  xy: 464, 96
+  size: 143, 153
+  orig: 700, 700
+  offset: 338, 221
+  index: -1
+attack/00029
+  rotate: true
+  xy: 1109, 244
+  size: 139, 155
+  orig: 700, 700
+  offset: 338, 221
+  index: -1
+attack/00031
+  rotate: true
+  xy: 802, 388
+  size: 138, 157
+  orig: 700, 700
+  offset: 338, 221
+  index: -1
+attack/00033
+  rotate: true
+  xy: 961, 387
+  size: 139, 157
+  orig: 700, 700
+  offset: 338, 221
+  index: -1
+attack/00035
+  rotate: true
+  xy: 1120, 385
+  size: 141, 156
+  orig: 700, 700
+  offset: 338, 221
+  index: -1
+attack/00037
+  rotate: true
+  xy: 952, 244
+  size: 141, 155
+  orig: 700, 700
+  offset: 338, 221
+  index: -1
+attack/00040
+  rotate: true
+  xy: 1266, 230
+  size: 141, 155
+  orig: 700, 700
+  offset: 338, 221
+  index: -1
+attack/00044
+  rotate: true
+  xy: 976, 101
+  size: 141, 155
+  orig: 700, 700
+  offset: 338, 221
+  index: -1
+attack/00046
+  rotate: true
+  xy: 478, 384
+  size: 142, 158
+  orig: 700, 700
+  offset: 338, 221
+  index: -1
+attack/00048
+  rotate: true
+  xy: 638, 388
+  size: 138, 162
+  orig: 700, 700
+  offset: 338, 221
+  index: -1
+attack/00052
+  rotate: false
+  xy: 198, 30
+  size: 122, 165
+  orig: 700, 700
+  offset: 338, 224
+  index: -1
+attack/00056
+  rotate: true
+  xy: 638, 184
+  size: 106, 168
+  orig: 700, 700
+  offset: 337, 224
+  index: -1
+dibuyinying
+  rotate: true
+  xy: 322, 2
+  size: 64, 29
+  orig: 67, 30
+  offset: 2, 1
+  index: -1
+effect/attack_eff/hit_add/00001
+  rotate: false
+  xy: 2, 203
+  size: 216, 162
+  orig: 353, 223
+  offset: 37, 26
+  index: -1
+effect/attack_eff/hit_add/00002
+  rotate: false
+  xy: 2, 25
+  size: 194, 176
+  orig: 353, 223
+  offset: 67, 15
+  index: -1
+effect/attack_eff/hit_add/00003
+  rotate: false
+  xy: 264, 380
+  size: 212, 146
+  orig: 353, 223
+  offset: 72, 39
+  index: -1
+effect/attack_eff/hit_add/00004
+  rotate: false
+  xy: 2, 367
+  size: 260, 159
+  orig: 353, 223
+  offset: 28, 27
+  index: -1
+effect/attack_eff/qiangkouadd/qkbj02_00019
+  rotate: false
+  xy: 1026, 43
+  size: 73, 56
+  orig: 153, 131
+  offset: 12, 35
+  index: -1
+effect/attack_eff/qiangkouadd/qkbj02_00020
+  rotate: false
+  xy: 588, 12
+  size: 95, 73
+  orig: 153, 131
+  offset: 13, 29
+  index: -1
+effect/attack_eff/qiangkouadd/qkbj02_00022
+  rotate: false
+  xy: 464, 3
+  size: 122, 91
+  orig: 153, 131
+  offset: 25, 20
+  index: -1
+effect/attack_eff/qiangkouadd/qkbj02_00024
+  rotate: false
+  xy: 1133, 3
+  size: 125, 116
+  orig: 153, 131
+  offset: 28, 8
+  index: -1
+effect/attack_eff/qiangkounor/qkbj01_00019
+  rotate: false
+  xy: 685, 7
+  size: 85, 78
+  orig: 153, 131
+  offset: 1, 24
+  index: -1
+effect/attack_eff/qiangkounor/qkbj01_00020
+  rotate: false
+  xy: 912, 2
+  size: 112, 97
+  orig: 153, 131
+  offset: 1, 17
+  index: -1
+effect/attack_eff/qiangkounor/qkbj01_00022
+  rotate: false
+  xy: 778, 34
+  size: 132, 94
+  orig: 153, 131
+  offset: 21, 19
+  index: -1
+effect/attack_eff/qiangkounor/qkbj01_00024
+  rotate: false
+  xy: 1133, 121
+  size: 129, 121
+  orig: 153, 131
+  offset: 24, 7
+  index: -1

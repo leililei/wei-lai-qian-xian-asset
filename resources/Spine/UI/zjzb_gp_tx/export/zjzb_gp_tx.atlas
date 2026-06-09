@@ -1,0 +1,90 @@
+
+zjzb_gp_tx.png
+size: 148,376
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+img/00000
+  rotate: true
+  xy: 81, 314
+  size: 57, 61
+  orig: 92, 96
+  offset: 20, 13
+  index: -1
+img/00001
+  rotate: true
+  xy: 79, 253
+  size: 59, 63
+  orig: 92, 96
+  offset: 20, 13
+  index: -1
+img/00002
+  rotate: true
+  xy: 76, 191
+  size: 60, 63
+  orig: 92, 96
+  offset: 20, 13
+  index: -1
+img/00003
+  rotate: false
+  xy: 2, 7
+  size: 62, 67
+  orig: 92, 96
+  offset: 19, 13
+  index: -1
+img/00004
+  rotate: true
+  xy: 75, 129
+  size: 60, 68
+  orig: 92, 96
+  offset: 18, 13
+  index: -1
+img/00005
+  rotate: true
+  xy: 2, 76
+  size: 61, 65
+  orig: 92, 96
+  offset: 18, 13
+  index: -1
+img/00006
+  rotate: true
+  xy: 69, 66
+  size: 61, 67
+  orig: 92, 96
+  offset: 18, 13
+  index: -1
+img/00007
+  rotate: true
+  xy: 66, 2
+  size: 62, 69
+  orig: 92, 96
+  offset: 18, 13
+  index: -1
+img/00008
+  rotate: true
+  xy: 2, 139
+  size: 58, 71
+  orig: 92, 96
+  offset: 18, 13
+  index: -1
+img/00009
+  rotate: true
+  xy: 2, 199
+  size: 57, 72
+  orig: 92, 96
+  offset: 18, 13
+  index: -1
+img/00010
+  rotate: true
+  xy: 2, 258
+  size: 56, 75
+  orig: 92, 96
+  offset: 19, 13
+  index: -1
+img/00011
+  rotate: true
+  xy: 2, 316
+  size: 55, 77
+  orig: 92, 96
+  offset: 20, 13
+  index: -1

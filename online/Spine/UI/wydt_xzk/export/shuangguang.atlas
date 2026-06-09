@@ -1,0 +1,104 @@
+
+shuangguang.png
+size: 852,28
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+shuaguang/00000
+  rotate: true
+  xy: 825, 4
+  size: 8, 13
+  orig: 210, 24
+  offset: 0, 0
+  index: -1
+shuaguang/00001
+  rotate: false
+  xy: 793, 2
+  size: 30, 24
+  orig: 210, 24
+  offset: 0, 0
+  index: -1
+shuaguang/00002
+  rotate: false
+  xy: 693, 2
+  size: 53, 24
+  orig: 210, 24
+  offset: 0, 0
+  index: -1
+shuaguang/00003
+  rotate: false
+  xy: 410, 2
+  size: 75, 24
+  orig: 210, 24
+  offset: 0, 0
+  index: -1
+shuaguang/00004
+  rotate: false
+  xy: 2, 2
+  size: 80, 24
+  orig: 210, 24
+  offset: 18, 0
+  index: -1
+shuaguang/00005
+  rotate: false
+  xy: 248, 2
+  size: 79, 24
+  orig: 210, 24
+  offset: 41, 0
+  index: -1
+shuaguang/00006
+  rotate: false
+  xy: 84, 2
+  size: 80, 24
+  orig: 210, 24
+  offset: 63, 0
+  index: -1
+shuaguang/00007
+  rotate: false
+  xy: 166, 2
+  size: 80, 24
+  orig: 210, 24
+  offset: 80, 0
+  index: -1
+shuaguang/00008
+  rotate: false
+  xy: 329, 2
+  size: 79, 24
+  orig: 210, 24
+  offset: 97, 0
+  index: -1
+shuaguang/00009
+  rotate: false
+  xy: 487, 2
+  size: 75, 24
+  orig: 210, 24
+  offset: 114, 0
+  index: -1
+shuaguang/00010
+  rotate: false
+  xy: 564, 2
+  size: 66, 24
+  orig: 210, 24
+  offset: 131, 0
+  index: -1
+shuaguang/00011
+  rotate: false
+  xy: 632, 2
+  size: 59, 24
+  orig: 210, 24
+  offset: 148, 0
+  index: -1
+shuaguang/00012
+  rotate: false
+  xy: 748, 2
+  size: 43, 24
+  orig: 210, 24
+  offset: 165, 0
+  index: -1
+shuaguang/00013
+  rotate: false
+  xy: 825, 14
+  size: 25, 12
+  orig: 210, 24
+  offset: 183, 12
+  index: -1

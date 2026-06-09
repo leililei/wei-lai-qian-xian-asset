@@ -1,0 +1,55 @@
+
+skill2_9.png
+size: 1444,180
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+tx/dian
+  rotate: false
+  xy: 1010, 18
+  size: 48, 48
+  orig: 48, 48
+  offset: 0, 0
+  index: -1
+tx/ld_6
+  rotate: true
+  xy: 2, 2
+  size: 176, 722
+  orig: 176, 722
+  offset: 0, 0
+  index: -1
+tx/qq
+  rotate: false
+  xy: 1334, 68
+  size: 107, 110
+  orig: 107, 110
+  offset: 0, 0
+  index: -1
+tx/sd_h1
+  rotate: false
+  xy: 1255, 16
+  size: 77, 162
+  orig: 77, 162
+  offset: 0, 0
+  index: -1
+tx/sd_l1
+  rotate: true
+  xy: 726, 16
+  size: 50, 282
+  orig: 50, 282
+  offset: 0, 0
+  index: -1
+tx/ssg
+  rotate: true
+  xy: 1141, 52
+  size: 126, 112
+  orig: 126, 112
+  offset: 0, 0
+  index: -1
+tx/yanl_1
+  rotate: false
+  xy: 726, 68
+  size: 413, 110
+  orig: 413, 110
+  offset: 0, 0
+  index: -1

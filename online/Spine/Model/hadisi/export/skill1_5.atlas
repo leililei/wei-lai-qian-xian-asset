@@ -1,0 +1,132 @@
+
+skill1_5.png
+size: 1168,520
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+images/effect/Glow
+  rotate: false
+  xy: 858, 5
+  size: 62, 62
+  orig: 64, 64
+  offset: 1, 1
+  index: -1
+images/effect/baidi
+  rotate: true
+  xy: 430, 2
+  size: 30, 68
+  orig: 30, 68
+  offset: 0, 0
+  index: -1
+images/effect/bd2/bd2_00023
+  rotate: true
+  xy: 1052, 6
+  size: 135, 113
+  orig: 256, 220
+  offset: 58, 0
+  index: -1
+images/effect/bd2/bd2_00024
+  rotate: true
+  xy: 858, 69
+  size: 206, 192
+  orig: 256, 220
+  offset: 24, 0
+  index: -1
+images/effect/bd2/bd2_00026
+  rotate: true
+  xy: 2, 18
+  size: 246, 211
+  orig: 256, 220
+  offset: 10, 3
+  index: -1
+images/effect/bd2/bd2_00028
+  rotate: true
+  xy: 2, 266
+  size: 250, 211
+  orig: 256, 220
+  offset: 6, 2
+  index: -1
+images/effect/bd2/bd2_00030
+  rotate: true
+  xy: 215, 274
+  size: 242, 213
+  orig: 256, 220
+  offset: 8, 3
+  index: -1
+images/effect/bd2/bd2_00032
+  rotate: true
+  xy: 215, 31
+  size: 241, 213
+  orig: 256, 220
+  offset: 4, 4
+  index: -1
+images/effect/bd2/bd2_00034
+  rotate: true
+  xy: 430, 275
+  size: 241, 213
+  orig: 256, 220
+  offset: 4, 4
+  index: -1
+images/effect/bd2/bd2_00036
+  rotate: true
+  xy: 645, 277
+  size: 239, 213
+  orig: 256, 220
+  offset: 4, 5
+  index: -1
+images/effect/bd2/bd2_00038
+  rotate: true
+  xy: 430, 34
+  size: 239, 214
+  orig: 256, 220
+  offset: 4, 5
+  index: -1
+images/effect/bd2/bd2_00040
+  rotate: true
+  xy: 430, 34
+  size: 239, 214
+  orig: 256, 220
+  offset: 4, 5
+  index: -1
+images/effect/bd2/bd2_00042
+  rotate: true
+  xy: 646, 34
+  size: 241, 210
+  orig: 256, 220
+  offset: 2, 6
+  index: -1
+images/effect/heishan
+  rotate: false
+  xy: 1052, 143
+  size: 74, 373
+  orig: 80, 400
+  offset: 3, 13
+  index: -1
+images/effect/heishan1
+  rotate: true
+  xy: 922, 27
+  size: 40, 70
+  orig: 50, 70
+  offset: 4, 0
+  index: -1
+images/effect/qiliu
+  rotate: true
+  xy: 860, 312
+  size: 204, 171
+  orig: 220, 220
+  offset: 8, 20
+  index: -1
+images/effect/qplz
+  rotate: false
+  xy: 2, 4
+  size: 37, 12
+  orig: 50, 20
+  offset: 7, 4
+  index: -1
+images/effect/shanxian
+  rotate: true
+  xy: 1128, 199
+  size: 317, 33
+  orig: 350, 70
+  offset: 16, 19
+  index: -1

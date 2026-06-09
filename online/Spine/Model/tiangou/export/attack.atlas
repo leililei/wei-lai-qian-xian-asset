@@ -1,0 +1,258 @@
+
+attack.png
+size: 1972,532
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+attack/0000
+  rotate: false
+  xy: 1609, 209
+  size: 141, 151
+  orig: 800, 800
+  offset: 329, 252
+  index: -1
+attack/0001
+  rotate: true
+  xy: 1329, 6
+  size: 151, 144
+  orig: 800, 800
+  offset: 336, 251
+  index: -1
+attack/0002
+  rotate: true
+  xy: 1835, 382
+  size: 148, 132
+  orig: 800, 800
+  offset: 336, 251
+  index: -1
+attack/0006
+  rotate: true
+  xy: 1434, 352
+  size: 178, 138
+  orig: 800, 800
+  offset: 476, 251
+  index: -1
+attack/0007
+  rotate: true
+  xy: 2, 51
+  size: 238, 141
+  orig: 800, 800
+  offset: 477, 251
+  index: -1
+attack/0009
+  rotate: false
+  xy: 807, 329
+  size: 191, 201
+  orig: 800, 800
+  offset: 446, 251
+  index: -1
+attack/0010
+  rotate: true
+  xy: 788, 120
+  size: 203, 188
+  orig: 800, 800
+  offset: 425, 252
+  index: -1
+attack/0011
+  rotate: false
+  xy: 359, 321
+  size: 186, 209
+  orig: 800, 800
+  offset: 448, 251
+  index: -1
+attack/0013
+  rotate: false
+  xy: 1305, 159
+  size: 154, 183
+  orig: 800, 800
+  offset: 486, 253
+  index: -1
+attack/0014
+  rotate: false
+  xy: 614, 113
+  size: 172, 207
+  orig: 800, 800
+  offset: 492, 253
+  index: -1
+attack/0015
+  rotate: true
+  xy: 145, 52
+  size: 237, 138
+  orig: 800, 800
+  offset: 494, 253
+  index: -1
+attack/0016
+  rotate: true
+  xy: 216, 295
+  size: 235, 141
+  orig: 800, 800
+  offset: 494, 253
+  index: -1
+attack/0023
+  rotate: true
+  xy: 1128, 341
+  size: 189, 147
+  orig: 800, 800
+  offset: 491, 252
+  index: -1
+attack/0105
+  rotate: true
+  xy: 1277, 344
+  size: 186, 155
+  orig: 800, 800
+  offset: 458, 255
+  index: -1
+attack/0106
+  rotate: false
+  xy: 1695, 379
+  size: 138, 151
+  orig: 800, 800
+  offset: 535, 255
+  index: -1
+attack/0107
+  rotate: true
+  xy: 1177, 2
+  size: 147, 150
+  orig: 800, 800
+  offset: 533, 255
+  index: -1
+attack/0114
+  rotate: true
+  xy: 978, 129
+  size: 198, 154
+  orig: 800, 800
+  offset: 537, 254
+  index: -1
+attack/0125
+  rotate: false
+  xy: 1651, 56
+  size: 136, 151
+  orig: 800, 800
+  offset: 536, 252
+  index: -1
+dibuyinying
+  rotate: false
+  xy: 69, 16
+  size: 72, 33
+  orig: 76, 34
+  offset: 2, 1
+  index: -1
+effect/attack/down.img/0
+  rotate: true
+  xy: 2, 291
+  size: 239, 212
+  orig: 249, 222
+  offset: 5, 4
+  index: -1
+effect/attack/down.img/1
+  rotate: false
+  xy: 285, 81
+  size: 201, 212
+  orig: 249, 222
+  offset: 43, 4
+  index: -1
+effect/attack/down.img/2
+  rotate: false
+  xy: 671, 325
+  size: 134, 205
+  orig: 249, 222
+  offset: 110, 4
+  index: -1
+effect/attack/down.img/3
+  rotate: false
+  xy: 1000, 334
+  size: 126, 196
+  orig: 249, 222
+  offset: 117, 4
+  index: -1
+effect/attack/down.img/4
+  rotate: true
+  xy: 788, 2
+  size: 116, 196
+  orig: 249, 222
+  offset: 127, 4
+  index: -1
+effect/attack/mingzhong/00000
+  rotate: false
+  xy: 530, 23
+  size: 110, 85
+  orig: 219, 169
+  offset: 63, 42
+  index: -1
+effect/attack/mingzhong/00001
+  rotate: true
+  xy: 1134, 151
+  size: 188, 169
+  orig: 219, 169
+  offset: 25, 0
+  index: -1
+effect/attack/mingzhong/00002
+  rotate: false
+  xy: 1475, 3
+  size: 174, 169
+  orig: 219, 169
+  offset: 31, 0
+  index: -1
+effect/attack/mingzhong/00003
+  rotate: true
+  xy: 1574, 362
+  size: 168, 119
+  orig: 219, 169
+  offset: 29, 32
+  index: -1
+effect/attack/mingzhong/00004
+  rotate: false
+  xy: 986, 5
+  size: 189, 122
+  orig: 219, 169
+  offset: 18, 31
+  index: -1
+effect/attack/mingzhong/00005
+  rotate: true
+  xy: 488, 110
+  size: 209, 124
+  orig: 219, 169
+  offset: 8, 30
+  index: -1
+effect/attack/mingzhong/00006
+  rotate: true
+  xy: 547, 322
+  size: 208, 122
+  orig: 219, 169
+  offset: 9, 31
+  index: -1
+effect/attack/up.img/0
+  rotate: false
+  xy: 1461, 174
+  size: 146, 176
+  orig: 176, 197
+  offset: 27, 3
+  index: -1
+effect/attack/up.img/1
+  rotate: false
+  xy: 1835, 236
+  size: 132, 144
+  orig: 176, 197
+  offset: 41, 49
+  index: -1
+effect/attack/up.img/2
+  rotate: false
+  xy: 285, 15
+  size: 144, 64
+  orig: 176, 197
+  offset: 12, 130
+  index: -1
+effect/attack/up.img/3
+  rotate: false
+  xy: 431, 21
+  size: 97, 58
+  orig: 176, 197
+  offset: 4, 137
+  index: -1
+effect/attack/up.img/4
+  rotate: false
+  xy: 2, 14
+  size: 65, 35
+  orig: 176, 197
+  offset: 4, 151
+  index: -1

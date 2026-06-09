@@ -1,0 +1,146 @@
+
+skill2_effect.png
+size: 456,536
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+effect/skill2/guang3
+  rotate: false
+  xy: 2, 8
+  size: 170, 166
+  orig: 181, 178
+  offset: 5, 6
+  index: -1
+effect/skill2/jiguang3/0001
+  rotate: false
+  xy: 312, 335
+  size: 137, 106
+  orig: 205, 205
+  offset: 42, 66
+  index: -1
+effect/skill2/jiguang3/0002
+  rotate: false
+  xy: 312, 443
+  size: 142, 90
+  orig: 205, 205
+  offset: 40, 86
+  index: -1
+effect/skill2/jiguang3/0003
+  rotate: true
+  xy: 181, 98
+  size: 147, 95
+  orig: 205, 205
+  offset: 38, 84
+  index: -1
+effect/skill2/jiguang3/0004
+  rotate: false
+  xy: 302, 238
+  size: 148, 95
+  orig: 205, 205
+  offset: 40, 85
+  index: -1
+effect/skill2/jiguang3/0005
+  rotate: false
+  xy: 183, 329
+  size: 117, 76
+  orig: 205, 205
+  offset: 52, 90
+  index: -1
+effect/skill2/jiguang3/0006
+  rotate: false
+  xy: 182, 247
+  size: 111, 80
+  orig: 205, 205
+  offset: 59, 84
+  index: -1
+effect/skill2/jiguang3/0007
+  rotate: false
+  xy: 282, 4
+  size: 79, 60
+  orig: 205, 205
+  offset: 63, 93
+  index: -1
+effect/skill2/jiguang3/0008
+  rotate: false
+  xy: 363, 5
+  size: 79, 59
+  orig: 205, 205
+  offset: 63, 95
+  index: -1
+effect/skill2/jiguang_ditu/0001
+  rotate: true
+  xy: 174, 2
+  size: 94, 63
+  orig: 320, 320
+  offset: 114, 141
+  index: -1
+effect/skill2/jiguang_ditu/0002
+  rotate: true
+  xy: 278, 101
+  size: 135, 78
+  orig: 320, 320
+  offset: 93, 152
+  index: -1
+effect/skill2/jiguang_ditu/0003
+  rotate: false
+  xy: 2, 407
+  size: 308, 126
+  orig: 320, 320
+  offset: 6, 86
+  index: -1
+effect/skill2/lightning_x_add/00000
+  rotate: false
+  xy: 239, 2
+  size: 41, 94
+  orig: 58, 206
+  offset: 9, 104
+  index: -1
+effect/skill2/lightning_x_add/00001
+  rotate: true
+  xy: 2, 263
+  size: 45, 177
+  orig: 58, 206
+  offset: 13, 7
+  index: -1
+effect/skill2/lightning_x_add/00002
+  rotate: true
+  xy: 2, 310
+  size: 54, 178
+  orig: 58, 206
+  offset: 4, 7
+  index: -1
+effect/skill2/lightning_x_add/00003
+  rotate: true
+  xy: 2, 176
+  size: 39, 176
+  orig: 58, 206
+  offset: 5, 7
+  index: -1
+effect/skill2/lightning_x_add/00004
+  rotate: true
+  xy: 2, 366
+  size: 39, 179
+  orig: 58, 206
+  offset: 10, 7
+  index: -1
+effect/skill2/lightning_x_add/00005
+  rotate: true
+  xy: 2, 217
+  size: 44, 177
+  orig: 58, 206
+  offset: 2, 7
+  index: -1
+effect/skill2/lightning_x_add/00006
+  rotate: true
+  xy: 282, 66
+  size: 33, 163
+  orig: 58, 206
+  offset: 11, 20
+  index: -1
+effect/skill2/tex_5
+  rotate: false
+  xy: 358, 156
+  size: 80, 80
+  orig: 80, 80
+  offset: 0, 0
+  index: -1

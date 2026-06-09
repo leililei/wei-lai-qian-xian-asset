@@ -1,0 +1,125 @@
+
+attack_1.png
+size: 1532,132
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+effect/gqq_1
+  rotate: false
+  xy: 1362, 25
+  size: 103, 102
+  orig: 103, 102
+  offset: 0, 0
+  index: -1
+effect/heiyan
+  rotate: false
+  xy: 1242, 29
+  size: 118, 98
+  orig: 118, 98
+  offset: 0, 0
+  index: -1
+effect/leiming_0001
+  rotate: false
+  xy: 1467, 26
+  size: 51, 28
+  orig: 51, 28
+  offset: 0, 0
+  index: -1
+effect/leiming_0002
+  rotate: false
+  xy: 558, 4
+  size: 76, 52
+  orig: 76, 52
+  offset: 0, 0
+  index: -1
+effect/leiming_0003
+  rotate: false
+  xy: 686, 10
+  size: 39, 46
+  orig: 39, 46
+  offset: 0, 0
+  index: -1
+effect/leiming_0004
+  rotate: false
+  xy: 636, 10
+  size: 48, 46
+  orig: 48, 46
+  offset: 0, 0
+  index: -1
+effect/leiming_0005
+  rotate: false
+  xy: 1467, 91
+  size: 60, 36
+  orig: 60, 36
+  offset: 0, 0
+  index: -1
+effect/leiming_0006
+  rotate: false
+  xy: 1467, 56
+  size: 59, 33
+  orig: 59, 33
+  offset: 0, 0
+  index: -1
+effect/q2c1
+  rotate: false
+  xy: 738, 6
+  size: 124, 121
+  orig: 124, 121
+  offset: 0, 0
+  index: -1
+effect/q2c2
+  rotate: false
+  xy: 864, 6
+  size: 124, 121
+  orig: 124, 121
+  offset: 0, 0
+  index: -1
+effect/q2c3
+  rotate: false
+  xy: 990, 6
+  size: 124, 121
+  orig: 124, 121
+  offset: 0, 0
+  index: -1
+effect/q2c4
+  rotate: false
+  xy: 1116, 6
+  size: 124, 121
+  orig: 124, 121
+  offset: 0, 0
+  index: -1
+effect/shouji20_2
+  rotate: false
+  xy: 2, 2
+  size: 137, 125
+  orig: 137, 125
+  offset: 0, 0
+  index: -1
+effect/shouji20_3
+  rotate: false
+  xy: 141, 2
+  size: 137, 125
+  orig: 137, 125
+  offset: 0, 0
+  index: -1
+effect/shouji20_4
+  rotate: false
+  xy: 280, 2
+  size: 137, 125
+  orig: 137, 125
+  offset: 0, 0
+  index: -1
+effect/shouji20_5
+  rotate: false
+  xy: 419, 2
+  size: 137, 125
+  orig: 137, 125
+  offset: 0, 0
+  index: -1
+effect/zbt_d1
+  rotate: true
+  xy: 558, 58
+  size: 69, 178
+  orig: 69, 178
+  offset: 0, 0
+  index: -1

@@ -1,0 +1,118 @@
+
+meirileichong.png
+size: 552,224
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+002_000
+  rotate: true
+  xy: 448, 2
+  size: 50, 58
+  orig: 128, 128
+  offset: 39, 35
+  index: -1
+003_000_00000
+  rotate: false
+  xy: 448, 120
+  size: 101, 101
+  orig: 128, 128
+  offset: 14, 13
+  index: -1
+d1/d1_00000
+  rotate: true
+  xy: 220, 35
+  size: 186, 21
+  orig: 200, 60
+  offset: 8, 20
+  index: -1
+d1/d1_00001
+  rotate: true
+  xy: 243, 35
+  size: 186, 21
+  orig: 200, 60
+  offset: 8, 20
+  index: -1
+d1/d1_00002
+  rotate: false
+  xy: 244, 12
+  size: 186, 21
+  orig: 200, 60
+  offset: 8, 20
+  index: -1
+d1/d1_00003
+  rotate: true
+  xy: 266, 35
+  size: 186, 21
+  orig: 200, 60
+  offset: 8, 20
+  index: -1
+d1/d1_00004
+  rotate: true
+  xy: 289, 35
+  size: 186, 21
+  orig: 200, 60
+  offset: 8, 20
+  index: -1
+d1/d1_00005
+  rotate: true
+  xy: 312, 35
+  size: 186, 21
+  orig: 200, 60
+  offset: 8, 20
+  index: -1
+d1/d1_00006
+  rotate: true
+  xy: 335, 35
+  size: 186, 21
+  orig: 200, 60
+  offset: 8, 20
+  index: -1
+d1/d1_00007
+  rotate: true
+  xy: 358, 35
+  size: 186, 21
+  orig: 200, 60
+  offset: 8, 20
+  index: -1
+d1/d1_00008
+  rotate: true
+  xy: 381, 35
+  size: 186, 21
+  orig: 200, 60
+  offset: 8, 20
+  index: -1
+d1/d1_00009
+  rotate: true
+  xy: 404, 35
+  size: 186, 21
+  orig: 200, 60
+  offset: 8, 20
+  index: -1
+fx_hjy_00000
+  rotate: false
+  xy: 2, 2
+  size: 216, 219
+  orig: 256, 256
+  offset: 11, 13
+  index: -1
+fx_liz1
+  rotate: false
+  xy: 448, 54
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+fx_lizi_a
+  rotate: true
+  xy: 220, 10
+  size: 23, 22
+  orig: 25, 25
+  offset: 1, 2
+  index: -1
+ggpr_a_mrlc1
+  rotate: true
+  xy: 427, 37
+  size: 184, 19
+  orig: 184, 20
+  offset: 0, 1
+  index: -1

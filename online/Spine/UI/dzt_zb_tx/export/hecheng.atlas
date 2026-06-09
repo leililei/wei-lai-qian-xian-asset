@@ -1,0 +1,200 @@
+
+hecheng.png
+size: 824,1020
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+img/hecheng/baiguang/zhong/00001
+  rotate: true
+  xy: 271, 145
+  size: 66, 35
+  orig: 102, 112
+  offset: 16, 0
+  index: -1
+img/hecheng/baiguang/zhong/00002
+  rotate: true
+  xy: 133, 136
+  size: 75, 81
+  orig: 102, 112
+  offset: 12, 12
+  index: -1
+img/hecheng/baiguang/zhong/00003
+  rotate: true
+  xy: 133, 38
+  size: 96, 52
+  orig: 102, 112
+  offset: 1, 49
+  index: -1
+img/hecheng/baiguang/zhong/00004
+  rotate: false
+  xy: 2, 46
+  size: 97, 35
+  orig: 102, 112
+  offset: 0, 66
+  index: -1
+img/hecheng/baiguang/zhong/00005
+  rotate: true
+  xy: 187, 42
+  size: 92, 14
+  orig: 102, 112
+  offset: 3, 84
+  index: -1
+img/hecheng/baiguang/zuo/00001
+  rotate: false
+  xy: 69, 5
+  size: 42, 39
+  orig: 74, 112
+  offset: 4, 0
+  index: -1
+img/hecheng/baiguang/zuo/00002
+  rotate: false
+  xy: 216, 133
+  size: 53, 78
+  orig: 74, 112
+  offset: 7, 8
+  index: -1
+img/hecheng/baiguang/zuo/00003
+  rotate: true
+  xy: 379, 561
+  size: 64, 54
+  orig: 74, 112
+  offset: 10, 47
+  index: -1
+img/hecheng/baiguang/zuo/00004
+  rotate: false
+  xy: 2, 2
+  size: 65, 42
+  orig: 74, 112
+  offset: 9, 60
+  index: -1
+img/hecheng/baiguang/zuo/00005
+  rotate: true
+  xy: 113, 23
+  size: 58, 14
+  orig: 74, 112
+  offset: 13, 85
+  index: -1
+img/hecheng/baokai_add/00005
+  rotate: false
+  xy: 2, 83
+  size: 129, 128
+  orig: 718, 590
+  offset: 294, 221
+  index: -1
+img/hecheng/baokai_add/00011
+  rotate: true
+  xy: 2, 213
+  size: 412, 375
+  orig: 718, 590
+  offset: 149, 103
+  index: -1
+img/hecheng/baokai_add/00012
+  rotate: true
+  xy: 439, 594
+  size: 424, 382
+  orig: 718, 590
+  offset: 140, 98
+  index: -1
+img/hecheng/baokai_add/00013
+  rotate: false
+  xy: 2, 627
+  size: 435, 391
+  orig: 718, 590
+  offset: 132, 92
+  index: -1
+img/hecheng/baokai_add/00014
+  rotate: false
+  xy: 379, 185
+  size: 432, 374
+  orig: 718, 590
+  offset: 125, 113
+  index: -1
+
+hecheng2.png
+size: 868,1004
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+img/hecheng/baokai_add/00006
+  rotate: false
+  xy: 373, 2
+  size: 390, 350
+  orig: 718, 590
+  offset: 168, 111
+  index: -1
+img/hecheng/baokai_add/00007
+  rotate: false
+  xy: 546, 689
+  size: 319, 313
+  orig: 718, 590
+  offset: 206, 131
+  index: -1
+img/hecheng/baokai_add/00008
+  rotate: false
+  xy: 382, 354
+  size: 347, 333
+  orig: 718, 590
+  offset: 193, 124
+  index: -1
+img/hecheng/baokai_add/00009
+  rotate: false
+  xy: 2, 66
+  size: 369, 358
+  orig: 718, 590
+  offset: 178, 111
+  index: -1
+img/hecheng/baokai_add/00018
+  rotate: true
+  xy: 2, 426
+  size: 332, 378
+  orig: 718, 590
+  offset: 95, 126
+  index: -1
+img/hecheng/baokai_add/00019
+  rotate: true
+  xy: 221, 760
+  size: 242, 323
+  orig: 718, 590
+  offset: 90, 123
+  index: -1
+img/hecheng/guangquan
+  rotate: false
+  xy: 2, 785
+  size: 217, 217
+  orig: 230, 234
+  offset: 7, 8
+  index: -1
+
+hecheng3.png
+size: 788,748
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+img/hecheng/baokai_add/00010
+  rotate: false
+  xy: 2, 376
+  size: 398, 369
+  orig: 718, 590
+  offset: 157, 106
+  index: -1
+img/hecheng/baokai_add/00015
+  rotate: false
+  xy: 394, 2
+  size: 392, 367
+  orig: 718, 590
+  offset: 117, 125
+  index: -1
+img/hecheng/baokai_add/00016
+  rotate: false
+  xy: 402, 371
+  size: 380, 374
+  orig: 718, 590
+  offset: 109, 123
+  index: -1
+img/hecheng/baokai_add/00017
+  rotate: false
+  xy: 2, 3
+  size: 390, 371
+  orig: 718, 590
+  offset: 102, 130
+  index: -1

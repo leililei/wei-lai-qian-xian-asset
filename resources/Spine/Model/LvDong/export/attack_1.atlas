@@ -1,0 +1,209 @@
+
+attack_1.png
+size: 1232,296
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+1_0000
+  rotate: true
+  xy: 339, 17
+  size: 107, 49
+  orig: 230, 410
+  offset: 62, 178
+  index: -1
+1_0001
+  rotate: true
+  xy: 587, 2
+  size: 124, 56
+  orig: 230, 410
+  offset: 52, 173
+  index: -1
+1_0002
+  rotate: true
+  xy: 766, 147
+  size: 147, 69
+  orig: 230, 410
+  offset: 40, 164
+  index: -1
+1_0003
+  rotate: true
+  xy: 525, 128
+  size: 166, 74
+  orig: 230, 410
+  offset: 32, 163
+  index: -1
+1_0004
+  rotate: true
+  xy: 375, 127
+  size: 167, 76
+  orig: 230, 410
+  offset: 31, 161
+  index: -1
+1_0005
+  rotate: true
+  xy: 295, 126
+  size: 168, 78
+  orig: 230, 410
+  offset: 30, 159
+  index: -1
+1_0006
+  rotate: true
+  xy: 77, 124
+  size: 170, 76
+  orig: 230, 410
+  offset: 31, 160
+  index: -1
+1_0007
+  rotate: true
+  xy: 2, 123
+  size: 171, 73
+  orig: 230, 410
+  offset: 31, 163
+  index: -1
+1_0008
+  rotate: true
+  xy: 155, 124
+  size: 170, 69
+  orig: 230, 410
+  offset: 31, 166
+  index: -1
+1_0009
+  rotate: true
+  xy: 226, 124
+  size: 170, 67
+  orig: 230, 410
+  offset: 32, 167
+  index: -1
+1_0010
+  rotate: true
+  xy: 453, 127
+  size: 167, 70
+  orig: 230, 410
+  offset: 33, 165
+  index: -1
+1_0011
+  rotate: true
+  xy: 601, 129
+  size: 165, 64
+  orig: 230, 410
+  offset: 32, 166
+  index: -1
+baolizia_0001
+  rotate: false
+  xy: 2, 2
+  size: 112, 119
+  orig: 576, 576
+  offset: 221, 230
+  index: -1
+baolizia_0003
+  rotate: true
+  xy: 229, 8
+  size: 114, 108
+  orig: 576, 576
+  offset: 216, 232
+  index: -1
+baolizia_0005
+  rotate: true
+  xy: 116, 8
+  size: 114, 111
+  orig: 576, 576
+  offset: 217, 229
+  index: -1
+baolizia_0007
+  rotate: false
+  xy: 645, 23
+  size: 104, 104
+  orig: 576, 576
+  offset: 227, 236
+  index: -1
+baolizia_0009
+  rotate: false
+  xy: 390, 19
+  size: 97, 106
+  orig: 576, 576
+  offset: 229, 235
+  index: -1
+baolizia_0011
+  rotate: false
+  xy: 489, 19
+  size: 96, 106
+  orig: 576, 576
+  offset: 230, 234
+  index: -1
+baolizia_0013
+  rotate: false
+  xy: 1031, 2
+  size: 91, 94
+  orig: 576, 576
+  offset: 230, 232
+  index: -1
+baolizia_0015
+  rotate: false
+  xy: 1076, 199
+  size: 90, 95
+  orig: 576, 576
+  offset: 231, 232
+  index: -1
+baolizia_0017
+  rotate: false
+  xy: 983, 197
+  size: 91, 97
+  orig: 576, 576
+  offset: 231, 231
+  index: -1
+baolizia_0019
+  rotate: false
+  xy: 751, 30
+  size: 91, 98
+  orig: 576, 576
+  offset: 231, 231
+  index: -1
+baolizia_0021
+  rotate: false
+  xy: 1031, 98
+  size: 91, 97
+  orig: 576, 576
+  offset: 231, 232
+  index: -1
+baolizia_0023
+  rotate: false
+  xy: 844, 50
+  size: 91, 98
+  orig: 576, 576
+  offset: 231, 232
+  index: -1
+baolizia_0025
+  rotate: false
+  xy: 937, 51
+  size: 92, 97
+  orig: 576, 576
+  offset: 230, 233
+  index: -1
+baolizia_0027
+  rotate: false
+  xy: 1124, 102
+  size: 84, 95
+  orig: 576, 576
+  offset: 230, 236
+  index: -1
+baolizia_0029
+  rotate: true
+  xy: 1168, 209
+  size: 85, 61
+  orig: 576, 576
+  offset: 231, 239
+  index: -1
+guangyuna_0000
+  rotate: false
+  xy: 837, 150
+  size: 144, 144
+  orig: 410, 410
+  offset: 133, 133
+  index: -1
+yinboaaad_0000
+  rotate: false
+  xy: 667, 130
+  size: 97, 164
+  orig: 400, 400
+  offset: 153, 117
+  index: -1

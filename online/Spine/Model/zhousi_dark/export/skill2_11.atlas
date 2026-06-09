@@ -1,0 +1,76 @@
+
+skill2_11.png
+size: 1040,212
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+images/effect/ch00
+  rotate: true
+  xy: 2, 2
+  size: 205, 214
+  orig: 216, 230
+  offset: 4, 8
+  index: -1
+images/effect/dgq00
+  rotate: false
+  xy: 407, 15
+  size: 183, 192
+  orig: 207, 216
+  offset: 8, 12
+  index: -1
+images/effect/fg00
+  rotate: true
+  xy: 736, 31
+  size: 176, 108
+  orig: 216, 135
+  offset: 20, 14
+  index: -1
+images/effect/gq00
+  rotate: false
+  xy: 592, 65
+  size: 142, 142
+  orig: 144, 144
+  offset: 1, 1
+  index: -1
+images/effect/hg00
+  rotate: false
+  xy: 592, 29
+  size: 34, 34
+  orig: 36, 36
+  offset: 1, 1
+  index: -1
+images/effect/hgx00
+  rotate: true
+  xy: 846, 96
+  size: 111, 169
+  orig: 121, 216
+  offset: 5, 43
+  index: -1
+images/effect/lz00
+  rotate: true
+  xy: 628, 40
+  size: 23, 22
+  orig: 33, 33
+  offset: 5, 6
+  index: -1
+images/effect/qpg00
+  rotate: true
+  xy: 592, 11
+  size: 16, 36
+  orig: 16, 36
+  offset: 0, 0
+  index: -1
+images/effect/xg00
+  rotate: false
+  xy: 218, 7
+  size: 187, 200
+  orig: 216, 208
+  offset: 12, 1
+  index: -1
+images/effect/yy00
+  rotate: false
+  xy: 846, 16
+  size: 189, 78
+  orig: 216, 85
+  offset: 17, 3
+  index: -1

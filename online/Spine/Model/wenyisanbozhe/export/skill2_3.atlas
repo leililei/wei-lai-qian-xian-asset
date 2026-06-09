@@ -1,0 +1,272 @@
+
+skill2_3.png
+size: 1908,220
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+effect/014huo_penshe_11
+  rotate: true
+  xy: 204, 57
+  size: 161, 130
+  orig: 161, 130
+  offset: 0, 0
+  index: -1
+effect/014huo_penshe_17
+  rotate: true
+  xy: 944, 87
+  size: 131, 129
+  orig: 131, 129
+  offset: 0, 0
+  index: -1
+effect/014huo_penshe_2
+  rotate: false
+  xy: 1336, 3
+  size: 93, 98
+  orig: 93, 98
+  offset: 0, 0
+  index: -1
+effect/014huo_penshe_3
+  rotate: false
+  xy: 1325, 103
+  size: 114, 115
+  orig: 114, 115
+  offset: 0, 0
+  index: -1
+effect/014huo_penshe_5
+  rotate: true
+  xy: 558, 70
+  size: 148, 120
+  orig: 148, 120
+  offset: 0, 0
+  index: -1
+effect/014huo_penshe_7
+  rotate: true
+  xy: 336, 64
+  size: 154, 125
+  orig: 154, 125
+  offset: 0, 0
+  index: -1
+effect/TX_yan_00004
+  rotate: false
+  xy: 972, 4
+  size: 109, 81
+  orig: 109, 81
+  offset: 0, 0
+  index: -1
+effect/bz0062
+  rotate: false
+  xy: 1830, 3
+  size: 69, 71
+  orig: 69, 71
+  offset: 0, 0
+  index: -1
+effect/bz0064
+  rotate: true
+  xy: 1830, 76
+  size: 69, 72
+  orig: 69, 72
+  offset: 0, 0
+  index: -1
+effect/bz0066
+  rotate: true
+  xy: 805, 2
+  size: 70, 73
+  orig: 70, 73
+  offset: 0, 0
+  index: -1
+effect/bz0068
+  rotate: true
+  xy: 1830, 147
+  size: 71, 73
+  orig: 71, 73
+  offset: 0, 0
+  index: -1
+effect/bz0071
+  rotate: false
+  xy: 519, 5
+  size: 71, 62
+  orig: 71, 62
+  offset: 0, 0
+  index: -1
+effect/f04
+  rotate: true
+  xy: 1431, 4
+  size: 97, 79
+  orig: 97, 79
+  offset: 0, 0
+  index: -1
+effect/f05
+  rotate: true
+  xy: 1441, 121
+  size: 97, 79
+  orig: 97, 79
+  offset: 0, 0
+  index: -1
+effect/f06
+  rotate: true
+  xy: 1512, 22
+  size: 97, 79
+  orig: 97, 79
+  offset: 0, 0
+  index: -1
+effect/f07
+  rotate: true
+  xy: 1522, 121
+  size: 97, 79
+  orig: 97, 79
+  offset: 0, 0
+  index: -1
+effect/f08
+  rotate: true
+  xy: 1593, 22
+  size: 97, 79
+  orig: 97, 79
+  offset: 0, 0
+  index: -1
+effect/f09
+  rotate: true
+  xy: 1603, 121
+  size: 97, 79
+  orig: 97, 79
+  offset: 0, 0
+  index: -1
+effect/f10
+  rotate: true
+  xy: 1674, 22
+  size: 97, 79
+  orig: 97, 79
+  offset: 0, 0
+  index: -1
+effect/f11
+  rotate: true
+  xy: 1684, 121
+  size: 97, 79
+  orig: 97, 79
+  offset: 0, 0
+  index: -1
+effect/guangyun
+  rotate: true
+  xy: 2, 17
+  size: 201, 200
+  orig: 201, 200
+  offset: 0, 0
+  index: -1
+effect/huoxinz
+  rotate: false
+  xy: 401, 3
+  size: 81, 59
+  orig: 81, 59
+  offset: 0, 0
+  index: -1
+effect/penghuo0003
+  rotate: true
+  xy: 484, 2
+  size: 65, 33
+  orig: 65, 33
+  offset: 0, 0
+  index: -1
+effect/penghuo0004
+  rotate: false
+  xy: 311, 17
+  size: 88, 38
+  orig: 88, 38
+  offset: 0, 0
+  index: -1
+effect/penghuo0005
+  rotate: false
+  xy: 204, 4
+  size: 105, 51
+  orig: 105, 51
+  offset: 0, 0
+  index: -1
+effect/penghuo0006
+  rotate: true
+  xy: 1266, 99
+  size: 119, 57
+  orig: 119, 57
+  offset: 0, 0
+  index: -1
+effect/penghuo0007
+  rotate: false
+  xy: 592, 2
+  size: 132, 66
+  orig: 132, 66
+  offset: 0, 0
+  index: -1
+effect/penghuo0008
+  rotate: true
+  xy: 865, 80
+  size: 138, 77
+  orig: 138, 77
+  offset: 0, 0
+  index: -1
+effect/penghuo0009
+  rotate: true
+  xy: 776, 74
+  size: 144, 87
+  orig: 144, 87
+  offset: 0, 0
+  index: -1
+effect/penghuo0010
+  rotate: true
+  xy: 463, 69
+  size: 149, 93
+  orig: 149, 93
+  offset: 0, 0
+  index: -1
+effect/penghuo0011
+  rotate: true
+  xy: 680, 70
+  size: 148, 94
+  orig: 148, 94
+  offset: 0, 0
+  index: -1
+effect/penghuo0012
+  rotate: true
+  xy: 1165, 92
+  size: 126, 99
+  orig: 126, 99
+  offset: 0, 0
+  index: -1
+effect/penghuo0013
+  rotate: true
+  xy: 880, 4
+  size: 74, 90
+  orig: 74, 90
+  offset: 0, 0
+  index: -1
+effect/penghuo0014
+  rotate: false
+  xy: 1755, 33
+  size: 73, 86
+  orig: 73, 86
+  offset: 0, 0
+  index: -1
+effect/shouji001
+  rotate: true
+  xy: 726, 10
+  size: 58, 77
+  orig: 58, 77
+  offset: 0, 0
+  index: -1
+effect/shouji002
+  rotate: true
+  xy: 1083, 7
+  size: 79, 130
+  orig: 79, 130
+  offset: 0, 0
+  index: -1
+effect/shouji003
+  rotate: false
+  xy: 1075, 88
+  size: 88, 130
+  orig: 88, 130
+  offset: 0, 0
+  index: -1
+effect/shouji004
+  rotate: true
+  xy: 1215, 2
+  size: 88, 119
+  orig: 88, 119
+  offset: 0, 0
+  index: -1

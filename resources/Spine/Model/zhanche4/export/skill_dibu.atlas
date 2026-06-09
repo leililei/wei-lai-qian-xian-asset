@@ -1,0 +1,13 @@
+
+skill_dibu.png
+size: 104,52
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+effect/dilie
+  rotate: false
+  xy: 2, 2
+  size: 97, 48
+  orig: 98, 49
+  offset: 0, 0
+  index: -1

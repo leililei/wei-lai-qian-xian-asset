@@ -1,0 +1,55 @@
+
+skill_buff.png
+size: 492,256
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+effect/attack_2_0001
+  rotate: true
+  xy: 366, 129
+  size: 124, 121
+  orig: 124, 121
+  offset: 0, 0
+  index: -1
+effect/attack_2_0003
+  rotate: true
+  xy: 242, 128
+  size: 125, 122
+  orig: 125, 122
+  offset: 0, 0
+  index: -1
+effect/attack_2_0005
+  rotate: true
+  xy: 262, 2
+  size: 124, 122
+  orig: 124, 122
+  offset: 0, 0
+  index: -1
+effect/attack_2_0007
+  rotate: false
+  xy: 386, 21
+  size: 103, 106
+  orig: 103, 106
+  offset: 0, 0
+  index: -1
+effect/gj
+  rotate: true
+  xy: 2, 72
+  size: 181, 102
+  orig: 181, 102
+  offset: 0, 0
+  index: -1
+effect/guangyun
+  rotate: false
+  xy: 106, 119
+  size: 134, 134
+  orig: 134, 134
+  offset: 0, 0
+  index: -1
+effect/sx_0025
+  rotate: false
+  xy: 2, 4
+  size: 258, 66
+  orig: 258, 66
+  offset: 0, 0
+  index: -1

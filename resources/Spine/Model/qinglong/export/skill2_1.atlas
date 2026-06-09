@@ -1,0 +1,55 @@
+
+skill2_1.png
+size: 744,164
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+fx_bkwl_a
+  rotate: false
+  xy: 498, 15
+  size: 146, 146
+  orig: 146, 146
+  offset: 0, 0
+  index: -1
+fx_bkwl_b
+  rotate: true
+  xy: 334, 6
+  size: 155, 162
+  orig: 155, 162
+  offset: 0, 0
+  index: -1
+fx_bkwl_c
+  rotate: true
+  xy: 2, 2
+  size: 159, 164
+  orig: 159, 164
+  offset: 0, 0
+  index: -1
+fx_bkwl_d
+  rotate: true
+  xy: 168, 2
+  size: 159, 164
+  orig: 159, 164
+  offset: 0, 0
+  index: -1
+fx_fangshe
+  rotate: false
+  xy: 646, 85
+  size: 71, 76
+  orig: 71, 76
+  offset: 0, 0
+  index: -1
+fx_guanban1
+  rotate: false
+  xy: 699, 43
+  size: 40, 40
+  orig: 51, 51
+  offset: 6, 5
+  index: -1
+fx_wl
+  rotate: false
+  xy: 646, 32
+  size: 51, 51
+  orig: 51, 51
+  offset: 0, 0
+  index: -1

@@ -1,0 +1,153 @@
+
+skill1_4.png
+size: 1932,516
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+TX/banquan
+  rotate: false
+  xy: 447, 160
+  size: 354, 354
+  orig: 354, 354
+  offset: 0, 0
+  index: -1
+TX/fazhenq
+  rotate: false
+  xy: 803, 188
+  size: 162, 326
+  orig: 162, 326
+  offset: 0, 0
+  index: -1
+TX/guangdian2
+  rotate: false
+  xy: 482, 42
+  size: 34, 34
+  orig: 34, 34
+  offset: 0, 0
+  index: -1
+TX/lizi2
+  rotate: true
+  xy: 447, 78
+  size: 80, 74
+  orig: 80, 74
+  offset: 0, 0
+  index: -1
+TX/s/0001
+  rotate: false
+  xy: 523, 23
+  size: 108, 135
+  orig: 800, 640
+  offset: 348, 216
+  index: -1
+TX/s/0002
+  rotate: false
+  xy: 803, 27
+  size: 190, 159
+  orig: 800, 640
+  offset: 307, 216
+  index: -1
+TX/s/0003
+  rotate: true
+  xy: 1697, 2
+  size: 239, 187
+  orig: 800, 640
+  offset: 262, 216
+  index: -1
+TX/s/0004
+  rotate: false
+  xy: 1229, 13
+  size: 202, 220
+  orig: 800, 640
+  offset: 303, 212
+  index: -1
+TX/s/0005
+  rotate: true
+  xy: 995, 6
+  size: 222, 232
+  orig: 800, 640
+  offset: 292, 206
+  index: -1
+TX/s/0006
+  rotate: true
+  xy: 1433, 14
+  size: 219, 262
+  orig: 800, 640
+  offset: 309, 197
+  index: -1
+TX/s/0007
+  rotate: false
+  xy: 1484, 243
+  size: 240, 271
+  orig: 800, 640
+  offset: 301, 197
+  index: -1
+TX/s/0008
+  rotate: false
+  xy: 1223, 235
+  size: 259, 279
+  orig: 800, 640
+  offset: 295, 194
+  index: -1
+TX/s/0009
+  rotate: false
+  xy: 967, 230
+  size: 254, 284
+  orig: 800, 640
+  offset: 306, 196
+  index: -1
+TX/s/0010
+  rotate: false
+  xy: 1726, 245
+  size: 204, 269
+  orig: 800, 640
+  offset: 306, 198
+  index: -1
+TX/s/0011
+  rotate: false
+  xy: 633, 67
+  size: 49, 91
+  orig: 800, 640
+  offset: 397, 241
+  index: -1
+TX/s/0012
+  rotate: true
+  xy: 633, 18
+  size: 47, 77
+  orig: 800, 640
+  offset: 397, 259
+  index: -1
+TX/s/0013
+  rotate: false
+  xy: 433, 6
+  size: 47, 62
+  orig: 800, 640
+  offset: 397, 259
+  index: -1
+TX/suduxian
+  rotate: true
+  xy: 256, 2
+  size: 66, 175
+  orig: 66, 175
+  offset: 0, 0
+  index: -1
+TX/wujiaox
+  rotate: false
+  xy: 256, 70
+  size: 189, 444
+  orig: 285, 490
+  offset: 47, 16
+  index: -1
+TX/yan
+  rotate: false
+  xy: 684, 80
+  size: 76, 78
+  orig: 76, 78
+  offset: 0, 0
+  index: -1
+TX/yuanguang
+  rotate: false
+  xy: 2, 23
+  size: 252, 491
+  orig: 252, 491
+  offset: 0, 0
+  index: -1

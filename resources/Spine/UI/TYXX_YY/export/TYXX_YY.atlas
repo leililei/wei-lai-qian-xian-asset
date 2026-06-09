@@ -1,0 +1,111 @@
+
+TYXX_YY.png
+size: 300,420
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+PNG/00000
+  rotate: false
+  xy: 2, 2
+  size: 294, 15
+  orig: 296, 40
+  offset: 1, 12
+  index: -1
+PNG/00001
+  rotate: false
+  xy: 2, 39
+  size: 294, 19
+  orig: 296, 40
+  offset: 1, 9
+  index: -1
+PNG/00002
+  rotate: false
+  xy: 2, 134
+  size: 294, 25
+  orig: 296, 40
+  offset: 1, 6
+  index: -1
+PNG/00003
+  rotate: false
+  xy: 2, 219
+  size: 294, 27
+  orig: 296, 40
+  offset: 1, 5
+  index: -1
+PNG/00004
+  rotate: false
+  xy: 2, 280
+  size: 294, 30
+  orig: 296, 40
+  offset: 1, 5
+  index: -1
+PNG/00005
+  rotate: false
+  xy: 2, 312
+  size: 294, 31
+  orig: 296, 40
+  offset: 1, 4
+  index: -1
+PNG/00006
+  rotate: false
+  xy: 2, 108
+  size: 294, 24
+  orig: 296, 40
+  offset: 1, 7
+  index: -1
+PNG/00007
+  rotate: false
+  xy: 2, 345
+  size: 294, 32
+  orig: 296, 40
+  offset: 1, 4
+  index: -1
+PNG/00008
+  rotate: false
+  xy: 2, 83
+  size: 294, 23
+  orig: 296, 40
+  offset: 1, 8
+  index: -1
+PNG/00009
+  rotate: false
+  xy: 2, 60
+  size: 294, 21
+  orig: 296, 40
+  offset: 1, 9
+  index: -1
+PNG/00010
+  rotate: false
+  xy: 2, 190
+  size: 294, 27
+  orig: 296, 40
+  offset: 1, 6
+  index: -1
+PNG/00011
+  rotate: false
+  xy: 2, 248
+  size: 294, 30
+  orig: 296, 40
+  offset: 1, 5
+  index: -1
+PNG/00012
+  rotate: false
+  xy: 2, 379
+  size: 294, 37
+  orig: 296, 40
+  offset: 1, 1
+  index: -1
+PNG/00013
+  rotate: false
+  xy: 2, 161
+  size: 294, 27
+  orig: 296, 40
+  offset: 1, 6
+  index: -1
+PNG/00014
+  rotate: false
+  xy: 2, 19
+  size: 294, 18
+  orig: 296, 40
+  offset: 1, 10
+  index: -1

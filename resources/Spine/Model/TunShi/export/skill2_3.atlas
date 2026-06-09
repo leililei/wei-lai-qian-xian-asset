@@ -1,0 +1,20 @@
+
+skill2_3.png
+size: 456,272
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+efffect/guangyun
+  rotate: false
+  xy: 270, 86
+  size: 182, 182
+  orig: 182, 182
+  offset: 0, 0
+  index: -1
+efffect/wenli_00082
+  rotate: false
+  xy: 2, 2
+  size: 266, 266
+  orig: 266, 266
+  offset: 0, 0
+  index: -1

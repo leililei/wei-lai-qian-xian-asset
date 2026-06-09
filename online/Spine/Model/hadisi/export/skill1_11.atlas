@@ -1,0 +1,104 @@
+
+skill1_11.png
+size: 412,528
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+effect/bd0000
+  rotate: false
+  xy: 349, 128
+  size: 50, 50
+  orig: 50, 50
+  offset: 0, 0
+  index: -1
+effect/gx0000
+  rotate: false
+  xy: 2, 231
+  size: 76, 295
+  orig: 91, 300
+  offset: 7, 4
+  index: -1
+effect/gy0000
+  rotate: false
+  xy: 358, 478
+  size: 48, 48
+  orig: 50, 50
+  offset: 1, 1
+  index: -1
+effect/gy20000
+  rotate: false
+  xy: 358, 428
+  size: 48, 48
+  orig: 50, 50
+  offset: 1, 1
+  index: -1
+effect/gy30000
+  rotate: false
+  xy: 358, 378
+  size: 48, 48
+  orig: 50, 50
+  offset: 1, 1
+  index: -1
+effect/hbs0000
+  rotate: true
+  xy: 2, 29
+  size: 200, 100
+  orig: 200, 100
+  offset: 0, 0
+  index: -1
+effect/pmblsp0000
+  rotate: true
+  xy: 323, 27
+  size: 88, 87
+  orig: 150, 256
+  offset: 42, 11
+  index: -1
+effect/pmblsp0002
+  rotate: false
+  xy: 104, 2
+  size: 110, 112
+  orig: 150, 256
+  offset: 22, 43
+  index: -1
+effect/pmblsp0004
+  rotate: true
+  xy: 104, 116
+  size: 125, 120
+  orig: 150, 256
+  offset: 13, 74
+  index: -1
+effect/pmblsp0006
+  rotate: true
+  xy: 226, 117
+  size: 124, 121
+  orig: 150, 256
+  offset: 9, 93
+  index: -1
+effect/pmblsp0008
+  rotate: true
+  xy: 216, 2
+  size: 112, 105
+  orig: 150, 256
+  offset: 15, 124
+  index: -1
+effect/pmblsp0010
+  rotate: true
+  xy: 349, 180
+  size: 61, 49
+  orig: 150, 256
+  offset: 52, 178
+  index: -1
+effect/pmblsp0012
+  rotate: true
+  xy: 2, 2
+  size: 25, 93
+  orig: 150, 256
+  offset: 60, 116
+  index: -1
+effect/sjksgq0000
+  rotate: false
+  xy: 80, 243
+  size: 276, 283
+  orig: 303, 300
+  offset: 9, 4
+  index: -1

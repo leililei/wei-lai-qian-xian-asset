@@ -1,0 +1,202 @@
+
+skill2_9.png
+size: 2020,388
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+images/effect/bd/00000
+  rotate: false
+  xy: 581, 5
+  size: 164, 62
+  orig: 377, 216
+  offset: 111, 2
+  index: -1
+images/effect/bd/00001
+  rotate: true
+  xy: 393, 52
+  size: 334, 161
+  orig: 377, 216
+  offset: 18, 2
+  index: -1
+images/effect/bd/00002
+  rotate: true
+  xy: 203, 20
+  size: 366, 188
+  orig: 377, 216
+  offset: 4, 3
+  index: -1
+images/effect/bd/00003
+  rotate: true
+  xy: 2, 11
+  size: 375, 199
+  orig: 377, 216
+  offset: 1, 4
+  index: -1
+images/effect/bd/00004
+  rotate: true
+  xy: 556, 69
+  size: 317, 205
+  orig: 377, 216
+  offset: 21, 5
+  index: -1
+images/effect/bd/00005
+  rotate: true
+  xy: 763, 72
+  size: 314, 177
+  orig: 377, 216
+  offset: 23, 17
+  index: -1
+images/effect/bklz1
+  rotate: false
+  xy: 462, 11
+  size: 62, 39
+  orig: 81, 45
+  offset: 17, 3
+  index: -1
+images/effect/bzfg
+  rotate: false
+  xy: 1896, 42
+  size: 119, 119
+  orig: 125, 124
+  offset: 3, 2
+  index: -1
+images/effect/bzlzd
+  rotate: false
+  xy: 526, 11
+  size: 53, 39
+  orig: 64, 50
+  offset: 6, 6
+  index: -1
+images/effect/jlc0001
+  rotate: false
+  xy: 747, 9
+  size: 67, 58
+  orig: 69, 61
+  offset: 1, 1
+  index: -1
+images/effect/jlc0002
+  rotate: true
+  xy: 942, 4
+  size: 104, 91
+  orig: 108, 95
+  offset: 2, 2
+  index: -1
+images/effect/jnbc0000
+  rotate: true
+  xy: 1696, 26
+  size: 177, 113
+  orig: 278, 178
+  offset: 51, 11
+  index: -1
+images/effect/jnbc0001
+  rotate: false
+  xy: 1161, 2
+  size: 226, 147
+  orig: 278, 178
+  offset: 27, 0
+  index: -1
+images/effect/jnbc0002
+  rotate: true
+  xy: 942, 110
+  size: 276, 169
+  orig: 278, 178
+  offset: 2, 0
+  index: -1
+images/effect/jnbc020002
+  rotate: true
+  xy: 1113, 151
+  size: 235, 203
+  orig: 263, 239
+  offset: 9, 20
+  index: -1
+images/effect/jnbc030004
+  rotate: true
+  xy: 1810, 227
+  size: 159, 90
+  orig: 201, 98
+  offset: 28, 7
+  index: -1
+images/effect/jnbc050000
+  rotate: false
+  xy: 1549, 16
+  size: 145, 184
+  orig: 151, 197
+  offset: 3, 8
+  index: -1
+images/effect/jnbc1
+  rotate: false
+  xy: 1515, 202
+  size: 145, 184
+  orig: 151, 197
+  offset: 3, 8
+  index: -1
+images/effect/jngq0000
+  rotate: false
+  xy: 816, 12
+  size: 57, 58
+  orig: 95, 84
+  offset: 19, 19
+  index: -1
+images/effect/jnjc0001
+  rotate: true
+  xy: 1035, 7
+  size: 101, 124
+  orig: 222, 203
+  offset: 62, 8
+  index: -1
+images/effect/jnjc0002
+  rotate: true
+  xy: 1389, 2
+  size: 172, 158
+  orig: 222, 203
+  offset: 27, 8
+  index: -1
+images/effect/jnjc0005
+  rotate: true
+  xy: 1318, 176
+  size: 210, 195
+  orig: 222, 203
+  offset: 6, 8
+  index: -1
+images/effect/jnksyw0004
+  rotate: true
+  xy: 1662, 205
+  size: 181, 146
+  orig: 197, 151
+  offset: 4, 2
+  index: -1
+images/effect/jnsg0000
+  rotate: true
+  xy: 1811, 114
+  size: 111, 83
+  orig: 112, 87
+  offset: 1, 4
+  index: -1
+images/effect/jnyw010003
+  rotate: false
+  xy: 1902, 315
+  size: 112, 71
+  orig: 131, 75
+  offset: 6, 1
+  index: -1
+images/effect/jnyw040004
+  rotate: true
+  xy: 1902, 163
+  size: 150, 111
+  orig: 185, 132
+  offset: 20, 8
+  index: -1
+images/effect/st1
+  rotate: true
+  xy: 435, 5
+  size: 45, 25
+  orig: 45, 25
+  offset: 0, 0
+  index: -1
+images/effect/st2
+  rotate: false
+  xy: 393, 3
+  size: 40, 47
+  orig: 40, 47
+  offset: 0, 0
+  index: -1

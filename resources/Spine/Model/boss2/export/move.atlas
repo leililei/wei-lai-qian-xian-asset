@@ -1,0 +1,62 @@
+
+move.png
+size: 1192,216
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+move/00000
+  rotate: false
+  xy: 488, 10
+  size: 157, 203
+  orig: 800, 800
+  offset: 316, 253
+  index: -1
+move/00003
+  rotate: false
+  xy: 934, 18
+  size: 140, 195
+  orig: 800, 800
+  offset: 336, 256
+  index: -1
+move/00007
+  rotate: false
+  xy: 173, 4
+  size: 156, 209
+  orig: 800, 800
+  offset: 340, 257
+  index: -1
+move/00013
+  rotate: false
+  xy: 2, 3
+  size: 169, 210
+  orig: 800, 800
+  offset: 327, 259
+  index: -1
+move/00016
+  rotate: false
+  xy: 331, 5
+  size: 155, 208
+  orig: 800, 800
+  offset: 328, 248
+  index: -1
+move/00019
+  rotate: false
+  xy: 1076, 12
+  size: 114, 201
+  orig: 800, 800
+  offset: 351, 251
+  index: -1
+move/00023
+  rotate: false
+  xy: 801, 2
+  size: 131, 211
+  orig: 800, 800
+  offset: 343, 256
+  index: -1
+move/00029
+  rotate: false
+  xy: 647, 5
+  size: 152, 208
+  orig: 800, 800
+  offset: 324, 260
+  index: -1

@@ -1,0 +1,13 @@
+
+skill2_9.png
+size: 24,24
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+skill1/gl_00043
+  rotate: false
+  xy: 2, 2
+  size: 18, 18
+  orig: 20, 20
+  offset: 1, 1
+  index: -1

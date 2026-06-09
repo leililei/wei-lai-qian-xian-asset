@@ -1,0 +1,90 @@
+
+zuanshi_tx.png
+size: 596,60
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+1_000
+  rotate: true
+  xy: 2, 2
+  size: 53, 49
+  orig: 512, 512
+  offset: 182, 155
+  index: -1
+1_001
+  rotate: true
+  xy: 153, 3
+  size: 52, 48
+  orig: 512, 512
+  offset: 182, 156
+  index: -1
+1_002
+  rotate: true
+  xy: 350, 4
+  size: 51, 48
+  orig: 512, 512
+  offset: 182, 156
+  index: -1
+1_003
+  rotate: true
+  xy: 496, 4
+  size: 51, 47
+  orig: 512, 512
+  offset: 183, 157
+  index: -1
+1_004
+  rotate: true
+  xy: 545, 4
+  size: 51, 47
+  orig: 512, 512
+  offset: 183, 157
+  index: -1
+1_005
+  rotate: true
+  xy: 203, 2
+  size: 53, 47
+  orig: 512, 512
+  offset: 183, 158
+  index: -1
+1_006
+  rotate: true
+  xy: 252, 2
+  size: 53, 47
+  orig: 512, 512
+  offset: 183, 158
+  index: -1
+1_007
+  rotate: true
+  xy: 301, 2
+  size: 53, 47
+  orig: 512, 512
+  offset: 183, 158
+  index: -1
+1_008
+  rotate: true
+  xy: 400, 2
+  size: 53, 46
+  orig: 512, 512
+  offset: 183, 159
+  index: -1
+1_009
+  rotate: true
+  xy: 448, 2
+  size: 53, 46
+  orig: 512, 512
+  offset: 183, 159
+  index: -1
+1_010
+  rotate: true
+  xy: 53, 2
+  size: 53, 48
+  orig: 512, 512
+  offset: 183, 157
+  index: -1
+1_011
+  rotate: true
+  xy: 103, 2
+  size: 53, 48
+  orig: 512, 512
+  offset: 183, 156
+  index: -1

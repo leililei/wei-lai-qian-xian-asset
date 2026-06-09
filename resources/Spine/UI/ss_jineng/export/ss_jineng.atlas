@@ -1,0 +1,153 @@
+
+ss_jineng.png
+size: 756,784
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+effect/00000
+  rotate: false
+  xy: 654, 207
+  size: 98, 80
+  orig: 508, 184
+  offset: 0, 57
+  index: -1
+effect/00001
+  rotate: false
+  xy: 496, 598
+  size: 253, 99
+  orig: 508, 184
+  offset: 0, 48
+  index: -1
+effect/00002
+  rotate: true
+  xy: 494, 14
+  size: 273, 80
+  orig: 508, 184
+  offset: 0, 57
+  index: -1
+effect/00003
+  rotate: true
+  xy: 2, 2
+  size: 283, 80
+  orig: 508, 184
+  offset: 0, 57
+  index: -1
+effect/00004
+  rotate: false
+  xy: 412, 289
+  size: 291, 80
+  orig: 508, 184
+  offset: 0, 57
+  index: -1
+effect/00005
+  rotate: true
+  xy: 576, 14
+  size: 273, 76
+  orig: 508, 184
+  offset: 31, 57
+  index: -1
+effect/00006
+  rotate: false
+  xy: 496, 521
+  size: 197, 75
+  orig: 508, 184
+  offset: 89, 57
+  index: -1
+kuang/00001
+  rotate: true
+  xy: 412, 8
+  size: 279, 80
+  orig: 508, 184
+  offset: 0, 57
+  index: -1
+kuang/00002
+  rotate: false
+  xy: 414, 699
+  size: 317, 80
+  orig: 508, 184
+  offset: 0, 57
+  index: -1
+kuang/00003
+  rotate: true
+  xy: 330, 13
+  size: 356, 80
+  orig: 508, 184
+  offset: 0, 57
+  index: -1
+kuang/00004
+  rotate: false
+  xy: 330, 371
+  size: 391, 80
+  orig: 508, 184
+  offset: 0, 57
+  index: -1
+kuang/00005
+  rotate: true
+  xy: 2, 287
+  size: 410, 80
+  orig: 508, 184
+  offset: 0, 57
+  index: -1
+kuang/00006
+  rotate: false
+  xy: 84, 617
+  size: 410, 80
+  orig: 508, 184
+  offset: 0, 57
+  index: -1
+kuang/00007
+  rotate: false
+  xy: 84, 535
+  size: 410, 80
+  orig: 508, 184
+  offset: 0, 57
+  index: -1
+kuang/00008
+  rotate: false
+  xy: 84, 453
+  size: 410, 80
+  orig: 508, 184
+  offset: 0, 57
+  index: -1
+kuang/00009
+  rotate: true
+  xy: 84, 41
+  size: 410, 80
+  orig: 508, 184
+  offset: 0, 57
+  index: -1
+kuang/00010
+  rotate: true
+  xy: 166, 41
+  size: 410, 80
+  orig: 508, 184
+  offset: 0, 57
+  index: -1
+kuang/00011
+  rotate: true
+  xy: 248, 41
+  size: 410, 80
+  orig: 508, 184
+  offset: 0, 57
+  index: -1
+kuang/00012
+  rotate: false
+  xy: 2, 699
+  size: 410, 80
+  orig: 508, 184
+  offset: 0, 57
+  index: -1
+pic/zdjm_db_ssjn2
+  rotate: false
+  xy: 654, 111
+  size: 94, 94
+  orig: 94, 94
+  offset: 0, 0
+  index: -1
+pic/zdjm_db_ssjn3
+  rotate: false
+  xy: 654, 22
+  size: 87, 87
+  orig: 89, 89
+  offset: 1, 1
+  index: -1

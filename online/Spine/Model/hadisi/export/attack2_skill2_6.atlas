@@ -1,0 +1,62 @@
+
+attack2_skill2_6.png
+size: 1768,216
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+effect/skill2/38_cf/baodian2_nor/00000
+  rotate: true
+  xy: 1654, 64
+  size: 150, 109
+  orig: 548, 422
+  offset: 206, 156
+  index: -1
+effect/skill2/38_cf/baodian2_nor/00001
+  rotate: false
+  xy: 275, 2
+  size: 264, 212
+  orig: 548, 422
+  offset: 141, 105
+  index: -1
+effect/skill2/38_cf/baodian2_nor/00002
+  rotate: false
+  xy: 2, 3
+  size: 271, 211
+  orig: 548, 422
+  offset: 137, 106
+  index: -1
+effect/skill2/38_cf/baodian2_nor/00003
+  rotate: false
+  xy: 809, 4
+  size: 261, 210
+  orig: 548, 422
+  offset: 140, 106
+  index: -1
+effect/skill2/38_cf/baodian2_nor/00004
+  rotate: false
+  xy: 1072, 4
+  size: 260, 210
+  orig: 548, 422
+  offset: 141, 106
+  index: -1
+effect/skill2/38_cf/baodian2_nor/00005
+  rotate: false
+  xy: 541, 4
+  size: 266, 210
+  orig: 548, 422
+  offset: 144, 106
+  index: -1
+effect/skill2/38_cf/baodian2_nor/00006
+  rotate: true
+  xy: 1334, 10
+  size: 204, 174
+  orig: 548, 422
+  offset: 174, 130
+  index: -1
+effect/skill2/38_cf/baodian2_nor/00007
+  rotate: true
+  xy: 1510, 46
+  size: 168, 142
+  orig: 548, 422
+  offset: 195, 140
+  index: -1

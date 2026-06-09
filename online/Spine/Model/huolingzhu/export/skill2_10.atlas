@@ -1,0 +1,118 @@
+
+skill2_10.png
+size: 264,528
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+huoyanpen_0
+  rotate: true
+  xy: 59, 13
+  size: 33, 41
+  orig: 328, 309
+  offset: 89, 133
+  index: -1
+huoyanpen_10
+  rotate: true
+  xy: 2, 278
+  size: 150, 90
+  orig: 328, 309
+  offset: 89, 109
+  index: -1
+huoyanpen_12
+  rotate: true
+  xy: 2, 125
+  size: 151, 87
+  orig: 328, 309
+  offset: 89, 110
+  index: -1
+huoyanpen_14
+  rotate: true
+  xy: 94, 277
+  size: 151, 82
+  orig: 328, 309
+  offset: 89, 114
+  index: -1
+huoyanpen_16
+  rotate: true
+  xy: 178, 290
+  size: 144, 77
+  orig: 328, 309
+  offset: 92, 117
+  index: -1
+huoyanpen_18
+  rotate: true
+  xy: 187, 150
+  size: 138, 73
+  orig: 328, 309
+  offset: 98, 119
+  index: -1
+huoyanpen_2
+  rotate: true
+  xy: 187, 101
+  size: 47, 66
+  orig: 328, 309
+  offset: 89, 122
+  index: -1
+huoyanpen_20
+  rotate: true
+  xy: 113, 3
+  size: 132, 62
+  orig: 328, 309
+  offset: 104, 129
+  index: -1
+huoyanpen_22
+  rotate: true
+  xy: 2, 15
+  size: 108, 55
+  orig: 328, 309
+  offset: 108, 129
+  index: -1
+huoyanpen_24
+  rotate: true
+  xy: 59, 48
+  size: 75, 52
+  orig: 328, 309
+  offset: 112, 131
+  index: -1
+huoyanpen_26
+  rotate: false
+  xy: 177, 49
+  size: 56, 50
+  orig: 328, 309
+  offset: 132, 131
+  index: -1
+huoyanpen_28
+  rotate: false
+  xy: 177, 2
+  size: 53, 45
+  orig: 328, 309
+  offset: 136, 132
+  index: -1
+huoyanpen_30
+  rotate: true
+  xy: 235, 66
+  size: 33, 25
+  orig: 328, 309
+  offset: 139, 144
+  index: -1
+huoyanpen_4
+  rotate: false
+  xy: 150, 436
+  size: 95, 88
+  orig: 328, 309
+  offset: 89, 110
+  index: -1
+huoyanpen_6
+  rotate: true
+  xy: 91, 137
+  size: 138, 94
+  orig: 328, 309
+  offset: 88, 108
+  index: -1
+huoyanpen_8
+  rotate: false
+  xy: 2, 430
+  size: 146, 94
+  orig: 328, 309
+  offset: 89, 107
+  index: -1

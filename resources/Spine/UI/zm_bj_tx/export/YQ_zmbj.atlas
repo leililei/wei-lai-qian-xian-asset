@@ -1,0 +1,228 @@
+
+YQ_zmbj.png
+size: 872,1024
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+youqing/guang_2x_add/00000
+  rotate: true
+  xy: 296, 695
+  size: 327, 252
+  orig: 404, 322
+  offset: 3, 63
+  index: -1
+youqing/guang_2x_add/00005
+  rotate: true
+  xy: 594, 383
+  size: 313, 258
+  orig: 404, 322
+  offset: 3, 57
+  index: -1
+youqing/guang_2x_add/00006
+  rotate: true
+  xy: 610, 68
+  size: 313, 258
+  orig: 404, 322
+  offset: 3, 57
+  index: -1
+youqing/guang_2x_add/00014
+  rotate: true
+  xy: 550, 698
+  size: 324, 250
+  orig: 404, 322
+  offset: 3, 65
+  index: -1
+youqing/hua/00001
+  rotate: false
+  xy: 2, 336
+  size: 289, 341
+  orig: 384, 404
+  offset: 35, 15
+  index: -1
+youqing/hua/00002
+  rotate: false
+  xy: 2, 679
+  size: 292, 343
+  orig: 384, 404
+  offset: 37, 5
+  index: -1
+youqing/hua/00004
+  rotate: false
+  xy: 293, 341
+  size: 299, 336
+  orig: 384, 404
+  offset: 40, 35
+  index: -1
+youqing/hua/00005
+  rotate: false
+  xy: 2, 2
+  size: 301, 332
+  orig: 384, 404
+  offset: 43, 31
+  index: -1
+youqing/hua/00006
+  rotate: false
+  xy: 305, 10
+  size: 303, 329
+  orig: 384, 404
+  offset: 45, 28
+  index: -1
+
+YQ_zmbj2.png
+size: 920,864
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+youqing/guang_2x_add/00001
+  rotate: false
+  xy: 2, 609
+  size: 313, 253
+  orig: 404, 322
+  offset: 3, 62
+  index: -1
+youqing/guang_2x_add/00002
+  rotate: false
+  xy: 293, 307
+  size: 313, 253
+  orig: 404, 322
+  offset: 3, 62
+  index: -1
+youqing/guang_2x_add/00003
+  rotate: false
+  xy: 555, 7
+  size: 313, 252
+  orig: 404, 322
+  offset: 3, 63
+  index: -1
+youqing/hua/00003
+  rotate: false
+  xy: 317, 562
+  size: 295, 300
+  orig: 384, 404
+  offset: 39, 41
+  index: -1
+youqing/hua/00010
+  rotate: true
+  xy: 287, 2
+  size: 303, 266
+  orig: 384, 404
+  offset: 62, 79
+  index: -1
+youqing/hua/00011
+  rotate: false
+  xy: 614, 590
+  size: 301, 272
+  orig: 384, 404
+  offset: 67, 70
+  index: -1
+youqing/hua/00012
+  rotate: true
+  xy: 608, 261
+  size: 299, 280
+  orig: 384, 404
+  offset: 72, 62
+  index: -1
+youqing/hua/00013
+  rotate: true
+  xy: 2, 19
+  size: 295, 283
+  orig: 384, 404
+  offset: 77, 51
+  index: -1
+youqing/hua/00014
+  rotate: true
+  xy: 2, 316
+  size: 291, 289
+  orig: 384, 404
+  offset: 81, 40
+  index: -1
+
+YQ_zmbj3.png
+size: 1012,940
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+youqing/guang_2x_add/00004
+  rotate: true
+  xy: 747, 331
+  size: 302, 256
+  orig: 404, 322
+  offset: 3, 59
+  index: -1
+youqing/guang_2x_add/00007
+  rotate: true
+  xy: 249, 310
+  size: 313, 235
+  orig: 404, 322
+  offset: 3, 80
+  index: -1
+youqing/guang_2x_add/00008
+  rotate: true
+  xy: 486, 314
+  size: 309, 235
+  orig: 404, 322
+  offset: 3, 80
+  index: -1
+youqing/guang_2x_add/00009
+  rotate: true
+  xy: 253, 625
+  size: 313, 235
+  orig: 404, 322
+  offset: 3, 80
+  index: -1
+youqing/guang_2x_add/00010
+  rotate: true
+  xy: 502, 4
+  size: 308, 243
+  orig: 404, 322
+  offset: 3, 72
+  index: -1
+youqing/guang_2x_add/00011
+  rotate: true
+  xy: 2, 2
+  size: 306, 245
+  orig: 404, 322
+  offset: 3, 70
+  index: -1
+youqing/guang_2x_add/00012
+  rotate: true
+  xy: 2, 310
+  size: 313, 245
+  orig: 404, 322
+  offset: 3, 70
+  index: -1
+youqing/guang_2x_add/00013
+  rotate: true
+  xy: 2, 625
+  size: 313, 249
+  orig: 404, 322
+  offset: 3, 66
+  index: -1
+youqing/hua/00000
+  rotate: false
+  xy: 747, 30
+  size: 233, 299
+  orig: 384, 404
+  offset: 86, 27
+  index: -1
+youqing/hua/00007
+  rotate: true
+  xy: 249, 3
+  size: 305, 251
+  orig: 384, 404
+  offset: 48, 104
+  index: -1
+youqing/hua/00008
+  rotate: true
+  xy: 490, 631
+  size: 307, 254
+  orig: 384, 404
+  offset: 50, 100
+  index: -1
+youqing/hua/00009
+  rotate: true
+  xy: 747, 635
+  size: 303, 262
+  orig: 384, 404
+  offset: 58, 89
+  index: -1

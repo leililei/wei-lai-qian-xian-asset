@@ -1,0 +1,20 @@
+
+motou.png
+size: 488,164
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+yan
+  rotate: true
+  xy: 378, 44
+  size: 116, 106
+  orig: 128, 128
+  offset: 2, 7
+  index: -1
+zhuti
+  rotate: true
+  xy: 2, 2
+  size: 158, 374
+  orig: 158, 374
+  offset: 0, 0
+  index: -1

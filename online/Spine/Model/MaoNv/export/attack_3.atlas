@@ -1,0 +1,34 @@
+
+attack_3.png
+size: 212,124
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+fx_dg_a
+  rotate: false
+  xy: 2, 2
+  size: 205, 64
+  orig: 205, 64
+  offset: 0, 0
+  index: -1
+fx_dg_b
+  rotate: false
+  xy: 2, 93
+  size: 102, 26
+  orig: 102, 26
+  offset: 0, 0
+  index: -1
+fx_guanban1
+  rotate: false
+  xy: 106, 68
+  size: 51, 51
+  orig: 51, 51
+  offset: 0, 0
+  index: -1
+fx_guangxian
+  rotate: false
+  xy: 159, 68
+  size: 51, 51
+  orig: 51, 51
+  offset: 0, 0
+  index: -1

@@ -1,0 +1,27 @@
+
+skill2_1.png
+size: 644,212
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+effect/new_effect/skill1/200001
+  rotate: true
+  xy: 2, 2
+  size: 206, 270
+  orig: 288, 288
+  offset: 41, 9
+  index: -1
+effect/new_effect/skill1/fazhen_add/00000
+  rotate: false
+  xy: 274, 10
+  size: 198, 198
+  orig: 288, 288
+  offset: 45, 45
+  index: -1
+effect/new_effect/skill1/fazhen_add/100000
+  rotate: false
+  xy: 474, 40
+  size: 168, 168
+  orig: 288, 288
+  offset: 60, 60
+  index: -1

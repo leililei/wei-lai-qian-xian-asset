@@ -1,0 +1,97 @@
+
+hm_tx_juhun_add.png
+size: 2016,664
+format: RGBA8888
+filter: Nearest,Nearest
+repeat: none
+juhun_add/00000
+  rotate: false
+  xy: 1583, 240
+  size: 344, 217
+  orig: 542, 222
+  offset: 4, 3
+  index: -1
+juhun_add/00001
+  rotate: false
+  xy: 538, 4
+  size: 447, 217
+  orig: 542, 222
+  offset: 4, 3
+  index: -1
+juhun_add/00002
+  rotate: false
+  xy: 542, 444
+  size: 534, 217
+  orig: 542, 222
+  offset: 4, 3
+  index: -1
+juhun_add/00003
+  rotate: false
+  xy: 1, 443
+  size: 539, 218
+  orig: 542, 222
+  offset: 0, 3
+  index: -1
+juhun_add/00004
+  rotate: false
+  xy: 1, 222
+  size: 535, 219
+  orig: 542, 222
+  offset: 4, 3
+  index: -1
+juhun_add/00005
+  rotate: false
+  xy: 1, 1
+  size: 517, 219
+  orig: 542, 222
+  offset: 22, 3
+  index: -1
+juhun_add/00006
+  rotate: false
+  xy: 1078, 442
+  size: 503, 219
+  orig: 542, 222
+  offset: 36, 3
+  index: -1
+juhun_add/00007
+  rotate: false
+  xy: 542, 223
+  size: 490, 219
+  orig: 542, 222
+  offset: 49, 3
+  index: -1
+juhun_add/00008
+  rotate: false
+  xy: 1034, 223
+  size: 481, 217
+  orig: 542, 222
+  offset: 58, 3
+  index: -1
+juhun_add/00009
+  rotate: false
+  xy: 1583, 459
+  size: 415, 202
+  orig: 542, 222
+  offset: 73, 14
+  index: -1
+juhun_add/00010
+  rotate: false
+  xy: 987, 25
+  size: 406, 196
+  orig: 542, 222
+  offset: 87, 14
+  index: -1
+juhun_add/00011
+  rotate: false
+  xy: 1395, 34
+  size: 335, 187
+  orig: 542, 222
+  offset: 161, 21
+  index: -1
+juhun_add/00012
+  rotate: false
+  xy: 1732, 69
+  size: 283, 169
+  orig: 542, 222
+  offset: 215, 23
+  index: -1

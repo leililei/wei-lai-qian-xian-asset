@@ -1,0 +1,167 @@
+
+huangfeng.png
+size: 1636,536
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+00
+  rotate: true
+  xy: 2, 9
+  size: 155, 332
+  orig: 211, 355
+  offset: 55, 22
+  index: -1
+01
+  rotate: true
+  xy: 1408, 26
+  size: 63, 120
+  orig: 65, 122
+  offset: 1, 1
+  index: -1
+010
+  rotate: false
+  xy: 1105, 382
+  size: 328, 149
+  orig: 332, 151
+  offset: 2, 1
+  index: -1
+011
+  rotate: false
+  xy: 1408, 158
+  size: 137, 213
+  orig: 137, 213
+  offset: 0, 0
+  index: -1
+012
+  rotate: false
+  xy: 1303, 329
+  size: 68, 51
+  orig: 70, 53
+  offset: 1, 1
+  index: -1
+013
+  rotate: true
+  xy: 1105, 297
+  size: 83, 196
+  orig: 83, 196
+  offset: 0, 0
+  index: -1
+014
+  rotate: true
+  xy: 1209, 16
+  size: 68, 50
+  orig: 70, 52
+  offset: 1, 1
+  index: -1
+015
+  rotate: true
+  xy: 882, 17
+  size: 68, 194
+  orig: 68, 194
+  offset: 0, 0
+  index: -1
+016
+  rotate: true
+  xy: 1408, 91
+  size: 65, 128
+  orig: 67, 130
+  offset: 1, 1
+  index: -1
+017
+  rotate: false
+  xy: 1303, 18
+  size: 40, 56
+  orig: 40, 56
+  offset: 0, 0
+  index: -1
+018
+  rotate: false
+  xy: 1547, 177
+  size: 68, 194
+  orig: 68, 194
+  offset: 0, 0
+  index: -1
+019
+  rotate: true
+  xy: 336, 12
+  size: 152, 156
+  orig: 154, 159
+  offset: 1, 2
+  index: -1
+02
+  rotate: true
+  xy: 692, 7
+  size: 78, 188
+  orig: 81, 190
+  offset: 2, 1
+  index: -1
+020
+  rotate: true
+  xy: 1078, 20
+  size: 64, 129
+  orig: 66, 131
+  offset: 1, 1
+  index: -1
+021
+  rotate: false
+  xy: 1261, 17
+  size: 40, 57
+  orig: 40, 57
+  offset: 0, 0
+  index: -1
+022
+  rotate: true
+  xy: 494, 2
+  size: 83, 196
+  orig: 83, 196
+  offset: 0, 0
+  index: -1
+03
+  rotate: false
+  xy: 1547, 87
+  size: 86, 88
+  orig: 88, 88
+  offset: 0, 0
+  index: -1
+04
+  rotate: true
+  xy: 1435, 373
+  size: 158, 196
+  orig: 160, 198
+  offset: 1, 1
+  index: -1
+05
+  rotate: true
+  xy: 1130, 86
+  size: 209, 143
+  orig: 212, 145
+  offset: 2, 1
+  index: -1
+06
+  rotate: false
+  xy: 2, 166
+  size: 495, 365
+  orig: 497, 367
+  offset: 1, 1
+  index: -1
+07
+  rotate: true
+  xy: 499, 289
+  size: 242, 604
+  orig: 242, 604
+  offset: 0, 0
+  index: -1
+08
+  rotate: false
+  xy: 1275, 76
+  size: 131, 219
+  orig: 131, 219
+  offset: 0, 0
+  index: -1
+09
+  rotate: true
+  xy: 499, 87
+  size: 200, 629
+  orig: 200, 629
+  offset: 0, 0
+  index: -1

@@ -1,0 +1,104 @@
+
+dilei7_2.png
+size: 1252,784
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+7/7
+  rotate: true
+  xy: 0, 381
+  size: 402, 249
+  orig: 720, 720
+  offset: 128, 70
+  index: -1
+7/renxia_76
+  rotate: false
+  xy: 922, 49
+  size: 320, 188
+  orig: 452, 207
+  offset: 66, 10
+  index: -1
+7/renxia_78
+  rotate: false
+  xy: 922, 239
+  size: 328, 188
+  orig: 452, 207
+  offset: 66, 10
+  index: -1
+7/renxia_80
+  rotate: true
+  xy: 372, 17
+  size: 363, 188
+  orig: 452, 207
+  offset: 45, 12
+  index: -1
+7/renxia_82
+  rotate: true
+  xy: 0, 0
+  size: 379, 188
+  orig: 452, 207
+  offset: 35, 10
+  index: -1
+7/renxia_84
+  rotate: true
+  xy: 441, 394
+  size: 389, 184
+  orig: 452, 207
+  offset: 29, 13
+  index: -1
+7/renxia_86
+  rotate: true
+  xy: 251, 382
+  size: 401, 188
+  orig: 452, 207
+  offset: 24, 11
+  index: -1
+7/renxia_88
+  rotate: true
+  xy: 999, 433
+  size: 350, 184
+  orig: 452, 207
+  offset: 62, 11
+  index: -1
+7/renxia_90
+  rotate: true
+  xy: 813, 429
+  size: 354, 184
+  orig: 452, 207
+  offset: 58, 11
+  index: -1
+7/renxia_92
+  rotate: true
+  xy: 627, 427
+  size: 356, 184
+  orig: 452, 207
+  offset: 61, 12
+  index: -1
+7/renxia_94
+  rotate: true
+  xy: 562, 32
+  size: 360, 180
+  orig: 452, 207
+  offset: 60, 15
+  index: -1
+7/renxia_96
+  rotate: true
+  xy: 190, 12
+  size: 367, 180
+  orig: 452, 207
+  offset: 55, 14
+  index: -1
+7/renxia_98
+  rotate: true
+  xy: 744, 69
+  size: 356, 176
+  orig: 452, 207
+  offset: 66, 17
+  index: -1
+fx_guanban1
+  rotate: false
+  xy: 1185, 733
+  size: 50, 50
+  orig: 64, 64
+  offset: 7, 7
+  index: -1

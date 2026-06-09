@@ -1,0 +1,48 @@
+
+bd.png
+size: 732,132
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+effect/skill2/bd nor/00000
+  rotate: false
+  xy: 358, 5
+  size: 94, 88
+  orig: 760, 412
+  offset: 333, 162
+  index: -1
+effect/skill2/bd nor/00001
+  rotate: false
+  xy: 2, 33
+  size: 165, 96
+  orig: 760, 412
+  offset: 295, 158
+  index: -1
+effect/skill2/bd nor/00002
+  rotate: false
+  xy: 169, 2
+  size: 187, 91
+  orig: 760, 412
+  offset: 286, 161
+  index: -1
+effect/skill2/bd nor/00003
+  rotate: false
+  xy: 454, 8
+  size: 146, 85
+  orig: 760, 412
+  offset: 307, 164
+  index: -1
+effect/skill2/bd nor/00004
+  rotate: false
+  xy: 602, 21
+  size: 128, 72
+  orig: 760, 412
+  offset: 315, 163
+  index: -1
+effect/skill2/bd_zhong/00000
+  rotate: false
+  xy: 169, 95
+  size: 550, 34
+  orig: 550, 36
+  offset: 0, 0
+  index: -1

@@ -1,0 +1,118 @@
+
+skill1_1.png
+size: 1924,544
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+images/buff/buff_00
+  rotate: true
+  xy: 590, 4
+  size: 252, 316
+  orig: 512, 512
+  offset: 104, 161
+  index: -1
+images/buff/buff_02
+  rotate: false
+  xy: 2, 175
+  size: 292, 367
+  orig: 512, 512
+  offset: 107, 109
+  index: -1
+images/buff/buff_04
+  rotate: false
+  xy: 296, 198
+  size: 292, 344
+  orig: 512, 512
+  offset: 108, 132
+  index: -1
+images/buff/buff_06
+  rotate: true
+  xy: 590, 258
+  size: 284, 348
+  orig: 512, 512
+  offset: 117, 128
+  index: -1
+images/buff/buff_08
+  rotate: true
+  xy: 940, 266
+  size: 276, 340
+  orig: 512, 512
+  offset: 124, 138
+  index: -1
+images/buff/buff_10
+  rotate: true
+  xy: 1282, 270
+  size: 272, 332
+  orig: 512, 512
+  offset: 126, 147
+  index: -1
+images/buff/buff_12
+  rotate: true
+  xy: 1616, 274
+  size: 268, 304
+  orig: 512, 512
+  offset: 125, 157
+  index: -1
+images/buff/buff_14
+  rotate: true
+  xy: 940, 3
+  size: 261, 280
+  orig: 512, 512
+  offset: 133, 178
+  index: -1
+images/buff/buff_16
+  rotate: true
+  xy: 1363, 50
+  size: 218, 272
+  orig: 512, 512
+  offset: 163, 194
+  index: -1
+images/buff/buff_18
+  rotate: true
+  xy: 1637, 132
+  size: 140, 272
+  orig: 512, 512
+  offset: 198, 200
+  index: -1
+images/buff/buff_20
+  rotate: true
+  xy: 132, 32
+  size: 141, 264
+  orig: 512, 512
+  offset: 198, 207
+  index: -1
+images/buff/buff_22
+  rotate: false
+  xy: 1222, 16
+  size: 139, 248
+  orig: 512, 512
+  offset: 197, 215
+  index: -1
+images/buff/buff_24
+  rotate: true
+  xy: 398, 65
+  size: 131, 176
+  orig: 512, 512
+  offset: 203, 216
+  index: -1
+images/buff/buff_26
+  rotate: false
+  xy: 2, 2
+  size: 128, 171
+  orig: 512, 512
+  offset: 202, 220
+  index: -1
+images/buff/buff_28
+  rotate: false
+  xy: 1767, 12
+  size: 124, 118
+  orig: 512, 512
+  offset: 203, 272
+  index: -1
+images/ef_glow
+  rotate: false
+  xy: 1637, 2
+  size: 128, 128
+  orig: 128, 128
+  offset: 0, 0
+  index: -1

@@ -1,0 +1,62 @@
+
+skill1_1.png
+size: 560,316
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+effect/skill1/inadd/suoxiao/00000
+  rotate: true
+  xy: 477, 208
+  size: 105, 79
+  orig: 300, 300
+  offset: 92, 158
+  index: -1
+effect/skill1/inadd/suoxiao/00001
+  rotate: true
+  xy: 313, 2
+  size: 146, 104
+  orig: 300, 300
+  offset: 83, 127
+  index: -1
+effect/skill1/inadd/suoxiao/00002
+  rotate: false
+  xy: 2, 8
+  size: 169, 140
+  orig: 300, 300
+  offset: 62, 88
+  index: -1
+effect/skill1/inadd/suoxiao/00003
+  rotate: false
+  xy: 2, 150
+  size: 161, 163
+  orig: 300, 300
+  offset: 66, 63
+  index: -1
+effect/skill1/inadd/suoxiao/00004
+  rotate: false
+  xy: 165, 150
+  size: 156, 163
+  orig: 300, 300
+  offset: 66, 62
+  index: -1
+effect/skill1/inadd/suoxiao/00005
+  rotate: false
+  xy: 323, 159
+  size: 152, 154
+  orig: 300, 300
+  offset: 70, 66
+  index: -1
+effect/skill1/inadd/suoxiao/00006
+  rotate: true
+  xy: 173, 4
+  size: 144, 138
+  orig: 300, 300
+  offset: 78, 71
+  index: -1
+effect/skill1/inadd/suoxiao/00007
+  rotate: false
+  xy: 419, 40
+  size: 124, 117
+  orig: 300, 300
+  offset: 96, 87
+  index: -1

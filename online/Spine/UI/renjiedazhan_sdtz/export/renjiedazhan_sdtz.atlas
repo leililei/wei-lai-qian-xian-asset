@@ -1,0 +1,138 @@
+
+renjiedazhan_sdtz.png
+size: 2036,944
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+fazhen/0000
+  rotate: false
+  xy: 570, 792
+  size: 147, 147
+  orig: 256, 256
+  offset: 55, 54
+  index: -1
+guang/00005
+  rotate: true
+  xy: 719, 769
+  size: 170, 401
+  orig: 480, 936
+  offset: 148, 463
+  index: -1
+guang/00006
+  rotate: true
+  xy: 1122, 737
+  size: 202, 637
+  orig: 480, 936
+  offset: 132, 33
+  index: -1
+guang/00007
+  rotate: true
+  xy: 2, 568
+  size: 222, 600
+  orig: 480, 936
+  offset: 122, 27
+  index: -1
+guang/00009
+  rotate: true
+  xy: 1063, 508
+  size: 227, 574
+  orig: 480, 936
+  offset: 120, 27
+  index: -1
+guang/00010
+  rotate: true
+  xy: 2, 335
+  size: 231, 568
+  orig: 480, 936
+  offset: 118, 27
+  index: -1
+guang/00012
+  rotate: true
+  xy: 572, 269
+  size: 237, 569
+  orig: 480, 936
+  offset: 113, 26
+  index: -1
+guang/00013
+  rotate: true
+  xy: 452, 26
+  size: 241, 571
+  orig: 480, 936
+  offset: 110, 26
+  index: -1
+guang/00015
+  rotate: true
+  xy: 604, 515
+  size: 252, 457
+  orig: 480, 936
+  offset: 104, 27
+  index: -1
+guang/00016
+  rotate: true
+  xy: 1143, 247
+  size: 259, 450
+  orig: 480, 936
+  offset: 101, 28
+  index: -1
+guang/00018
+  rotate: true
+  xy: 2, 67
+  size: 266, 448
+  orig: 480, 936
+  offset: 97, 32
+  index: -1
+guang/00019
+  rotate: true
+  xy: 1639, 279
+  size: 272, 390
+  orig: 480, 936
+  offset: 94, 35
+  index: -1
+guang/00021
+  rotate: true
+  xy: 1595, 2
+  size: 275, 388
+  orig: 480, 936
+  offset: 93, 41
+  index: -1
+guang/00022
+  rotate: false
+  xy: 1761, 553
+  size: 270, 386
+  orig: 480, 936
+  offset: 95, 45
+  index: -1
+guang/00024
+  rotate: true
+  xy: 2, 816
+  size: 123, 282
+  orig: 480, 936
+  offset: 171, 81
+  index: -1
+guang/00025
+  rotate: true
+  xy: 286, 814
+  size: 125, 282
+  orig: 480, 936
+  offset: 170, 82
+  index: -1
+
+renjiedazhan_sdtz2.png
+size: 1032,520
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+fazhen/0001
+  rotate: false
+  xy: 2, 2
+  size: 525, 513
+  orig: 800, 800
+  offset: 135, 136
+  index: -1
+fazhen/0002
+  rotate: false
+  xy: 529, 15
+  size: 498, 500
+  orig: 800, 800
+  offset: 151, 152
+  index: -1

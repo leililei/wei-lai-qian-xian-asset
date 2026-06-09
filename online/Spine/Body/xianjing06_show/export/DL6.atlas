@@ -1,0 +1,90 @@
+
+DL6.png
+size: 304,276
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+DL6
+  rotate: false
+  xy: 0, 88
+  size: 301, 188
+  orig: 720, 720
+  offset: 150, 88
+  index: -1
+images/6/00000
+  rotate: true
+  xy: 0, 1
+  size: 5, 26
+  orig: 720, 720
+  offset: 323, 232
+  index: -1
+images/6/00001
+  rotate: true
+  xy: 194, 10
+  size: 21, 42
+  orig: 720, 720
+  offset: 323, 225
+  index: -1
+images/6/00002
+  rotate: false
+  xy: 248, 39
+  size: 37, 47
+  orig: 720, 720
+  offset: 323, 220
+  index: -1
+images/6/00003
+  rotate: true
+  xy: 149, 33
+  size: 53, 48
+  orig: 720, 720
+  offset: 323, 220
+  index: -1
+images/6/00004
+  rotate: true
+  xy: 50, 17
+  size: 69, 48
+  orig: 720, 720
+  offset: 323, 220
+  index: -1
+images/6/00005
+  rotate: true
+  xy: 0, 8
+  size: 78, 48
+  orig: 720, 720
+  offset: 323, 220
+  index: -1
+images/6/00006
+  rotate: true
+  xy: 100, 17
+  size: 69, 47
+  orig: 720, 720
+  offset: 332, 220
+  index: -1
+images/6/00007
+  rotate: true
+  xy: 199, 33
+  size: 53, 47
+  orig: 720, 720
+  offset: 348, 220
+  index: -1
+images/6/00008
+  rotate: true
+  xy: 248, 0
+  size: 37, 46
+  orig: 720, 720
+  offset: 364, 221
+  index: -1
+images/6/00009
+  rotate: true
+  xy: 149, 10
+  size: 21, 43
+  orig: 720, 720
+  offset: 380, 223
+  index: -1
+images/6/00010
+  rotate: true
+  xy: 28, 1
+  size: 5, 26
+  orig: 720, 720
+  offset: 396, 232
+  index: -1

@@ -1,0 +1,160 @@
+
+skill2_3.png
+size: 1956,408
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+tx/gqq_1
+  rotate: true
+  xy: 405, 38
+  size: 368, 363
+  orig: 368, 363
+  offset: 0, 0
+  index: -1
+tx/guangyun
+  rotate: false
+  xy: 2, 5
+  size: 401, 401
+  orig: 401, 401
+  offset: 0, 0
+  index: -1
+tx/q2c1
+  rotate: true
+  xy: 1163, 7
+  size: 124, 121
+  orig: 124, 121
+  offset: 0, 0
+  index: -1
+tx/q2c2
+  rotate: true
+  xy: 1286, 7
+  size: 124, 121
+  orig: 124, 121
+  offset: 0, 0
+  index: -1
+tx/q2c3
+  rotate: true
+  xy: 1409, 7
+  size: 124, 121
+  orig: 124, 121
+  offset: 0, 0
+  index: -1
+tx/q2c4
+  rotate: false
+  xy: 1665, 24
+  size: 104, 107
+  orig: 124, 121
+  offset: 10, 7
+  index: -1
+tx/qc1
+  rotate: false
+  xy: 405, 2
+  size: 46, 34
+  orig: 46, 34
+  offset: 0, 0
+  index: -1
+tx/qc2
+  rotate: false
+  xy: 453, 2
+  size: 46, 34
+  orig: 46, 34
+  offset: 0, 0
+  index: -1
+tx/shouji001
+  rotate: true
+  xy: 770, 5
+  size: 39, 66
+  orig: 39, 66
+  offset: 0, 0
+  index: -1
+tx/shouji002
+  rotate: true
+  xy: 838, 5
+  size: 39, 66
+  orig: 39, 66
+  offset: 0, 0
+  index: -1
+tx/shouji003
+  rotate: true
+  xy: 906, 5
+  size: 39, 66
+  orig: 39, 66
+  offset: 0, 0
+  index: -1
+tx/shouji004
+  rotate: true
+  xy: 974, 5
+  size: 39, 58
+  orig: 39, 66
+  offset: 0, 4
+  index: -1
+tx/shouji005
+  rotate: true
+  xy: 1034, 5
+  size: 39, 50
+  orig: 39, 66
+  offset: 0, 8
+  index: -1
+tx/shouji006
+  rotate: false
+  xy: 1086, 4
+  size: 39, 40
+  orig: 39, 66
+  offset: 0, 13
+  index: -1
+tx/shouji007
+  rotate: false
+  xy: 501, 2
+  size: 39, 34
+  orig: 39, 66
+  offset: 0, 16
+  index: -1
+tx/shouji21_1
+  rotate: true
+  xy: 770, 133
+  size: 273, 235
+  orig: 273, 235
+  offset: 0, 0
+  index: -1
+tx/shouji21_2
+  rotate: true
+  xy: 1007, 133
+  size: 273, 235
+  orig: 273, 235
+  offset: 0, 0
+  index: -1
+tx/shouji21_3
+  rotate: true
+  xy: 1244, 133
+  size: 273, 235
+  orig: 273, 235
+  offset: 0, 0
+  index: -1
+tx/shouji21_4
+  rotate: true
+  xy: 1481, 133
+  size: 273, 235
+  orig: 273, 235
+  offset: 0, 0
+  index: -1
+tx/shouji21_5
+  rotate: true
+  xy: 1718, 133
+  size: 273, 235
+  orig: 273, 235
+  offset: 0, 0
+  index: -1
+tx/shouji21_6
+  rotate: false
+  xy: 1532, 20
+  size: 131, 111
+  orig: 273, 235
+  offset: 71, 62
+  index: -1
+tx/suduxian
+  rotate: false
+  xy: 770, 46
+  size: 391, 85
+  orig: 391, 85
+  offset: 0, 0
+  index: -1

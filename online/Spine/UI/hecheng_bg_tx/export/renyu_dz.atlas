@@ -1,0 +1,69 @@
+
+renyu_dz.png
+size: 844,580
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+renyu_dz/half/00000
+  rotate: false
+  xy: 2, 171
+  size: 242, 405
+  orig: 434, 406
+  offset: 0, 0
+  index: -1
+renyu_dz/half/00001
+  rotate: false
+  xy: 246, 191
+  size: 235, 385
+  orig: 434, 406
+  offset: 7, 7
+  index: -1
+renyu_dz/half/00002
+  rotate: true
+  xy: 483, 383
+  size: 193, 313
+  orig: 434, 406
+  offset: 49, 45
+  index: -1
+renyu_dz/half/00003
+  rotate: true
+  xy: 297, 2
+  size: 187, 261
+  orig: 434, 406
+  offset: 55, 77
+  index: -1
+renyu_dz/half/00004
+  rotate: true
+  xy: 483, 204
+  size: 177, 236
+  orig: 434, 406
+  offset: 57, 82
+  index: -1
+renyu_dz/half/00005
+  rotate: true
+  xy: 560, 63
+  size: 139, 210
+  orig: 434, 406
+  offset: 92, 88
+  index: -1
+renyu_dz/half/00006
+  rotate: true
+  xy: 110, 13
+  size: 156, 185
+  orig: 434, 406
+  offset: 84, 93
+  index: -1
+renyu_dz/half/00007
+  rotate: false
+  xy: 2, 4
+  size: 106, 165
+  orig: 434, 406
+  offset: 136, 94
+  index: -1
+renyu_dz/half/00008
+  rotate: false
+  xy: 721, 247
+  size: 118, 134
+  orig: 434, 406
+  offset: 119, 106
+  index: -1

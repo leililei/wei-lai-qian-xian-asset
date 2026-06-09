@@ -1,0 +1,20 @@
+
+skill1_chongji1.png
+size: 228,48
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+fx_diheng_00000
+  rotate: false
+  xy: 2, 23
+  size: 176, 23
+  orig: 176, 23
+  offset: 0, 0
+  index: -1
+fx_guanban1
+  rotate: false
+  xy: 180, 2
+  size: 44, 44
+  orig: 44, 44
+  offset: 0, 0
+  index: -1

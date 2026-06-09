@@ -1,0 +1,286 @@
+
+ZW_anya.png
+size: 1180,292
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+pingzi/3/00000
+  rotate: false
+  xy: 342, 161
+  size: 110, 129
+  orig: 128, 148
+  offset: 9, 6
+  index: -1
+pingzi/3/00002
+  rotate: false
+  xy: 229, 160
+  size: 111, 130
+  orig: 128, 148
+  offset: 9, 6
+  index: -1
+pingzi/3/00004
+  rotate: false
+  xy: 116, 159
+  size: 111, 131
+  orig: 128, 148
+  offset: 9, 5
+  index: -1
+pingzi/3/00006
+  rotate: false
+  xy: 2, 158
+  size: 112, 132
+  orig: 128, 148
+  offset: 8, 5
+  index: -1
+pingzi/3/00008
+  rotate: false
+  xy: 2, 24
+  size: 112, 132
+  orig: 128, 148
+  offset: 8, 5
+  index: -1
+pingzi/3/00010
+  rotate: false
+  xy: 116, 26
+  size: 111, 131
+  orig: 128, 148
+  offset: 9, 5
+  index: -1
+pingzi/3/00012
+  rotate: false
+  xy: 229, 28
+  size: 111, 130
+  orig: 128, 148
+  offset: 9, 6
+  index: -1
+pingzi/3/00014
+  rotate: false
+  xy: 342, 30
+  size: 110, 129
+  orig: 128, 148
+  offset: 9, 6
+  index: -1
+pingzi/4/00000
+  rotate: true
+  xy: 998, 6
+  size: 37, 60
+  orig: 54, 68
+  offset: 7, 2
+  index: -1
+pingzi/4/00002
+  rotate: true
+  xy: 568, 2
+  size: 38, 60
+  orig: 54, 68
+  offset: 7, 2
+  index: -1
+pingzi/4/00004
+  rotate: true
+  xy: 692, 2
+  size: 39, 62
+  orig: 54, 68
+  offset: 6, 1
+  index: -1
+pingzi/4/00006
+  rotate: true
+  xy: 756, 2
+  size: 39, 62
+  orig: 54, 68
+  offset: 6, 1
+  index: -1
+pingzi/4/00008
+  rotate: true
+  xy: 820, 2
+  size: 39, 62
+  orig: 54, 68
+  offset: 6, 1
+  index: -1
+pingzi/4/00010
+  rotate: true
+  xy: 884, 2
+  size: 39, 62
+  orig: 54, 68
+  offset: 6, 1
+  index: -1
+pingzi/4/00012
+  rotate: true
+  xy: 630, 2
+  size: 38, 60
+  orig: 54, 68
+  offset: 7, 2
+  index: -1
+pingzi/4/00014
+  rotate: true
+  xy: 1081, 89
+  size: 37, 60
+  orig: 54, 68
+  offset: 7, 2
+  index: -1
+pingzi/5/00000
+  rotate: false
+  xy: 906, 43
+  size: 84, 79
+  orig: 94, 88
+  offset: 4, 3
+  index: -1
+pingzi/5/00002
+  rotate: false
+  xy: 1081, 210
+  size: 84, 80
+  orig: 94, 88
+  offset: 4, 3
+  index: -1
+pingzi/5/00004
+  rotate: false
+  xy: 994, 209
+  size: 85, 81
+  orig: 94, 88
+  offset: 4, 2
+  index: -1
+pingzi/5/00006
+  rotate: false
+  xy: 906, 208
+  size: 86, 82
+  orig: 94, 88
+  offset: 3, 2
+  index: -1
+pingzi/5/00008
+  rotate: false
+  xy: 906, 124
+  size: 86, 82
+  orig: 94, 88
+  offset: 3, 2
+  index: -1
+pingzi/5/00010
+  rotate: false
+  xy: 994, 126
+  size: 85, 81
+  orig: 94, 88
+  offset: 4, 2
+  index: -1
+pingzi/5/00012
+  rotate: false
+  xy: 1081, 128
+  size: 84, 80
+  orig: 94, 88
+  offset: 4, 3
+  index: -1
+pingzi/5/00014
+  rotate: false
+  xy: 994, 45
+  size: 84, 79
+  orig: 94, 88
+  offset: 4, 3
+  index: -1
+pingzi/6/00000
+  rotate: false
+  xy: 794, 169
+  size: 110, 121
+  orig: 130, 136
+  offset: 10, 6
+  index: -1
+pingzi/6/00002
+  rotate: false
+  xy: 681, 168
+  size: 111, 122
+  orig: 130, 136
+  offset: 9, 5
+  index: -1
+pingzi/6/00004
+  rotate: false
+  xy: 568, 167
+  size: 111, 123
+  orig: 130, 136
+  offset: 9, 5
+  index: -1
+pingzi/6/00006
+  rotate: false
+  xy: 454, 166
+  size: 112, 124
+  orig: 130, 136
+  offset: 9, 4
+  index: -1
+pingzi/6/00008
+  rotate: false
+  xy: 454, 40
+  size: 112, 124
+  orig: 130, 136
+  offset: 9, 4
+  index: -1
+pingzi/6/00010
+  rotate: false
+  xy: 568, 42
+  size: 111, 123
+  orig: 130, 136
+  offset: 9, 5
+  index: -1
+pingzi/6/00012
+  rotate: false
+  xy: 681, 44
+  size: 111, 122
+  orig: 130, 136
+  offset: 9, 5
+  index: -1
+pingzi/6/00014
+  rotate: false
+  xy: 794, 46
+  size: 110, 121
+  orig: 130, 136
+  offset: 10, 6
+  index: -1
+pingzi/7/00000
+  rotate: false
+  xy: 1143, 80
+  size: 35, 46
+  orig: 44, 56
+  offset: 6, 4
+  index: -1
+pingzi/7/00002
+  rotate: true
+  xy: 454, 2
+  size: 36, 48
+  orig: 44, 56
+  offset: 5, 3
+  index: -1
+pingzi/7/00004
+  rotate: true
+  xy: 504, 2
+  size: 36, 48
+  orig: 44, 56
+  offset: 5, 3
+  index: -1
+pingzi/7/00006
+  rotate: true
+  xy: 948, 3
+  size: 38, 48
+  orig: 44, 56
+  offset: 4, 3
+  index: -1
+pingzi/7/00008
+  rotate: true
+  xy: 1080, 49
+  size: 38, 48
+  orig: 44, 56
+  offset: 4, 3
+  index: -1
+pingzi/7/00010
+  rotate: true
+  xy: 1130, 42
+  size: 36, 48
+  orig: 44, 56
+  offset: 5, 3
+  index: -1
+pingzi/7/00012
+  rotate: true
+  xy: 1080, 11
+  size: 36, 48
+  orig: 44, 56
+  offset: 5, 3
+  index: -1
+pingzi/7/00014
+  rotate: true
+  xy: 1130, 5
+  size: 35, 46
+  orig: 44, 56
+  offset: 6, 4
+  index: -1

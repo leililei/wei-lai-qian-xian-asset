@@ -1,0 +1,13 @@
+
+skill2_1.png
+size: 200,112
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+image/D_dilei
+  rotate: false
+  xy: 2, 2
+  size: 195, 108
+  orig: 205, 205
+  offset: 7, 57
+  index: -1

@@ -1,0 +1,76 @@
+
+skill2_7.png
+size: 288,276
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+guangyun1
+  rotate: false
+  xy: 249, 16
+  size: 34, 34
+  orig: 34, 34
+  offset: 0, 0
+  index: -1
+leiming_0001
+  rotate: false
+  xy: 216, 101
+  size: 52, 28
+  orig: 52, 28
+  offset: 0, 0
+  index: -1
+leiming_0002
+  rotate: true
+  xy: 154, 19
+  size: 77, 52
+  orig: 77, 52
+  offset: 0, 0
+  index: -1
+leiming_0003
+  rotate: false
+  xy: 208, 4
+  size: 39, 46
+  orig: 39, 46
+  offset: 0, 0
+  index: -1
+leiming_0004
+  rotate: false
+  xy: 208, 52
+  size: 50, 47
+  orig: 50, 47
+  offset: 0, 0
+  index: -1
+leiming_0005
+  rotate: true
+  xy: 177, 103
+  size: 62, 37
+  orig: 62, 37
+  offset: 0, 0
+  index: -1
+leiming_0006
+  rotate: false
+  xy: 216, 131
+  size: 59, 34
+  orig: 59, 34
+  offset: 0, 0
+  index: -1
+sg
+  rotate: false
+  xy: 177, 167
+  size: 105, 105
+  orig: 105, 105
+  offset: 0, 0
+  index: -1
+sparks_06_00002
+  rotate: false
+  xy: 2, 2
+  size: 150, 94
+  orig: 150, 94
+  offset: 0, 0
+  index: -1
+vzs_sk2_bz0005
+  rotate: false
+  xy: 2, 98
+  size: 173, 174
+  orig: 173, 174
+  offset: 0, 0
+  index: -1

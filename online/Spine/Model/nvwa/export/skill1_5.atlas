@@ -1,0 +1,27 @@
+
+skill1_5.png
+size: 212,160
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+Guangyun
+  rotate: false
+  xy: 123, 74
+  size: 84, 84
+  orig: 102, 102
+  offset: 9, 9
+  index: -1
+Kuosanbo/quan_0000
+  rotate: false
+  xy: 123, 2
+  size: 71, 70
+  orig: 74, 73
+  offset: 1, 2
+  index: -1
+Shang/sz_0000
+  rotate: false
+  xy: 2, 24
+  size: 119, 134
+  orig: 134, 144
+  offset: 7, 6
+  index: -1

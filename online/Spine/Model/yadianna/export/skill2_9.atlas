@@ -1,0 +1,34 @@
+
+skill2_9.png
+size: 360,156
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+TX/6bx
+  rotate: false
+  xy: 2, 2
+  size: 172, 149
+  orig: 172, 149
+  offset: 0, 0
+  index: -1
+TX/daoguang_1
+  rotate: true
+  xy: 176, 4
+  size: 35, 130
+  orig: 35, 130
+  offset: 0, 0
+  index: -1
+TX/guangshu
+  rotate: true
+  xy: 176, 41
+  size: 110, 138
+  orig: 110, 138
+  offset: 0, 0
+  index: -1
+TX/yuan
+  rotate: true
+  xy: 316, 103
+  size: 48, 39
+  orig: 48, 39
+  offset: 0, 0
+  index: -1

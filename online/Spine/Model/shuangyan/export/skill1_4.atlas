@@ -1,0 +1,83 @@
+
+skill1_4.png
+size: 632,316
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+effect/skill2_eff/shitou/00005
+  rotate: true
+  xy: 88, 10
+  size: 78, 152
+  orig: 243, 486
+  offset: 83, 163
+  index: -1
+effect/skill2_eff/shitou/stoneb.img/0
+  rotate: false
+  xy: 510, 121
+  size: 114, 95
+  orig: 585, 477
+  offset: 238, 191
+  index: -1
+effect/skill2_eff/shitou/stoneb.img/1
+  rotate: true
+  xy: 436, 5
+  size: 114, 95
+  orig: 585, 477
+  offset: 238, 191
+  index: -1
+effect/skill2_eff/shitou/stoneb.img/2
+  rotate: false
+  xy: 510, 218
+  size: 116, 95
+  orig: 585, 477
+  offset: 236, 191
+  index: -1
+effect/skill2_eff/shitou/stoneb.img/3
+  rotate: true
+  xy: 339, 24
+  size: 117, 95
+  orig: 585, 477
+  offset: 235, 191
+  index: -1
+effect/skill2_eff/shitou/stoneb.img/4
+  rotate: true
+  xy: 242, 23
+  size: 118, 95
+  orig: 585, 477
+  offset: 234, 191
+  index: -1
+effect/skill2_eff/shitou/stoneb.img/5
+  rotate: true
+  xy: 533, 6
+  size: 113, 95
+  orig: 585, 477
+  offset: 238, 191
+  index: -1
+effect/skill2_eff/yunshi/dabaozha/guangyunadd/00000
+  rotate: true
+  xy: 2, 90
+  size: 223, 170
+  orig: 818, 620
+  offset: 298, 221
+  index: -1
+guang
+  rotate: true
+  xy: 342, 143
+  size: 170, 166
+  orig: 181, 178
+  offset: 5, 6
+  index: -1
+guang1
+  rotate: true
+  xy: 174, 143
+  size: 170, 166
+  orig: 181, 178
+  offset: 5, 6
+  index: -1
+guangquan
+  rotate: true
+  xy: 2, 2
+  size: 86, 84
+  orig: 400, 400
+  offset: 157, 158
+  index: -1

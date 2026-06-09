@@ -1,0 +1,41 @@
+
+ui_denglu.png
+size: 608,88
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+di
+  rotate: false
+  xy: 2, 5
+  size: 444, 79
+  orig: 555, 99
+  offset: 57, 11
+  index: -1
+jiantou
+  rotate: false
+  xy: 2, 2
+  size: 535, 1
+  orig: 580, 1
+  offset: 22, 0
+  index: -1
+jiantou2
+  rotate: false
+  xy: 448, 16
+  size: 117, 14
+  orig: 117, 14
+  offset: 0, 0
+  index: -1
+jiantou3
+  rotate: false
+  xy: 567, 24
+  size: 30, 6
+  orig: 30, 6
+  offset: 0, 0
+  index: -1
+zi
+  rotate: false
+  xy: 448, 32
+  size: 156, 52
+  orig: 161, 58
+  offset: 2, 4
+  index: -1

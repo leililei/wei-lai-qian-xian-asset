@@ -1,0 +1,90 @@
+
+buff_zhuoshao.png
+size: 800,212
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+00000
+  rotate: true
+  xy: 2, 103
+  size: 107, 133
+  orig: 138, 156
+  offset: 17, 11
+  index: -1
+00001
+  rotate: true
+  xy: 137, 103
+  size: 107, 128
+  orig: 138, 156
+  offset: 17, 12
+  index: -1
+00002
+  rotate: true
+  xy: 400, 104
+  size: 106, 129
+  orig: 138, 156
+  offset: 18, 12
+  index: -1
+00003
+  rotate: true
+  xy: 665, 107
+  size: 103, 132
+  orig: 138, 156
+  offset: 20, 12
+  index: -1
+00004
+  rotate: true
+  xy: 531, 3
+  size: 100, 132
+  orig: 138, 156
+  offset: 22, 13
+  index: -1
+00005
+  rotate: true
+  xy: 267, 3
+  size: 99, 132
+  orig: 138, 156
+  offset: 22, 13
+  index: -1
+00006
+  rotate: true
+  xy: 133, 3
+  size: 98, 125
+  orig: 138, 156
+  offset: 22, 13
+  index: -1
+00007
+  rotate: true
+  xy: 401, 3
+  size: 99, 127
+  orig: 138, 156
+  offset: 21, 13
+  index: -1
+00008
+  rotate: true
+  xy: 2, 2
+  size: 99, 129
+  orig: 138, 156
+  offset: 20, 13
+  index: -1
+00009
+  rotate: true
+  xy: 665, 4
+  size: 101, 131
+  orig: 138, 156
+  offset: 19, 13
+  index: -1
+00010
+  rotate: true
+  xy: 531, 105
+  size: 105, 132
+  orig: 138, 156
+  offset: 17, 12
+  index: -1
+00011
+  rotate: true
+  xy: 267, 104
+  size: 106, 131
+  orig: 138, 156
+  offset: 17, 11
+  index: -1

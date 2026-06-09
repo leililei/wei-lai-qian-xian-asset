@@ -1,0 +1,111 @@
+
+huangse.png
+size: 436,264
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+huangse/00000
+  rotate: false
+  xy: 2, 176
+  size: 86, 85
+  orig: 176, 166
+  offset: 43, 41
+  index: -1
+huangse/00001
+  rotate: false
+  xy: 2, 89
+  size: 86, 85
+  orig: 176, 166
+  offset: 43, 41
+  index: -1
+huangse/00002
+  rotate: true
+  xy: 351, 88
+  size: 86, 83
+  orig: 176, 166
+  offset: 43, 41
+  index: -1
+huangse/00003
+  rotate: false
+  xy: 90, 176
+  size: 86, 85
+  orig: 176, 166
+  offset: 43, 41
+  index: -1
+huangse/00004
+  rotate: false
+  xy: 2, 2
+  size: 86, 85
+  orig: 176, 166
+  offset: 43, 41
+  index: -1
+huangse/00005
+  rotate: false
+  xy: 90, 2
+  size: 85, 84
+  orig: 176, 166
+  offset: 43, 42
+  index: -1
+huangse/00006
+  rotate: false
+  xy: 266, 176
+  size: 85, 85
+  orig: 176, 166
+  offset: 43, 42
+  index: -1
+huangse/00007
+  rotate: false
+  xy: 264, 89
+  size: 85, 85
+  orig: 176, 166
+  offset: 43, 42
+  index: -1
+huangse/00008
+  rotate: false
+  xy: 349, 2
+  size: 84, 84
+  orig: 176, 166
+  offset: 44, 43
+  index: -1
+huangse/00009
+  rotate: false
+  xy: 177, 2
+  size: 84, 85
+  orig: 176, 166
+  offset: 44, 42
+  index: -1
+huangse/00010
+  rotate: false
+  xy: 263, 2
+  size: 84, 85
+  orig: 176, 166
+  offset: 45, 42
+  index: -1
+huangse/00011
+  rotate: false
+  xy: 353, 176
+  size: 81, 85
+  orig: 176, 166
+  offset: 48, 42
+  index: -1
+huangse/00012
+  rotate: false
+  xy: 90, 88
+  size: 85, 86
+  orig: 176, 166
+  offset: 44, 41
+  index: -1
+huangse/00013
+  rotate: true
+  xy: 178, 176
+  size: 85, 86
+  orig: 176, 166
+  offset: 44, 41
+  index: -1
+huangse/00014
+  rotate: false
+  xy: 177, 89
+  size: 85, 85
+  orig: 176, 166
+  offset: 44, 41
+  index: -1

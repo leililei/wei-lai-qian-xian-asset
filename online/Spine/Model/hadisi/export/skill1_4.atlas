@@ -1,0 +1,27 @@
+
+skill1_4.png
+size: 180,124
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+effect/sg0000
+  rotate: false
+  xy: 125, 23
+  size: 50, 96
+  orig: 66, 148
+  offset: 0, 4
+  index: -1
+effect/sg0048
+  rotate: false
+  xy: 125, 4
+  size: 33, 17
+  orig: 41, 19
+  offset: 4, 1
+  index: -1
+effect/sg10040
+  rotate: true
+  xy: 2, 2
+  size: 117, 121
+  orig: 129, 129
+  offset: 0, 1
+  index: -1

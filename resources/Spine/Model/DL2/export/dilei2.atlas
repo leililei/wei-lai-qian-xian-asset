@@ -1,0 +1,152 @@
+
+dilei2.png
+size: 1992,976
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+2/fx/baozha_00
+  rotate: false
+  xy: 1553, 269
+  size: 255, 164
+  orig: 500, 300
+  offset: 124, 70
+  index: -1
+2/fx/baozha_01
+  rotate: true
+  xy: 1345, 258
+  size: 314, 206
+  orig: 500, 300
+  offset: 99, 52
+  index: -1
+2/fx/baozha_02
+  rotate: false
+  xy: 1569, 435
+  size: 394, 262
+  orig: 500, 300
+  offset: 47, 20
+  index: -1
+2/fx/baozha_03
+  rotate: false
+  xy: 1569, 699
+  size: 396, 274
+  orig: 500, 300
+  offset: 46, 19
+  index: -1
+2/fx/baozha_04
+  rotate: true
+  xy: 1063, 98
+  size: 433, 280
+  orig: 500, 300
+  offset: 39, 17
+  index: -1
+2/fx/baozha_05
+  rotate: true
+  xy: 781, 528
+  size: 445, 266
+  orig: 500, 300
+  offset: 32, 17
+  index: -1
+2/fx/baozha_06
+  rotate: true
+  xy: 0, 61
+  size: 454, 271
+  orig: 500, 300
+  offset: 27, 19
+  index: -1
+2/fx/baozha_07
+  rotate: true
+  xy: 1049, 533
+  size: 440, 272
+  orig: 500, 300
+  offset: 28, 18
+  index: -1
+2/fx/baozha_08
+  rotate: true
+  xy: 535, 71
+  size: 448, 272
+  orig: 500, 300
+  offset: 27, 18
+  index: -1
+2/fx/baozha_09
+  rotate: true
+  xy: 254, 521
+  size: 452, 267
+  orig: 500, 300
+  offset: 27, 19
+  index: -1
+2/fx/baozha_10
+  rotate: true
+  xy: 273, 67
+  size: 452, 260
+  orig: 500, 300
+  offset: 23, 18
+  index: -1
+2/fx/baozha_11
+  rotate: true
+  xy: 523, 521
+  size: 452, 256
+  orig: 500, 300
+  offset: 19, 19
+  index: -1
+2/fx/baozha_12
+  rotate: true
+  xy: 0, 517
+  size: 456, 252
+  orig: 500, 300
+  offset: 14, 18
+  index: -1
+2/fx/baozha_14
+  rotate: true
+  xy: 809, 81
+  size: 445, 252
+  orig: 500, 300
+  offset: 24, 22
+  index: -1
+2/fx/baozha_16
+  rotate: true
+  xy: 1323, 574
+  size: 399, 244
+  orig: 500, 300
+  offset: 55, 23
+  index: -1
+2/fx/baozha_18
+  rotate: false
+  xy: 1603, 19
+  size: 386, 248
+  orig: 500, 300
+  offset: 52, 22
+  index: -1
+2/fx/shiziG
+  rotate: false
+  xy: 1345, 0
+  size: 256, 256
+  orig: 256, 256
+  offset: 0, 0
+  index: -1
+fx_guanban1
+  rotate: false
+  xy: 0, 9
+  size: 50, 50
+  orig: 64, 64
+  offset: 7, 7
+  index: -1
+
+dilei22.png
+size: 564,256
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+2/2
+  rotate: true
+  xy: 386, 0
+  size: 255, 176
+  orig: 720, 720
+  offset: 224, 109
+  index: -1
+2/fx/baozha_20
+  rotate: false
+  xy: 0, 15
+  size: 384, 240
+  orig: 500, 300
+  offset: 55, 25
+  index: -1

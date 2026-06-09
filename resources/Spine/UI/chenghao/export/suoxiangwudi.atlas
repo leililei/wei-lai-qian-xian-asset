@@ -1,0 +1,76 @@
+
+suoxiangwudi.png
+size: 1260,244
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+suoxiangwudi/suoxiang_00000
+  rotate: false
+  xy: 2, 2
+  size: 238, 116
+  orig: 275, 245
+  offset: 19, 86
+  index: -1
+suoxiangwudi/suoxiang_00001
+  rotate: false
+  xy: 758, 121
+  size: 243, 118
+  orig: 275, 245
+  offset: 14, 86
+  index: -1
+suoxiangwudi/suoxiang_00002
+  rotate: false
+  xy: 746, 3
+  size: 243, 116
+  orig: 275, 245
+  offset: 14, 86
+  index: -1
+suoxiangwudi/suoxiang_00003
+  rotate: false
+  xy: 242, 2
+  size: 241, 117
+  orig: 275, 245
+  offset: 15, 86
+  index: -1
+suoxiangwudi/suoxiang_00004
+  rotate: false
+  xy: 2, 120
+  size: 238, 119
+  orig: 275, 245
+  offset: 17, 86
+  index: -1
+suoxiangwudi/suoxiang_00005
+  rotate: false
+  xy: 242, 121
+  size: 257, 118
+  orig: 275, 245
+  offset: 7, 86
+  index: -1
+suoxiangwudi/suoxiang_00006
+  rotate: false
+  xy: 501, 121
+  size: 255, 118
+  orig: 275, 245
+  offset: 8, 86
+  index: -1
+suoxiangwudi/suoxiang_00007
+  rotate: false
+  xy: 1003, 123
+  size: 255, 116
+  orig: 275, 245
+  offset: 8, 86
+  index: -1
+suoxiangwudi/suoxiang_00008
+  rotate: false
+  xy: 1003, 6
+  size: 255, 115
+  orig: 275, 245
+  offset: 8, 86
+  index: -1
+suoxiangwudi/suoxiang_00009
+  rotate: false
+  xy: 485, 3
+  size: 259, 116
+  orig: 275, 245
+  offset: 6, 86
+  index: -1

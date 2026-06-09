@@ -1,0 +1,27 @@
+
+skill2_4.png
+size: 244,112
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+ef/dilie_2_0001
+  rotate: false
+  xy: 2, 2
+  size: 106, 106
+  orig: 106, 106
+  offset: 0, 0
+  index: -1
+ef/dilie_l_0000
+  rotate: true
+  xy: 110, 6
+  size: 102, 101
+  orig: 102, 101
+  offset: 0, 0
+  index: -1
+ef/glow_00114
+  rotate: false
+  xy: 213, 82
+  size: 26, 26
+  orig: 26, 26
+  offset: 0, 0
+  index: -1

@@ -1,0 +1,110 @@
+
+buzhen_tx.png
+size: 936,1024
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+effect/00000
+  rotate: true
+  xy: 2, 31
+  size: 61, 203
+  orig: 332, 396
+  offset: 140, 137
+  index: -1
+effect/00001
+  rotate: false
+  xy: 2, 629
+  size: 317, 391
+  orig: 332, 396
+  offset: 10, 0
+  index: -1
+effect/00002
+  rotate: false
+  xy: 2, 246
+  size: 321, 381
+  orig: 332, 396
+  offset: 6, 0
+  index: -1
+effect/00003
+  rotate: true
+  xy: 518, 396
+  size: 277, 346
+  orig: 332, 396
+  offset: 32, 2
+  index: -1
+effect/00004
+  rotate: true
+  xy: 518, 122
+  size: 272, 339
+  orig: 332, 396
+  offset: 34, 2
+  index: -1
+effect/00005
+  rotate: false
+  xy: 321, 675
+  size: 319, 345
+  orig: 332, 396
+  offset: 8, 2
+  index: -1
+effect/00006
+  rotate: false
+  xy: 642, 697
+  size: 290, 323
+  orig: 332, 396
+  offset: 24, 29
+  index: -1
+effect/00009
+  rotate: true
+  xy: 2, 94
+  size: 150, 256
+  orig: 332, 396
+  offset: 95, 95
+  index: -1
+effect/00010
+  rotate: true
+  xy: 260, 121
+  size: 123, 256
+  orig: 332, 396
+  offset: 122, 97
+  index: -1
+effect/00011
+  rotate: true
+  xy: 260, 2
+  size: 117, 233
+  orig: 332, 396
+  offset: 126, 123
+  index: -1
+effect/00012
+  rotate: true
+  xy: 495, 8
+  size: 111, 162
+  orig: 332, 396
+  offset: 131, 153
+  index: -1
+effect/00013
+  rotate: true
+  xy: 659, 14
+  size: 106, 156
+  orig: 332, 396
+  offset: 133, 158
+  index: -1
+
+buzhen_tx2.png
+size: 520,320
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+effect/00007
+  rotate: false
+  xy: 2, 2
+  size: 265, 316
+  orig: 332, 396
+  offset: 34, 37
+  index: -1
+effect/00008
+  rotate: false
+  xy: 269, 5
+  size: 247, 313
+  orig: 332, 396
+  offset: 45, 41
+  index: -1

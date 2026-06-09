@@ -1,0 +1,111 @@
+
+guangquan.png
+size: 244,384
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+quan/00000
+  rotate: true
+  xy: 2, 3
+  size: 76, 77
+  orig: 94, 94
+  offset: 7, 8
+  index: -1
+quan/00001
+  rotate: false
+  xy: 81, 306
+  size: 76, 73
+  orig: 94, 94
+  offset: 7, 10
+  index: -1
+quan/00002
+  rotate: false
+  xy: 159, 306
+  size: 79, 73
+  orig: 94, 94
+  offset: 7, 10
+  index: -1
+quan/00003
+  rotate: false
+  xy: 80, 231
+  size: 79, 73
+  orig: 94, 94
+  offset: 7, 10
+  index: -1
+quan/00004
+  rotate: false
+  xy: 2, 307
+  size: 77, 72
+  orig: 94, 94
+  offset: 9, 11
+  index: -1
+quan/00005
+  rotate: false
+  xy: 2, 232
+  size: 76, 73
+  orig: 94, 94
+  offset: 10, 10
+  index: -1
+quan/00006
+  rotate: false
+  xy: 161, 231
+  size: 76, 73
+  orig: 94, 94
+  offset: 10, 10
+  index: -1
+quan/00007
+  rotate: false
+  xy: 2, 156
+  size: 76, 74
+  orig: 94, 94
+  offset: 10, 9
+  index: -1
+quan/00008
+  rotate: true
+  xy: 83, 80
+  size: 74, 77
+  orig: 94, 94
+  offset: 11, 8
+  index: -1
+quan/00009
+  rotate: true
+  xy: 80, 156
+  size: 73, 79
+  orig: 94, 94
+  offset: 10, 7
+  index: -1
+quan/00010
+  rotate: true
+  xy: 161, 156
+  size: 73, 79
+  orig: 94, 94
+  offset: 10, 7
+  index: -1
+quan/00011
+  rotate: true
+  xy: 162, 80
+  size: 74, 79
+  orig: 94, 94
+  offset: 9, 7
+  index: -1
+quan/00012
+  rotate: true
+  xy: 2, 81
+  size: 73, 79
+  orig: 94, 94
+  offset: 8, 7
+  index: -1
+quan/00013
+  rotate: true
+  xy: 81, 2
+  size: 76, 79
+  orig: 94, 94
+  offset: 7, 7
+  index: -1
+quan/00014
+  rotate: true
+  xy: 162, 2
+  size: 76, 79
+  orig: 94, 94
+  offset: 7, 7
+  index: -1

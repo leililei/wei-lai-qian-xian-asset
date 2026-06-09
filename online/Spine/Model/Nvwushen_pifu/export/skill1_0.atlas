@@ -1,0 +1,76 @@
+
+skill1_0.png
+size: 360,532
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+tx/g_gz
+  rotate: false
+  xy: 2, 188
+  size: 342, 342
+  orig: 800, 800
+  offset: 229, 212
+  index: -1
+tx/hero_1034_kuosan_0001
+  rotate: false
+  xy: 109, 5
+  size: 82, 35
+  orig: 350, 128
+  offset: 136, 50
+  index: -1
+tx/hero_1034_kuosan_0002
+  rotate: true
+  xy: 262, 52
+  size: 134, 48
+  orig: 350, 128
+  offset: 112, 40
+  index: -1
+tx/hero_1034_kuosan_0008
+  rotate: true
+  xy: 2, 32
+  size: 154, 52
+  orig: 350, 128
+  offset: 104, 36
+  index: -1
+tx/hero_1034_kuosan_0009
+  rotate: true
+  xy: 56, 33
+  size: 153, 51
+  orig: 350, 128
+  offset: 104, 37
+  index: -1
+tx/hero_1034_kuosan_0010
+  rotate: true
+  xy: 109, 42
+  size: 144, 50
+  orig: 350, 128
+  offset: 107, 39
+  index: -1
+tx/hero_1034_kuosan_0011
+  rotate: true
+  xy: 161, 47
+  size: 139, 49
+  orig: 350, 128
+  offset: 109, 40
+  index: -1
+tx/hero_1034_kuosan_0012
+  rotate: true
+  xy: 212, 47
+  size: 139, 48
+  orig: 350, 128
+  offset: 108, 41
+  index: -1
+tx/hero_1034_kuosan_0013
+  rotate: false
+  xy: 193, 2
+  size: 138, 43
+  orig: 350, 128
+  offset: 107, 41
+  index: -1
+tx/hero_1034_kuosan_0014
+  rotate: true
+  xy: 312, 51
+  size: 135, 43
+  orig: 350, 128
+  offset: 107, 40
+  index: -1

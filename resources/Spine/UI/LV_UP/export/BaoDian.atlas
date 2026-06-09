@@ -1,0 +1,167 @@
+
+BaoDian.png
+size: 980,900
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+sucai/BaoDian/00087
+  rotate: true
+  xy: 602, 44
+  size: 401, 140
+  orig: 477, 171
+  offset: 39, 8
+  index: -1
+sucai/BaoDian/00088
+  rotate: true
+  xy: 459, 44
+  size: 401, 141
+  orig: 477, 171
+  offset: 39, 8
+  index: -1
+sucai/BaoDian/00089
+  rotate: false
+  xy: 184, 757
+  size: 402, 141
+  orig: 477, 171
+  offset: 38, 8
+  index: -1
+sucai/BaoDian/00090
+  rotate: true
+  xy: 2, 494
+  size: 404, 153
+  orig: 477, 171
+  offset: 38, 2
+  index: -1
+sucai/BaoDian/00091
+  rotate: true
+  xy: 2, 88
+  size: 404, 153
+  orig: 477, 171
+  offset: 38, 2
+  index: -1
+sucai/BaoDian/00092
+  rotate: false
+  xy: 184, 602
+  size: 401, 153
+  orig: 477, 171
+  offset: 39, 2
+  index: -1
+sucai/BaoDian/00093
+  rotate: false
+  xy: 184, 447
+  size: 401, 153
+  orig: 477, 171
+  offset: 39, 2
+  index: -1
+sucai/BaoDian/00094
+  rotate: true
+  xy: 304, 44
+  size: 401, 153
+  orig: 477, 171
+  offset: 39, 2
+  index: -1
+sucai/BaoDian/00095
+  rotate: false
+  xy: 588, 745
+  size: 388, 153
+  orig: 477, 171
+  offset: 44, 2
+  index: -1
+sucai/BaoDian/00096
+  rotate: false
+  xy: 587, 590
+  size: 387, 153
+  orig: 477, 171
+  offset: 45, 2
+  index: -1
+sucai/BaoDian/00097
+  rotate: false
+  xy: 587, 447
+  size: 374, 141
+  orig: 477, 171
+  offset: 48, 8
+  index: -1
+sucai/BaoDian/00098
+  rotate: true
+  xy: 157, 106
+  size: 339, 141
+  orig: 477, 171
+  offset: 64, 8
+  index: -1
+sucai/BaoDian/00099
+  rotate: false
+  xy: 744, 305
+  size: 140, 140
+  orig: 477, 171
+  offset: 170, 8
+  index: -1
+sucai/BaoDian/00100
+  rotate: true
+  xy: 744, 175
+  size: 128, 132
+  orig: 477, 171
+  offset: 176, 14
+  index: -1
+sucai/BaoDian/00101
+  rotate: true
+  xy: 744, 57
+  size: 116, 128
+  orig: 477, 171
+  offset: 182, 18
+  index: -1
+sucai/BaoDian/00102
+  rotate: true
+  xy: 184, 2
+  size: 102, 118
+  orig: 477, 171
+  offset: 192, 27
+  index: -1
+sucai/BaoDian/00103
+  rotate: true
+  xy: 2, 6
+  size: 80, 101
+  orig: 477, 171
+  offset: 203, 43
+  index: -1
+sucai/BaoDian/00104
+  rotate: false
+  xy: 105, 6
+  size: 77, 80
+  orig: 477, 171
+  offset: 205, 65
+  index: -1
+sucai/BaoDian/00105
+  rotate: true
+  xy: 886, 371
+  size: 74, 78
+  orig: 477, 171
+  offset: 207, 68
+  index: -1
+sucai/BaoDian/00106
+  rotate: true
+  xy: 886, 298
+  size: 71, 78
+  orig: 477, 171
+  offset: 208, 70
+  index: -1
+sucai/BaoDian/00107
+  rotate: true
+  xy: 878, 227
+  size: 69, 77
+  orig: 477, 171
+  offset: 209, 72
+  index: -1
+sucai/BaoDian/00108
+  rotate: true
+  xy: 878, 159
+  size: 66, 76
+  orig: 477, 171
+  offset: 210, 74
+  index: -1
+sucai/BaoDian/00109
+  rotate: true
+  xy: 874, 92
+  size: 65, 68
+  orig: 477, 171
+  offset: 210, 77
+  index: -1

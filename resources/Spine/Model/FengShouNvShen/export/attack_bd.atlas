@@ -1,0 +1,62 @@
+
+attack_bd.png
+size: 384,108
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+fx_b1
+  rotate: true
+  xy: 334, 6
+  size: 20, 26
+  orig: 20, 26
+  offset: 0, 0
+  index: -1
+fx_guanban1
+  rotate: false
+  xy: 282, 53
+  size: 51, 51
+  orig: 51, 51
+  offset: 0, 0
+  index: -1
+fx_guangdian_a1
+  rotate: false
+  xy: 335, 60
+  size: 44, 44
+  orig: 48, 48
+  offset: 2, 3
+  index: -1
+fx_quan
+  rotate: false
+  xy: 2, 2
+  size: 205, 102
+  orig: 205, 102
+  offset: 0, 0
+  index: -1
+fx_shuye_a1
+  rotate: false
+  xy: 335, 28
+  size: 35, 30
+  orig: 35, 30
+  offset: 0, 0
+  index: -1
+fx_wl1
+  rotate: false
+  xy: 209, 2
+  size: 71, 102
+  orig: 71, 102
+  offset: 0, 0
+  index: -1
+fx_xiant
+  rotate: true
+  xy: 372, 26
+  size: 32, 10
+  orig: 32, 10
+  offset: 0, 0
+  index: -1
+fx_xingxing
+  rotate: true
+  xy: 282, 6
+  size: 45, 50
+  orig: 64, 71
+  offset: 10, 11
+  index: -1

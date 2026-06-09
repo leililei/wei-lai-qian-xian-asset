@@ -1,0 +1,132 @@
+
+wurenji04.png
+size: 740,536
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+000
+  rotate: false
+  xy: 262, 156
+  size: 144, 173
+  orig: 146, 175
+  offset: 1, 1
+  index: -1
+001
+  rotate: true
+  xy: 408, 182
+  size: 147, 131
+  orig: 150, 133
+  offset: 1, 1
+  index: -1
+0010
+  rotate: true
+  xy: 665, 361
+  size: 44, 73
+  orig: 46, 75
+  offset: 1, 1
+  index: -1
+0011
+  rotate: true
+  xy: 621, 222
+  size: 124, 100
+  orig: 126, 102
+  offset: 1, 1
+  index: -1
+0012
+  rotate: false
+  xy: 400, 28
+  size: 90, 79
+  orig: 92, 81
+  offset: 1, 1
+  index: -1
+0013
+  rotate: false
+  xy: 492, 22
+  size: 88, 81
+  orig: 90, 83
+  offset: 1, 1
+  index: -1
+0014
+  rotate: false
+  xy: 262, 2
+  size: 136, 152
+  orig: 138, 154
+  offset: 1, 1
+  index: -1
+0015
+  rotate: true
+  xy: 582, 3
+  size: 61, 71
+  orig: 63, 73
+  offset: 1, 1
+  index: -1
+0016
+  rotate: false
+  xy: 524, 348
+  size: 139, 57
+  orig: 141, 59
+  offset: 1, 1
+  index: -1
+002
+  rotate: true
+  xy: 541, 198
+  size: 148, 78
+  orig: 150, 80
+  offset: 1, 1
+  index: -1
+003
+  rotate: false
+  xy: 655, 18
+  size: 36, 46
+  orig: 38, 48
+  offset: 1, 1
+  index: -1
+004
+  rotate: true
+  xy: 621, 148
+  size: 72, 93
+  orig: 74, 95
+  offset: 1, 1
+  index: -1
+005
+  rotate: false
+  xy: 2, 18
+  size: 258, 311
+  orig: 258, 311
+  offset: 0, 0
+  index: -1
+006
+  rotate: false
+  xy: 408, 109
+  size: 95, 71
+  orig: 97, 73
+  offset: 1, 1
+  index: -1
+007
+  rotate: false
+  xy: 505, 105
+  size: 93, 75
+  orig: 96, 77
+  offset: 1, 1
+  index: -1
+008
+  rotate: false
+  xy: 600, 66
+  size: 87, 80
+  orig: 89, 82
+  offset: 1, 1
+  index: -1
+009
+  rotate: false
+  xy: 524, 407
+  size: 210, 127
+  orig: 212, 129
+  offset: 1, 1
+  index: -1
+yingzi
+  rotate: false
+  xy: 2, 331
+  size: 520, 203
+  orig: 535, 215
+  offset: 8, 6
+  index: -1

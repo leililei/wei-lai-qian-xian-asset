@@ -1,0 +1,13 @@
+
+skill1_6.png
+size: 36,108
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+effects/eff_xian_00
+  rotate: false
+  xy: 2, 2
+  size: 30, 102
+  orig: 30, 102
+  offset: 0, 0
+  index: -1

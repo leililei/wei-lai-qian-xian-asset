@@ -1,0 +1,41 @@
+
+skill1_3.png
+size: 688,340
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+TX/guangdian_jian10
+  rotate: true
+  xy: 510, 132
+  size: 206, 162
+  orig: 206, 162
+  offset: 0, 0
+  index: -1
+TX/guangyun
+  rotate: false
+  xy: 2, 2
+  size: 336, 336
+  orig: 336, 336
+  offset: 0, 0
+  index: -1
+TX/hong3
+  rotate: false
+  xy: 510, 44
+  size: 86, 86
+  orig: 86, 86
+  offset: 0, 0
+  index: -1
+TX/shouji
+  rotate: true
+  xy: 340, 2
+  size: 336, 168
+  orig: 336, 168
+  offset: 0, 0
+  index: -1
+TX/xiaoshitou
+  rotate: false
+  xy: 598, 44
+  size: 86, 86
+  orig: 86, 86
+  offset: 0, 0
+  index: -1

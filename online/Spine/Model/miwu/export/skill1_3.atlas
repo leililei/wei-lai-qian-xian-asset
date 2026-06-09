@@ -1,0 +1,111 @@
+
+skill1_3.png
+size: 1040,224
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+TX/guangyun
+  rotate: false
+  xy: 572, 54
+  size: 168, 168
+  orig: 168, 168
+  offset: 0, 0
+  index: -1
+TX/heiyan
+  rotate: true
+  xy: 880, 102
+  size: 120, 99
+  orig: 120, 99
+  offset: 0, 0
+  index: -1
+TX/huo_dan1
+  rotate: true
+  xy: 404, 4
+  size: 42, 80
+  orig: 42, 80
+  offset: 0, 0
+  index: -1
+TX/huo_dan2
+  rotate: true
+  xy: 486, 4
+  size: 42, 74
+  orig: 42, 74
+  offset: 0, 0
+  index: -1
+TX/huo_dan3
+  rotate: true
+  xy: 751, 9
+  size: 61, 74
+  orig: 61, 74
+  offset: 0, 0
+  index: -1
+TX/huo_dan4
+  rotate: true
+  xy: 827, 16
+  size: 54, 81
+  orig: 54, 81
+  offset: 0, 0
+  index: -1
+TX/quan_add
+  rotate: true
+  xy: 742, 72
+  size: 150, 136
+  orig: 150, 136
+  offset: 0, 0
+  index: -1
+TX/shouji11_5
+  rotate: true
+  xy: 562, 2
+  size: 44, 60
+  orig: 44, 60
+  offset: 0, 0
+  index: -1
+TX/shouji11_6
+  rotate: true
+  xy: 624, 2
+  size: 50, 62
+  orig: 50, 62
+  offset: 0, 0
+  index: -1
+TX/shouji11_7
+  rotate: true
+  xy: 688, 3
+  size: 49, 61
+  orig: 49, 61
+  offset: 0, 0
+  index: -1
+TX/shouji11_8
+  rotate: true
+  xy: 981, 172
+  size: 50, 56
+  orig: 50, 56
+  offset: 0, 0
+  index: -1
+TX/sparks_04_00001
+  rotate: false
+  xy: 910, 3
+  size: 118, 97
+  orig: 118, 97
+  offset: 0, 0
+  index: -1
+TX/sparks_04_00002
+  rotate: false
+  xy: 404, 48
+  size: 166, 174
+  orig: 166, 174
+  offset: 0, 0
+  index: -1
+TX/sparks_04_00003
+  rotate: true
+  xy: 212, 28
+  size: 194, 190
+  orig: 194, 190
+  offset: 0, 0
+  index: -1
+TX/sparks_04_00004
+  rotate: true
+  xy: 2, 7
+  size: 215, 208
+  orig: 215, 208
+  offset: 0, 0
+  index: -1

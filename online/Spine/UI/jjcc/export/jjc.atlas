@@ -1,0 +1,13 @@
+
+jjc.png
+size: 228,360
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+hongkuang
+  rotate: false
+  xy: 2, 2
+  size: 223, 354
+  orig: 242, 376
+  offset: 10, 11
+  index: -1

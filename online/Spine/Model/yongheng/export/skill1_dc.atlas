@@ -1,0 +1,13 @@
+
+skill1_dc.png
+size: 64,64
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+effect/dian_quan1
+  rotate: false
+  xy: 2, 2
+  size: 58, 57
+  orig: 58, 57
+  offset: 0, 0
+  index: -1

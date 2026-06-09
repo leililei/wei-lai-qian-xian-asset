@@ -1,0 +1,27 @@
+
+dilei9_2.png
+size: 700,360
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+9/diliea_0000
+  rotate: true
+  xy: 360, 18
+  size: 340, 192
+  orig: 498, 581
+  offset: 93, 181
+  index: -1
+9/fazhenaa_0000
+  rotate: true
+  xy: 554, 166
+  size: 192, 145
+  orig: 192, 192
+  offset: 0, 0
+  index: -1
+9/guangyunb_0000
+  rotate: false
+  xy: 0, 0
+  size: 358, 358
+  orig: 598, 598
+  offset: 120, 120
+  index: -1

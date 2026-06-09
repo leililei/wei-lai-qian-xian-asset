@@ -1,0 +1,90 @@
+
+anniu_shengxing14.png
+size: 572,268
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+pic/00000
+  rotate: true
+  xy: 505, 70
+  size: 194, 61
+  orig: 226, 86
+  offset: 14, 10
+  index: -1
+pic/00001
+  rotate: true
+  xy: 321, 68
+  size: 196, 60
+  orig: 226, 86
+  offset: 12, 11
+  index: -1
+pic/00002
+  rotate: true
+  xy: 383, 68
+  size: 196, 59
+  orig: 226, 86
+  offset: 11, 11
+  index: -1
+pic/00003
+  rotate: true
+  xy: 444, 68
+  size: 196, 59
+  orig: 226, 86
+  offset: 10, 11
+  index: -1
+pic/00004
+  rotate: false
+  xy: 401, 5
+  size: 167, 61
+  orig: 226, 86
+  offset: 10, 10
+  index: -1
+pic/00005
+  rotate: true
+  xy: 258, 68
+  size: 196, 61
+  orig: 226, 86
+  offset: 10, 10
+  index: -1
+pic/00006
+  rotate: true
+  xy: 194, 67
+  size: 197, 62
+  orig: 226, 86
+  offset: 10, 10
+  index: -1
+pic/00007
+  rotate: true
+  xy: 2, 66
+  size: 198, 62
+  orig: 226, 86
+  offset: 10, 10
+  index: -1
+pic/00008
+  rotate: false
+  xy: 2, 2
+  size: 198, 62
+  orig: 226, 86
+  offset: 10, 10
+  index: -1
+pic/00009
+  rotate: true
+  xy: 66, 66
+  size: 198, 62
+  orig: 226, 86
+  offset: 10, 10
+  index: -1
+pic/00010
+  rotate: false
+  xy: 202, 3
+  size: 197, 62
+  orig: 226, 86
+  offset: 11, 10
+  index: -1
+pic/00011
+  rotate: true
+  xy: 130, 67
+  size: 197, 62
+  orig: 226, 86
+  offset: 11, 10
+  index: -1

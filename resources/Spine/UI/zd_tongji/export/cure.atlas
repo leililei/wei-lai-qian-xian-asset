@@ -1,0 +1,146 @@
+
+cure.png
+size: 736,520
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+cure_1/00000
+  rotate: false
+  xy: 449, 58
+  size: 162, 51
+  orig: 436, 66
+  offset: 22, 8
+  index: -1
+cure_1/00001
+  rotate: false
+  xy: 449, 5
+  size: 206, 51
+  orig: 436, 66
+  offset: 0, 8
+  index: -1
+cure_1/00002
+  rotate: false
+  xy: 403, 412
+  size: 316, 52
+  orig: 436, 66
+  offset: 0, 7
+  index: -1
+cure_1/00003
+  rotate: true
+  xy: 226, 19
+  size: 376, 52
+  orig: 436, 66
+  offset: 17, 7
+  index: -1
+cure_1/00004
+  rotate: true
+  xy: 2, 2
+  size: 393, 53
+  orig: 436, 66
+  offset: 27, 6
+  index: -1
+cure_1/00005
+  rotate: true
+  xy: 57, 4
+  size: 391, 54
+  orig: 436, 66
+  offset: 27, 5
+  index: -1
+cure_1/00006
+  rotate: true
+  xy: 170, 5
+  size: 390, 54
+  orig: 436, 66
+  offset: 27, 5
+  index: -1
+cure_1/00007
+  rotate: true
+  xy: 113, 5
+  size: 390, 55
+  orig: 436, 66
+  offset: 27, 5
+  index: -1
+cure_1/00008
+  rotate: false
+  xy: 2, 397
+  size: 392, 55
+  orig: 436, 66
+  offset: 28, 5
+  index: -1
+cure_1/00009
+  rotate: true
+  xy: 336, 36
+  size: 359, 55
+  orig: 436, 66
+  offset: 76, 6
+  index: -1
+cure_1/00010
+  rotate: true
+  xy: 280, 32
+  size: 363, 54
+  orig: 436, 66
+  offset: 58, 7
+  index: -1
+cure_1/00011
+  rotate: true
+  xy: 393, 48
+  size: 347, 54
+  orig: 436, 66
+  offset: 63, 7
+  index: -1
+cure_1/00012
+  rotate: false
+  xy: 403, 466
+  size: 324, 52
+  orig: 436, 66
+  offset: 69, 8
+  index: -1
+cure_1/00013
+  rotate: true
+  xy: 449, 111
+  size: 299, 51
+  orig: 436, 66
+  offset: 74, 8
+  index: -1
+cure_1/00014
+  rotate: true
+  xy: 502, 111
+  size: 299, 48
+  orig: 436, 66
+  offset: 79, 8
+  index: -1
+cure_1/00015
+  rotate: true
+  xy: 552, 113
+  size: 297, 47
+  orig: 436, 66
+  offset: 84, 8
+  index: -1
+cure_1/00016
+  rotate: true
+  xy: 601, 128
+  size: 282, 46
+  orig: 436, 66
+  offset: 89, 8
+  index: -1
+cure_1/00017
+  rotate: true
+  xy: 649, 131
+  size: 279, 41
+  orig: 436, 66
+  offset: 93, 13
+  index: -1
+di/cure
+  rotate: false
+  xy: 2, 454
+  size: 399, 64
+  orig: 432, 66
+  offset: 16, 2
+  index: -1
+zi/cure
+  rotate: true
+  xy: 692, 306
+  size: 104, 39
+  orig: 104, 40
+  offset: 0, 1
+  index: -1

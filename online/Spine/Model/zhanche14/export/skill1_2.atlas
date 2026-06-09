@@ -1,0 +1,139 @@
+
+skill1_2.png
+size: 1984,608
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+images/attack/shizi
+  rotate: true
+  xy: 1332, 8
+  size: 292, 70
+  orig: 328, 164
+  offset: 18, 45
+  index: -1
+images/attack_hit/attack_hit _00
+  rotate: false
+  xy: 1788, 465
+  size: 181, 140
+  orig: 384, 384
+  offset: 112, 114
+  index: -1
+images/attack_hit/attack_hit _01
+  rotate: true
+  xy: 1788, 257
+  size: 206, 158
+  orig: 384, 384
+  offset: 100, 111
+  index: -1
+images/attack_hit/attack_hit _02
+  rotate: true
+  xy: 1602, 368
+  size: 237, 184
+  orig: 384, 384
+  offset: 70, 105
+  index: -1
+images/attack_hit/attack_hit _03
+  rotate: true
+  xy: 1417, 359
+  size: 246, 183
+  orig: 384, 384
+  offset: 61, 114
+  index: -1
+images/attack_hit/attack_hit _04
+  rotate: true
+  xy: 1404, 47
+  size: 253, 204
+  orig: 384, 384
+  offset: 56, 116
+  index: -1
+images/attack_hit/attack_hit _05
+  rotate: true
+  xy: 318, 9
+  size: 271, 195
+  orig: 384, 384
+  offset: 47, 116
+  index: -1
+images/attack_hit/attack_hit _06
+  rotate: true
+  xy: 1212, 302
+  size: 303, 203
+  orig: 384, 384
+  offset: 30, 116
+  index: -1
+images/attack_hit/attack_hit _07
+  rotate: true
+  xy: 998, 299
+  size: 306, 212
+  orig: 384, 384
+  offset: 27, 116
+  index: -1
+images/attack_hit/attack_hit _08
+  rotate: true
+  xy: 761, 291
+  size: 314, 235
+  orig: 384, 384
+  offset: 25, 112
+  index: -1
+images/attack_hit/attack_hit _09
+  rotate: true
+  xy: 490, 289
+  size: 316, 269
+  orig: 384, 384
+  offset: 30, 90
+  index: -1
+images/attack_hit/attack_hit _10
+  rotate: true
+  xy: 199, 282
+  size: 323, 289
+  orig: 384, 384
+  offset: 28, 92
+  index: -1
+images/attack_hit/attack_hit _11
+  rotate: false
+  xy: 1031, 4
+  size: 299, 293
+  orig: 384, 384
+  offset: 26, 91
+  index: -1
+images/attack_hit/attack_hit _12
+  rotate: false
+  xy: 2, 2
+  size: 314, 277
+  orig: 384, 384
+  offset: 0, 107
+  index: -1
+images/attack_hit/attack_hit _13
+  rotate: false
+  xy: 515, 2
+  size: 315, 285
+  orig: 384, 384
+  offset: 0, 99
+  index: -1
+images/attack_hit/attack_hit _14
+  rotate: true
+  xy: 2, 281
+  size: 324, 195
+  orig: 384, 384
+  offset: 0, 98
+  index: -1
+images/attack_hit/attack_hit _15
+  rotate: true
+  xy: 832, 28
+  size: 261, 197
+  orig: 384, 384
+  offset: 59, 98
+  index: -1
+images/attack_hit/attack_hit _38
+  rotate: true
+  xy: 1610, 20
+  size: 235, 229
+  orig: 384, 384
+  offset: 87, 129
+  index: -1
+images/effects/Glow1
+  rotate: false
+  xy: 1841, 117
+  size: 138, 138
+  orig: 164, 164
+  offset: 13, 13
+  index: -1

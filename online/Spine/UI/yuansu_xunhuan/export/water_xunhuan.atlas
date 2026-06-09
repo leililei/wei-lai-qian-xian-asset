@@ -1,0 +1,96 @@
+
+water_xunhuan.png
+size: 1872,892
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+water/xunhuan/00001
+  rotate: true
+  xy: 2, 463
+  size: 425, 466
+  orig: 720, 520
+  offset: 144, 14
+  index: -1
+water/xunhuan/00002
+  rotate: true
+  xy: 470, 460
+  size: 428, 471
+  orig: 720, 520
+  offset: 144, 12
+  index: -1
+water/xunhuan/00003
+  rotate: true
+  xy: 943, 451
+  size: 437, 479
+  orig: 720, 520
+  offset: 139, 8
+  index: -1
+water/xunhuan/00004
+  rotate: true
+  xy: 928, 6
+  size: 443, 480
+  orig: 720, 520
+  offset: 135, 7
+  index: -1
+water/xunhuan/00005
+  rotate: true
+  xy: 448, 18
+  size: 440, 478
+  orig: 720, 520
+  offset: 138, 7
+  index: -1
+water/xunhuan/00008
+  rotate: true
+  xy: 1410, 2
+  size: 445, 458
+  orig: 720, 520
+  offset: 134, 19
+  index: -1
+water/xunhuan/00009
+  rotate: true
+  xy: 1424, 449
+  size: 439, 442
+  orig: 720, 520
+  offset: 138, 26
+  index: -1
+water/xunhuan/00010
+  rotate: true
+  xy: 2, 22
+  size: 439, 444
+  orig: 720, 520
+  offset: 137, 24
+  index: -1
+
+water_xunhuan2.png
+size: 1856,468
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+water/xunhuan/00000
+  rotate: false
+  xy: 454, 6
+  size: 466, 460
+  orig: 720, 520
+  offset: 123, 17
+  index: -1
+water/xunhuan/00006
+  rotate: true
+  xy: 1372, 19
+  size: 447, 480
+  orig: 720, 520
+  offset: 134, 5
+  index: -1
+water/xunhuan/00007
+  rotate: false
+  xy: 2, 2
+  size: 450, 464
+  orig: 720, 520
+  offset: 131, 16
+  index: -1
+water/xunhuan/00011
+  rotate: false
+  xy: 922, 15
+  size: 448, 451
+  orig: 720, 520
+  offset: 133, 21
+  index: -1

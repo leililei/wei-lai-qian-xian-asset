@@ -1,0 +1,160 @@
+
+strike.png
+size: 968,528
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+0000
+  rotate: false
+  xy: 244, 244
+  size: 72, 33
+  orig: 76, 34
+  offset: 2, 1
+  index: -1
+attack/0000004
+  rotate: false
+  xy: 691, 357
+  size: 193, 167
+  orig: 800, 800
+  offset: 297, 252
+  index: -1
+attack/0000008
+  rotate: true
+  xy: 408, 309
+  size: 215, 166
+  orig: 800, 800
+  offset: 279, 252
+  index: -1
+attack/0000012
+  rotate: true
+  xy: 517, 27
+  size: 216, 172
+  orig: 800, 800
+  offset: 273, 252
+  index: -1
+attack/0000014
+  rotate: true
+  xy: 2, 2
+  size: 194, 184
+  orig: 800, 800
+  offset: 335, 252
+  index: -1
+attack/0000024
+  rotate: true
+  xy: 244, 279
+  size: 245, 162
+  orig: 800, 800
+  offset: 355, 252
+  index: -1
+attack/0000028
+  rotate: true
+  xy: 353, 16
+  size: 227, 162
+  orig: 800, 800
+  offset: 357, 252
+  index: -1
+attack/0000032
+  rotate: true
+  xy: 188, 4
+  size: 210, 163
+  orig: 800, 800
+  offset: 357, 252
+  index: -1
+attack_bd/04
+  rotate: false
+  xy: 668, 251
+  size: 139, 104
+  orig: 192, 128
+  offset: 34, 11
+  index: -1
+attack_bd/05
+  rotate: false
+  xy: 809, 239
+  size: 157, 116
+  orig: 192, 128
+  offset: 24, 6
+  index: -1
+attack_bd/06
+  rotate: true
+  xy: 691, 107
+  size: 142, 94
+  orig: 192, 128
+  offset: 28, 13
+  index: -1
+attack_bd/07
+  rotate: false
+  xy: 691, 11
+  size: 139, 94
+  orig: 192, 128
+  offset: 35, 12
+  index: -1
+attack_bd/08
+  rotate: true
+  xy: 576, 384
+  size: 140, 98
+  orig: 192, 128
+  offset: 33, 8
+  index: -1
+attack_bd/09
+  rotate: true
+  xy: 576, 250
+  size: 105, 90
+  orig: 192, 128
+  offset: 67, 6
+  index: -1
+attack_bd/10
+  rotate: true
+  xy: 787, 143
+  size: 94, 91
+  orig: 192, 128
+  offset: 70, 4
+  index: -1
+attack_bd/11
+  rotate: true
+  xy: 880, 144
+  size: 93, 83
+  orig: 192, 128
+  offset: 72, 12
+  index: -1
+attack_bd/12
+  rotate: true
+  xy: 886, 437
+  size: 87, 75
+  orig: 192, 128
+  offset: 75, 8
+  index: -1
+effect_attack_1/0000
+  rotate: true
+  xy: 86, 216
+  size: 308, 112
+  orig: 400, 144
+  offset: 39, 16
+  index: -1
+effect_attack_1/0001
+  rotate: true
+  xy: 2, 198
+  size: 326, 82
+  orig: 400, 144
+  offset: 39, 32
+  index: -1
+effect_attack_1/0002
+  rotate: true
+  xy: 200, 232
+  size: 292, 42
+  orig: 400, 144
+  offset: 71, 53
+  index: -1
+effect_attack_1/0003
+  rotate: false
+  xy: 318, 245
+  size: 235, 32
+  orig: 400, 144
+  offset: 108, 60
+  index: -1
+effect_attack_1/0004
+  rotate: false
+  xy: 408, 279
+  size: 92, 28
+  orig: 400, 144
+  offset: 192, 62
+  index: -1

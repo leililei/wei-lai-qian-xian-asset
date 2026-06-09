@@ -1,0 +1,125 @@
+
+baoshi_hecheng.png
+size: 244,532
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+174855ulk3f3hc3ws3fihr
+  rotate: false
+  xy: 177, 69
+  size: 21, 62
+  orig: 32, 64
+  offset: 6, 0
+  index: -1
+images/ID
+  rotate: true
+  xy: 188, 5
+  size: 31, 37
+  orig: 40, 40
+  offset: 5, 0
+  index: -1
+images/d_04
+  rotate: false
+  xy: 103, 2
+  size: 33, 33
+  orig: 256, 256
+  offset: 112, 111
+  index: -1
+images/fankuang_00000
+  rotate: false
+  xy: 138, 5
+  size: 48, 48
+  orig: 128, 128
+  offset: 40, 40
+  index: -1
+images/glow_6
+  rotate: false
+  xy: 2, 37
+  size: 111, 115
+  orig: 128, 128
+  offset: 9, 7
+  index: -1
+images/sanguang_01
+  rotate: false
+  xy: 2, 154
+  size: 181, 180
+  orig: 256, 256
+  offset: 37, 37
+  index: -1
+images/sanguang_03
+  rotate: false
+  xy: 2, 336
+  size: 195, 194
+  orig: 256, 256
+  offset: 31, 31
+  index: -1
+z1/z1_00000
+  rotate: false
+  xy: 215, 136
+  size: 27, 96
+  orig: 720, 898
+  offset: 418, 399
+  index: -1
+z1/z1_00001
+  rotate: false
+  xy: 215, 38
+  size: 27, 96
+  orig: 720, 898
+  offset: 418, 401
+  index: -1
+z1/z1_00002
+  rotate: false
+  xy: 115, 55
+  size: 29, 97
+  orig: 720, 898
+  offset: 418, 399
+  index: -1
+z1/z1_00003
+  rotate: false
+  xy: 146, 56
+  size: 29, 96
+  orig: 720, 898
+  offset: 418, 400
+  index: -1
+z1/z1_00004
+  rotate: false
+  xy: 199, 432
+  size: 29, 98
+  orig: 720, 898
+  offset: 418, 399
+  index: -1
+z1/z1_00005
+  rotate: true
+  xy: 2, 7
+  size: 28, 99
+  orig: 720, 898
+  offset: 418, 399
+  index: -1
+z1/z1_00006
+  rotate: false
+  xy: 199, 333
+  size: 28, 97
+  orig: 720, 898
+  offset: 418, 401
+  index: -1
+z1/z1_00007
+  rotate: false
+  xy: 215, 234
+  size: 27, 97
+  orig: 720, 898
+  offset: 418, 401
+  index: -1
+z1/z1_00008
+  rotate: false
+  xy: 185, 233
+  size: 28, 98
+  orig: 720, 898
+  offset: 418, 399
+  index: -1
+z1/z1_00009
+  rotate: false
+  xy: 185, 133
+  size: 28, 98
+  orig: 720, 898
+  offset: 418, 399
+  index: -1

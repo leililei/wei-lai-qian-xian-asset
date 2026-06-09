@@ -1,0 +1,62 @@
+
+skill1_5.png
+size: 1316,680
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+TX/chih1
+  rotate: false
+  xy: 2, 2
+  size: 340, 334
+  orig: 340, 334
+  offset: 0, 0
+  index: -1
+TX/guangyun
+  rotate: true
+  xy: 2, 338
+  size: 339, 338
+  orig: 339, 338
+  offset: 0, 0
+  index: -1
+TX/lv1
+  rotate: false
+  xy: 344, 5
+  size: 322, 335
+  orig: 322, 335
+  offset: 0, 0
+  index: -1
+TX/lv2
+  rotate: false
+  xy: 666, 342
+  size: 322, 335
+  orig: 322, 335
+  offset: 0, 0
+  index: -1
+TX/lv3
+  rotate: false
+  xy: 342, 342
+  size: 322, 335
+  orig: 322, 335
+  offset: 0, 0
+  index: -1
+TX/lv4
+  rotate: false
+  xy: 990, 342
+  size: 322, 335
+  orig: 322, 335
+  offset: 0, 0
+  index: -1
+TX/lv5
+  rotate: false
+  xy: 668, 5
+  size: 322, 335
+  orig: 322, 335
+  offset: 0, 0
+  index: -1
+TX/vzs_sk2_bz1
+  rotate: false
+  xy: 992, 229
+  size: 210, 111
+  orig: 210, 111
+  offset: 0, 0
+  index: -1

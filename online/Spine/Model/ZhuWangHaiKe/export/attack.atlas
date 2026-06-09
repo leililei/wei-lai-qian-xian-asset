@@ -1,0 +1,139 @@
+
+attack.png
+size: 1464,532
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+0000
+  rotate: true
+  xy: 2, 5
+  size: 72, 33
+  orig: 76, 34
+  offset: 2, 1
+  index: -1
+attack/010000
+  rotate: false
+  xy: 745, 260
+  size: 116, 270
+  orig: 800, 800
+  offset: 337, 250
+  index: -1
+attack/010030
+  rotate: false
+  xy: 456, 252
+  size: 140, 278
+  orig: 800, 800
+  offset: 312, 250
+  index: -1
+attack/010036
+  rotate: false
+  xy: 313, 252
+  size: 141, 278
+  orig: 800, 800
+  offset: 303, 248
+  index: -1
+attack/010042
+  rotate: false
+  xy: 863, 262
+  size: 145, 268
+  orig: 800, 800
+  offset: 302, 248
+  index: -1
+attack/010045
+  rotate: false
+  xy: 1010, 268
+  size: 146, 262
+  orig: 800, 800
+  offset: 304, 248
+  index: -1
+attack/010048
+  rotate: false
+  xy: 850, 2
+  size: 146, 256
+  orig: 800, 800
+  offset: 306, 248
+  index: -1
+attack/010051
+  rotate: false
+  xy: 1302, 280
+  size: 147, 250
+  orig: 800, 800
+  offset: 308, 248
+  index: -1
+attack/010054
+  rotate: false
+  xy: 560, 3
+  size: 146, 247
+  orig: 800, 800
+  offset: 311, 249
+  index: -1
+attack/010060
+  rotate: false
+  xy: 1315, 31
+  size: 145, 247
+  orig: 800, 800
+  offset: 317, 249
+  index: -1
+attack/010063
+  rotate: false
+  xy: 708, 2
+  size: 140, 251
+  orig: 800, 800
+  offset: 328, 249
+  index: -1
+attack/010066
+  rotate: false
+  xy: 1158, 273
+  size: 142, 257
+  orig: 800, 800
+  offset: 332, 249
+  index: -1
+attack/010069
+  rotate: false
+  xy: 998, 3
+  size: 150, 257
+  orig: 800, 800
+  offset: 323, 249
+  index: -1
+attack/010072
+  rotate: false
+  xy: 1150, 5
+  size: 163, 261
+  orig: 800, 800
+  offset: 309, 249
+  index: -1
+attack/010078
+  rotate: true
+  xy: 2, 79
+  size: 169, 275
+  orig: 800, 800
+  offset: 300, 249
+  index: -1
+attack/010084
+  rotate: true
+  xy: 279, 81
+  size: 167, 279
+  orig: 800, 800
+  offset: 301, 249
+  index: -1
+attack/010090
+  rotate: false
+  xy: 2, 250
+  size: 159, 280
+  orig: 800, 800
+  offset: 300, 249
+  index: -1
+attack/010096
+  rotate: false
+  xy: 163, 250
+  size: 148, 280
+  orig: 800, 800
+  offset: 302, 248
+  index: -1
+attack/010099
+  rotate: false
+  xy: 598, 255
+  size: 145, 275
+  orig: 800, 800
+  offset: 307, 249
+  index: -1

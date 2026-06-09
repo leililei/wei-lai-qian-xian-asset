@@ -1,0 +1,132 @@
+
+jiashiyuan6.png
+size: 904,524
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+000
+  rotate: false
+  xy: 631, 44
+  size: 72, 120
+  orig: 74, 128
+  offset: 1, 1
+  index: -1
+001
+  rotate: true
+  xy: 487, 226
+  size: 69, 151
+  orig: 76, 156
+  offset: 0, 5
+  index: -1
+0010
+  rotate: false
+  xy: 647, 166
+  size: 252, 356
+  orig: 252, 356
+  offset: 0, 0
+  index: -1
+0011
+  rotate: false
+  xy: 209, 17
+  size: 274, 180
+  orig: 277, 180
+  offset: 0, 0
+  index: -1
+0012
+  rotate: true
+  xy: 613, 8
+  size: 34, 116
+  orig: 34, 116
+  offset: 0, 0
+  index: -1
+0013
+  rotate: true
+  xy: 2, 2
+  size: 162, 205
+  orig: 162, 205
+  offset: 0, 0
+  index: -1
+0014
+  rotate: true
+  xy: 2, 297
+  size: 225, 643
+  orig: 246, 646
+  offset: 21, 3
+  index: -1
+0015
+  rotate: false
+  xy: 821, 21
+  size: 46, 66
+  orig: 46, 66
+  offset: 0, 0
+  index: -1
+0016
+  rotate: true
+  xy: 234, 214
+  size: 81, 251
+  orig: 81, 251
+  offset: 0, 0
+  index: -1
+002
+  rotate: false
+  xy: 485, 127
+  size: 144, 85
+  orig: 146, 87
+  offset: 1, 1
+  index: -1
+003
+  rotate: false
+  xy: 779, 89
+  size: 49, 75
+  orig: 49, 75
+  offset: 0, 0
+  index: -1
+004
+  rotate: true
+  xy: 2, 180
+  size: 17, 75
+  orig: 17, 75
+  offset: 0, 0
+  index: -1
+005
+  rotate: true
+  xy: 485, 15
+  size: 47, 126
+  orig: 47, 126
+  offset: 0, 0
+  index: -1
+006
+  rotate: false
+  xy: 79, 179
+  size: 47, 18
+  orig: 49, 21
+  offset: 1, 3
+  index: -1
+007
+  rotate: false
+  xy: 705, 80
+  size: 72, 84
+  orig: 74, 86
+  offset: 1, 1
+  index: -1
+008
+  rotate: true
+  xy: 731, 21
+  size: 57, 88
+  orig: 59, 90
+  offset: 1, 1
+  index: -1
+009
+  rotate: false
+  xy: 485, 64
+  size: 140, 61
+  orig: 142, 64
+  offset: 1, 1
+  index: -1
+jiashiyuan6_Shadow
+  rotate: false
+  xy: 2, 199
+  size: 230, 96
+  orig: 232, 96
+  offset: 2, 0
+  index: -1

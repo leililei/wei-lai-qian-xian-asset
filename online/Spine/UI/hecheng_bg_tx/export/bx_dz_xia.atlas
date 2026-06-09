@@ -1,0 +1,55 @@
+
+bx_dz_xia.png
+size: 128,244
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+bsdz/xia/00000
+  rotate: false
+  xy: 2, 112
+  size: 116, 52
+  orig: 210, 200
+  offset: 16, 138
+  index: -1
+bsdz/xia/00001
+  rotate: false
+  xy: 2, 57
+  size: 119, 53
+  orig: 210, 200
+  offset: 16, 94
+  index: -1
+bsdz/xia/00002
+  rotate: false
+  xy: 2, 2
+  size: 122, 53
+  orig: 210, 200
+  offset: 25, 61
+  index: -1
+bsdz/xia/00003
+  rotate: false
+  xy: 51, 166
+  size: 74, 42
+  orig: 210, 200
+  offset: 64, 48
+  index: -1
+bsdz/xia/00004
+  rotate: false
+  xy: 2, 217
+  size: 61, 25
+  orig: 210, 200
+  offset: 68, 46
+  index: -1
+bsdz/xia/00005
+  rotate: true
+  xy: 2, 171
+  size: 44, 47
+  orig: 210, 200
+  offset: 94, 28
+  index: -1
+bsdz/xia/00006
+  rotate: true
+  xy: 65, 210
+  size: 32, 53
+  orig: 210, 200
+  offset: 115, 26
+  index: -1

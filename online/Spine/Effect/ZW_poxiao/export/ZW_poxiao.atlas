@@ -1,0 +1,160 @@
+
+ZW_poxiao.png
+size: 596,288
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+effect/2/00000
+  rotate: true
+  xy: 2, 174
+  size: 111, 109
+  orig: 113, 111
+  offset: 1, 1
+  index: -1
+effect/2/00002
+  rotate: true
+  xy: 2, 61
+  size: 111, 109
+  orig: 113, 111
+  offset: 1, 1
+  index: -1
+effect/2/00004
+  rotate: true
+  xy: 113, 174
+  size: 111, 109
+  orig: 113, 111
+  offset: 1, 1
+  index: -1
+effect/2/00006
+  rotate: true
+  xy: 113, 61
+  size: 111, 109
+  orig: 113, 111
+  offset: 1, 1
+  index: -1
+effect/2/00008
+  rotate: true
+  xy: 224, 174
+  size: 111, 109
+  orig: 113, 111
+  offset: 1, 1
+  index: -1
+effect/2/00010
+  rotate: true
+  xy: 224, 61
+  size: 111, 109
+  orig: 113, 111
+  offset: 1, 1
+  index: -1
+effect/2/00012
+  rotate: true
+  xy: 335, 174
+  size: 111, 109
+  orig: 113, 111
+  offset: 1, 1
+  index: -1
+effect/2/00014
+  rotate: true
+  xy: 335, 61
+  size: 111, 109
+  orig: 113, 111
+  offset: 1, 1
+  index: -1
+effect/QiuS2/0001
+  rotate: true
+  xy: 60, 3
+  size: 56, 55
+  orig: 85, 85
+  offset: 17, 14
+  index: -1
+effect/QiuS2/0003
+  rotate: true
+  xy: 117, 2
+  size: 57, 54
+  orig: 85, 85
+  offset: 16, 14
+  index: -1
+effect/QiuS2/0005
+  rotate: true
+  xy: 173, 2
+  size: 57, 52
+  orig: 85, 85
+  offset: 15, 15
+  index: -1
+effect/QiuS2/0007
+  rotate: true
+  xy: 389, 5
+  size: 54, 50
+  orig: 85, 85
+  offset: 15, 16
+  index: -1
+effect/QiuS2/0009
+  rotate: true
+  xy: 337, 3
+  size: 56, 50
+  orig: 85, 85
+  offset: 16, 16
+  index: -1
+effect/QiuS2/0011
+  rotate: true
+  xy: 283, 3
+  size: 56, 52
+  orig: 85, 85
+  offset: 17, 15
+  index: -1
+effect/QiuS2/0013
+  rotate: false
+  xy: 227, 5
+  size: 54, 54
+  orig: 85, 85
+  offset: 19, 14
+  index: -1
+effect/QiuS2/0015
+  rotate: true
+  xy: 2, 2
+  size: 57, 56
+  orig: 85, 85
+  offset: 17, 13
+  index: -1
+effect/QiuTiGuangQuan/00001
+  rotate: false
+  xy: 520, 68
+  size: 68, 68
+  orig: 174, 184
+  offset: 56, 54
+  index: -1
+effect/QiuTiGuangQuan/00002
+  rotate: false
+  xy: 520, 138
+  size: 71, 71
+  orig: 174, 184
+  offset: 55, 53
+  index: -1
+effect/QiuTiGuangQuan/00003
+  rotate: true
+  xy: 446, 136
+  size: 73, 72
+  orig: 174, 184
+  offset: 54, 52
+  index: -1
+effect/QiuTiGuangQuan/00004
+  rotate: false
+  xy: 446, 211
+  size: 74, 74
+  orig: 174, 184
+  offset: 53, 51
+  index: -1
+effect/QiuTiGuangQuan/00005
+  rotate: false
+  xy: 446, 62
+  size: 72, 72
+  orig: 174, 184
+  offset: 54, 52
+  index: -1
+effect/QiuTiGuangQuan/00006
+  rotate: false
+  xy: 522, 216
+  size: 69, 69
+  orig: 174, 184
+  offset: 56, 54
+  index: -1

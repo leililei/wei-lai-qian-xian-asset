@@ -1,0 +1,90 @@
+
+skill1_1.png
+size: 112,192
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+lian_effect/dian1/0
+  rotate: false
+  xy: 98, 114
+  size: 11, 11
+  orig: 11, 13
+  offset: 0, 1
+  index: -1
+lian_effect/dian1/1
+  rotate: true
+  xy: 98, 94
+  size: 8, 9
+  orig: 11, 12
+  offset: 1, 1
+  index: -1
+lian_effect/dian1/10
+  rotate: false
+  xy: 98, 104
+  size: 10, 8
+  orig: 12, 9
+  offset: 1, 1
+  index: -1
+lian_effect/dian1/11
+  rotate: false
+  xy: 98, 85
+  size: 9, 7
+  orig: 11, 8
+  offset: 1, 0
+  index: -1
+lian_effect/dian1/2
+  rotate: true
+  xy: 2, 88
+  size: 49, 61
+  orig: 49, 62
+  offset: 0, 1
+  index: -1
+lian_effect/dian1/3
+  rotate: true
+  xy: 2, 39
+  size: 47, 60
+  orig: 48, 60
+  offset: 0, 0
+  index: -1
+lian_effect/dian1/4
+  rotate: true
+  xy: 2, 139
+  size: 50, 62
+  orig: 50, 62
+  offset: 0, 0
+  index: -1
+lian_effect/dian1/5
+  rotate: false
+  xy: 66, 127
+  size: 42, 62
+  orig: 42, 62
+  offset: 0, 0
+  index: -1
+lian_effect/dian1/6
+  rotate: false
+  xy: 65, 65
+  size: 31, 60
+  orig: 33, 63
+  offset: 1, 1
+  index: -1
+lian_effect/dian1/7
+  rotate: true
+  xy: 64, 26
+  size: 37, 46
+  orig: 38, 46
+  offset: 1, 0
+  index: -1
+lian_effect/dian1/8
+  rotate: true
+  xy: 2, 9
+  size: 28, 47
+  orig: 29, 47
+  offset: 0, 0
+  index: -1
+lian_effect/dian1/9
+  rotate: true
+  xy: 51, 2
+  size: 22, 32
+  orig: 26, 36
+  offset: 3, 2
+  index: -1

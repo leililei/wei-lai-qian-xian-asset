@@ -1,0 +1,139 @@
+
+skill1_2_attack.png
+size: 1932,432
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+eff/daji0/00000
+  rotate: false
+  xy: 1729, 198
+  size: 200, 232
+  orig: 550, 400
+  offset: 18, 155
+  index: -1
+eff/daji0/00001
+  rotate: false
+  xy: 332, 187
+  size: 308, 243
+  orig: 550, 400
+  offset: 15, 149
+  index: -1
+eff/daji0/00002
+  rotate: false
+  xy: 2, 197
+  size: 328, 233
+  orig: 550, 400
+  offset: 19, 152
+  index: -1
+eff/daji0/00003
+  rotate: false
+  xy: 924, 212
+  size: 308, 218
+  orig: 550, 400
+  offset: 58, 161
+  index: -1
+eff/daji0/00004
+  rotate: true
+  xy: 924, 2
+  size: 208, 214
+  orig: 550, 400
+  offset: 147, 163
+  index: -1
+eff/daji1/00000
+  rotate: false
+  xy: 217, 45
+  size: 137, 140
+  orig: 320, 263
+  offset: 79, 71
+  index: -1
+eff/daji1/00001
+  rotate: true
+  xy: 1140, 2
+  size: 201, 210
+  orig: 320, 263
+  offset: 49, 35
+  index: -1
+eff/daji1/00002
+  rotate: true
+  xy: 1501, 193
+  size: 237, 226
+  orig: 320, 263
+  offset: 30, 25
+  index: -1
+eff/daji1/00003
+  rotate: false
+  xy: 642, 188
+  size: 280, 242
+  orig: 320, 263
+  offset: 12, 12
+  index: -1
+eff/daji1/00004
+  rotate: false
+  xy: 1234, 211
+  size: 265, 219
+  orig: 320, 263
+  offset: 42, 5
+  index: -1
+eff/daji1/00005
+  rotate: false
+  xy: 2, 50
+  size: 213, 145
+  orig: 320, 263
+  offset: 98, 66
+  index: -1
+eff/daji1/00006
+  rotate: false
+  xy: 2, 4
+  size: 58, 44
+  orig: 320, 263
+  offset: 107, 117
+  index: -1
+eff/feng/00000
+  rotate: false
+  xy: 356, 6
+  size: 21, 67
+  orig: 46, 113
+  offset: 20, 23
+  index: -1
+eff/feng/00001
+  rotate: false
+  xy: 533, 100
+  size: 27, 85
+  orig: 46, 113
+  offset: 14, 14
+  index: -1
+eff/feng/00002
+  rotate: false
+  xy: 500, 84
+  size: 31, 101
+  orig: 46, 113
+  offset: 8, 6
+  index: -1
+eff/feng/00003
+  rotate: false
+  xy: 465, 82
+  size: 33, 103
+  orig: 46, 113
+  offset: 6, 5
+  index: -1
+eff/feng/00004
+  rotate: false
+  xy: 430, 79
+  size: 33, 106
+  orig: 46, 113
+  offset: 5, 4
+  index: -1
+eff/feng/00005
+  rotate: false
+  xy: 393, 77
+  size: 35, 108
+  orig: 46, 113
+  offset: 3, 3
+  index: -1
+eff/feng/00006
+  rotate: false
+  xy: 356, 75
+  size: 35, 110
+  orig: 46, 113
+  offset: 1, 2
+  index: -1

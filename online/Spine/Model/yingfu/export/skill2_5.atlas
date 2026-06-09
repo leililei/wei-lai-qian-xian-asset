@@ -1,0 +1,55 @@
+
+skill2_5.png
+size: 1348,180
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+yw/YW00000
+  rotate: true
+  xy: 966, 3
+  size: 172, 188
+  orig: 189, 226
+  offset: 6, 14
+  index: -1
+yw/YW00001
+  rotate: true
+  xy: 1156, 2
+  size: 173, 187
+  orig: 189, 226
+  offset: 4, 17
+  index: -1
+yw/YW00002
+  rotate: true
+  xy: 2, 9
+  size: 166, 194
+  orig: 189, 226
+  offset: 10, 10
+  index: -1
+yw/YW00003
+  rotate: true
+  xy: 198, 7
+  size: 168, 194
+  orig: 189, 226
+  offset: 10, 11
+  index: -1
+yw/YW00004
+  rotate: true
+  xy: 394, 6
+  size: 169, 191
+  orig: 189, 226
+  offset: 10, 11
+  index: -1
+yw/YW00005
+  rotate: true
+  xy: 587, 6
+  size: 169, 189
+  orig: 189, 226
+  offset: 10, 10
+  index: -1
+yw/YW00006
+  rotate: true
+  xy: 778, 4
+  size: 171, 186
+  orig: 189, 226
+  offset: 8, 12
+  index: -1

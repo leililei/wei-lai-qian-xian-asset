@@ -1,0 +1,76 @@
+
+skill2_6.png
+size: 448,192
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+effect/caihongquan_yuan
+  rotate: false
+  xy: 2, 2
+  size: 193, 188
+  orig: 193, 188
+  offset: 0, 0
+  index: -1
+effect/dengguang
+  rotate: false
+  xy: 339, 21
+  size: 70, 169
+  orig: 70, 169
+  offset: 0, 0
+  index: -1
+effect/xianquan
+  rotate: false
+  xy: 197, 50
+  size: 140, 140
+  orig: 140, 140
+  offset: 0, 0
+  index: -1
+effect/yinfu1
+  rotate: false
+  xy: 411, 5
+  size: 24, 45
+  orig: 24, 45
+  offset: 0, 0
+  index: -1
+effect/yinfu2
+  rotate: false
+  xy: 247, 12
+  size: 39, 36
+  orig: 39, 36
+  offset: 0, 0
+  index: -1
+effect/yinfu3
+  rotate: false
+  xy: 411, 108
+  size: 31, 45
+  orig: 31, 45
+  offset: 0, 0
+  index: -1
+effect/yinfu4
+  rotate: true
+  xy: 288, 15
+  size: 33, 46
+  orig: 33, 46
+  offset: 0, 0
+  index: -1
+effect/yinfu5
+  rotate: true
+  xy: 411, 155
+  size: 35, 34
+  orig: 35, 34
+  offset: 0, 0
+  index: -1
+effect/yinfu6
+  rotate: true
+  xy: 197, 6
+  size: 42, 48
+  orig: 42, 48
+  offset: 0, 0
+  index: -1
+effect/yinfu7
+  rotate: false
+  xy: 411, 52
+  size: 30, 54
+  orig: 30, 54
+  offset: 0, 0
+  index: -1

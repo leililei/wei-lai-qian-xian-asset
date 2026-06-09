@@ -1,0 +1,111 @@
+
+GuangAn.png
+size: 769,305
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+png/guangAn/00000
+  rotate: true
+  xy: 155, 204
+  size: 99, 151
+  orig: 160, 230
+  offset: 31, 40
+  index: -1
+png/guangAn/00001
+  rotate: true
+  xy: 308, 204
+  size: 99, 151
+  orig: 160, 230
+  offset: 31, 40
+  index: -1
+png/guangAn/00002
+  rotate: true
+  xy: 461, 204
+  size: 99, 151
+  orig: 160, 230
+  offset: 31, 40
+  index: -1
+png/guangAn/00003
+  rotate: true
+  xy: 614, 204
+  size: 99, 152
+  orig: 160, 230
+  offset: 31, 39
+  index: -1
+png/guangAn/00004
+  rotate: true
+  xy: 2, 103
+  size: 99, 152
+  orig: 160, 230
+  offset: 31, 39
+  index: -1
+png/guangAn/00005
+  rotate: true
+  xy: 156, 103
+  size: 99, 152
+  orig: 160, 230
+  offset: 31, 39
+  index: -1
+png/guangAn/00006
+  rotate: true
+  xy: 310, 103
+  size: 99, 152
+  orig: 160, 230
+  offset: 31, 39
+  index: -1
+png/guangAn/00007
+  rotate: true
+  xy: 464, 103
+  size: 99, 151
+  orig: 160, 230
+  offset: 31, 40
+  index: -1
+png/guangAn/00008
+  rotate: true
+  xy: 617, 103
+  size: 99, 150
+  orig: 160, 230
+  offset: 31, 40
+  index: -1
+png/guangAn/00009
+  rotate: true
+  xy: 2, 2
+  size: 99, 150
+  orig: 160, 230
+  offset: 31, 40
+  index: -1
+png/guangAn/00010
+  rotate: true
+  xy: 154, 2
+  size: 99, 152
+  orig: 160, 230
+  offset: 31, 39
+  index: -1
+png/guangAn/00011
+  rotate: true
+  xy: 308, 2
+  size: 99, 151
+  orig: 160, 230
+  offset: 31, 40
+  index: -1
+png/guangAn/00012
+  rotate: true
+  xy: 461, 2
+  size: 99, 151
+  orig: 160, 230
+  offset: 31, 40
+  index: -1
+png/guangAn/00013
+  rotate: true
+  xy: 614, 2
+  size: 99, 151
+  orig: 160, 230
+  offset: 31, 40
+  index: -1
+png/guangAn/00014
+  rotate: true
+  xy: 2, 204
+  size: 99, 151
+  orig: 160, 230
+  offset: 31, 40
+  index: -1

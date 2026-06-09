@@ -1,0 +1,188 @@
+
+skill2_7.png
+size: 392,1156
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+images/effect/bz00
+  rotate: false
+  xy: 311, 1023
+  size: 68, 69
+  orig: 239, 230
+  offset: 82, 80
+  index: -1
+images/effect/bz02
+  rotate: false
+  xy: 2, 378
+  size: 185, 182
+  orig: 239, 230
+  offset: 25, 13
+  index: -1
+images/effect/bz04
+  rotate: true
+  xy: 2, 743
+  size: 201, 205
+  orig: 239, 230
+  offset: 16, 6
+  index: -1
+images/effect/bz06
+  rotate: false
+  xy: 2, 946
+  size: 205, 206
+  orig: 239, 230
+  offset: 16, 6
+  index: -1
+images/effect/bz08
+  rotate: false
+  xy: 2, 562
+  size: 197, 179
+  orig: 239, 230
+  offset: 17, 30
+  index: -1
+images/effect/bz10
+  rotate: false
+  xy: 2, 203
+  size: 189, 173
+  orig: 239, 230
+  offset: 23, 32
+  index: -1
+images/effect/bz12
+  rotate: false
+  xy: 2, 79
+  size: 142, 122
+  orig: 239, 230
+  offset: 41, 61
+  index: -1
+images/effect/g00
+  rotate: false
+  xy: 332, 399
+  size: 36, 36
+  orig: 38, 38
+  offset: 1, 1
+  index: -1
+images/effect/huangs00
+  rotate: false
+  xy: 209, 562
+  size: 48, 312
+  orig: 95, 375
+  offset: 16, 40
+  index: -1
+images/effect/huangs01
+  rotate: false
+  xy: 193, 227
+  size: 74, 333
+  orig: 95, 375
+  offset: 5, 37
+  index: -1
+images/effect/huangs02
+  rotate: false
+  xy: 259, 562
+  size: 41, 322
+  orig: 95, 375
+  offset: 25, 36
+  index: -1
+images/effect/huangs03
+  rotate: false
+  xy: 340, 227
+  size: 18, 170
+  orig: 95, 375
+  offset: 27, 171
+  index: -1
+images/effect/huoyan00
+  rotate: false
+  xy: 302, 531
+  size: 58, 153
+  orig: 71, 167
+  offset: 2, 5
+  index: -1
+images/effect/huoyan02
+  rotate: false
+  xy: 269, 373
+  size: 61, 156
+  orig: 71, 167
+  offset: 2, 6
+  index: -1
+images/effect/huoyan04
+  rotate: false
+  xy: 209, 886
+  size: 67, 157
+  orig: 71, 167
+  offset: 0, 6
+  index: -1
+images/effect/huoyan06
+  rotate: false
+  xy: 249, 80
+  size: 69, 145
+  orig: 71, 167
+  offset: 1, 6
+  index: -1
+images/effect/huoyan08
+  rotate: false
+  xy: 269, 227
+  size: 69, 144
+  orig: 71, 167
+  offset: 2, 6
+  index: -1
+images/effect/huoyan10
+  rotate: false
+  xy: 278, 886
+  size: 67, 135
+  orig: 71, 167
+  offset: 1, 6
+  index: -1
+images/effect/huoyan12
+  rotate: true
+  xy: 2, 14
+  size: 63, 139
+  orig: 71, 167
+  offset: 2, 6
+  index: -1
+images/effect/huoyan14
+  rotate: true
+  xy: 244, 19
+  size: 56, 143
+  orig: 71, 167
+  offset: 2, 5
+  index: -1
+images/effect/huoyan16
+  rotate: false
+  xy: 320, 77
+  size: 56, 148
+  orig: 71, 167
+  offset: 1, 5
+  index: -1
+images/effect/huoyan18
+  rotate: false
+  xy: 302, 686
+  size: 57, 153
+  orig: 71, 167
+  offset: 2, 5
+  index: -1
+images/effect/ltc02
+  rotate: true
+  xy: 209, 1045
+  size: 101, 100
+  orig: 101, 104
+  offset: 0, 0
+  index: -1
+images/effect/ltc03
+  rotate: false
+  xy: 146, 98
+  size: 101, 103
+  orig: 101, 104
+  offset: 0, 0
+  index: -1
+images/effect/ltc04
+  rotate: false
+  xy: 146, 2
+  size: 96, 94
+  orig: 101, 104
+  offset: 0, 3
+  index: -1
+images/effect/lz4
+  rotate: false
+  xy: 332, 437
+  size: 33, 30
+  orig: 39, 35
+  offset: 3, 2
+  index: -1

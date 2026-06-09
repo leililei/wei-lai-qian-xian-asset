@@ -1,0 +1,55 @@
+
+skill2_2_2_5.png
+size: 364,288
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+TX/1
+  rotate: false
+  xy: 2, 6
+  size: 27, 61
+  orig: 37, 61
+  offset: 5, 0
+  index: -1
+TX/4
+  rotate: false
+  xy: 182, 89
+  size: 29, 151
+  orig: 29, 151
+  offset: 0, 0
+  index: -1
+TX/5
+  rotate: true
+  xy: 198, 242
+  size: 42, 153
+  orig: 46, 155
+  offset: 2, 1
+  index: -1
+TX/guang_pao_2
+  rotate: false
+  xy: 31, 20
+  size: 165, 47
+  orig: 173, 49
+  offset: 8, 2
+  index: -1
+TX/guangbao5
+  rotate: false
+  xy: 213, 128
+  size: 146, 112
+  orig: 146, 120
+  offset: 0, 4
+  index: -1
+TX/skill1_guang_ADD
+  rotate: true
+  xy: 213, 2
+  size: 124, 119
+  orig: 124, 119
+  offset: 0, 0
+  index: -1
+TX/yan
+  rotate: true
+  xy: 2, 69
+  size: 215, 178
+  orig: 262, 197
+  offset: 26, 13
+  index: -1

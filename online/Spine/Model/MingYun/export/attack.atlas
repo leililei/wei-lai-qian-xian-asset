@@ -1,0 +1,314 @@
+
+attack.png
+size: 1512,520
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+0000
+  rotate: false
+  xy: 1251, 29
+  size: 72, 33
+  orig: 76, 34
+  offset: 2, 1
+  index: -1
+attack/attack/010000
+  rotate: false
+  xy: 2, 138
+  size: 204, 171
+  orig: 784, 784
+  offset: 285, 249
+  index: -1
+attack/attack/010045
+  rotate: false
+  xy: 550, 19
+  size: 154, 165
+  orig: 784, 784
+  offset: 294, 249
+  index: -1
+attack/attack/010048
+  rotate: true
+  xy: 2, 7
+  size: 129, 179
+  orig: 784, 784
+  offset: 302, 249
+  index: -1
+attack/attack/010054
+  rotate: true
+  xy: 706, 3
+  size: 114, 168
+  orig: 784, 784
+  offset: 302, 249
+  index: -1
+attack/attack/010057
+  rotate: false
+  xy: 1021, 309
+  size: 122, 160
+  orig: 784, 784
+  offset: 303, 249
+  index: -1
+attack/attack/010066
+  rotate: true
+  xy: 208, 134
+  size: 175, 163
+  orig: 784, 784
+  offset: 301, 249
+  index: -1
+attack/attack/010069
+  rotate: false
+  xy: 373, 210
+  size: 175, 163
+  orig: 784, 784
+  offset: 300, 249
+  index: -1
+attack/attack/010075
+  rotate: false
+  xy: 373, 45
+  size: 175, 163
+  orig: 784, 784
+  offset: 301, 249
+  index: -1
+attack/attack/010081
+  rotate: false
+  xy: 700, 285
+  size: 174, 161
+  orig: 784, 784
+  offset: 312, 249
+  index: -1
+attack/attack/010087
+  rotate: false
+  xy: 706, 119
+  size: 166, 164
+  orig: 784, 784
+  offset: 324, 249
+  index: -1
+attack/attack/010093
+  rotate: true
+  xy: 183, 5
+  size: 127, 163
+  orig: 784, 784
+  offset: 341, 249
+  index: -1
+attack/attack/010099
+  rotate: false
+  xy: 876, 276
+  size: 143, 170
+  orig: 784, 784
+  offset: 344, 249
+  index: -1
+attack/attack/010105
+  rotate: true
+  xy: 874, 119
+  size: 155, 169
+  orig: 784, 784
+  offset: 350, 249
+  index: -1
+effect/new_effect/attack/bd/ty_bd/00025
+  rotate: false
+  xy: 1148, 123
+  size: 104, 82
+  orig: 201, 170
+  offset: 50, 45
+  index: -1
+effect/new_effect/attack/bd/ty_bd/00026
+  rotate: true
+  xy: 550, 186
+  size: 187, 148
+  orig: 201, 170
+  offset: 8, 12
+  index: -1
+effect/new_effect/attack/bd/ty_bd/00027
+  rotate: false
+  xy: 1145, 331
+  size: 138, 138
+  orig: 201, 170
+  offset: 33, 17
+  index: -1
+effect/new_effect/attack/bd/ty_bd/00028
+  rotate: true
+  xy: 1366, 185
+  size: 114, 121
+  orig: 201, 170
+  offset: 45, 26
+  index: -1
+effect/new_effect/attack/bd/ty_bd/00029
+  rotate: false
+  xy: 1148, 207
+  size: 120, 122
+  orig: 201, 170
+  offset: 39, 26
+  index: -1
+effect/new_effect/attack/bd/ty_bd/00030
+  rotate: false
+  xy: 1285, 342
+  size: 127, 127
+  orig: 201, 170
+  offset: 35, 24
+  index: -1
+effect/new_effect/attack/bd/ty_bd/00031
+  rotate: false
+  xy: 1004, 2
+  size: 124, 111
+  orig: 201, 170
+  offset: 36, 29
+  index: -1
+effect/new_effect/attack/bd/ty_bd/00032
+  rotate: false
+  xy: 876, 6
+  size: 126, 111
+  orig: 201, 170
+  offset: 35, 30
+  index: -1
+effect/new_effect/attack/bd/ty_bd/00033
+  rotate: false
+  xy: 1130, 2
+  size: 119, 112
+  orig: 201, 170
+  offset: 43, 30
+  index: -1
+effect/new_effect/attack/bd/ty_bd/00034
+  rotate: false
+  xy: 1270, 64
+  size: 114, 104
+  orig: 201, 170
+  offset: 42, 39
+  index: -1
+effect/new_effect/attack/bd/ty_bd/00035
+  rotate: true
+  xy: 1386, 75
+  size: 108, 105
+  orig: 201, 170
+  offset: 49, 38
+  index: -1
+effect/new_effect/attack/bd/ty_bd/00036
+  rotate: false
+  xy: 1414, 410
+  size: 96, 108
+  orig: 201, 170
+  offset: 61, 35
+  index: -1
+effect/new_effect/attack/bd/ty_bd/00037
+  rotate: false
+  xy: 1414, 301
+  size: 91, 107
+  orig: 201, 170
+  offset: 66, 33
+  index: -1
+effect/new_effect/attack/dandao_add/huang/00025
+  rotate: false
+  xy: 348, 2
+  size: 157, 41
+  orig: 400, 82
+  offset: 15, 22
+  index: -1
+effect/new_effect/attack/dandao_add/huang/00026
+  rotate: false
+  xy: 360, 414
+  size: 291, 51
+  orig: 400, 82
+  offset: 15, 12
+  index: -1
+effect/new_effect/attack/dandao_add/huang/00027
+  rotate: false
+  xy: 713, 472
+  size: 341, 46
+  orig: 400, 82
+  offset: 15, 17
+  index: -1
+effect/new_effect/attack/dandao_add/huang/00028
+  rotate: false
+  xy: 360, 467
+  size: 351, 51
+  orig: 400, 82
+  offset: 40, 18
+  index: -1
+effect/new_effect/attack/dandao_add/huang/00029
+  rotate: true
+  xy: 1103, 116
+  size: 191, 43
+  orig: 400, 82
+  offset: 195, 21
+  index: -1
+effect/new_effect/attack/dandao_add/huang/00030
+  rotate: true
+  xy: 1489, 270
+  size: 29, 21
+  orig: 400, 82
+  offset: 353, 40
+  index: -1
+effect/new_effect/attack/dandao_add/lan/00022
+  rotate: true
+  xy: 1270, 170
+  size: 159, 52
+  orig: 397, 86
+  offset: 20, 19
+  index: -1
+effect/new_effect/attack/dandao_add/lan/00025
+  rotate: false
+  xy: 2, 450
+  size: 356, 68
+  orig: 397, 86
+  offset: 22, 7
+  index: -1
+effect/new_effect/attack/dandao_add/lan/00026
+  rotate: false
+  xy: 2, 311
+  size: 339, 70
+  orig: 397, 86
+  offset: 55, 4
+  index: -1
+effect/new_effect/attack/dandao_add/lan/00027
+  rotate: false
+  xy: 713, 448
+  size: 231, 22
+  orig: 397, 86
+  offset: 163, 28
+  index: -1
+effect/new_effect/attack/dandao_add/lan/00028
+  rotate: true
+  xy: 1254, 92
+  size: 113, 14
+  orig: 397, 86
+  offset: 281, 32
+  index: -1
+effect/new_effect/attack/dandao_add/lv/00027
+  rotate: true
+  xy: 1324, 209
+  size: 131, 40
+  orig: 381, 91
+  offset: 9, 39
+  index: -1
+effect/new_effect/attack/dandao_add/lv/00028
+  rotate: false
+  xy: 351, 375
+  size: 266, 37
+  orig: 381, 91
+  offset: 11, 40
+  index: -1
+effect/new_effect/attack/dandao_add/lv/00029
+  rotate: false
+  xy: 1056, 471
+  size: 320, 47
+  orig: 381, 91
+  offset: 12, 29
+  index: -1
+effect/new_effect/attack/dandao_add/lv/00030
+  rotate: false
+  xy: 2, 383
+  size: 347, 65
+  orig: 381, 91
+  offset: 28, 10
+  index: -1
+effect/new_effect/attack/dandao_add/lv/00031
+  rotate: true
+  xy: 1045, 115
+  size: 192, 56
+  orig: 381, 91
+  offset: 180, 15
+  index: -1
+effect/new_effect/attack/dandao_add/lv/00032
+  rotate: false
+  xy: 1378, 502
+  size: 34, 16
+  orig: 381, 91
+  offset: 336, 19
+  index: -1

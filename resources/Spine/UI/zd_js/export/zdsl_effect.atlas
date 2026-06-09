@@ -1,0 +1,90 @@
+
+zdsl_effect.png
+size: 1264,80
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+effect/shengli/00000
+  rotate: false
+  xy: 1153, 10
+  size: 54, 65
+  orig: 240, 84
+  offset: 2, 9
+  index: -1
+effect/shengli/00001
+  rotate: false
+  xy: 1080, 4
+  size: 71, 71
+  orig: 240, 84
+  offset: 2, 7
+  index: -1
+effect/shengli/00002
+  rotate: false
+  xy: 795, 2
+  size: 102, 73
+  orig: 240, 84
+  offset: 2, 5
+  index: -1
+effect/shengli/00003
+  rotate: false
+  xy: 552, 2
+  size: 121, 73
+  orig: 240, 84
+  offset: 6, 5
+  index: -1
+effect/shengli/00004
+  rotate: false
+  xy: 2, 2
+  size: 139, 73
+  orig: 240, 84
+  offset: 15, 5
+  index: -1
+effect/shengli/00005
+  rotate: false
+  xy: 143, 2
+  size: 138, 73
+  orig: 240, 84
+  offset: 39, 6
+  index: -1
+effect/shengli/00006
+  rotate: false
+  xy: 422, 3
+  size: 128, 72
+  orig: 240, 84
+  offset: 72, 6
+  index: -1
+effect/shengli/00007
+  rotate: false
+  xy: 283, 3
+  size: 137, 72
+  orig: 240, 84
+  offset: 90, 6
+  index: -1
+effect/shengli/00008
+  rotate: false
+  xy: 675, 3
+  size: 118, 72
+  orig: 240, 84
+  offset: 119, 6
+  index: -1
+effect/shengli/00009
+  rotate: false
+  xy: 899, 2
+  size: 100, 73
+  orig: 240, 84
+  offset: 138, 5
+  index: -1
+effect/shengli/00010
+  rotate: false
+  xy: 1001, 4
+  size: 77, 71
+  orig: 240, 84
+  offset: 161, 7
+  index: -1
+effect/shengli/00011
+  rotate: false
+  xy: 1209, 8
+  size: 50, 67
+  orig: 240, 84
+  offset: 188, 11
+  index: -1

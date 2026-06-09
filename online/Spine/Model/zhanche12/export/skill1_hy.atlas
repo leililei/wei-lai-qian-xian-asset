@@ -1,0 +1,55 @@
+
+skill1_hy.png
+size: 1464,232
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+6/qf_qing_jn1_ry_xs_gx_00
+  rotate: true
+  xy: 1290, 26
+  size: 201, 171
+  orig: 274, 242
+  offset: 24, 0
+  index: -1
+6/qf_qing_jn1_ry_xs_gx_04
+  rotate: true
+  xy: 910, 2
+  size: 225, 185
+  orig: 274, 242
+  offset: 14, 0
+  index: -1
+6/qf_qing_jn1_ry_xs_gx_08
+  rotate: true
+  xy: 707, 2
+  size: 225, 201
+  orig: 274, 242
+  offset: 18, 0
+  index: -1
+6/qf_qing_jn1_ry_xs_gx_12
+  rotate: true
+  xy: 485, 3
+  size: 224, 220
+  orig: 274, 242
+  offset: 22, 0
+  index: -1
+6/qf_qing_jn1_ry_xs_gx_16
+  rotate: false
+  xy: 2, 2
+  size: 242, 225
+  orig: 274, 242
+  offset: 10, 0
+  index: -1
+6/qf_qing_jn1_ry_xs_gx_20
+  rotate: false
+  xy: 246, 11
+  size: 237, 216
+  orig: 274, 242
+  offset: 13, 0
+  index: -1
+6/qf_qing_jn1_ry_xs_gx_24
+  rotate: false
+  xy: 1097, 11
+  size: 191, 216
+  orig: 274, 242
+  offset: 50, 10
+  index: -1

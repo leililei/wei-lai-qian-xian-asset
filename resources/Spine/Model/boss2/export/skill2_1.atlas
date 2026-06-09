@@ -1,0 +1,132 @@
+
+skill2_1.png
+size: 824,540
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+baocia_0005
+  rotate: false
+  xy: 564, 143
+  size: 103, 167
+  orig: 576, 576
+  offset: 250, 192
+  index: -1
+baocia_0006
+  rotate: true
+  xy: 564, 5
+  size: 109, 186
+  orig: 576, 576
+  offset: 248, 205
+  index: -1
+baocia_0007
+  rotate: false
+  xy: 689, 116
+  size: 119, 202
+  orig: 576, 576
+  offset: 245, 220
+  index: -1
+baocia_0008
+  rotate: false
+  xy: 689, 320
+  size: 132, 216
+  orig: 576, 576
+  offset: 240, 234
+  index: -1
+baocia_0009
+  rotate: false
+  xy: 551, 312
+  size: 136, 224
+  orig: 576, 576
+  offset: 240, 252
+  index: -1
+baocia_0010
+  rotate: false
+  xy: 268, 299
+  size: 144, 237
+  orig: 576, 576
+  offset: 237, 262
+  index: -1
+baocia_0011
+  rotate: false
+  xy: 2, 19
+  size: 146, 239
+  orig: 576, 576
+  offset: 236, 274
+  index: -1
+baocia_0012
+  rotate: false
+  xy: 119, 298
+  size: 147, 238
+  orig: 576, 576
+  offset: 236, 287
+  index: -1
+baocia_0013
+  rotate: false
+  xy: 150, 58
+  size: 142, 238
+  orig: 576, 576
+  offset: 236, 298
+  index: -1
+baokuoaa_0000
+  rotate: true
+  xy: 294, 64
+  size: 233, 65
+  orig: 576, 576
+  offset: 172, 265
+  index: -1
+baokuoaa_0001
+  rotate: true
+  xy: 361, 65
+  size: 232, 65
+  orig: 576, 576
+  offset: 173, 265
+  index: -1
+baokuoaa_0002
+  rotate: true
+  xy: 428, 74
+  size: 230, 64
+  orig: 576, 576
+  offset: 174, 267
+  index: -1
+baokuoaa_0003
+  rotate: true
+  xy: 414, 306
+  size: 230, 65
+  orig: 576, 576
+  offset: 174, 266
+  index: -1
+baokuoaa_0004
+  rotate: true
+  xy: 481, 307
+  size: 229, 68
+  orig: 576, 576
+  offset: 174, 263
+  index: -1
+baokuoaa_0005
+  rotate: true
+  xy: 494, 77
+  size: 228, 68
+  orig: 576, 576
+  offset: 176, 263
+  index: -1
+baokuoaa_0006
+  rotate: false
+  xy: 301, 2
+  size: 204, 60
+  orig: 576, 576
+  offset: 193, 270
+  index: -1
+baokuoaa_0007
+  rotate: false
+  xy: 150, 6
+  size: 149, 50
+  orig: 576, 576
+  offset: 241, 280
+  index: -1
+chongyana_0000
+  rotate: true
+  xy: 2, 260
+  size: 276, 115
+  orig: 288, 288
+  offset: 12, 34
+  index: -1

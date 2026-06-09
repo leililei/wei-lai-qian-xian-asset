@@ -1,0 +1,33 @@
+
+guaji_dian.png
+size: 1628,756
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+tower/1
+  rotate: true
+  xy: 754, 2
+  size: 750, 870
+  orig: 750, 870
+  offset: 0, 0
+  index: -1
+tower/2
+  rotate: false
+  xy: 2, 268
+  size: 750, 484
+  orig: 750, 484
+  offset: 0, 0
+  index: -1
+
+guaji_dian2.png
+size: 1124,756
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+tower/3
+  rotate: true
+  xy: 2, 2
+  size: 750, 1118
+  orig: 750, 1118
+  offset: 0, 0
+  index: -1

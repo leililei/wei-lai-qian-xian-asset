@@ -1,0 +1,146 @@
+
+xian.png
+size: 544,192
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+xian/00000
+  rotate: false
+  xy: 270, 173
+  size: 267, 17
+  orig: 288, 50
+  offset: 16, 16
+  index: -1
+xian/00001
+  rotate: false
+  xy: 2, 154
+  size: 267, 17
+  orig: 288, 50
+  offset: 16, 16
+  index: -1
+xian/00002
+  rotate: false
+  xy: 271, 154
+  size: 268, 17
+  orig: 288, 50
+  offset: 15, 16
+  index: -1
+xian/00003
+  rotate: false
+  xy: 2, 135
+  size: 269, 17
+  orig: 288, 50
+  offset: 14, 16
+  index: -1
+xian/00004
+  rotate: false
+  xy: 273, 135
+  size: 269, 17
+  orig: 288, 50
+  offset: 14, 16
+  index: -1
+xian/00005
+  rotate: false
+  xy: 2, 116
+  size: 268, 17
+  orig: 288, 50
+  offset: 15, 16
+  index: -1
+xian/00006
+  rotate: false
+  xy: 272, 116
+  size: 268, 17
+  orig: 288, 50
+  offset: 15, 16
+  index: -1
+xian/00007
+  rotate: false
+  xy: 2, 97
+  size: 268, 17
+  orig: 288, 50
+  offset: 15, 16
+  index: -1
+xian/00008
+  rotate: false
+  xy: 272, 97
+  size: 267, 17
+  orig: 288, 50
+  offset: 16, 16
+  index: -1
+xian/00009
+  rotate: false
+  xy: 2, 78
+  size: 267, 17
+  orig: 288, 50
+  offset: 16, 16
+  index: -1
+xian/00010
+  rotate: false
+  xy: 271, 78
+  size: 266, 17
+  orig: 288, 50
+  offset: 17, 16
+  index: -1
+xian/00011
+  rotate: false
+  xy: 2, 59
+  size: 266, 17
+  orig: 288, 50
+  offset: 17, 16
+  index: -1
+xian/00012
+  rotate: false
+  xy: 270, 59
+  size: 267, 17
+  orig: 288, 50
+  offset: 16, 16
+  index: -1
+xian/00013
+  rotate: false
+  xy: 2, 40
+  size: 268, 17
+  orig: 288, 50
+  offset: 15, 16
+  index: -1
+xian/00014
+  rotate: false
+  xy: 272, 40
+  size: 268, 17
+  orig: 288, 50
+  offset: 15, 16
+  index: -1
+xian/00015
+  rotate: false
+  xy: 2, 21
+  size: 269, 17
+  orig: 288, 50
+  offset: 14, 16
+  index: -1
+xian/00016
+  rotate: false
+  xy: 273, 21
+  size: 267, 17
+  orig: 288, 50
+  offset: 16, 16
+  index: -1
+xian/00017
+  rotate: false
+  xy: 2, 2
+  size: 267, 17
+  orig: 288, 50
+  offset: 16, 16
+  index: -1
+xian/00018
+  rotate: false
+  xy: 271, 2
+  size: 267, 17
+  orig: 288, 50
+  offset: 16, 16
+  index: -1
+xian/00019
+  rotate: false
+  xy: 2, 173
+  size: 266, 17
+  orig: 288, 50
+  offset: 17, 16
+  index: -1

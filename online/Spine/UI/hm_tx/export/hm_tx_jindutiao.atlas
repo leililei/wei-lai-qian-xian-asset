@@ -1,0 +1,76 @@
+
+hm_tx_jindutiao.png
+size: 1772,36
+format: RGBA8888
+filter: Nearest,Nearest
+repeat: none
+saoguang/00000
+  rotate: false
+  xy: 1420, 1
+  size: 347, 16
+  orig: 353, 16
+  offset: 3, 0
+  index: -1
+saoguang/00001
+  rotate: false
+  xy: 1066, 19
+  size: 352, 16
+  orig: 353, 16
+  offset: 0, 0
+  index: -1
+saoguang/00002
+  rotate: false
+  xy: 1, 19
+  size: 353, 16
+  orig: 353, 16
+  offset: 0, 0
+  index: -1
+saoguang/00003
+  rotate: false
+  xy: 1, 1
+  size: 353, 16
+  orig: 353, 16
+  offset: 0, 0
+  index: -1
+saoguang/00004
+  rotate: false
+  xy: 356, 19
+  size: 353, 16
+  orig: 353, 16
+  offset: 0, 0
+  index: -1
+saoguang/00005
+  rotate: false
+  xy: 356, 1
+  size: 353, 16
+  orig: 353, 16
+  offset: 0, 0
+  index: -1
+saoguang/00006
+  rotate: false
+  xy: 711, 19
+  size: 353, 16
+  orig: 353, 16
+  offset: 0, 0
+  index: -1
+saoguang/00007
+  rotate: false
+  xy: 711, 1
+  size: 353, 16
+  orig: 353, 16
+  offset: 0, 0
+  index: -1
+saoguang/00008
+  rotate: false
+  xy: 1066, 1
+  size: 352, 16
+  orig: 353, 16
+  offset: 0, 0
+  index: -1
+saoguang/00009
+  rotate: false
+  xy: 1420, 19
+  size: 349, 16
+  orig: 353, 16
+  offset: 1, 0
+  index: -1

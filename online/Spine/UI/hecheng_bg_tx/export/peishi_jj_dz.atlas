@@ -1,0 +1,41 @@
+
+peishi_jj_dz.png
+size: 156,188
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+peishi_jj_dz/00000
+  rotate: false
+  xy: 64, 70
+  size: 54, 116
+  orig: 170, 140
+  offset: 8, 13
+  index: -1
+peishi_jj_dz/00001
+  rotate: true
+  xy: 2, 2
+  size: 66, 72
+  orig: 170, 140
+  offset: 40, 35
+  index: -1
+peishi_jj_dz/00002
+  rotate: true
+  xy: 76, 2
+  size: 66, 65
+  orig: 170, 140
+  offset: 75, 38
+  index: -1
+peishi_jj_dz/00003
+  rotate: false
+  xy: 2, 71
+  size: 60, 115
+  orig: 170, 140
+  offset: 105, 13
+  index: -1
+peishi_jj_dz/00004
+  rotate: false
+  xy: 120, 70
+  size: 31, 116
+  orig: 170, 140
+  offset: 135, 13
+  index: -1

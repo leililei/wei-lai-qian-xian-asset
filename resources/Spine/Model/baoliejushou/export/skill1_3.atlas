@@ -1,0 +1,62 @@
+
+skill1_3.png
+size: 552,76
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+TX/TX_wu1_0009
+  rotate: false
+  xy: 2, 2
+  size: 71, 70
+  orig: 71, 70
+  offset: 0, 0
+  index: -1
+TX/TX_wu1_0010
+  rotate: false
+  xy: 75, 2
+  size: 71, 70
+  orig: 71, 70
+  offset: 0, 0
+  index: -1
+TX/TX_wu1_0011
+  rotate: false
+  xy: 148, 2
+  size: 71, 70
+  orig: 71, 70
+  offset: 0, 0
+  index: -1
+TX/TX_wu1_0013
+  rotate: false
+  xy: 221, 2
+  size: 71, 70
+  orig: 71, 70
+  offset: 0, 0
+  index: -1
+TX/TX_wu1_0014
+  rotate: false
+  xy: 294, 2
+  size: 71, 70
+  orig: 71, 70
+  offset: 0, 0
+  index: -1
+TX/TX_wu1_0015
+  rotate: false
+  xy: 367, 2
+  size: 71, 70
+  orig: 71, 70
+  offset: 0, 0
+  index: -1
+TX/TX_wu1_0017
+  rotate: false
+  xy: 440, 2
+  size: 71, 70
+  orig: 71, 70
+  offset: 0, 0
+  index: -1
+TX/guang_yun  ADD_0116
+  rotate: false
+  xy: 513, 37
+  size: 35, 35
+  orig: 35, 35
+  offset: 0, 0
+  index: -1

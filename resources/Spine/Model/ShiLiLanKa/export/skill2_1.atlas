@@ -1,0 +1,83 @@
+
+skill2_1.png
+size: 924,284
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+fazhenlva_0000
+  rotate: true
+  xy: 791, 144
+  size: 136, 131
+  orig: 214, 214
+  offset: 39, 39
+  index: -1
+fazhenlvb_0000
+  rotate: false
+  xy: 629, 120
+  size: 160, 160
+  orig: 208, 208
+  offset: 24, 24
+  index: -1
+guangyuna_0000
+  rotate: false
+  xy: 821, 60
+  size: 82, 82
+  orig: 576, 576
+  offset: 247, 247
+  index: -1
+guangyund_0000
+  rotate: false
+  xy: 2, 109
+  size: 170, 171
+  orig: 288, 288
+  offset: 59, 59
+  index: -1
+qi_0000
+  rotate: false
+  xy: 629, 37
+  size: 190, 81
+  orig: 300, 300
+  offset: 55, 40
+  index: -1
+qi_0001
+  rotate: false
+  xy: 420, 21
+  size: 207, 132
+  orig: 300, 300
+  offset: 47, 39
+  index: -1
+qi_0002
+  rotate: false
+  xy: 174, 153
+  size: 226, 127
+  orig: 300, 300
+  offset: 36, 40
+  index: -1
+qi_0003
+  rotate: false
+  xy: 402, 155
+  size: 225, 125
+  orig: 300, 300
+  offset: 36, 39
+  index: -1
+qi_0004
+  rotate: false
+  xy: 2, 2
+  size: 212, 105
+  orig: 300, 300
+  offset: 44, 39
+  index: -1
+qi_0005
+  rotate: false
+  xy: 216, 21
+  size: 202, 86
+  orig: 300, 300
+  offset: 46, 44
+  index: -1
+qi_0006
+  rotate: false
+  xy: 174, 109
+  size: 192, 42
+  orig: 300, 300
+  offset: 52, 74
+  index: -1

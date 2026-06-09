@@ -1,0 +1,258 @@
+
+skill1_7.png
+size: 384,280
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+texiao/skill1/huobuff_add/anchen/anceng_01
+  rotate: true
+  xy: 65, 234
+  size: 41, 61
+  orig: 54, 72
+  offset: 9, 4
+  index: -1
+texiao/skill1/huobuff_add/anchen/anceng_03
+  rotate: true
+  xy: 65, 190
+  size: 42, 62
+  orig: 54, 72
+  offset: 10, 4
+  index: -1
+texiao/skill1/huobuff_add/anchen/anceng_05
+  rotate: true
+  xy: 2, 100
+  size: 44, 60
+  orig: 54, 72
+  offset: 8, 4
+  index: -1
+texiao/skill1/huobuff_add/anchen/anceng_07
+  rotate: true
+  xy: 189, 52
+  size: 45, 57
+  orig: 54, 72
+  offset: 8, 4
+  index: -1
+texiao/skill1/huobuff_add/anchen/anceng_09
+  rotate: true
+  xy: 248, 52
+  size: 45, 60
+  orig: 54, 72
+  offset: 6, 2
+  index: -1
+texiao/skill1/huobuff_add/anchen/anceng_11
+  rotate: true
+  xy: 132, 3
+  size: 47, 62
+  orig: 54, 72
+  offset: 4, 2
+  index: -1
+texiao/skill1/huobuff_add/anchen/anceng_13
+  rotate: true
+  xy: 65, 145
+  size: 43, 62
+  orig: 54, 72
+  offset: 7, 3
+  index: -1
+texiao/skill1/huobuff_add/anchen/anceng_15
+  rotate: true
+  xy: 128, 99
+  size: 44, 61
+  orig: 54, 72
+  offset: 6, 3
+  index: -1
+texiao/skill1/huobuff_add/anchen/anceng_17
+  rotate: true
+  xy: 310, 52
+  size: 45, 61
+  orig: 54, 72
+  offset: 6, 4
+  index: -1
+texiao/skill1/huobuff_add/anchen/anceng_19
+  rotate: true
+  xy: 191, 99
+  size: 44, 62
+  orig: 54, 72
+  offset: 6, 4
+  index: -1
+texiao/skill1/huobuff_add/anchen/anceng_21
+  rotate: true
+  xy: 2, 7
+  size: 45, 63
+  orig: 54, 72
+  offset: 7, 4
+  index: -1
+texiao/skill1/huobuff_add/anchen/anceng_23
+  rotate: true
+  xy: 255, 99
+  size: 44, 63
+  orig: 54, 72
+  offset: 8, 4
+  index: -1
+texiao/skill1/huobuff_add/anchen/anceng_25
+  rotate: true
+  xy: 2, 54
+  size: 44, 64
+  orig: 54, 72
+  offset: 8, 2
+  index: -1
+texiao/skill1/huobuff_add/anchen/anceng_27
+  rotate: true
+  xy: 129, 145
+  size: 43, 62
+  orig: 54, 72
+  offset: 8, 2
+  index: -1
+texiao/skill1/huobuff_add/anchen/anceng_29
+  rotate: true
+  xy: 67, 5
+  size: 46, 63
+  orig: 54, 72
+  offset: 4, 2
+  index: -1
+texiao/skill1/huobuff_add/anchen/anceng_31
+  rotate: true
+  xy: 196, 2
+  size: 48, 60
+  orig: 54, 72
+  offset: 2, 4
+  index: -1
+texiao/skill1/huobuff_add/anchen/anceng_33
+  rotate: true
+  xy: 258, 2
+  size: 48, 60
+  orig: 54, 72
+  offset: 2, 4
+  index: -1
+texiao/skill1/huobuff_add/anchen/anceng_35
+  rotate: true
+  xy: 320, 2
+  size: 48, 61
+  orig: 54, 72
+  offset: 2, 4
+  index: -1
+texiao/skill1/huobuff_add/liangcheng/liangceng_01
+  rotate: true
+  xy: 2, 191
+  size: 42, 61
+  orig: 50, 72
+  offset: 4, 4
+  index: -1
+texiao/skill1/huobuff_add/liangcheng/liangceng_03
+  rotate: true
+  xy: 193, 145
+  size: 43, 63
+  orig: 50, 72
+  offset: 5, 3
+  index: -1
+texiao/skill1/huobuff_add/liangcheng/liangceng_05
+  rotate: true
+  xy: 320, 99
+  size: 44, 60
+  orig: 50, 72
+  offset: 4, 4
+  index: -1
+texiao/skill1/huobuff_add/liangcheng/liangceng_07
+  rotate: true
+  xy: 68, 54
+  size: 44, 57
+  orig: 50, 72
+  offset: 4, 4
+  index: -1
+texiao/skill1/huobuff_add/liangcheng/liangceng_09
+  rotate: true
+  xy: 127, 53
+  size: 44, 60
+  orig: 50, 72
+  offset: 3, 2
+  index: -1
+texiao/skill1/huobuff_add/liangcheng/liangceng_11
+  rotate: true
+  xy: 129, 190
+  size: 42, 61
+  orig: 50, 72
+  offset: 4, 3
+  index: -1
+texiao/skill1/huobuff_add/liangcheng/liangceng_13
+  rotate: true
+  xy: 128, 234
+  size: 41, 62
+  orig: 50, 72
+  offset: 5, 3
+  index: -1
+texiao/skill1/huobuff_add/liangcheng/liangceng_15
+  rotate: true
+  xy: 192, 234
+  size: 41, 61
+  orig: 50, 72
+  offset: 5, 3
+  index: -1
+texiao/skill1/huobuff_add/liangcheng/liangceng_17
+  rotate: true
+  xy: 2, 146
+  size: 43, 61
+  orig: 50, 72
+  offset: 4, 4
+  index: -1
+texiao/skill1/huobuff_add/liangcheng/liangceng_19
+  rotate: true
+  xy: 255, 234
+  size: 41, 61
+  orig: 50, 72
+  offset: 5, 4
+  index: -1
+texiao/skill1/huobuff_add/liangcheng/liangceng_21
+  rotate: true
+  xy: 258, 145
+  size: 43, 60
+  orig: 50, 72
+  offset: 5, 4
+  index: -1
+texiao/skill1/huobuff_add/liangcheng/liangceng_23
+  rotate: true
+  xy: 320, 145
+  size: 43, 59
+  orig: 50, 72
+  offset: 4, 5
+  index: -1
+texiao/skill1/huobuff_add/liangcheng/liangceng_25
+  rotate: true
+  xy: 64, 100
+  size: 43, 62
+  orig: 50, 72
+  offset: 4, 3
+  index: -1
+texiao/skill1/huobuff_add/liangcheng/liangceng_27
+  rotate: true
+  xy: 192, 190
+  size: 42, 62
+  orig: 50, 72
+  offset: 4, 2
+  index: -1
+texiao/skill1/huobuff_add/liangcheng/liangceng_29
+  rotate: true
+  xy: 256, 190
+  size: 42, 63
+  orig: 50, 72
+  offset: 4, 2
+  index: -1
+texiao/skill1/huobuff_add/liangcheng/liangceng_31
+  rotate: true
+  xy: 2, 235
+  size: 40, 61
+  orig: 50, 72
+  offset: 5, 4
+  index: -1
+texiao/skill1/huobuff_add/liangcheng/liangceng_33
+  rotate: true
+  xy: 318, 234
+  size: 41, 60
+  orig: 50, 72
+  offset: 5, 4
+  index: -1
+texiao/skill1/huobuff_add/liangcheng/liangceng_35
+  rotate: true
+  xy: 321, 190
+  size: 42, 61
+  orig: 50, 72
+  offset: 4, 4
+  index: -1

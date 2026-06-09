@@ -1,0 +1,356 @@
+
+shuxingsaoguang.png
+size: 380,268
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+suxingtexiao/1/zh_icon_zy1_00
+  rotate: false
+  xy: 297, 86
+  size: 1, 1
+  orig: 1, 1
+  offset: 0, 0
+  index: -1
+suxingtexiao/2/zh_icon_zy2_00
+  rotate: false
+  xy: 297, 86
+  size: 1, 1
+  orig: 1, 1
+  offset: 0, 0
+  index: -1
+suxingtexiao/2/zh_icon_zy2_01
+  rotate: false
+  xy: 297, 86
+  size: 1, 1
+  orig: 1, 1
+  offset: 0, 0
+  index: -1
+suxingtexiao/3/zh_icon_zy3_00
+  rotate: false
+  xy: 297, 86
+  size: 1, 1
+  orig: 1, 1
+  offset: 0, 0
+  index: -1
+suxingtexiao/3/zh_icon_zy3_01
+  rotate: false
+  xy: 297, 86
+  size: 1, 1
+  orig: 1, 1
+  offset: 0, 0
+  index: -1
+suxingtexiao/4/zh_icon_zy4_00
+  rotate: false
+  xy: 297, 86
+  size: 1, 1
+  orig: 1, 1
+  offset: 0, 0
+  index: -1
+suxingtexiao/4/zh_icon_zy4_01
+  rotate: false
+  xy: 297, 86
+  size: 1, 1
+  orig: 1, 1
+  offset: 0, 0
+  index: -1
+suxingtexiao/5/zh_icon_zy5_00000
+  rotate: false
+  xy: 297, 86
+  size: 1, 1
+  orig: 1, 1
+  offset: 0, 0
+  index: -1
+suxingtexiao/1/zh_icon_zy1_01
+  rotate: true
+  xy: 297, 40
+  size: 13, 24
+  orig: 84, 84
+  offset: 9, 46
+  index: -1
+suxingtexiao/1/zh_icon_zy1_02
+  rotate: true
+  xy: 253, 4
+  size: 32, 50
+  orig: 84, 84
+  offset: 9, 27
+  index: -1
+suxingtexiao/1/zh_icon_zy1_03
+  rotate: true
+  xy: 313, 112
+  size: 44, 60
+  orig: 84, 84
+  offset: 9, 18
+  index: -1
+suxingtexiao/1/zh_icon_zy1_04
+  rotate: false
+  xy: 69, 196
+  size: 58, 70
+  orig: 84, 84
+  offset: 9, 9
+  index: -1
+suxingtexiao/1/zh_icon_zy1_05
+  rotate: false
+  xy: 2, 196
+  size: 65, 70
+  orig: 84, 84
+  offset: 9, 9
+  index: -1
+suxingtexiao/1/zh_icon_zy1_06
+  rotate: false
+  xy: 2, 124
+  size: 62, 70
+  orig: 84, 84
+  offset: 13, 9
+  index: -1
+suxingtexiao/1/zh_icon_zy1_07
+  rotate: false
+  xy: 66, 126
+  size: 53, 68
+  orig: 84, 84
+  offset: 22, 11
+  index: -1
+suxingtexiao/1/zh_icon_zy1_08
+  rotate: false
+  xy: 112, 66
+  size: 39, 58
+  orig: 84, 84
+  offset: 36, 11
+  index: -1
+suxingtexiao/1/zh_icon_zy1_09
+  rotate: true
+  xy: 204, 112
+  size: 22, 41
+  orig: 84, 84
+  offset: 53, 14
+  index: -1
+suxingtexiao/2/zh_icon_zy2_02
+  rotate: false
+  xy: 305, 8
+  size: 17, 30
+  orig: 84, 84
+  offset: 22, 48
+  index: -1
+suxingtexiao/2/zh_icon_zy2_03
+  rotate: true
+  xy: 250, 181
+  size: 27, 63
+  orig: 84, 84
+  offset: 20, 16
+  index: -1
+suxingtexiao/2/zh_icon_zy2_04
+  rotate: false
+  xy: 121, 127
+  size: 36, 67
+  orig: 84, 84
+  offset: 20, 12
+  index: -1
+suxingtexiao/2/zh_icon_zy2_05
+  rotate: false
+  xy: 159, 134
+  size: 43, 67
+  orig: 84, 84
+  offset: 20, 12
+  index: -1
+suxingtexiao/2/zh_icon_zy2_06
+  rotate: false
+  xy: 204, 136
+  size: 43, 66
+  orig: 84, 84
+  offset: 20, 12
+  index: -1
+suxingtexiao/2/zh_icon_zy2_07
+  rotate: true
+  xy: 192, 70
+  size: 40, 51
+  orig: 84, 84
+  offset: 23, 12
+  index: -1
+suxingtexiao/2/zh_icon_zy2_08
+  rotate: true
+  xy: 297, 55
+  size: 20, 38
+  orig: 84, 84
+  offset: 43, 12
+  index: -1
+suxingtexiao/2/zh_icon_zy2_09
+  rotate: true
+  xy: 342, 2
+  size: 8, 16
+  orig: 84, 84
+  offset: 55, 17
+  index: -1
+suxingtexiao/3/zh_icon_zy3_02
+  rotate: true
+  xy: 245, 78
+  size: 9, 6
+  orig: 84, 84
+  offset: 11, 33
+  index: -1
+suxingtexiao/3/zh_icon_zy3_03
+  rotate: false
+  xy: 253, 38
+  size: 42, 49
+  orig: 84, 84
+  offset: 10, 26
+  index: -1
+suxingtexiao/3/zh_icon_zy3_04
+  rotate: true
+  xy: 249, 128
+  size: 51, 62
+  orig: 84, 84
+  offset: 10, 14
+  index: -1
+suxingtexiao/3/zh_icon_zy3_05
+  rotate: false
+  xy: 2, 59
+  size: 61, 63
+  orig: 84, 84
+  offset: 11, 13
+  index: -1
+suxingtexiao/3/zh_icon_zy3_06
+  rotate: false
+  xy: 191, 204
+  size: 57, 62
+  orig: 84, 84
+  offset: 16, 13
+  index: -1
+suxingtexiao/3/zh_icon_zy3_07
+  rotate: false
+  xy: 65, 62
+  size: 45, 60
+  orig: 84, 84
+  offset: 29, 13
+  index: -1
+suxingtexiao/3/zh_icon_zy3_08
+  rotate: false
+  xy: 351, 36
+  size: 27, 26
+  orig: 84, 84
+  offset: 47, 32
+  index: -1
+suxingtexiao/3/zh_icon_zy3_09
+  rotate: false
+  xy: 297, 83
+  size: 1, 1
+  orig: 84, 84
+  offset: 71, 50
+  index: -1
+suxingtexiao/4/zh_icon_zy4_02
+  rotate: true
+  xy: 342, 12
+  size: 22, 27
+  orig: 84, 84
+  offset: 11, 40
+  index: -1
+suxingtexiao/4/zh_icon_zy4_03
+  rotate: false
+  xy: 153, 70
+  size: 37, 55
+  orig: 84, 84
+  offset: 11, 20
+  index: -1
+suxingtexiao/4/zh_icon_zy4_04
+  rotate: false
+  xy: 112, 7
+  size: 54, 57
+  orig: 84, 84
+  offset: 11, 18
+  index: -1
+suxingtexiao/4/zh_icon_zy4_05
+  rotate: false
+  xy: 129, 203
+  size: 60, 63
+  orig: 84, 84
+  offset: 11, 12
+  index: -1
+suxingtexiao/4/zh_icon_zy4_06
+  rotate: true
+  xy: 2, 2
+  size: 55, 63
+  orig: 84, 84
+  offset: 19, 12
+  index: -1
+suxingtexiao/4/zh_icon_zy4_07
+  rotate: false
+  xy: 168, 13
+  size: 47, 55
+  orig: 84, 84
+  offset: 27, 12
+  index: -1
+suxingtexiao/4/zh_icon_zy4_08
+  rotate: false
+  xy: 217, 13
+  size: 34, 55
+  orig: 84, 84
+  offset: 40, 12
+  index: -1
+suxingtexiao/4/zh_icon_zy4_09
+  rotate: false
+  xy: 324, 8
+  size: 16, 26
+  orig: 84, 84
+  offset: 58, 20
+  index: -1
+suxingtexiao/5/zh_icon_zy5_00001
+  rotate: true
+  xy: 112, 2
+  size: 3, 5
+  orig: 84, 84
+  offset: 14, 56
+  index: -1
+suxingtexiao/5/zh_icon_zy5_00002
+  rotate: false
+  xy: 353, 64
+  size: 25, 46
+  orig: 84, 84
+  offset: 14, 28
+  index: -1
+suxingtexiao/5/zh_icon_zy5_00003
+  rotate: true
+  xy: 247, 89
+  size: 37, 51
+  orig: 84, 84
+  offset: 14, 24
+  index: -1
+suxingtexiao/5/zh_icon_zy5_00004
+  rotate: true
+  xy: 315, 158
+  size: 50, 62
+  orig: 84, 84
+  offset: 14, 13
+  index: -1
+suxingtexiao/5/zh_icon_zy5_00005
+  rotate: true
+  xy: 250, 210
+  size: 56, 63
+  orig: 84, 84
+  offset: 14, 12
+  index: -1
+suxingtexiao/5/zh_icon_zy5_00006
+  rotate: true
+  xy: 315, 210
+  size: 56, 63
+  orig: 84, 84
+  offset: 14, 12
+  index: -1
+suxingtexiao/5/zh_icon_zy5_00007
+  rotate: false
+  xy: 67, 2
+  size: 43, 58
+  orig: 84, 84
+  offset: 27, 12
+  index: -1
+suxingtexiao/5/zh_icon_zy5_00008
+  rotate: true
+  xy: 300, 77
+  size: 33, 51
+  orig: 84, 84
+  offset: 37, 12
+  index: -1
+suxingtexiao/5/zh_icon_zy5_00009
+  rotate: false
+  xy: 337, 59
+  size: 12, 16
+  orig: 84, 84
+  offset: 58, 24
+  index: -1

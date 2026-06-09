@@ -1,0 +1,138 @@
+
+kuang.png
+size: 924,840
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+kuang/danzhen
+  rotate: false
+  xy: 2, 670
+  size: 289, 167
+  orig: 304, 184
+  offset: 9, 9
+  index: -1
+kuang/houban/00005
+  rotate: false
+  xy: 517, 644
+  size: 316, 193
+  orig: 510, 314
+  offset: 91, 50
+  index: -1
+kuang/houban/00006
+  rotate: false
+  xy: 2, 234
+  size: 324, 206
+  orig: 510, 314
+  offset: 86, 43
+  index: -1
+kuang/houban/00013
+  rotate: false
+  xy: 610, 2
+  size: 307, 221
+  orig: 510, 314
+  offset: 91, 35
+  index: -1
+kuang/houban/00014
+  rotate: false
+  xy: 305, 8
+  size: 303, 218
+  orig: 510, 314
+  offset: 93, 37
+  index: -1
+kuang/houban/00015
+  rotate: false
+  xy: 2, 18
+  size: 301, 214
+  orig: 510, 314
+  offset: 94, 38
+  index: -1
+kuang/houban/00016
+  rotate: false
+  xy: 621, 225
+  size: 298, 212
+  orig: 510, 314
+  offset: 96, 38
+  index: -1
+kuang/houban/00017
+  rotate: false
+  xy: 328, 228
+  size: 291, 209
+  orig: 510, 314
+  offset: 101, 39
+  index: -1
+kuang/houban/00018
+  rotate: false
+  xy: 561, 439
+  size: 284, 203
+  orig: 510, 314
+  offset: 107, 40
+  index: -1
+kuang/houban/00019
+  rotate: false
+  xy: 279, 442
+  size: 280, 200
+  orig: 510, 314
+  offset: 109, 40
+  index: -1
+kuang/houban/00020
+  rotate: false
+  xy: 2, 473
+  size: 275, 195
+  orig: 510, 314
+  offset: 112, 42
+  index: -1
+kuang/houban/00021
+  rotate: false
+  xy: 293, 645
+  size: 222, 192
+  orig: 510, 314
+  offset: 120, 45
+  index: -1
+
+kuang2.png
+size: 980,456
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+kuang/houban/00007
+  rotate: false
+  xy: 317, 228
+  size: 332, 223
+  orig: 510, 314
+  offset: 80, 36
+  index: -1
+kuang/houban/00008
+  rotate: false
+  xy: 651, 228
+  size: 324, 223
+  orig: 510, 314
+  offset: 81, 37
+  index: -1
+kuang/houban/00009
+  rotate: false
+  xy: 2, 3
+  size: 323, 223
+  orig: 510, 314
+  offset: 82, 36
+  index: -1
+kuang/houban/00010
+  rotate: false
+  xy: 645, 2
+  size: 320, 224
+  orig: 510, 314
+  offset: 84, 34
+  index: -1
+kuang/houban/00011
+  rotate: false
+  xy: 327, 3
+  size: 316, 223
+  orig: 510, 314
+  offset: 87, 34
+  index: -1
+kuang/houban/00012
+  rotate: false
+  xy: 2, 229
+  size: 313, 222
+  orig: 510, 314
+  offset: 89, 35
+  index: -1

@@ -1,0 +1,55 @@
+
+skill1_3.png
+size: 1696,124
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+eft/lh_skill/lh_skill_dilie/lh_skill_dilie_00
+  rotate: false
+  xy: 2, 2
+  size: 240, 120
+  orig: 240, 120
+  offset: 0, 0
+  index: -1
+eft/lh_skill/lh_skill_dilie/lh_skill_dilie_01
+  rotate: false
+  xy: 244, 2
+  size: 240, 120
+  orig: 240, 120
+  offset: 0, 0
+  index: -1
+eft/lh_skill/lh_skill_dilie/lh_skill_dilie_03
+  rotate: false
+  xy: 486, 2
+  size: 240, 120
+  orig: 240, 120
+  offset: 0, 0
+  index: -1
+eft/lh_skill/lh_skill_dilie/lh_skill_dilie_05
+  rotate: false
+  xy: 728, 2
+  size: 240, 120
+  orig: 240, 120
+  offset: 0, 0
+  index: -1
+eft/lh_skill/lh_skill_dilie/lh_skill_dilie_07
+  rotate: false
+  xy: 970, 2
+  size: 240, 120
+  orig: 240, 120
+  offset: 0, 0
+  index: -1
+eft/lh_skill/lh_skill_dilie/lh_skill_dilie_09
+  rotate: false
+  xy: 1212, 2
+  size: 240, 120
+  orig: 240, 120
+  offset: 0, 0
+  index: -1
+eft/lh_skill/lh_skill_dilie/lh_skill_dilie_11
+  rotate: false
+  xy: 1454, 2
+  size: 240, 120
+  orig: 240, 120
+  offset: 0, 0
+  index: -1

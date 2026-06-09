@@ -1,0 +1,83 @@
+
+skill1_5.png
+size: 1992,696
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+skill/fashi_skill_bzs/fashi_skill_bzs_00000
+  rotate: true
+  xy: 1773, 135
+  size: 255, 216
+  orig: 482, 399
+  offset: 114, 73
+  index: -1
+skill/fashi_skill_bzs/fashi_skill_bzs_00001
+  rotate: false
+  xy: 432, 346
+  size: 426, 348
+  orig: 482, 399
+  offset: 30, 26
+  index: -1
+skill/fashi_skill_bzs/fashi_skill_bzs_00002
+  rotate: false
+  xy: 2, 345
+  size: 428, 349
+  orig: 482, 399
+  offset: 28, 25
+  index: -1
+skill/fashi_skill_bzs/fashi_skill_bzs_00004
+  rotate: false
+  xy: 860, 334
+  size: 416, 360
+  orig: 482, 399
+  offset: 32, 26
+  index: -1
+skill/fashi_skill_bzs/fashi_skill_bzs_00006
+  rotate: false
+  xy: 1278, 340
+  size: 407, 354
+  orig: 482, 399
+  offset: 39, 26
+  index: -1
+skill/fashi_skill_bzs/fashi_skill_bzs_00008
+  rotate: false
+  xy: 321, 3
+  size: 396, 340
+  orig: 482, 399
+  offset: 45, 28
+  index: -1
+skill/fashi_skill_bzs/fashi_skill_bzs_00010
+  rotate: false
+  xy: 719, 7
+  size: 375, 325
+  orig: 482, 399
+  offset: 54, 31
+  index: -1
+skill/fashi_skill_bzs/fashi_skill_bzs_00012
+  rotate: false
+  xy: 1420, 30
+  size: 351, 308
+  orig: 482, 399
+  offset: 66, 31
+  index: -1
+skill/fashi_skill_bzs/fashi_skill_bzs_00014
+  rotate: true
+  xy: 1096, 3
+  size: 329, 322
+  orig: 482, 399
+  offset: 81, 30
+  index: -1
+skill/fashi_skill_bzs/fashi_skill_bzs_00016
+  rotate: true
+  xy: 2, 2
+  size: 341, 317
+  orig: 482, 399
+  offset: 78, 45
+  index: -1
+skill/fashi_skill_bzs/fashi_skill_bzs_00018
+  rotate: false
+  xy: 1687, 392
+  size: 261, 302
+  orig: 482, 399
+  offset: 116, 66
+  index: -1

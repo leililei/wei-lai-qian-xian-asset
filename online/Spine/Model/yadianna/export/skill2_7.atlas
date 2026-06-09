@@ -1,0 +1,48 @@
+
+skill2_7.png
+size: 304,268
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+2bian3/sui/1_00043
+  rotate: true
+  xy: 150, 97
+  size: 166, 103
+  orig: 204, 189
+  offset: 19, 43
+  index: -1
+2bian3/sui/1_00044
+  rotate: false
+  xy: 2, 117
+  size: 146, 146
+  orig: 204, 189
+  offset: 32, 16
+  index: -1
+2bian3/sui/1_00045
+  rotate: false
+  xy: 109, 2
+  size: 115, 93
+  orig: 204, 189
+  offset: 47, 52
+  index: -1
+2bian3/sui/1_00046
+  rotate: false
+  xy: 226, 15
+  size: 74, 80
+  orig: 204, 189
+  offset: 63, 60
+  index: -1
+chutu/glow_00019
+  rotate: false
+  xy: 109, 97
+  size: 18, 18
+  orig: 20, 20
+  offset: 1, 1
+  index: -1
+skill6/shi_00110
+  rotate: true
+  xy: 2, 12
+  size: 103, 105
+  orig: 106, 110
+  offset: 3, 3
+  index: -1

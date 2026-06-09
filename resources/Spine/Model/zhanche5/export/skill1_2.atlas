@@ -1,0 +1,34 @@
+
+skill1_2.png
+size: 572,108
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+texiao/s_gt
+  rotate: false
+  xy: 2, 4
+  size: 410, 102
+  orig: 410, 102
+  offset: 0, 0
+  index: -1
+texiao/s_guangyun
+  rotate: false
+  xy: 518, 55
+  size: 51, 51
+  orig: 51, 51
+  offset: 0, 0
+  index: -1
+texiao/s_pxcjq106
+  rotate: false
+  xy: 414, 4
+  size: 102, 102
+  orig: 102, 102
+  offset: 0, 0
+  index: -1
+texiao/s_xm
+  rotate: false
+  xy: 518, 2
+  size: 51, 51
+  orig: 51, 51
+  offset: 0, 0
+  index: -1

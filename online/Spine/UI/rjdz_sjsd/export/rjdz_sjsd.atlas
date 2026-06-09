@@ -1,0 +1,111 @@
+
+rjdz_sjsd.png
+size: 756,224
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+new_add/00000
+  rotate: false
+  xy: 2, 2
+  size: 116, 102
+  orig: 200, 200
+  offset: 33, 59
+  index: -1
+new_add/00001
+  rotate: true
+  xy: 110, 106
+  size: 116, 96
+  orig: 200, 200
+  offset: 33, 55
+  index: -1
+new_add/00002
+  rotate: true
+  xy: 299, 108
+  size: 114, 85
+  orig: 200, 200
+  offset: 35, 56
+  index: -1
+new_add/00003
+  rotate: true
+  xy: 584, 113
+  size: 109, 83
+  orig: 200, 200
+  offset: 40, 58
+  index: -1
+new_add/00004
+  rotate: true
+  xy: 675, 14
+  size: 99, 76
+  orig: 200, 200
+  offset: 50, 64
+  index: -1
+new_add/00005
+  rotate: true
+  xy: 669, 115
+  size: 107, 85
+  orig: 200, 200
+  offset: 52, 55
+  index: -1
+new_add/00006
+  rotate: true
+  xy: 386, 108
+  size: 114, 85
+  orig: 200, 200
+  offset: 52, 55
+  index: -1
+new_add/00007
+  rotate: true
+  xy: 208, 106
+  size: 116, 89
+  orig: 200, 200
+  offset: 52, 57
+  index: -1
+new_add/00008
+  rotate: false
+  xy: 236, 5
+  size: 115, 99
+  orig: 200, 200
+  offset: 52, 60
+  index: -1
+new_add/00009
+  rotate: false
+  xy: 120, 4
+  size: 114, 100
+  orig: 200, 200
+  offset: 52, 68
+  index: -1
+new_add/00010
+  rotate: false
+  xy: 461, 7
+  size: 111, 99
+  orig: 200, 200
+  offset: 52, 74
+  index: -1
+new_add/00011
+  rotate: true
+  xy: 574, 2
+  size: 105, 99
+  orig: 200, 200
+  offset: 52, 74
+  index: -1
+new_add/00012
+  rotate: true
+  xy: 353, 2
+  size: 104, 106
+  orig: 200, 200
+  offset: 44, 67
+  index: -1
+new_add/00013
+  rotate: true
+  xy: 473, 109
+  size: 113, 109
+  orig: 200, 200
+  offset: 36, 63
+  index: -1
+new_add/00014
+  rotate: true
+  xy: 2, 106
+  size: 116, 106
+  orig: 200, 200
+  offset: 33, 62
+  index: -1

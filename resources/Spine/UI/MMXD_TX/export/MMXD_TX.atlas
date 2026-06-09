@@ -1,0 +1,146 @@
+
+MMXD_TX.png
+size: 522,518
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+05_00
+  rotate: false
+  xy: 160, 13
+  size: 1, 1
+  orig: 1, 1
+  offset: 0, 0
+  index: -1
+05_18
+  rotate: false
+  xy: 160, 13
+  size: 1, 1
+  orig: 1, 1
+  offset: 0, 0
+  index: -1
+05_19
+  rotate: false
+  xy: 160, 13
+  size: 1, 1
+  orig: 1, 1
+  offset: 0, 0
+  index: -1
+05_01
+  rotate: false
+  xy: 160, 16
+  size: 51, 16
+  orig: 720, 1620
+  offset: 347, 875
+  index: -1
+05_02
+  rotate: false
+  xy: 282, 9
+  size: 100, 34
+  orig: 720, 1620
+  offset: 323, 857
+  index: -1
+05_03
+  rotate: false
+  xy: 420, 142
+  size: 100, 53
+  orig: 720, 1620
+  offset: 323, 838
+  index: -1
+05_04
+  rotate: false
+  xy: 420, 197
+  size: 100, 71
+  orig: 720, 1620
+  offset: 323, 820
+  index: -1
+05_05
+  rotate: false
+  xy: 384, 270
+  size: 100, 81
+  orig: 720, 1620
+  offset: 323, 801
+  index: -1
+05_06
+  rotate: true
+  xy: 338, 168
+  size: 100, 80
+  orig: 720, 1620
+  offset: 323, 783
+  index: -1
+05_07
+  rotate: false
+  xy: 419, 70
+  size: 99, 70
+  orig: 720, 1620
+  offset: 323, 775
+  index: -1
+05_08
+  rotate: false
+  xy: 384, 16
+  size: 99, 51
+  orig: 720, 1620
+  offset: 323, 775
+  index: -1
+05_09
+  rotate: true
+  xy: 384, 69
+  size: 97, 33
+  orig: 720, 1620
+  offset: 324, 775
+  index: -1
+05_10
+  rotate: false
+  xy: 282, 45
+  size: 100, 116
+  orig: 720, 1620
+  offset: 323, 775
+  index: -1
+05_11
+  rotate: false
+  xy: 2, 331
+  size: 185, 185
+  orig: 720, 1620
+  offset: 281, 741
+  index: -1
+05_12
+  rotate: false
+  xy: 189, 351
+  size: 165, 165
+  orig: 720, 1620
+  offset: 290, 750
+  index: -1
+05_13
+  rotate: false
+  xy: 2, 162
+  size: 166, 167
+  orig: 720, 1620
+  offset: 290, 749
+  index: -1
+05_14
+  rotate: false
+  xy: 170, 163
+  size: 166, 166
+  orig: 720, 1620
+  offset: 290, 750
+  index: -1
+05_15
+  rotate: false
+  xy: 356, 353
+  size: 164, 163
+  orig: 720, 1620
+  offset: 291, 751
+  index: -1
+05_16
+  rotate: false
+  xy: 2, 2
+  size: 156, 158
+  orig: 720, 1620
+  offset: 295, 754
+  index: -1
+05_17
+  rotate: true
+  xy: 160, 34
+  size: 126, 120
+  orig: 720, 1620
+  offset: 309, 772
+  index: -1

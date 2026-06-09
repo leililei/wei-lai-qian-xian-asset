@@ -1,0 +1,90 @@
+
+fire_xunhuan.png
+size: 1824,616
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+fire/xunhuan/00000
+  rotate: false
+  xy: 911, 307
+  size: 305, 307
+  orig: 720, 600
+  offset: 210, 145
+  index: -1
+fire/xunhuan/00001
+  rotate: false
+  xy: 306, 305
+  size: 304, 309
+  orig: 720, 600
+  offset: 212, 144
+  index: -1
+fire/xunhuan/00002
+  rotate: false
+  xy: 2, 302
+  size: 302, 312
+  orig: 720, 600
+  offset: 214, 141
+  index: -1
+fire/xunhuan/00003
+  rotate: false
+  xy: 612, 305
+  size: 297, 309
+  orig: 720, 600
+  offset: 217, 142
+  index: -1
+fire/xunhuan/00004
+  rotate: true
+  xy: 2, 2
+  size: 298, 304
+  orig: 720, 600
+  offset: 219, 142
+  index: -1
+fire/xunhuan/00005
+  rotate: true
+  xy: 907, 4
+  size: 299, 306
+  orig: 720, 600
+  offset: 207, 140
+  index: -1
+fire/xunhuan/00006
+  rotate: false
+  xy: 1218, 308
+  size: 296, 306
+  orig: 720, 600
+  offset: 209, 140
+  index: -1
+fire/xunhuan/00007
+  rotate: true
+  xy: 612, 3
+  size: 300, 293
+  orig: 720, 600
+  offset: 206, 139
+  index: -1
+fire/xunhuan/00008
+  rotate: false
+  xy: 1516, 9
+  size: 299, 299
+  orig: 720, 600
+  offset: 206, 139
+  index: -1
+fire/xunhuan/00009
+  rotate: false
+  xy: 1215, 3
+  size: 299, 302
+  orig: 720, 600
+  offset: 207, 141
+  index: -1
+fire/xunhuan/00010
+  rotate: false
+  xy: 308, 2
+  size: 302, 301
+  orig: 720, 600
+  offset: 207, 146
+  index: -1
+fire/xunhuan/00011
+  rotate: false
+  xy: 1516, 310
+  size: 304, 304
+  orig: 720, 600
+  offset: 209, 146
+  index: -1

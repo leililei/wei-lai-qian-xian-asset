@@ -1,0 +1,55 @@
+
+skill2_6.png
+size: 340,140
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+chutu/glow_00019
+  rotate: false
+  xy: 2, 3
+  size: 18, 18
+  orig: 20, 20
+  offset: 1, 1
+  index: -1
+chutu/li2_00017
+  rotate: true
+  xy: 2, 23
+  size: 113, 89
+  orig: 122, 98
+  offset: 5, 5
+  index: -1
+chutu/rao3/1_00047
+  rotate: true
+  xy: 288, 20
+  size: 116, 47
+  orig: 147, 60
+  offset: 15, 11
+  index: -1
+chutu/rao3/1_00049
+  rotate: true
+  xy: 194, 13
+  size: 123, 48
+  orig: 147, 60
+  offset: 12, 8
+  index: -1
+chutu/rao3/1_00051
+  rotate: true
+  xy: 244, 6
+  size: 130, 42
+  orig: 147, 60
+  offset: 8, 9
+  index: -1
+chutu/rao3/1_00053
+  rotate: true
+  xy: 145, 2
+  size: 134, 47
+  orig: 147, 60
+  offset: 5, 8
+  index: -1
+chutu/rao3/1_00055
+  rotate: true
+  xy: 93, 2
+  size: 134, 50
+  orig: 147, 60
+  offset: 2, 8
+  index: -1

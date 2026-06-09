@@ -1,0 +1,55 @@
+
+skill2_baodian.png
+size: 324,264
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+attack_2_0001
+  rotate: false
+  xy: 127, 67
+  size: 91, 89
+  orig: 91, 89
+  offset: 0, 0
+  index: -1
+attack_2_0003
+  rotate: false
+  xy: 226, 172
+  size: 93, 90
+  orig: 93, 90
+  offset: 0, 0
+  index: -1
+attack_2_0005
+  rotate: false
+  xy: 226, 80
+  size: 92, 90
+  orig: 92, 90
+  offset: 0, 0
+  index: -1
+attack_2_0007
+  rotate: true
+  xy: 220, 2
+  size: 76, 79
+  orig: 76, 79
+  offset: 0, 0
+  index: -1
+baoci0010003
+  rotate: true
+  xy: 2, 138
+  size: 124, 118
+  orig: 124, 118
+  offset: 0, 0
+  index: -1
+baoci0010005
+  rotate: true
+  xy: 122, 158
+  size: 104, 102
+  orig: 104, 102
+  offset: 0, 0
+  index: -1
+guangyun
+  rotate: false
+  xy: 2, 13
+  size: 123, 123
+  orig: 123, 123
+  offset: 0, 0
+  index: -1

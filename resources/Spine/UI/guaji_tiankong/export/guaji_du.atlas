@@ -1,0 +1,46 @@
+
+guaji_du.png
+size: 1884,756
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+tower/11
+  rotate: true
+  xy: 2, 2
+  size: 750, 1000
+  orig: 750, 1004
+  offset: 0, 0
+  index: -1
+tower/22
+  rotate: true
+  xy: 1004, 2
+  size: 750, 878
+  orig: 750, 878
+  offset: 0, 0
+  index: -1
+
+guaji_du2.png
+size: 1252,756
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+tower/33
+  rotate: true
+  xy: 2, 2
+  size: 750, 1248
+  orig: 750, 1248
+  offset: 0, 0
+  index: -1
+
+guaji_du3.png
+size: 1032,756
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+tower/44
+  rotate: true
+  xy: 2, 2
+  size: 750, 1027
+  orig: 750, 1027
+  offset: 0, 0
+  index: -1

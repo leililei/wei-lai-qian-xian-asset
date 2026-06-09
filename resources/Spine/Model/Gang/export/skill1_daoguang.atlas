@@ -1,0 +1,41 @@
+
+skill1_daoguang.png
+size: 456,100
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+fx_guanban_yun_00000
+  rotate: false
+  xy: 374, 16
+  size: 80, 80
+  orig: 80, 80
+  offset: 0, 0
+  index: -1
+fx_xdg_00000
+  rotate: false
+  xy: 2, 50
+  size: 184, 46
+  orig: 184, 46
+  offset: 0, 0
+  index: -1
+fx_xdg_00002
+  rotate: false
+  xy: 2, 2
+  size: 184, 46
+  orig: 184, 46
+  offset: 0, 0
+  index: -1
+fx_xdg_00004
+  rotate: false
+  xy: 188, 50
+  size: 184, 46
+  orig: 184, 46
+  offset: 0, 0
+  index: -1
+fx_xdg_00006
+  rotate: false
+  xy: 188, 2
+  size: 184, 46
+  orig: 184, 46
+  offset: 0, 0
+  index: -1

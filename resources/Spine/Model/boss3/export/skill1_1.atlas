@@ -1,0 +1,69 @@
+
+skill1_1.png
+size: 784,532
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+effect/ayan_2
+  rotate: true
+  xy: 636, 313
+  size: 216, 143
+  orig: 216, 143
+  offset: 0, 0
+  index: -1
+effect/ayan_4
+  rotate: true
+  xy: 562, 268
+  size: 261, 72
+  orig: 261, 72
+  offset: 0, 0
+  index: -1
+effect/dg_0026
+  rotate: true
+  xy: 611, 33
+  size: 233, 152
+  orig: 233, 152
+  offset: 0, 0
+  index: -1
+effect/guang
+  rotate: true
+  xy: 158, 124
+  size: 405, 402
+  orig: 405, 402
+  offset: 0, 0
+  index: -1
+effect/liuxian
+  rotate: true
+  xy: 2, 3
+  size: 526, 154
+  orig: 526, 154
+  offset: 0, 0
+  index: -1
+effect/q2c1
+  rotate: true
+  xy: 394, 4
+  size: 118, 115
+  orig: 118, 115
+  offset: 0, 0
+  index: -1
+effect/q2c2
+  rotate: true
+  xy: 158, 2
+  size: 120, 116
+  orig: 120, 116
+  offset: 0, 0
+  index: -1
+effect/q2c3
+  rotate: true
+  xy: 276, 4
+  size: 118, 116
+  orig: 118, 116
+  offset: 0, 0
+  index: -1
+effect/q2c4
+  rotate: false
+  xy: 511, 20
+  size: 98, 102
+  orig: 98, 102
+  offset: 0, 0
+  index: -1

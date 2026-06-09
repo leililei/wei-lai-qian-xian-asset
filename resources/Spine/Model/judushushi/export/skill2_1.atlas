@@ -1,0 +1,48 @@
+
+skill2_1.png
+size: 1172,480
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+bao
+  rotate: true
+  xy: 915, 0
+  size: 255, 128
+  orig: 256, 128
+  offset: 1, 0
+  index: -1
+dimain
+  rotate: true
+  xy: 502, 38
+  size: 439, 411
+  orig: 452, 444
+  offset: 7, 28
+  index: -1
+effect/skill1/yellow_glow
+  rotate: false
+  xy: 1045, 128
+  size: 126, 127
+  orig: 128, 128
+  offset: 1, 0
+  index: -1
+liewen
+  rotate: false
+  xy: 915, 257
+  size: 220, 220
+  orig: 300, 300
+  offset: 40, 40
+  index: -1
+tex_5
+  rotate: false
+  xy: 1045, 26
+  size: 100, 100
+  orig: 100, 100
+  offset: 0, 0
+  index: -1
+yan
+  rotate: false
+  xy: 0, 1
+  size: 500, 476
+  orig: 500, 476
+  offset: 0, 0
+  index: -1

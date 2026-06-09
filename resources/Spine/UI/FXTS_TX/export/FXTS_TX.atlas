@@ -1,0 +1,27 @@
+
+FXTS_TX.png
+size: 360,412
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+di
+  rotate: false
+  xy: 2, 234
+  size: 355, 174
+  orig: 450, 262
+  offset: 48, 25
+  index: -1
+kuang
+  rotate: true
+  xy: 234, 51
+  size: 181, 120
+  orig: 450, 262
+  offset: 135, 56
+  index: -1
+wai_00000
+  rotate: false
+  xy: 2, 2
+  size: 230, 230
+  orig: 256, 256
+  offset: 13, 13
+  index: -1

@@ -1,0 +1,62 @@
+
+skill_bd.png
+size: 1484,184
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+effect/bd_xiao/nor/00000
+  rotate: false
+  xy: 810, 25
+  size: 191, 154
+  orig: 435, 409
+  offset: 120, 127
+  index: -1
+effect/bd_xiao/nor/00001
+  rotate: false
+  xy: 411, 2
+  size: 196, 177
+  orig: 435, 409
+  offset: 125, 116
+  index: -1
+effect/bd_xiao/nor/00002
+  rotate: false
+  xy: 2, 2
+  size: 204, 177
+  orig: 435, 409
+  offset: 112, 116
+  index: -1
+effect/bd_xiao/nor/00003
+  rotate: false
+  xy: 208, 2
+  size: 201, 177
+  orig: 435, 409
+  offset: 114, 116
+  index: -1
+effect/bd_xiao/nor/00004
+  rotate: false
+  xy: 609, 6
+  size: 199, 173
+  orig: 435, 409
+  offset: 115, 118
+  index: -1
+effect/bd_xiao/nor/00005
+  rotate: false
+  xy: 1003, 10
+  size: 169, 169
+  orig: 435, 409
+  offset: 134, 120
+  index: -1
+effect/bd_xiao/nor/00006
+  rotate: true
+  xy: 1174, 11
+  size: 168, 161
+  orig: 435, 409
+  offset: 138, 124
+  index: -1
+effect/bd_xiao/nor/00007
+  rotate: true
+  xy: 1337, 18
+  size: 161, 145
+  orig: 435, 409
+  offset: 145, 132
+  index: -1

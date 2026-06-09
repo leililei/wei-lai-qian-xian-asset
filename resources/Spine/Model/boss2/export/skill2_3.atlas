@@ -1,0 +1,41 @@
+
+skill2_3.png
+size: 1008,292
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+effect/chongji/0
+  rotate: false
+  xy: 2, 157
+  size: 581, 132
+  orig: 588, 138
+  offset: 7, 3
+  index: -1
+effect/chongji/1
+  rotate: false
+  xy: 2, 26
+  size: 551, 129
+  orig: 559, 132
+  offset: 7, 3
+  index: -1
+effect/chongji/2
+  rotate: false
+  xy: 555, 2
+  size: 451, 102
+  orig: 458, 106
+  offset: 6, 4
+  index: -1
+effect/chongji/3
+  rotate: false
+  xy: 585, 180
+  size: 419, 109
+  orig: 430, 114
+  offset: 10, 5
+  index: -1
+effect/chongji/4
+  rotate: false
+  xy: 585, 106
+  size: 385, 72
+  orig: 390, 74
+  offset: 5, 2
+  index: -1

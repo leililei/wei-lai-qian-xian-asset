@@ -1,0 +1,97 @@
+
+dengjitisheng.png
+size: 940,544
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+111
+  rotate: false
+  xy: 232, 109
+  size: 250, 160
+  orig: 256, 256
+  offset: 3, 49
+  index: -1
+Fx_01 #124488
+  rotate: false
+  xy: 345, 17
+  size: 90, 90
+  orig: 128, 128
+  offset: 19, 19
+  index: -1
+Huagang_zi
+  rotate: false
+  xy: 535, 24
+  size: 311, 79
+  orig: 363, 85
+  offset: 26, 3
+  index: -1
+a12
+  rotate: false
+  xy: 260, 333
+  size: 472, 207
+  orig: 566, 286
+  offset: 47, 42
+  index: -1
+bai_G
+  rotate: false
+  xy: 2, 37
+  size: 228, 245
+  orig: 230, 245
+  offset: 2, 0
+  index: -1
+congra_eff01
+  rotate: true
+  xy: 734, 228
+  size: 312, 175
+  orig: 1024, 1024
+  offset: 369, 423
+  index: -1
+halo_14
+  rotate: false
+  xy: 232, 2
+  size: 111, 105
+  orig: 128, 128
+  offset: 9, 9
+  index: -1
+jt
+  rotate: true
+  xy: 484, 232
+  size: 37, 127
+  orig: 256, 128
+  offset: 108, 1
+  index: -1
+kuai_lizi
+  rotate: false
+  xy: 437, 18
+  size: 96, 89
+  orig: 128, 128
+  offset: 17, 20
+  index: -1
+lizi_01
+  rotate: false
+  xy: 260, 271
+  size: 441, 60
+  orig: 446, 74
+  offset: 5, 0
+  index: -1
+mj_eff_ci02
+  rotate: false
+  xy: 484, 109
+  size: 332, 117
+  orig: 332, 133
+  offset: 0, 0
+  index: -1
+wz_xin_xixian
+  rotate: true
+  xy: 818, 105
+  size: 121, 120
+  orig: 128, 128
+  offset: 4, 5
+  index: -1
+yuan_bai
+  rotate: false
+  xy: 2, 284
+  size: 256, 256
+  orig: 256, 256
+  offset: 0, 0
+  index: -1

@@ -1,0 +1,153 @@
+
+skill2_1.png
+size: 1840,224
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+tex_5
+  rotate: false
+  xy: 1684, 6
+  size: 80, 80
+  orig: 80, 80
+  offset: 0, 0
+  index: -1
+tx/leiming_0001
+  rotate: false
+  xy: 1033, 183
+  size: 68, 38
+  orig: 68, 38
+  offset: 0, 0
+  index: -1
+tx/leiming_0002
+  rotate: false
+  xy: 608, 151
+  size: 102, 70
+  orig: 102, 70
+  offset: 0, 0
+  index: -1
+tx/leiming_0003
+  rotate: true
+  xy: 1766, 34
+  size: 52, 62
+  orig: 52, 62
+  offset: 0, 0
+  index: -1
+tx/leiming_0004
+  rotate: true
+  xy: 806, 156
+  size: 65, 62
+  orig: 65, 62
+  offset: 0, 0
+  index: -1
+tx/leiming_0005
+  rotate: false
+  xy: 870, 173
+  size: 81, 48
+  orig: 81, 48
+  offset: 0, 0
+  index: -1
+tx/leiming_0006
+  rotate: false
+  xy: 953, 176
+  size: 78, 45
+  orig: 78, 45
+  offset: 0, 0
+  index: -1
+tx/s2_leidian1
+  rotate: false
+  xy: 912, 23
+  size: 209, 148
+  orig: 216, 153
+  offset: 2, 5
+  index: -1
+tx/s2_leidian2
+  rotate: true
+  xy: 1123, 12
+  size: 209, 148
+  orig: 216, 153
+  offset: 2, 5
+  index: -1
+tx/wqfm_l1
+  rotate: true
+  xy: 712, 168
+  size: 53, 92
+  orig: 53, 92
+  offset: 0, 0
+  index: -1
+tx/wqfm_l2
+  rotate: true
+  xy: 206, 5
+  size: 91, 180
+  orig: 91, 180
+  offset: 0, 0
+  index: -1
+tx/wqfm_l3
+  rotate: true
+  xy: 2, 2
+  size: 94, 202
+  orig: 94, 202
+  offset: 0, 0
+  index: -1
+tx/wqfm_l4
+  rotate: false
+  xy: 1413, 15
+  size: 132, 206
+  orig: 132, 206
+  offset: 0, 0
+  index: -1
+tx/wqfm_l5
+  rotate: true
+  xy: 694, 2
+  size: 147, 216
+  orig: 147, 216
+  offset: 0, 0
+  index: -1
+tx/wqfm_l6
+  rotate: false
+  xy: 1273, 3
+  size: 138, 218
+  orig: 138, 218
+  offset: 0, 0
+  index: -1
+tx/wqfm_l7
+  rotate: false
+  xy: 1547, 30
+  size: 135, 191
+  orig: 135, 191
+  offset: 0, 0
+  index: -1
+tx/wqfm_l8
+  rotate: true
+  xy: 1684, 88
+  size: 133, 151
+  orig: 133, 151
+  offset: 0, 0
+  index: -1
+tx/wqfm_l9
+  rotate: false
+  xy: 606, 3
+  size: 86, 119
+  orig: 86, 119
+  offset: 0, 0
+  index: -1
+tx/yc_1
+  rotate: false
+  xy: 388, 15
+  size: 216, 107
+  orig: 216, 107
+  offset: 0, 0
+  index: -1
+tx/zbt_d1
+  rotate: true
+  xy: 2, 98
+  size: 123, 333
+  orig: 123, 333
+  offset: 0, 0
+  index: -1
+tx/zbt_d3
+  rotate: true
+  xy: 337, 124
+  size: 97, 269
+  orig: 97, 269
+  offset: 0, 0
+  index: -1

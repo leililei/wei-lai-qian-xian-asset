@@ -1,0 +1,146 @@
+
+skill2_1.png
+size: 1756,204
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+shandian_zhixian/1/fx_qssd_00004
+  rotate: true
+  xy: 428, 3
+  size: 38, 90
+  orig: 51, 92
+  offset: 10, 2
+  index: -1
+shandian_zhixian/1/fx_qssd_00005
+  rotate: true
+  xy: 1652, 47
+  size: 43, 91
+  orig: 51, 92
+  offset: 4, 0
+  index: -1
+shandian_zhixian/1/fx_qssd_00006
+  rotate: false
+  xy: 1603, 3
+  size: 47, 87
+  orig: 51, 92
+  offset: 2, 0
+  index: -1
+shandian_zhixian/1/fx_qssd_00007
+  rotate: true
+  xy: 1652, 5
+  size: 40, 92
+  orig: 51, 92
+  offset: 4, 0
+  index: -1
+shandian_zhixian/1/fx_qssd_00008
+  rotate: true
+  xy: 1379, 11
+  size: 46, 90
+  orig: 51, 92
+  offset: 5, 0
+  index: -1
+shandian_zhixian/1/fx_qssd_00010
+  rotate: true
+  xy: 612, 10
+  size: 31, 90
+  orig: 51, 92
+  offset: 8, 1
+  index: -1
+shandian_zhixian/1/fx_qssd_00011
+  rotate: true
+  xy: 336, 6
+  size: 33, 90
+  orig: 51, 92
+  offset: 7, 0
+  index: -1
+shandian_zhixian/1/fx_qssd_00012
+  rotate: true
+  xy: 520, 9
+  size: 32, 90
+  orig: 51, 92
+  offset: 8, 0
+  index: -1
+shandian_zhixian/SD3_00000
+  rotate: true
+  xy: 1471, 2
+  size: 88, 130
+  orig: 240, 400
+  offset: 80, 254
+  index: -1
+shandian_zhixian/SD3_00001
+  rotate: true
+  xy: 2, 41
+  size: 161, 354
+  orig: 240, 400
+  offset: 27, 32
+  index: -1
+shandian_zhixian/SD3_00002
+  rotate: true
+  xy: 716, 48
+  size: 154, 355
+  orig: 240, 400
+  offset: 39, 30
+  index: -1
+shandian_zhixian/SD3_00003
+  rotate: true
+  xy: 1073, 59
+  size: 143, 359
+  orig: 240, 400
+  offset: 22, 26
+  index: -1
+shandian_zhixian/SD3_00004
+  rotate: true
+  xy: 358, 43
+  size: 159, 356
+  orig: 240, 400
+  offset: 14, 25
+  index: -1
+shandian_zhixian/SD3_00005
+  rotate: true
+  xy: 1434, 92
+  size: 110, 320
+  orig: 240, 400
+  offset: 60, 35
+  index: -1
+shandian_zhixian/fx_sd6_a01
+  rotate: true
+  xy: 885, 6
+  size: 40, 167
+  orig: 72, 200
+  offset: 13, 14
+  index: -1
+shandian_zhixian/fx_sd6_a02
+  rotate: true
+  xy: 2, 3
+  size: 36, 168
+  orig: 72, 200
+  offset: 20, 13
+  index: -1
+shandian_zhixian/fx_sd6_a03
+  rotate: true
+  xy: 716, 4
+  size: 42, 167
+  orig: 72, 200
+  offset: 16, 14
+  index: -1
+shandian_zhixian/fx_sd6_a04
+  rotate: true
+  xy: 172, 9
+  size: 30, 162
+  orig: 72, 200
+  offset: 22, 17
+  index: -1
+shandian_zhixian/fx_sd6_a05
+  rotate: true
+  xy: 1054, 6
+  size: 40, 161
+  orig: 72, 200
+  offset: 14, 18
+  index: -1
+shandian_zhixian/fx_sd6_a06
+  rotate: true
+  xy: 1217, 6
+  size: 51, 160
+  orig: 72, 200
+  offset: 8, 19
+  index: -1

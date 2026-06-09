@@ -1,0 +1,90 @@
+
+GJXJ_TX.png
+size: 1110,145
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+texiao/xingji_00
+  rotate: false
+  xy: 188, 2
+  size: 182, 70
+  orig: 720, 512
+  offset: 269, 223
+  index: -1
+texiao/xingji_01
+  rotate: false
+  xy: 374, 73
+  size: 182, 70
+  orig: 720, 512
+  offset: 269, 223
+  index: -1
+texiao/xingji_02
+  rotate: false
+  xy: 926, 74
+  size: 182, 69
+  orig: 720, 512
+  offset: 269, 224
+  index: -1
+texiao/xingji_03
+  rotate: false
+  xy: 372, 2
+  size: 182, 69
+  orig: 720, 512
+  offset: 269, 224
+  index: -1
+texiao/xingji_04
+  rotate: false
+  xy: 2, 74
+  size: 184, 69
+  orig: 720, 512
+  offset: 268, 224
+  index: -1
+texiao/xingji_05
+  rotate: false
+  xy: 556, 2
+  size: 182, 69
+  orig: 720, 512
+  offset: 269, 224
+  index: -1
+texiao/xingji_06
+  rotate: false
+  xy: 740, 2
+  size: 182, 69
+  orig: 720, 512
+  offset: 269, 224
+  index: -1
+texiao/xingji_07
+  rotate: false
+  xy: 558, 73
+  size: 182, 70
+  orig: 720, 512
+  offset: 269, 223
+  index: -1
+texiao/xingji_08
+  rotate: false
+  xy: 926, 3
+  size: 182, 69
+  orig: 720, 512
+  offset: 269, 224
+  index: -1
+texiao/xingji_09
+  rotate: false
+  xy: 2, 3
+  size: 184, 69
+  orig: 720, 512
+  offset: 268, 224
+  index: -1
+texiao/xingji_10
+  rotate: false
+  xy: 188, 74
+  size: 184, 69
+  orig: 720, 512
+  offset: 268, 224
+  index: -1
+texiao/xingji_11
+  rotate: false
+  xy: 742, 73
+  size: 182, 70
+  orig: 720, 512
+  offset: 269, 223
+  index: -1

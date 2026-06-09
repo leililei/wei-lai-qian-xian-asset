@@ -1,0 +1,167 @@
+
+DL8.png
+size: 1728,524
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+images/1/00000
+  rotate: false
+  xy: 1116, 86
+  size: 173, 181
+  orig: 720, 720
+  offset: 276, 123
+  index: -1
+images/1/00001
+  rotate: false
+  xy: 1291, 164
+  size: 171, 178
+  orig: 720, 720
+  offset: 276, 125
+  index: -1
+images/1/00002
+  rotate: true
+  xy: 1551, 354
+  size: 170, 174
+  orig: 720, 720
+  offset: 275, 127
+  index: -1
+images/1/00003
+  rotate: true
+  xy: 1464, 12
+  size: 171, 169
+  orig: 720, 720
+  offset: 271, 128
+  index: -1
+images/1/00004
+  rotate: false
+  xy: 1551, 185
+  size: 173, 167
+  orig: 720, 720
+  offset: 269, 126
+  index: -1
+images/1/00005
+  rotate: true
+  xy: 1379, 347
+  size: 177, 170
+  orig: 720, 720
+  offset: 267, 124
+  index: -1
+images/1/00006
+  rotate: true
+  xy: 1200, 344
+  size: 180, 177
+  orig: 720, 720
+  offset: 266, 120
+  index: -1
+images/1/00007
+  rotate: false
+  xy: 933, 59
+  size: 181, 182
+  orig: 720, 720
+  offset: 267, 118
+  index: -1
+images/1/00008
+  rotate: false
+  xy: 1017, 342
+  size: 181, 182
+  orig: 720, 720
+  offset: 268, 119
+  index: -1
+images/1/00009
+  rotate: false
+  xy: 751, 55
+  size: 180, 185
+  orig: 720, 720
+  offset: 270, 118
+  index: -1
+images/1/00010
+  rotate: false
+  xy: 571, 53
+  size: 178, 187
+  orig: 720, 720
+  offset: 272, 117
+  index: -1
+images/1/00011
+  rotate: false
+  xy: 839, 341
+  size: 176, 183
+  orig: 720, 720
+  offset: 274, 121
+  index: -1
+images/8_00000
+  rotate: false
+  xy: 1165, 274
+  size: 65, 66
+  orig: 720, 720
+  offset: 157, 126
+  index: -1
+images/8_00001
+  rotate: true
+  xy: 1093, 269
+  size: 71, 70
+  orig: 720, 720
+  offset: 394, 80
+  index: -1
+images/8_00002
+  rotate: true
+  xy: 751, 0
+  size: 53, 54
+  orig: 720, 720
+  offset: 522, 138
+  index: -1
+images/8_00003
+  rotate: true
+  xy: 1291, 9
+  size: 153, 100
+  orig: 720, 720
+  offset: 290, 314
+  index: -1
+images/DL8_1
+  rotate: false
+  xy: 839, 243
+  size: 142, 96
+  orig: 143, 96
+  offset: 1, 0
+  index: -1
+images/DL8_2
+  rotate: false
+  xy: 571, 2
+  size: 63, 49
+  orig: 64, 49
+  offset: 0, 0
+  index: -1
+images/DL8_3
+  rotate: true
+  xy: 636, 10
+  size: 41, 21
+  orig: 41, 22
+  offset: 0, 1
+  index: -1
+images/DL8_4
+  rotate: false
+  xy: 571, 242
+  size: 266, 282
+  orig: 266, 282
+  offset: 0, 0
+  index: -1
+images/DL8_5
+  rotate: false
+  xy: 933, 3
+  size: 79, 54
+  orig: 87, 54
+  offset: 8, 0
+  index: -1
+images/DL8_6
+  rotate: true
+  xy: 983, 264
+  size: 75, 108
+  orig: 76, 108
+  offset: 1, 0
+  index: -1
+images/yy
+  rotate: false
+  xy: 0, 18
+  size: 569, 506
+  orig: 720, 720
+  offset: 29, 59
+  index: -1

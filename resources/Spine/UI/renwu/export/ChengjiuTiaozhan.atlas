@@ -1,0 +1,33 @@
+
+ChengjiuTiaozhan.png
+size: 912,548
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+rw_js01
+  rotate: false
+  xy: 299, 2
+  size: 610, 544
+  orig: 610, 568
+  offset: 0, 24
+  index: -1
+rw_text_cjtz
+  rotate: false
+  xy: 2, 444
+  size: 295, 102
+  orig: 296, 102
+  offset: 0, 0
+  index: -1
+
+ChengjiuTiaozhan2.png
+size: 1564,724
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+rw_bg
+  rotate: true
+  xy: 2, 2
+  size: 720, 1560
+  orig: 720, 1560
+  offset: 0, 0
+  index: -1

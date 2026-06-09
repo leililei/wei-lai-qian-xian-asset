@@ -1,0 +1,104 @@
+
+zhanche4.png
+size: 948,96
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+000
+  rotate: false
+  xy: 724, 66
+  size: 104, 27
+  orig: 104, 27
+  offset: 0, 0
+  index: -1
+0000
+  rotate: false
+  xy: 2, 11
+  size: 408, 82
+  orig: 414, 86
+  offset: 3, 2
+  index: -1
+001
+  rotate: true
+  xy: 830, 39
+  size: 54, 50
+  orig: 54, 50
+  offset: 0, 0
+  index: -1
+0010
+  rotate: false
+  xy: 587, 10
+  size: 135, 83
+  orig: 135, 83
+  offset: 0, 0
+  index: -1
+0011
+  rotate: true
+  xy: 774, 4
+  size: 37, 45
+  orig: 37, 45
+  offset: 0, 0
+  index: -1
+0012
+  rotate: false
+  xy: 912, 8
+  size: 29, 39
+  orig: 29, 39
+  offset: 0, 0
+  index: -1
+002
+  rotate: true
+  xy: 724, 5
+  size: 36, 48
+  orig: 36, 48
+  offset: 0, 0
+  index: -1
+003
+  rotate: false
+  xy: 821, 9
+  size: 59, 28
+  orig: 59, 28
+  offset: 0, 0
+  index: -1
+004
+  rotate: true
+  xy: 816, 55
+  size: 9, 12
+  orig: 9, 12
+  offset: 0, 0
+  index: -1
+005
+  rotate: false
+  xy: 412, 2
+  size: 173, 91
+  orig: 173, 91
+  offset: 0, 0
+  index: -1
+006
+  rotate: false
+  xy: 724, 43
+  size: 90, 21
+  orig: 90, 21
+  offset: 0, 0
+  index: -1
+007
+  rotate: true
+  xy: 927, 74
+  size: 19, 17
+  orig: 19, 17
+  offset: 0, 0
+  index: -1
+008
+  rotate: true
+  xy: 882, 49
+  size: 44, 43
+  orig: 44, 43
+  offset: 0, 0
+  index: -1
+009
+  rotate: false
+  xy: 882, 6
+  size: 28, 41
+  orig: 28, 41
+  offset: 0, 0
+  index: -1

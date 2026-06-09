@@ -1,0 +1,104 @@
+
+hurt.png
+size: 808,580
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+hurt/00000
+  rotate: true
+  xy: 478, 378
+  size: 200, 166
+  orig: 760, 760
+  offset: 255, 238
+  index: -1
+hurt/00001
+  rotate: true
+  xy: 323, 172
+  size: 202, 134
+  orig: 760, 760
+  offset: 262, 238
+  index: -1
+hurt/00002
+  rotate: true
+  xy: 2, 157
+  size: 209, 152
+  orig: 760, 760
+  offset: 231, 238
+  index: -1
+hurt/00003
+  rotate: true
+  xy: 2, 368
+  size: 210, 152
+  orig: 760, 760
+  offset: 230, 238
+  index: -1
+hurt/00004
+  rotate: true
+  xy: 156, 370
+  size: 208, 152
+  orig: 760, 760
+  offset: 232, 238
+  index: -1
+hurt/00005
+  rotate: false
+  xy: 2, 2
+  size: 203, 153
+  orig: 760, 760
+  offset: 237, 238
+  index: -1
+hurt/00006
+  rotate: true
+  xy: 627, 178
+  size: 198, 154
+  orig: 760, 760
+  offset: 242, 238
+  index: -1
+hurt/00007
+  rotate: true
+  xy: 646, 385
+  size: 193, 157
+  orig: 760, 760
+  offset: 247, 238
+  index: -1
+hurt/00008
+  rotate: false
+  xy: 207, 3
+  size: 190, 160
+  orig: 760, 760
+  offset: 250, 238
+  index: -1
+hurt/00009
+  rotate: false
+  xy: 602, 7
+  size: 189, 164
+  orig: 760, 760
+  offset: 251, 238
+  index: -1
+hurt/00010
+  rotate: true
+  xy: 156, 165
+  size: 203, 165
+  orig: 760, 760
+  offset: 252, 240
+  index: -1
+hurt/00011
+  rotate: true
+  xy: 310, 376
+  size: 202, 166
+  orig: 760, 760
+  offset: 253, 238
+  index: -1
+hurt/00012
+  rotate: false
+  xy: 399, 4
+  size: 201, 166
+  orig: 760, 760
+  offset: 254, 238
+  index: -1
+hurt/00013
+  rotate: true
+  xy: 459, 173
+  size: 201, 166
+  orig: 760, 760
+  offset: 254, 238
+  index: -1

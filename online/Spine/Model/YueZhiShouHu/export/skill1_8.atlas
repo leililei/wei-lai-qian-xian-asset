@@ -1,0 +1,48 @@
+
+skill1_8.png
+size: 660,452
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+tx/TX_A_sj_0039
+  rotate: false
+  xy: 439, 68
+  size: 116, 110
+  orig: 116, 110
+  offset: 0, 0
+  index: -1
+tx/guangyun11
+  rotate: false
+  xy: 2, 13
+  size: 435, 435
+  orig: 435, 435
+  offset: 0, 0
+  index: -1
+tx/kuosan1
+  rotate: false
+  xy: 439, 180
+  size: 120, 119
+  orig: 120, 122
+  offset: 0, 3
+  index: -1
+tx/skill1_quan_ADD
+  rotate: false
+  xy: 439, 301
+  size: 162, 147
+  orig: 162, 147
+  offset: 0, 0
+  index: -1
+tx/skill2xls_2
+  rotate: false
+  xy: 557, 2
+  size: 101, 100
+  orig: 101, 100
+  offset: 0, 0
+  index: -1
+tx/vzs_sk2_bz0008
+  rotate: true
+  xy: 561, 104
+  size: 195, 69
+  orig: 195, 69
+  offset: 0, 0
+  index: -1

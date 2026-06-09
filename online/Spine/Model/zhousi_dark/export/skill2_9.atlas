@@ -1,0 +1,20 @@
+
+skill2_9.png
+size: 184,40
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+SK2/b_lg_2
+  rotate: false
+  xy: 2, 2
+  size: 92, 8
+  orig: 92, 8
+  offset: 0, 0
+  index: -1
+SK2/guiji
+  rotate: false
+  xy: 2, 12
+  size: 178, 23
+  orig: 178, 23
+  offset: 0, 0
+  index: -1

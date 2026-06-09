@@ -1,0 +1,48 @@
+
+duanzao.png
+size: 712,268
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+2
+  rotate: true
+  xy: 2, 2
+  size: 261, 438
+  orig: 262, 438
+  offset: 0, 0
+  index: -1
+fx_cai_00000
+  rotate: true
+  xy: 442, 30
+  size: 117, 107
+  orig: 128, 128
+  offset: 11, 9
+  index: -1
+fx_guanban1
+  rotate: false
+  xy: 551, 97
+  size: 50, 50
+  orig: 64, 64
+  offset: 7, 7
+  index: -1
+fx_guang_00000
+  rotate: true
+  xy: 603, 25
+  size: 117, 107
+  orig: 128, 128
+  offset: 11, 9
+  index: -1
+fx_yan
+  rotate: true
+  xy: 442, 149
+  size: 114, 159
+  orig: 128, 167
+  offset: 7, 0
+  index: -1
+fx_yan3
+  rotate: true
+  xy: 603, 144
+  size: 119, 107
+  orig: 119, 110
+  offset: 0, 0
+  index: -1

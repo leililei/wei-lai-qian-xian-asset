@@ -1,0 +1,62 @@
+
+skill1_effect2.png
+size: 368,96
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+fx_guanban1
+  rotate: false
+  xy: 329, 10
+  size: 36, 36
+  orig: 46, 46
+  offset: 5, 5
+  index: -1
+fx_guangci1
+  rotate: false
+  xy: 2, 2
+  size: 92, 92
+  orig: 92, 92
+  offset: 0, 0
+  index: -1
+fx_heidong
+  rotate: false
+  xy: 251, 48
+  size: 46, 46
+  orig: 46, 46
+  offset: 0, 0
+  index: -1
+fx_lizi
+  rotate: false
+  xy: 190, 35
+  size: 59, 59
+  orig: 63, 65
+  offset: 2, 2
+  index: -1
+fx_lizijianse_a1
+  rotate: true
+  xy: 299, 48
+  size: 46, 31
+  orig: 46, 34
+  offset: 0, 1
+  index: -1
+fx_qilan
+  rotate: false
+  xy: 96, 2
+  size: 92, 92
+  orig: 92, 92
+  offset: 0, 0
+  index: -1
+fx_quanyun
+  rotate: false
+  xy: 284, 3
+  size: 43, 43
+  orig: 43, 43
+  offset: 0, 0
+  index: -1
+fx_tailglow
+  rotate: false
+  xy: 190, 2
+  size: 92, 31
+  orig: 92, 31
+  offset: 0, 0
+  index: -1

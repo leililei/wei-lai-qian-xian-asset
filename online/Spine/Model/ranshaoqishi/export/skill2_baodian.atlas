@@ -1,0 +1,62 @@
+
+skill2_baodian.png
+size: 244,516
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+effect/skill1/huahen_nor/0000
+  rotate: true
+  xy: 2, 15
+  size: 208, 99
+  orig: 320, 144
+  offset: 36, 23
+  index: -1
+effect/skill1/huahen_nor/0001
+  rotate: false
+  xy: 2, 317
+  size: 228, 98
+  orig: 320, 144
+  offset: 38, 23
+  index: -1
+effect/skill1/huahen_nor/0002
+  rotate: false
+  xy: 2, 417
+  size: 238, 95
+  orig: 320, 144
+  offset: 41, 25
+  index: -1
+effect/skill1/huahen_nor/0003
+  rotate: false
+  xy: 2, 225
+  size: 233, 90
+  orig: 320, 144
+  offset: 47, 27
+  index: -1
+effect/skill1/huahen_nor/0004
+  rotate: false
+  xy: 103, 162
+  size: 136, 61
+  orig: 320, 144
+  offset: 137, 44
+  index: -1
+effect/skill1/huahen_nor/0005
+  rotate: false
+  xy: 103, 106
+  size: 126, 54
+  orig: 320, 144
+  offset: 140, 51
+  index: -1
+effect/skill1/huahen_nor/0006
+  rotate: true
+  xy: 103, 2
+  size: 102, 52
+  orig: 320, 144
+  offset: 164, 52
+  index: -1
+effect/skill1/huahen_nor/0007
+  rotate: true
+  xy: 157, 3
+  size: 101, 52
+  orig: 320, 144
+  offset: 167, 52
+  index: -1

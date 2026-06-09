@@ -1,0 +1,20 @@
+
+yun_fb.png
+size: 416,196
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+yun/00
+  rotate: true
+  xy: 349, 71
+  size: 121, 65
+  orig: 125, 77
+  offset: 2, 4
+  index: -1
+yun/skeleton
+  rotate: false
+  xy: 2, 2
+  size: 345, 190
+  orig: 350, 194
+  offset: 2, 2
+  index: -1

@@ -1,0 +1,118 @@
+
+lizi.png
+size: 140,488
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+00000
+  rotate: true
+  xy: 2, 393
+  size: 92, 93
+  orig: 150, 150
+  offset: 29, 29
+  index: -1
+lizixunhuanadd/00000
+  rotate: true
+  xy: 2, 231
+  size: 53, 68
+  orig: 114, 90
+  offset: 31, 12
+  index: -1
+lizixunhuanadd/00001
+  rotate: true
+  xy: 2, 340
+  size: 51, 70
+  orig: 114, 90
+  offset: 33, 11
+  index: -1
+lizixunhuanadd/00002
+  rotate: true
+  xy: 2, 286
+  size: 52, 69
+  orig: 114, 90
+  offset: 34, 13
+  index: -1
+lizixunhuanadd/00003
+  rotate: true
+  xy: 2, 116
+  size: 56, 64
+  orig: 114, 90
+  offset: 33, 15
+  index: -1
+lizixunhuanadd/00004
+  rotate: true
+  xy: 68, 110
+  size: 60, 61
+  orig: 114, 90
+  offset: 30, 19
+  index: -1
+lizixunhuanadd/00005
+  rotate: true
+  xy: 74, 330
+  size: 61, 64
+  orig: 114, 90
+  offset: 28, 17
+  index: -1
+lizixunhuanadd/00006
+  rotate: false
+  xy: 2, 61
+  size: 60, 53
+  orig: 114, 90
+  offset: 28, 19
+  index: -1
+lizixunhuanadd/00007
+  rotate: false
+  xy: 64, 59
+  size: 60, 49
+  orig: 114, 90
+  offset: 27, 24
+  index: -1
+lizixunhuanadd/00008
+  rotate: false
+  xy: 2, 9
+  size: 58, 50
+  orig: 114, 90
+  offset: 28, 24
+  index: -1
+lizixunhuanadd/00009
+  rotate: true
+  xy: 97, 428
+  size: 57, 41
+  orig: 114, 90
+  offset: 28, 26
+  index: -1
+lizixunhuanadd/00010
+  rotate: true
+  xy: 62, 2
+  size: 55, 56
+  orig: 114, 90
+  offset: 29, 13
+  index: -1
+lizixunhuanadd/00011
+  rotate: true
+  xy: 72, 222
+  size: 55, 66
+  orig: 114, 90
+  offset: 28, 13
+  index: -1
+lizixunhuanadd/00012
+  rotate: true
+  xy: 2, 174
+  size: 55, 66
+  orig: 114, 90
+  offset: 28, 15
+  index: -1
+lizixunhuanadd/00013
+  rotate: true
+  xy: 73, 279
+  size: 49, 65
+  orig: 114, 90
+  offset: 29, 16
+  index: -1
+lizixunhuanadd/00014
+  rotate: true
+  xy: 70, 172
+  size: 48, 65
+  orig: 114, 90
+  offset: 30, 17
+  index: -1

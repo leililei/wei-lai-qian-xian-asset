@@ -1,0 +1,104 @@
+
+baifabaizhong.png
+size: 1156,520
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+texiao/00001
+  rotate: false
+  xy: 555, 248
+  size: 262, 269
+  orig: 500, 500
+  offset: 120, 120
+  index: -1
+texiao/002
+  rotate: false
+  xy: 189, 5
+  size: 32, 12
+  orig: 52, 19
+  offset: 9, 3
+  index: -1
+texiao/bao/00001
+  rotate: false
+  xy: 2, 234
+  size: 282, 283
+  orig: 800, 800
+  offset: 259, 259
+  index: -1
+texiao/bao/00002
+  rotate: true
+  xy: 286, 247
+  size: 270, 267
+  orig: 800, 800
+  offset: 264, 267
+  index: -1
+texiao/bao/00003
+  rotate: false
+  xy: 423, 2
+  size: 249, 243
+  orig: 800, 800
+  offset: 280, 277
+  index: -1
+texiao/bao/00004
+  rotate: false
+  xy: 189, 19
+  size: 232, 213
+  orig: 800, 800
+  offset: 294, 302
+  index: -1
+texiao/bao/00005
+  rotate: true
+  xy: 2, 4
+  size: 228, 185
+  orig: 800, 800
+  offset: 296, 299
+  index: -1
+texiao/bao/00006
+  rotate: true
+  xy: 674, 41
+  size: 205, 185
+  orig: 800, 800
+  offset: 297, 299
+  index: -1
+texiao/bao/00007
+  rotate: false
+  xy: 819, 342
+  size: 139, 175
+  orig: 800, 800
+  offset: 330, 298
+  index: -1
+texiao/fx_guanban1
+  rotate: false
+  xy: 819, 298
+  size: 42, 42
+  orig: 54, 54
+  offset: 6, 6
+  index: -1
+texiao/jj
+  rotate: false
+  xy: 1009, 74
+  size: 145, 145
+  orig: 500, 500
+  offset: 176, 177
+  index: -1
+texiao/shan/sj2_00013
+  rotate: false
+  xy: 861, 73
+  size: 146, 146
+  orig: 149, 149
+  offset: 1, 1
+  index: -1
+texiao/shan/sj2_00014
+  rotate: false
+  xy: 960, 370
+  size: 148, 147
+  orig: 149, 149
+  offset: 0, 1
+  index: -1
+texiao/shan/sj2_00015
+  rotate: false
+  xy: 960, 221
+  size: 148, 147
+  orig: 149, 149
+  offset: 0, 1
+  index: -1

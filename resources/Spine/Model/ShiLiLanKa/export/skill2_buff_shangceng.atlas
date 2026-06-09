@@ -1,0 +1,111 @@
+
+skill2_buff_shangceng.png
+size: 1000,244
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+guangtiaoa_0000
+  rotate: false
+  xy: 933, 24
+  size: 64, 13
+  orig: 80, 18
+  offset: 8, 3
+  index: -1
+guangzhulv_0000
+  rotate: true
+  xy: 2, 89
+  size: 152, 198
+  orig: 205, 198
+  offset: 26, 0
+  index: -1
+kejiqiulv_0000
+  rotate: false
+  xy: 419, 11
+  size: 70, 68
+  orig: 147, 147
+  offset: 39, 40
+  index: -1
+kejiquanlv_0000
+  rotate: false
+  xy: 416, 81
+  size: 211, 78
+  orig: 363, 114
+  offset: 76, 19
+  index: -1
+kejiquanlv_0001
+  rotate: false
+  xy: 206, 3
+  size: 211, 76
+  orig: 363, 114
+  offset: 76, 20
+  index: -1
+kejiquanlv_0002
+  rotate: false
+  xy: 202, 84
+  size: 212, 74
+  orig: 363, 114
+  offset: 76, 22
+  index: -1
+kejiquanlv_0003
+  rotate: true
+  xy: 836, 29
+  size: 212, 78
+  orig: 363, 114
+  offset: 76, 18
+  index: -1
+kejiquanlv_0004
+  rotate: false
+  xy: 202, 160
+  size: 212, 81
+  orig: 363, 114
+  offset: 76, 15
+  index: -1
+kejiquanlv_0005
+  rotate: false
+  xy: 416, 161
+  size: 209, 80
+  orig: 363, 114
+  offset: 78, 15
+  index: -1
+kejiquanlv_0006
+  rotate: false
+  xy: 627, 161
+  size: 207, 80
+  orig: 363, 114
+  offset: 79, 16
+  index: -1
+kejiquanlv_0007
+  rotate: false
+  xy: 629, 82
+  size: 203, 77
+  orig: 363, 114
+  offset: 81, 17
+  index: -1
+kejiquanlv_0008
+  rotate: true
+  xy: 916, 39
+  size: 202, 79
+  orig: 363, 114
+  offset: 81, 16
+  index: -1
+kejiquanlv_0009
+  rotate: false
+  xy: 629, 2
+  size: 202, 78
+  orig: 363, 114
+  offset: 81, 16
+  index: -1
+kejiquanlv_0010
+  rotate: false
+  xy: 2, 4
+  size: 202, 78
+  orig: 363, 114
+  offset: 81, 16
+  index: -1
+lizi_0000
+  rotate: true
+  xy: 916, 23
+  size: 14, 15
+  orig: 24, 24
+  offset: 5, 5
+  index: -1

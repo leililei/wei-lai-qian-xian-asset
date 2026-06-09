@@ -1,0 +1,83 @@
+
+shengji.png
+size: 696,100
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+img/small/00001
+  rotate: false
+  xy: 259, 2
+  size: 218, 30
+  orig: 260, 50
+  offset: 21, 10
+  index: -1
+img/small/00002
+  rotate: false
+  xy: 19, 66
+  size: 239, 30
+  orig: 260, 50
+  offset: 21, 10
+  index: -1
+img/small/00003
+  rotate: false
+  xy: 19, 34
+  size: 238, 30
+  orig: 260, 50
+  offset: 22, 10
+  index: -1
+img/small/00004
+  rotate: false
+  xy: 19, 2
+  size: 238, 30
+  orig: 260, 50
+  offset: 22, 10
+  index: -1
+img/small/00005
+  rotate: false
+  xy: 259, 34
+  size: 233, 30
+  orig: 260, 50
+  offset: 22, 10
+  index: -1
+img/small/00006
+  rotate: false
+  xy: 260, 66
+  size: 227, 30
+  orig: 260, 50
+  offset: 22, 10
+  index: -1
+img/small/00007
+  rotate: false
+  xy: 479, 2
+  size: 213, 30
+  orig: 260, 50
+  offset: 22, 10
+  index: -1
+img/small/00008
+  rotate: false
+  xy: 489, 66
+  size: 190, 30
+  orig: 260, 50
+  offset: 47, 10
+  index: -1
+img/small/00009
+  rotate: false
+  xy: 494, 34
+  size: 188, 30
+  orig: 260, 50
+  offset: 49, 10
+  index: -1
+img/small/00010
+  rotate: true
+  xy: 2, 6
+  size: 90, 15
+  orig: 260, 50
+  offset: 56, 10
+  index: -1
+img/small/00011
+  rotate: true
+  xy: 2, 2
+  size: 2, 1
+  orig: 260, 50
+  offset: 61, 10
+  index: -1

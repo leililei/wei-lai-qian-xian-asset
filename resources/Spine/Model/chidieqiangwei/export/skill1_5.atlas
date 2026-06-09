@@ -1,0 +1,69 @@
+
+skill1_5.png
+size: 340,108
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+fx_fangshe
+  rotate: true
+  xy: 106, 35
+  size: 71, 76
+  orig: 71, 76
+  offset: 0, 0
+  index: -1
+fx_guanban1
+  rotate: false
+  xy: 184, 2
+  size: 51, 51
+  orig: 51, 51
+  offset: 0, 0
+  index: -1
+fx_guangdian
+  rotate: false
+  xy: 288, 58
+  size: 48, 48
+  orig: 48, 48
+  offset: 0, 0
+  index: -1
+fx_hitline
+  rotate: false
+  xy: 184, 55
+  size: 102, 51
+  orig: 102, 51
+  offset: 0, 0
+  index: -1
+fx_lizi_a_00000
+  rotate: false
+  xy: 106, 10
+  size: 40, 23
+  orig: 40, 23
+  offset: 0, 0
+  index: -1
+fx_lizi_b_00000
+  rotate: true
+  xy: 148, 9
+  size: 24, 23
+  orig: 24, 23
+  offset: 0, 0
+  index: -1
+fx_quanyun
+  rotate: false
+  xy: 288, 8
+  size: 48, 48
+  orig: 48, 48
+  offset: 0, 0
+  index: -1
+fx_waifaguang
+  rotate: false
+  xy: 2, 4
+  size: 102, 102
+  orig: 102, 102
+  offset: 0, 0
+  index: -1
+fx_xianguang
+  rotate: true
+  xy: 237, 2
+  size: 51, 32
+  orig: 51, 32
+  offset: 0, 0
+  index: -1

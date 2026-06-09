@@ -1,0 +1,83 @@
+
+skill1_2.png
+size: 556,208
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+TX/9lizi2
+  rotate: true
+  xy: 340, 55
+  size: 151, 132
+  orig: 151, 132
+  offset: 0, 0
+  index: -1
+TX/dian
+  rotate: true
+  xy: 176, 2
+  size: 34, 172
+  orig: 34, 172
+  offset: 0, 0
+  index: -1
+TX/dian0
+  rotate: true
+  xy: 2, 2
+  size: 34, 172
+  orig: 34, 172
+  offset: 0, 0
+  index: -1
+TX/guangyun
+  rotate: true
+  xy: 2, 38
+  size: 168, 336
+  orig: 168, 336
+  offset: 0, 0
+  index: -1
+TX/shouji_001
+  rotate: true
+  xy: 474, 167
+  size: 39, 66
+  orig: 39, 66
+  offset: 0, 0
+  index: -1
+TX/shouji_002
+  rotate: true
+  xy: 350, 10
+  size: 43, 70
+  orig: 43, 70
+  offset: 0, 0
+  index: -1
+TX/shouji_003
+  rotate: true
+  xy: 422, 10
+  size: 43, 65
+  orig: 43, 65
+  offset: 0, 0
+  index: -1
+TX/shouji_004
+  rotate: true
+  xy: 474, 123
+  size: 42, 58
+  orig: 42, 58
+  offset: 0, 0
+  index: -1
+TX/shouji_005
+  rotate: false
+  xy: 474, 71
+  size: 42, 50
+  orig: 42, 50
+  offset: 0, 0
+  index: -1
+TX/shouji_006
+  rotate: false
+  xy: 489, 30
+  size: 43, 39
+  orig: 43, 39
+  offset: 0, 0
+  index: -1
+TX/shouji_007
+  rotate: true
+  xy: 518, 80
+  size: 41, 33
+  orig: 41, 33
+  offset: 0, 0
+  index: -1

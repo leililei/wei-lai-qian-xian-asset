@@ -1,0 +1,27 @@
+
+skill1_2.png
+size: 272,92
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+TX/daoguang_1
+  rotate: true
+  xy: 2, 15
+  size: 35, 134
+  orig: 35, 134
+  offset: 0, 0
+  index: -1
+TX/lightsoft_d2
+  rotate: false
+  xy: 182, 2
+  size: 86, 86
+  orig: 86, 86
+  offset: 0, 0
+  index: -1
+TX/yinbo2
+  rotate: false
+  xy: 2, 52
+  size: 178, 36
+  orig: 178, 36
+  offset: 0, 0
+  index: -1

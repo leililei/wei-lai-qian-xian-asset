@@ -1,0 +1,13 @@
+
+skill2_3.png
+size: 108,80
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+fx_duyan
+  rotate: false
+  xy: 2, 2
+  size: 102, 75
+  orig: 102, 75
+  offset: 0, 0
+  index: -1

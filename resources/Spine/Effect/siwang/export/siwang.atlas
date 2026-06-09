@@ -1,0 +1,104 @@
+
+siwang.png
+size: 992,360
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+Dead/00000
+  rotate: true
+  xy: 187, 151
+  size: 206, 180
+  orig: 328, 269
+  offset: 47, 42
+  index: -1
+Dead/00001
+  rotate: true
+  xy: 2, 131
+  size: 226, 183
+  orig: 328, 269
+  offset: 59, 44
+  index: -1
+Dead/00002
+  rotate: false
+  xy: 369, 161
+  size: 164, 196
+  orig: 328, 269
+  offset: 112, 31
+  index: -1
+Dead/00003
+  rotate: false
+  xy: 535, 178
+  size: 165, 179
+  orig: 328, 269
+  offset: 120, 53
+  index: -1
+Dead/00004
+  rotate: false
+  xy: 587, 2
+  size: 167, 174
+  orig: 328, 269
+  offset: 124, 59
+  index: -1
+Dead/00005
+  rotate: true
+  xy: 418, 4
+  size: 155, 167
+  orig: 328, 269
+  offset: 139, 64
+  index: -1
+Dead/00006
+  rotate: false
+  xy: 702, 204
+  size: 150, 153
+  orig: 328, 269
+  offset: 145, 64
+  index: -1
+Dead/00007
+  rotate: true
+  xy: 2, 9
+  size: 120, 154
+  orig: 328, 269
+  offset: 149, 64
+  index: -1
+Dead/00008
+  rotate: true
+  xy: 158, 22
+  size: 107, 156
+  orig: 328, 269
+  offset: 153, 65
+  index: -1
+Dead/00009
+  rotate: false
+  xy: 756, 18
+  size: 97, 145
+  orig: 328, 269
+  offset: 157, 67
+  index: -1
+Dead/00010
+  rotate: false
+  xy: 316, 3
+  size: 100, 146
+  orig: 328, 269
+  offset: 159, 67
+  index: -1
+Dead/00011
+  rotate: false
+  xy: 855, 21
+  size: 99, 142
+  orig: 328, 269
+  offset: 161, 69
+  index: -1
+Dead/00012
+  rotate: true
+  xy: 854, 165
+  size: 92, 133
+  orig: 328, 269
+  offset: 164, 72
+  index: -1
+Dead/00013
+  rotate: true
+  xy: 854, 259
+  size: 98, 136
+  orig: 328, 269
+  offset: 165, 72
+  index: -1

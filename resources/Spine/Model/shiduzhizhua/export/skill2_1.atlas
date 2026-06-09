@@ -1,0 +1,139 @@
+
+skill2_1.png
+size: 712,204
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+fx_explosionright_a
+  rotate: true
+  xy: 222, 2
+  size: 94, 76
+  orig: 94, 76
+  offset: 0, 0
+  index: -1
+fx_explosionright_b
+  rotate: true
+  xy: 300, 3
+  size: 93, 76
+  orig: 94, 76
+  offset: 1, 0
+  index: -1
+fx_explosionright_c
+  rotate: true
+  xy: 580, 85
+  size: 82, 76
+  orig: 94, 76
+  offset: 6, 0
+  index: -1
+fx_fireslash_a
+  rotate: true
+  xy: 436, 65
+  size: 102, 34
+  orig: 102, 34
+  offset: 0, 0
+  index: -1
+fx_fireslash_b
+  rotate: true
+  xy: 472, 65
+  size: 102, 34
+  orig: 102, 34
+  offset: 0, 0
+  index: -1
+fx_fireslash_c
+  rotate: true
+  xy: 508, 65
+  size: 102, 34
+  orig: 102, 34
+  offset: 0, 0
+  index: -1
+fx_fireslash_d
+  rotate: true
+  xy: 544, 65
+  size: 102, 34
+  orig: 102, 34
+  offset: 0, 0
+  index: -1
+fx_guanban1
+  rotate: false
+  xy: 658, 116
+  size: 51, 51
+  orig: 51, 51
+  offset: 0, 0
+  index: -1
+fx_guijixian
+  rotate: false
+  xy: 386, 98
+  size: 48, 102
+  orig: 48, 102
+  offset: 0, 0
+  index: -1
+fx_heidong
+  rotate: true
+  xy: 694, 185
+  size: 15, 16
+  orig: 51, 51
+  offset: 18, 18
+  index: -1
+fx_liewei
+  rotate: false
+  xy: 2, 24
+  size: 174, 176
+  orig: 174, 176
+  offset: 0, 0
+  index: -1
+fx_moji1
+  rotate: false
+  xy: 178, 98
+  size: 102, 102
+  orig: 102, 102
+  offset: 0, 0
+  index: -1
+fx_moji2
+  rotate: false
+  xy: 282, 98
+  size: 102, 102
+  orig: 102, 102
+  offset: 0, 0
+  index: -1
+fx_saber_ring1
+  rotate: false
+  xy: 436, 7
+  size: 99, 56
+  orig: 99, 56
+  offset: 0, 0
+  index: -1
+fx_saber_ring2
+  rotate: true
+  xy: 378, 13
+  size: 83, 56
+  orig: 83, 56
+  offset: 0, 0
+  index: -1
+fx_saber_ring3
+  rotate: false
+  xy: 537, 7
+  size: 67, 56
+  orig: 67, 56
+  offset: 0, 0
+  index: -1
+fx_suipian_a1
+  rotate: false
+  xy: 606, 2
+  size: 66, 81
+  orig: 66, 81
+  offset: 0, 0
+  index: -1
+fx_zhuaguang_a
+  rotate: false
+  xy: 2, 3
+  size: 218, 19
+  orig: 218, 19
+  offset: 0, 0
+  index: -1
+fx_zhuaguang_b
+  rotate: false
+  xy: 436, 169
+  size: 256, 31
+  orig: 256, 31
+  offset: 0, 0
+  index: -1

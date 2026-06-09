@@ -1,0 +1,237 @@
+
+zaiju_pinzhi.png
+size: 932,92
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+texiao/tyxx_sheet_S++/tyxx_sheet_S++_00000
+  rotate: false
+  xy: 43, 53
+  size: 65, 37
+  orig: 128, 128
+  offset: 32, 45
+  index: -1
+texiao/tyxx_sheet_S++/tyxx_sheet_S++_00001
+  rotate: false
+  xy: 110, 53
+  size: 65, 37
+  orig: 128, 128
+  offset: 32, 45
+  index: -1
+texiao/tyxx_sheet_S++/tyxx_sheet_S++_00002
+  rotate: false
+  xy: 177, 53
+  size: 66, 37
+  orig: 128, 128
+  offset: 31, 45
+  index: -1
+texiao/tyxx_sheet_S++/tyxx_sheet_S++_00003
+  rotate: false
+  xy: 447, 52
+  size: 65, 38
+  orig: 128, 128
+  offset: 32, 45
+  index: -1
+texiao/tyxx_sheet_S++/tyxx_sheet_S++_00004
+  rotate: false
+  xy: 514, 52
+  size: 65, 38
+  orig: 128, 128
+  offset: 31, 45
+  index: -1
+texiao/tyxx_sheet_S++/tyxx_sheet_S++_00005
+  rotate: false
+  xy: 245, 53
+  size: 64, 37
+  orig: 128, 128
+  offset: 32, 45
+  index: -1
+texiao/tyxx_sheet_S++/tyxx_sheet_S++_00006
+  rotate: false
+  xy: 311, 53
+  size: 66, 37
+  orig: 128, 128
+  offset: 31, 45
+  index: -1
+texiao/tyxx_sheet_S++/tyxx_sheet_S++_00007
+  rotate: false
+  xy: 379, 53
+  size: 66, 37
+  orig: 128, 128
+  offset: 31, 45
+  index: -1
+texiao/tyxx_sheet_S/tyxx_sheet_S_00000
+  rotate: true
+  xy: 581, 52
+  size: 38, 39
+  orig: 128, 128
+  offset: 44, 44
+  index: -1
+texiao/tyxx_sheet_S/tyxx_sheet_S_00001
+  rotate: true
+  xy: 581, 52
+  size: 38, 39
+  orig: 128, 128
+  offset: 44, 44
+  index: -1
+texiao/tyxx_sheet_S/tyxx_sheet_S_00002
+  rotate: true
+  xy: 622, 52
+  size: 38, 39
+  orig: 128, 128
+  offset: 44, 44
+  index: -1
+texiao/tyxx_sheet_S/tyxx_sheet_S_00003
+  rotate: false
+  xy: 704, 51
+  size: 39, 39
+  orig: 128, 128
+  offset: 43, 44
+  index: -1
+texiao/tyxx_sheet_S/tyxx_sheet_S_00004
+  rotate: false
+  xy: 745, 51
+  size: 40, 39
+  orig: 128, 128
+  offset: 43, 44
+  index: -1
+texiao/tyxx_sheet_S/tyxx_sheet_S_00005
+  rotate: false
+  xy: 787, 51
+  size: 39, 39
+  orig: 128, 128
+  offset: 44, 44
+  index: -1
+texiao/tyxx_sheet_S/tyxx_sheet_S_00006
+  rotate: false
+  xy: 828, 51
+  size: 39, 39
+  orig: 128, 128
+  offset: 44, 44
+  index: -1
+texiao/tyxx_sheet_S/tyxx_sheet_S_00007
+  rotate: true
+  xy: 663, 52
+  size: 38, 39
+  orig: 128, 128
+  offset: 44, 44
+  index: -1
+texiao/tyxx_sheet_SP/tyxx_sheet_SP_00000
+  rotate: false
+  xy: 373, 6
+  size: 67, 45
+  orig: 128, 128
+  offset: 31, 40
+  index: -1
+texiao/tyxx_sheet_SP/tyxx_sheet_SP_00001
+  rotate: false
+  xy: 442, 5
+  size: 68, 45
+  orig: 128, 128
+  offset: 30, 40
+  index: -1
+texiao/tyxx_sheet_SP/tyxx_sheet_SP_00002
+  rotate: false
+  xy: 582, 4
+  size: 68, 46
+  orig: 128, 128
+  offset: 30, 39
+  index: -1
+texiao/tyxx_sheet_SP/tyxx_sheet_SP_00003
+  rotate: false
+  xy: 652, 3
+  size: 68, 46
+  orig: 128, 128
+  offset: 30, 39
+  index: -1
+texiao/tyxx_sheet_SP/tyxx_sheet_SP_00004
+  rotate: false
+  xy: 862, 2
+  size: 68, 47
+  orig: 128, 128
+  offset: 30, 39
+  index: -1
+texiao/tyxx_sheet_SP/tyxx_sheet_SP_00005
+  rotate: false
+  xy: 722, 3
+  size: 68, 46
+  orig: 128, 128
+  offset: 30, 39
+  index: -1
+texiao/tyxx_sheet_SP/tyxx_sheet_SP_00006
+  rotate: false
+  xy: 792, 3
+  size: 68, 46
+  orig: 128, 128
+  offset: 30, 39
+  index: -1
+texiao/tyxx_sheet_SP/tyxx_sheet_SP_00007
+  rotate: false
+  xy: 512, 5
+  size: 68, 45
+  orig: 128, 128
+  offset: 30, 40
+  index: -1
+texiao/tyxx_sheet_SS/tyxx_sheet_SS_00000
+  rotate: false
+  xy: 869, 51
+  size: 51, 39
+  orig: 128, 128
+  offset: 38, 44
+  index: -1
+texiao/tyxx_sheet_SS/tyxx_sheet_SS_00001
+  rotate: false
+  xy: 2, 12
+  size: 51, 39
+  orig: 128, 128
+  offset: 38, 44
+  index: -1
+texiao/tyxx_sheet_SS/tyxx_sheet_SS_00002
+  rotate: false
+  xy: 55, 12
+  size: 51, 39
+  orig: 128, 128
+  offset: 38, 44
+  index: -1
+texiao/tyxx_sheet_SS/tyxx_sheet_SS_00003
+  rotate: false
+  xy: 108, 12
+  size: 51, 39
+  orig: 128, 128
+  offset: 38, 44
+  index: -1
+texiao/tyxx_sheet_SS/tyxx_sheet_SS_00004
+  rotate: false
+  xy: 161, 12
+  size: 51, 39
+  orig: 128, 128
+  offset: 38, 44
+  index: -1
+texiao/tyxx_sheet_SS/tyxx_sheet_SS_00005
+  rotate: false
+  xy: 214, 12
+  size: 51, 39
+  orig: 128, 128
+  offset: 38, 44
+  index: -1
+texiao/tyxx_sheet_SS/tyxx_sheet_SS_00006
+  rotate: false
+  xy: 267, 12
+  size: 51, 39
+  orig: 128, 128
+  offset: 38, 44
+  index: -1
+texiao/tyxx_sheet_SS/tyxx_sheet_SS_00007
+  rotate: false
+  xy: 320, 12
+  size: 51, 39
+  orig: 128, 128
+  offset: 38, 44
+  index: -1
+tyxx_sheet_A
+  rotate: true
+  xy: 2, 54
+  size: 36, 39
+  orig: 42, 42
+  offset: 2, 2
+  index: -1

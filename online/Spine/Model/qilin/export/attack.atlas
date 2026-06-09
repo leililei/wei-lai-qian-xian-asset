@@ -1,0 +1,90 @@
+
+attack.png
+size: 544,528
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+0000
+  rotate: false
+  xy: 224, 314
+  size: 72, 33
+  orig: 76, 34
+  offset: 2, 1
+  index: -1
+attack/00000
+  rotate: false
+  xy: 2, 132
+  size: 220, 215
+  orig: 752, 752
+  offset: 216, 273
+  index: -1
+attack/00064
+  rotate: true
+  xy: 303, 274
+  size: 249, 179
+  orig: 752, 752
+  offset: 231, 276
+  index: -1
+attack/00066
+  rotate: false
+  xy: 224, 107
+  size: 251, 165
+  orig: 752, 752
+  offset: 384, 275
+  index: -1
+attack/00070
+  rotate: false
+  xy: 2, 349
+  size: 299, 174
+  orig: 752, 752
+  offset: 382, 270
+  index: -1
+effect/attack/chuanci/00006
+  rotate: false
+  xy: 2, 80
+  size: 202, 50
+  orig: 576, 192
+  offset: 145, 76
+  index: -1
+effect/attack/chuanci/00007
+  rotate: true
+  xy: 477, 4
+  size: 254, 55
+  orig: 576, 192
+  offset: 160, 68
+  index: -1
+effect/attack/chuanci/00008
+  rotate: false
+  xy: 206, 55
+  size: 259, 50
+  orig: 576, 192
+  offset: 161, 70
+  index: -1
+effect/attack/chuanci/00009
+  rotate: true
+  xy: 484, 260
+  size: 263, 58
+  orig: 576, 192
+  offset: 169, 64
+  index: -1
+effect/attack/chuanci/00010
+  rotate: false
+  xy: 202, 2
+  size: 247, 51
+  orig: 576, 192
+  offset: 168, 67
+  index: -1
+effect/attack/chuanci/00011
+  rotate: false
+  xy: 2, 35
+  size: 198, 43
+  orig: 576, 192
+  offset: 193, 75
+  index: -1
+effect/attack/chuanci/00012
+  rotate: false
+  xy: 2, 7
+  size: 149, 26
+  orig: 576, 192
+  offset: 224, 88
+  index: -1

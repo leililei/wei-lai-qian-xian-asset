@@ -1,0 +1,41 @@
+
+qianneng_qianghua.png
+size: 392,196
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+fx_guanban1
+  rotate: false
+  xy: 226, 2
+  size: 63, 63
+  orig: 63, 63
+  offset: 0, 0
+  index: -1
+fx_lizidian
+  rotate: false
+  xy: 291, 41
+  size: 24, 24
+  orig: 32, 32
+  offset: 4, 4
+  index: -1
+fx_xtt
+  rotate: false
+  xy: 355, 91
+  size: 35, 103
+  orig: 40, 109
+  offset: 4, 3
+  index: -1
+fx_xxxs
+  rotate: true
+  xy: 2, 5
+  size: 189, 222
+  orig: 253, 253
+  offset: 32, 16
+  index: -1
+fx_yanwu
+  rotate: false
+  xy: 226, 67
+  size: 127, 127
+  orig: 127, 127
+  offset: 0, 0
+  index: -1

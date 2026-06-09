@@ -1,0 +1,118 @@
+
+zhujue3.png
+size: 1952,260
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+HB_0
+  rotate: false
+  xy: 1020, 102
+  size: 110, 156
+  orig: 110, 156
+  offset: 0, 0
+  index: -1
+HB_1
+  rotate: false
+  xy: 1850, 189
+  size: 79, 69
+  orig: 79, 69
+  offset: 0, 0
+  index: -1
+HB_10
+  rotate: true
+  xy: 1132, 122
+  size: 136, 268
+  orig: 136, 268
+  offset: 0, 0
+  index: -1
+HB_11
+  rotate: true
+  xy: 1589, 131
+  size: 127, 259
+  orig: 127, 259
+  offset: 0, 0
+  index: -1
+HB_12
+  rotate: true
+  xy: 394, 95
+  size: 163, 307
+  orig: 163, 307
+  offset: 0, 0
+  index: -1
+HB_13
+  rotate: true
+  xy: 703, 100
+  size: 158, 315
+  orig: 174, 315
+  offset: 0, 0
+  index: -1
+HB_14
+  rotate: true
+  xy: 768, 4
+  size: 94, 102
+  orig: 113, 102
+  offset: 0, 0
+  index: -1
+HB_2
+  rotate: true
+  xy: 1402, 122
+  size: 136, 85
+  orig: 136, 85
+  offset: 0, 0
+  index: -1
+HB_3
+  rotate: true
+  xy: 1920, 162
+  size: 25, 28
+  orig: 25, 28
+  offset: 0, 0
+  index: -1
+HB_4
+  rotate: false
+  xy: 1489, 130
+  size: 98, 128
+  orig: 115, 128
+  offset: 12, 0
+  index: -1
+HB_5
+  rotate: true
+  xy: 394, 2
+  size: 91, 372
+  orig: 91, 372
+  offset: 0, 0
+  index: -1
+HB_6
+  rotate: true
+  xy: 1557, 16
+  size: 112, 376
+  orig: 112, 376
+  offset: 0, 0
+  index: -1
+HB_7
+  rotate: true
+  xy: 1174, 6
+  size: 114, 381
+  orig: 114, 381
+  offset: 0, 0
+  index: -1
+HB_7-1
+  rotate: true
+  xy: 1850, 138
+  size: 49, 68
+  orig: 49, 68
+  offset: 0, 0
+  index: -1
+HB_8
+  rotate: true
+  xy: 872, 5
+  size: 93, 300
+  orig: 93, 320
+  offset: 0, 20
+  index: -1
+HB_9
+  rotate: true
+  xy: 2, 15
+  size: 243, 390
+  orig: 254, 400
+  offset: 0, 0
+  index: -1

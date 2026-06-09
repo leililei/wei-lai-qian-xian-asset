@@ -1,0 +1,146 @@
+
+gun1_aoe.png
+size: 1516,348
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+png/gun1/zidan/00000
+  rotate: true
+  xy: 127, 81
+  size: 40, 243
+  orig: 85, 259
+  offset: 22, 13
+  index: -1
+png/gun1/zidan/00001
+  rotate: true
+  xy: 127, 40
+  size: 39, 225
+  orig: 85, 259
+  offset: 23, 30
+  index: -1
+png/gun1/zidan/00002
+  rotate: true
+  xy: 354, 42
+  size: 37, 205
+  orig: 85, 259
+  offset: 24, 50
+  index: -1
+png/gun1/zidan/00003
+  rotate: true
+  xy: 127, 2
+  size: 36, 189
+  orig: 85, 259
+  offset: 24, 65
+  index: -1
+png/gun1/zidan/00004
+  rotate: true
+  xy: 318, 4
+  size: 34, 182
+  orig: 85, 259
+  offset: 25, 72
+  index: -1
+png/gun1_aoe/0000
+  rotate: false
+  xy: 226, 156
+  size: 186, 190
+  orig: 240, 240
+  offset: 27, 12
+  index: -1
+png/gun1_aoe/0001
+  rotate: false
+  xy: 2, 123
+  size: 222, 223
+  orig: 240, 240
+  offset: 9, 5
+  index: -1
+png/gun1_aoe/0002
+  rotate: false
+  xy: 599, 158
+  size: 185, 188
+  orig: 240, 240
+  offset: 28, 32
+  index: -1
+png/gun1_aoe/0003
+  rotate: true
+  xy: 414, 154
+  size: 192, 183
+  orig: 240, 240
+  offset: 24, 38
+  index: -1
+png/gun1_aoe/0004
+  rotate: false
+  xy: 978, 168
+  size: 191, 178
+  orig: 240, 240
+  offset: 25, 39
+  index: -1
+png/gun1_aoe/0005
+  rotate: false
+  xy: 786, 166
+  size: 190, 180
+  orig: 240, 240
+  offset: 24, 39
+  index: -1
+png/gun1_aoe/0006
+  rotate: true
+  xy: 1171, 181
+  size: 165, 182
+  orig: 240, 240
+  offset: 45, 38
+  index: -1
+png/gun1_aoe/0007
+  rotate: true
+  xy: 1062, 15
+  size: 151, 172
+  orig: 240, 240
+  offset: 45, 47
+  index: -1
+png/gun1_aoe/0008
+  rotate: true
+  xy: 888, 12
+  size: 152, 172
+  orig: 240, 240
+  offset: 44, 46
+  index: -1
+png/gun1_aoe/0009
+  rotate: true
+  xy: 714, 3
+  size: 153, 172
+  orig: 240, 240
+  offset: 43, 45
+  index: -1
+png/gun1_aoe/0010
+  rotate: false
+  xy: 1236, 17
+  size: 153, 162
+  orig: 240, 240
+  offset: 43, 45
+  index: -1
+png/gun1_aoe/0011
+  rotate: false
+  xy: 1355, 186
+  size: 153, 160
+  orig: 240, 240
+  offset: 43, 46
+  index: -1
+png/gun1_aoe/0012
+  rotate: false
+  xy: 561, 8
+  size: 151, 144
+  orig: 240, 240
+  offset: 44, 61
+  index: -1
+png/gun1_aoe/0013
+  rotate: false
+  xy: 1391, 59
+  size: 121, 125
+  orig: 240, 240
+  offset: 73, 80
+  index: -1
+png/gun1_aoe/0014
+  rotate: true
+  xy: 2, 24
+  size: 97, 123
+  orig: 240, 240
+  offset: 95, 80
+  index: -1

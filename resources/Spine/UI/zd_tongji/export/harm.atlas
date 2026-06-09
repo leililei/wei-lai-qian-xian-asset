@@ -1,0 +1,167 @@
+
+harm.png
+size: 1760,268
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+di/harm
+  rotate: false
+  xy: 291, 199
+  size: 395, 64
+  orig: 436, 66
+  offset: 19, 2
+  index: -1
+harm_1/00000
+  rotate: false
+  xy: 1403, 202
+  size: 355, 61
+  orig: 500, 100
+  offset: 55, 23
+  index: -1
+harm_1/00001
+  rotate: false
+  xy: 688, 201
+  size: 355, 62
+  orig: 500, 100
+  offset: 55, 23
+  index: -1
+harm_1/00002
+  rotate: false
+  xy: 649, 135
+  size: 356, 62
+  orig: 500, 100
+  offset: 54, 23
+  index: -1
+harm_1/00003
+  rotate: false
+  xy: 305, 5
+  size: 357, 62
+  orig: 500, 100
+  offset: 53, 23
+  index: -1
+harm_1/00004
+  rotate: false
+  xy: 291, 69
+  size: 355, 63
+  orig: 500, 100
+  offset: 54, 23
+  index: -1
+harm_1/00005
+  rotate: false
+  xy: 291, 134
+  size: 356, 63
+  orig: 500, 100
+  offset: 54, 23
+  index: -1
+harm_1/00006
+  rotate: false
+  xy: 648, 70
+  size: 357, 62
+  orig: 500, 100
+  offset: 53, 23
+  index: -1
+harm_1/00007
+  rotate: false
+  xy: 1007, 138
+  size: 356, 61
+  orig: 500, 100
+  offset: 54, 23
+  index: -1
+harm_1/00008
+  rotate: false
+  xy: 1381, 15
+  size: 356, 60
+  orig: 500, 100
+  offset: 54, 23
+  index: -1
+harm_1/00009
+  rotate: false
+  xy: 1381, 140
+  size: 357, 60
+  orig: 500, 100
+  offset: 53, 23
+  index: -1
+harm_1/00010
+  rotate: false
+  xy: 664, 7
+  size: 357, 61
+  orig: 500, 100
+  offset: 53, 23
+  index: -1
+harm_1/00011
+  rotate: false
+  xy: 1045, 202
+  size: 356, 61
+  orig: 500, 100
+  offset: 54, 23
+  index: -1
+harm_1/00012
+  rotate: false
+  xy: 1007, 75
+  size: 356, 61
+  orig: 500, 100
+  offset: 54, 23
+  index: -1
+harm_1/00013
+  rotate: false
+  xy: 1023, 12
+  size: 356, 61
+  orig: 500, 100
+  offset: 54, 23
+  index: -1
+harm_1/00014
+  rotate: false
+  xy: 1365, 77
+  size: 355, 61
+  orig: 500, 100
+  offset: 55, 23
+  index: -1
+harm_2/00001
+  rotate: true
+  xy: 224, 79
+  size: 184, 65
+  orig: 292, 136
+  offset: 25, 35
+  index: -1
+harm_2/00002
+  rotate: true
+  xy: 2, 11
+  size: 252, 91
+  orig: 292, 136
+  offset: 30, 29
+  index: -1
+harm_2/00003
+  rotate: true
+  xy: 95, 44
+  size: 219, 72
+  orig: 292, 136
+  offset: 59, 30
+  index: -1
+harm_2/00004
+  rotate: true
+  xy: 169, 48
+  size: 215, 53
+  orig: 292, 136
+  offset: 68, 45
+  index: -1
+harm_2/00005
+  rotate: false
+  xy: 2, 2
+  size: 180, 7
+  orig: 292, 136
+  offset: 99, 54
+  index: -1
+harm_2/00006
+  rotate: false
+  xy: 95, 38
+  size: 102, 4
+  orig: 292, 136
+  offset: 136, 55
+  index: -1
+zi/harm
+  rotate: false
+  xy: 199, 6
+  size: 104, 40
+  orig: 104, 40
+  offset: 0, 0
+  index: -1

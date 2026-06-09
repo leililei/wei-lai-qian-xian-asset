@@ -1,0 +1,83 @@
+
+fight.png
+size: 676,300
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+fight/00002
+  rotate: false
+  xy: 431, 15
+  size: 167, 141
+  orig: 300, 300
+  offset: 63, 94
+  index: -1
+fight/00003
+  rotate: false
+  xy: 2, 96
+  size: 219, 200
+  orig: 300, 300
+  offset: 28, 57
+  index: -1
+fight/00004
+  rotate: false
+  xy: 223, 116
+  size: 206, 180
+  orig: 300, 300
+  offset: 35, 66
+  index: -1
+fight/00005
+  rotate: false
+  xy: 431, 158
+  size: 172, 138
+  orig: 300, 300
+  offset: 54, 87
+  index: -1
+fight/00006
+  rotate: true
+  xy: 225, 11
+  size: 103, 108
+  orig: 300, 300
+  offset: 101, 96
+  index: -1
+fight/00007
+  rotate: true
+  xy: 2, 2
+  size: 92, 109
+  orig: 300, 300
+  offset: 105, 94
+  index: -1
+fight/00008
+  rotate: true
+  xy: 113, 14
+  size: 80, 110
+  orig: 300, 300
+  offset: 106, 93
+  index: -1
+fight/00009
+  rotate: false
+  xy: 335, 13
+  size: 80, 101
+  orig: 300, 300
+  offset: 105, 98
+  index: -1
+fight/00010
+  rotate: true
+  xy: 600, 80
+  size: 76, 73
+  orig: 300, 300
+  offset: 107, 119
+  index: -1
+fight/00011
+  rotate: false
+  xy: 600, 16
+  size: 68, 62
+  orig: 300, 300
+  offset: 112, 123
+  index: -1
+kuwu/ZB_2221
+  rotate: false
+  xy: 605, 184
+  size: 46, 112
+  orig: 46, 112
+  offset: 0, 0
+  index: -1

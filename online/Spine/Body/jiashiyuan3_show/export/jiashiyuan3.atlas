@@ -1,0 +1,153 @@
+
+jiashiyuan3.png
+size: 1232,276
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+000
+  rotate: false
+  xy: 447, 7
+  size: 69, 59
+  orig: 73, 59
+  offset: 0, 0
+  index: -1
+001
+  rotate: false
+  xy: 629, 4
+  size: 76, 86
+  orig: 76, 86
+  offset: 0, 0
+  index: -1
+0010
+  rotate: true
+  xy: 701, 109
+  size: 164, 300
+  orig: 164, 300
+  offset: 0, 0
+  index: -1
+0011
+  rotate: false
+  xy: 277, 48
+  size: 73, 225
+  orig: 73, 225
+  offset: 0, 0
+  index: -1
+0012
+  rotate: false
+  xy: 88, 34
+  size: 106, 239
+  orig: 106, 239
+  offset: 0, 0
+  index: -1
+0013
+  rotate: true
+  xy: 518, 4
+  size: 72, 109
+  orig: 72, 109
+  offset: 0, 0
+  index: -1
+0014
+  rotate: false
+  xy: 707, 2
+  size: 121, 105
+  orig: 123, 107
+  offset: 1, 1
+  index: -1
+0015
+  rotate: false
+  xy: 564, 92
+  size: 135, 181
+  orig: 135, 181
+  offset: 0, 0
+  index: -1
+0016
+  rotate: false
+  xy: 1003, 114
+  size: 140, 159
+  orig: 140, 159
+  offset: 0, 0
+  index: -1
+0017
+  rotate: true
+  xy: 453, 78
+  size: 195, 109
+  orig: 195, 109
+  offset: 0, 0
+  index: -1
+0018
+  rotate: false
+  xy: 830, 6
+  size: 153, 101
+  orig: 153, 101
+  offset: 0, 0
+  index: -1
+002
+  rotate: true
+  xy: 260, 11
+  size: 35, 78
+  orig: 35, 78
+  offset: 0, 0
+  index: -1
+003
+  rotate: true
+  xy: 985, 7
+  size: 100, 107
+  orig: 104, 114
+  offset: 1, 6
+  index: -1
+004
+  rotate: true
+  xy: 352, 2
+  size: 64, 93
+  orig: 67, 93
+  offset: 0, 0
+  index: -1
+005
+  rotate: false
+  xy: 196, 4
+  size: 62, 42
+  orig: 62, 45
+  offset: 0, 3
+  index: -1
+006
+  rotate: true
+  xy: 1094, 4
+  size: 108, 76
+  orig: 108, 76
+  offset: 0, 0
+  index: -1
+007
+  rotate: false
+  xy: 1145, 123
+  size: 82, 150
+  orig: 85, 152
+  offset: 2, 1
+  index: -1
+008
+  rotate: false
+  xy: 196, 48
+  size: 79, 225
+  orig: 79, 225
+  offset: 0, 0
+  index: -1
+009
+  rotate: false
+  xy: 2, 24
+  size: 84, 249
+  orig: 84, 249
+  offset: 0, 0
+  index: -1
+19
+  rotate: false
+  xy: 88, 5
+  size: 48, 27
+  orig: 50, 27
+  offset: 0, 0
+  index: -1
+jiashiyuan3_Shadow
+  rotate: true
+  xy: 352, 68
+  size: 205, 99
+  orig: 205, 99
+  offset: 0, 0
+  index: -1

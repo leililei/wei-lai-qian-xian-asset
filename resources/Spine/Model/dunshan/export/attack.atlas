@@ -1,0 +1,153 @@
+
+attack.png
+size: 1680,344
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+0000
+  rotate: true
+  xy: 139, 52
+  size: 72, 33
+  orig: 76, 34
+  offset: 2, 1
+  index: -1
+attack/010063
+  rotate: false
+  xy: 1464, 172
+  size: 145, 170
+  orig: 856, 856
+  offset: 356, 257
+  index: -1
+attack/010066
+  rotate: true
+  xy: 705, 2
+  size: 150, 167
+  orig: 856, 856
+  offset: 358, 257
+  index: -1
+attack/010072
+  rotate: false
+  xy: 141, 131
+  size: 193, 211
+  orig: 856, 856
+  offset: 355, 269
+  index: -1
+attack/010075
+  rotate: false
+  xy: 614, 154
+  size: 145, 188
+  orig: 856, 856
+  offset: 354, 272
+  index: -1
+attack/010078
+  rotate: false
+  xy: 1039, 164
+  size: 134, 178
+  orig: 856, 856
+  offset: 361, 271
+  index: -1
+attack/010081
+  rotate: false
+  xy: 901, 163
+  size: 136, 179
+  orig: 856, 856
+  offset: 363, 271
+  index: -1
+attack/010084
+  rotate: false
+  xy: 761, 161
+  size: 138, 181
+  orig: 856, 856
+  offset: 361, 271
+  index: -1
+attack/010087
+  rotate: true
+  xy: 1004, 16
+  size: 145, 174
+  orig: 856, 856
+  offset: 354, 268
+  index: -1
+attack/010090
+  rotate: false
+  xy: 1320, 170
+  size: 142, 172
+  orig: 856, 856
+  offset: 348, 268
+  index: -1
+attack/010093
+  rotate: false
+  xy: 1175, 170
+  size: 143, 172
+  orig: 856, 856
+  offset: 344, 268
+  index: -1
+attack/010102
+  rotate: true
+  xy: 1180, 2
+  size: 166, 161
+  orig: 856, 856
+  offset: 361, 271
+  index: -1
+attack/010105
+  rotate: true
+  xy: 1514, 2
+  size: 168, 162
+  orig: 856, 856
+  offset: 360, 270
+  index: -1
+attack/010108
+  rotate: false
+  xy: 1343, 3
+  size: 169, 165
+  orig: 856, 856
+  offset: 361, 270
+  index: -1
+effect/skill2/shoujiadd/00000
+  rotate: false
+  xy: 2, 32
+  size: 135, 92
+  orig: 280, 200
+  offset: 31, 55
+  index: -1
+effect/skill2/shoujiadd/00001
+  rotate: true
+  xy: 478, 139
+  size: 203, 134
+  orig: 280, 200
+  offset: 34, 28
+  index: -1
+effect/skill2/shoujiadd/00002
+  rotate: true
+  xy: 2, 126
+  size: 216, 137
+  orig: 280, 200
+  offset: 51, 28
+  index: -1
+effect/skill2/shoujiadd/00003
+  rotate: true
+  xy: 336, 135
+  size: 207, 140
+  orig: 280, 200
+  offset: 54, 27
+  index: -1
+effect/skill2/shoujiadd/00004
+  rotate: false
+  xy: 517, 2
+  size: 186, 135
+  orig: 280, 200
+  offset: 60, 32
+  index: -1
+effect/skill2/shoujiadd/00005
+  rotate: false
+  xy: 336, 2
+  size: 179, 131
+  orig: 280, 200
+  offset: 63, 37
+  index: -1
+effect/skill2/shoujiadd/00006
+  rotate: true
+  xy: 874, 11
+  size: 148, 128
+  orig: 280, 200
+  offset: 66, 38
+  index: -1

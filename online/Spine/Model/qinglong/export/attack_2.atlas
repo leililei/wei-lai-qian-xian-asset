@@ -1,0 +1,69 @@
+
+attack_2.png
+size: 100,272
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+fx_guanban1
+  rotate: false
+  xy: 55, 7
+  size: 21, 21
+  orig: 26, 26
+  offset: 3, 2
+  index: -1
+fx_guangci1
+  rotate: true
+  xy: 2, 172
+  size: 98, 55
+  orig: 98, 55
+  offset: 0, 0
+  index: -1
+fx_guangci2
+  rotate: true
+  xy: 2, 87
+  size: 83, 55
+  orig: 83, 55
+  offset: 0, 0
+  index: -1
+fx_guangci3
+  rotate: false
+  xy: 2, 30
+  size: 67, 55
+  orig: 67, 55
+  offset: 0, 0
+  index: -1
+fx_hitline
+  rotate: false
+  xy: 2, 2
+  size: 51, 26
+  orig: 51, 26
+  offset: 0, 0
+  index: -1
+fx_lizijianse_a1
+  rotate: true
+  xy: 59, 116
+  size: 51, 34
+  orig: 51, 38
+  offset: 0, 1
+  index: -1
+fx_shuimo_a2
+  rotate: false
+  xy: 59, 223
+  size: 37, 47
+  orig: 44, 48
+  offset: 4, 0
+  index: -1
+fx_shuimodm
+  rotate: true
+  xy: 59, 169
+  size: 52, 36
+  orig: 55, 39
+  offset: 1, 0
+  index: -1
+fx_xianguang
+  rotate: true
+  xy: 71, 63
+  size: 51, 23
+  orig: 51, 32
+  offset: 0, 5
+  index: -1

@@ -1,0 +1,83 @@
+
+chuxian02.png
+size: 480,536
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+ef_gongji/cixian_00
+  rotate: false
+  xy: 359, 353
+  size: 105, 178
+  orig: 250, 250
+  offset: 76, 0
+  index: -1
+ef_gongji/cixian_01
+  rotate: true
+  xy: 178, 230
+  size: 135, 179
+  orig: 250, 250
+  offset: 55, 4
+  index: -1
+ef_gongji/cixian_02
+  rotate: true
+  xy: 2, 9
+  size: 162, 179
+  orig: 250, 250
+  offset: 37, 9
+  index: -1
+ef_gongji/cixian_03
+  rotate: false
+  xy: 2, 354
+  size: 174, 177
+  orig: 250, 250
+  offset: 35, 17
+  index: -1
+ef_gongji/cixian_04
+  rotate: false
+  xy: 183, 47
+  size: 160, 181
+  orig: 250, 250
+  offset: 55, 19
+  index: -1
+ef_gongji/cixian_05
+  rotate: true
+  xy: 178, 367
+  size: 164, 179
+  orig: 250, 250
+  offset: 55, 23
+  index: -1
+ef_gongji/cixian_06
+  rotate: false
+  xy: 2, 173
+  size: 165, 179
+  orig: 250, 250
+  offset: 55, 25
+  index: -1
+ef_gongji/cixian_07
+  rotate: false
+  xy: 345, 50
+  size: 131, 178
+  orig: 250, 250
+  offset: 89, 26
+  index: -1
+ef_gongji/cixian_08
+  rotate: false
+  xy: 359, 266
+  size: 20, 85
+  orig: 250, 250
+  offset: 111, 109
+  index: -1
+ef_gongji/guangyun
+  rotate: false
+  xy: 381, 300
+  size: 51, 51
+  orig: 64, 64
+  offset: 7, 6
+  index: -1
+ef_gongji/zhix1
+  rotate: true
+  xy: 183, 2
+  size: 43, 248
+  orig: 75, 256
+  offset: 18, 5
+  index: -1

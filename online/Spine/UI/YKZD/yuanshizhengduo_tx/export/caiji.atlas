@@ -1,0 +1,90 @@
+
+caiji.png
+size: 164,452
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+caiji/00000
+  rotate: true
+  xy: 81, 2
+  size: 64, 74
+  orig: 108, 122
+  offset: 23, 20
+  index: -1
+caiji/00001
+  rotate: true
+  xy: 2, 13
+  size: 64, 77
+  orig: 108, 122
+  offset: 23, 18
+  index: -1
+caiji/00002
+  rotate: true
+  xy: 2, 79
+  size: 62, 84
+  orig: 108, 122
+  offset: 24, 12
+  index: -1
+caiji/00003
+  rotate: true
+  xy: 2, 143
+  size: 60, 88
+  orig: 108, 122
+  offset: 25, 9
+  index: -1
+caiji/00004
+  rotate: true
+  xy: 2, 268
+  size: 60, 90
+  orig: 108, 122
+  offset: 23, 8
+  index: -1
+caiji/00005
+  rotate: true
+  xy: 2, 389
+  size: 60, 96
+  orig: 108, 122
+  offset: 21, 6
+  index: -1
+caiji/00006
+  rotate: true
+  xy: 2, 330
+  size: 57, 96
+  orig: 108, 122
+  offset: 18, 7
+  index: -1
+caiji/00007
+  rotate: false
+  xy: 100, 260
+  size: 56, 97
+  orig: 108, 122
+  offset: 18, 8
+  index: -1
+caiji/00008
+  rotate: false
+  xy: 92, 163
+  size: 56, 95
+  orig: 108, 122
+  offset: 20, 9
+  index: -1
+caiji/00009
+  rotate: false
+  xy: 92, 68
+  size: 56, 93
+  orig: 108, 122
+  offset: 20, 11
+  index: -1
+caiji/00010
+  rotate: false
+  xy: 100, 359
+  size: 61, 90
+  orig: 108, 122
+  offset: 22, 12
+  index: -1
+caiji/00011
+  rotate: true
+  xy: 2, 205
+  size: 61, 88
+  orig: 108, 122
+  offset: 24, 15
+  index: -1

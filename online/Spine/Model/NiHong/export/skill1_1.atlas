@@ -1,0 +1,69 @@
+
+skill1_1.png
+size: 380,540
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+TX/guangyun
+  rotate: true
+  xy: 2, 235
+  size: 303, 302
+  orig: 303, 302
+  offset: 0, 0
+  index: -1
+TX/liuguang
+  rotate: false
+  xy: 106, 150
+  size: 200, 83
+  orig: 200, 83
+  offset: 0, 0
+  index: -1
+TX/suduxian
+  rotate: false
+  xy: 2, 141
+  size: 102, 92
+  orig: 102, 92
+  offset: 0, 0
+  index: -1
+TX/xuanfeng11_1
+  rotate: true
+  xy: 306, 388
+  size: 150, 72
+  orig: 150, 72
+  offset: 0, 0
+  index: -1
+TX/xuanfeng11_2
+  rotate: true
+  xy: 306, 236
+  size: 150, 72
+  orig: 150, 72
+  offset: 0, 0
+  index: -1
+TX/xuanfeng11_3
+  rotate: false
+  xy: 106, 76
+  size: 150, 72
+  orig: 150, 72
+  offset: 0, 0
+  index: -1
+TX/xuanfeng11_4
+  rotate: false
+  xy: 2, 2
+  size: 150, 72
+  orig: 150, 72
+  offset: 0, 0
+  index: -1
+TX/xuanfeng11_5
+  rotate: false
+  xy: 154, 2
+  size: 150, 72
+  orig: 150, 72
+  offset: 0, 0
+  index: -1
+TX/zbt_d1
+  rotate: false
+  xy: 308, 51
+  size: 68, 183
+  orig: 68, 183
+  offset: 0, 0
+  index: -1

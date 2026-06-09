@@ -1,0 +1,27 @@
+
+zhanche12_show.png
+size: 752,568
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+che
+  rotate: false
+  xy: 2, 233
+  size: 577, 333
+  orig: 579, 335
+  offset: 1, 1
+  index: -1
+cl
+  rotate: false
+  xy: 2, 2
+  size: 543, 229
+  orig: 543, 229
+  offset: 0, 0
+  index: -1
+yy
+  rotate: true
+  xy: 581, 51
+  size: 515, 167
+  orig: 539, 186
+  offset: 14, 7
+  index: -1

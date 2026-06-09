@@ -1,0 +1,76 @@
+
+tz_tx.png
+size: 1665,101
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+texiao_00
+  rotate: false
+  xy: 1171, 2
+  size: 163, 97
+  orig: 720, 512
+  offset: 203, 207
+  index: -1
+texiao_01
+  rotate: false
+  xy: 839, 2
+  size: 164, 97
+  orig: 720, 512
+  offset: 203, 207
+  index: -1
+texiao_02
+  rotate: false
+  xy: 338, 2
+  size: 165, 97
+  orig: 720, 512
+  offset: 203, 207
+  index: -1
+texiao_03
+  rotate: false
+  xy: 2, 2
+  size: 166, 97
+  orig: 720, 512
+  offset: 203, 207
+  index: -1
+texiao_04
+  rotate: false
+  xy: 505, 2
+  size: 165, 97
+  orig: 720, 512
+  offset: 203, 207
+  index: -1
+texiao_05
+  rotate: false
+  xy: 170, 2
+  size: 166, 97
+  orig: 720, 512
+  offset: 203, 207
+  index: -1
+texiao_06
+  rotate: false
+  xy: 672, 2
+  size: 165, 97
+  orig: 720, 512
+  offset: 203, 207
+  index: -1
+texiao_07
+  rotate: false
+  xy: 1005, 2
+  size: 164, 97
+  orig: 720, 512
+  offset: 203, 207
+  index: -1
+texiao_08
+  rotate: false
+  xy: 1336, 2
+  size: 163, 97
+  orig: 720, 512
+  offset: 203, 207
+  index: -1
+texiao_09
+  rotate: false
+  xy: 1501, 2
+  size: 162, 97
+  orig: 720, 512
+  offset: 203, 207
+  index: -1

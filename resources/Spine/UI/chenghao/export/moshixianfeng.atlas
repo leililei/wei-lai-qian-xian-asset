@@ -1,0 +1,76 @@
+
+moshixianfeng.png
+size: 1088,220
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+moshixianfeng/moshixianfeng_00000
+  rotate: false
+  xy: 2, 111
+  size: 215, 106
+  orig: 275, 245
+  offset: 29, 88
+  index: -1
+moshixianfeng/moshixianfeng_00001
+  rotate: false
+  xy: 219, 111
+  size: 215, 106
+  orig: 275, 245
+  offset: 30, 88
+  index: -1
+moshixianfeng/moshixianfeng_00002
+  rotate: false
+  xy: 436, 111
+  size: 215, 106
+  orig: 275, 245
+  offset: 29, 88
+  index: -1
+moshixianfeng/moshixianfeng_00003
+  rotate: false
+  xy: 653, 111
+  size: 214, 106
+  orig: 275, 245
+  offset: 29, 88
+  index: -1
+moshixianfeng/moshixianfeng_00004
+  rotate: false
+  xy: 2, 2
+  size: 213, 107
+  orig: 275, 245
+  offset: 30, 88
+  index: -1
+moshixianfeng/moshixianfeng_00005
+  rotate: false
+  xy: 217, 2
+  size: 213, 107
+  orig: 275, 245
+  offset: 30, 88
+  index: -1
+moshixianfeng/moshixianfeng_00006
+  rotate: false
+  xy: 869, 111
+  size: 213, 106
+  orig: 275, 245
+  offset: 30, 88
+  index: -1
+moshixianfeng/moshixianfeng_00007
+  rotate: false
+  xy: 432, 2
+  size: 214, 107
+  orig: 275, 245
+  offset: 30, 87
+  index: -1
+moshixianfeng/moshixianfeng_00008
+  rotate: false
+  xy: 648, 2
+  size: 218, 107
+  orig: 275, 245
+  offset: 27, 87
+  index: -1
+moshixianfeng/moshixianfeng_00009
+  rotate: false
+  xy: 868, 2
+  size: 215, 107
+  orig: 275, 245
+  offset: 30, 87
+  index: -1

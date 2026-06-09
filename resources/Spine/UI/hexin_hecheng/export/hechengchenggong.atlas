@@ -1,0 +1,55 @@
+
+hechengchenggong.png
+size: 496,200
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+174855ulk3f3hc3ws3fihr
+  rotate: false
+  xy: 467, 17
+  size: 21, 62
+  orig: 32, 64
+  offset: 6, 0
+  index: -1
+images/ID
+  rotate: false
+  xy: 432, 7
+  size: 31, 37
+  orig: 40, 40
+  offset: 5, 0
+  index: -1
+images/d_04
+  rotate: false
+  xy: 432, 46
+  size: 33, 33
+  orig: 256, 256
+  offset: 112, 111
+  index: -1
+images/fankuang_00000
+  rotate: false
+  xy: 382, 31
+  size: 48, 48
+  orig: 128, 128
+  offset: 40, 40
+  index: -1
+images/glow_6
+  rotate: false
+  xy: 382, 81
+  size: 111, 115
+  orig: 128, 128
+  offset: 9, 7
+  index: -1
+images/sanguang_01
+  rotate: false
+  xy: 199, 16
+  size: 181, 180
+  orig: 256, 256
+  offset: 37, 37
+  index: -1
+images/sanguang_03
+  rotate: false
+  xy: 2, 2
+  size: 195, 194
+  orig: 256, 256
+  offset: 31, 31
+  index: -1

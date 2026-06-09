@@ -1,0 +1,27 @@
+
+skill1_2.png
+size: 488,320
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+SK2/lizi104_1
+  rotate: false
+  xy: 326, 106
+  size: 43, 42
+  orig: 43, 42
+  offset: 0, 0
+  index: -1
+SK2/yun2
+  rotate: true
+  xy: 326, 150
+  size: 168, 160
+  orig: 168, 160
+  offset: 0, 0
+  index: -1
+TX/guangyun
+  rotate: true
+  xy: 2, 2
+  size: 316, 322
+  orig: 336, 336
+  offset: 7, 7
+  index: -1

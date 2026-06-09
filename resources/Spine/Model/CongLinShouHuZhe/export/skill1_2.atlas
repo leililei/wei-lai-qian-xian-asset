@@ -1,0 +1,76 @@
+
+skill1_2.png
+size: 1932,968
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+effect/skill/fty_skill_hit/fty_skill_hit_01
+  rotate: true
+  xy: 2, 484
+  size: 480, 360
+  orig: 480, 360
+  offset: 0, 0
+  index: -1
+effect/skill/fty_skill_hit/fty_skill_hit_04
+  rotate: true
+  xy: 2, 2
+  size: 480, 360
+  orig: 480, 360
+  offset: 0, 0
+  index: -1
+effect/skill/fty_skill_hit/fty_skill_hit_08
+  rotate: true
+  xy: 364, 484
+  size: 480, 360
+  orig: 480, 360
+  offset: 0, 0
+  index: -1
+effect/skill/fty_skill_hit/fty_skill_hit_12
+  rotate: true
+  xy: 364, 2
+  size: 480, 360
+  orig: 480, 360
+  offset: 0, 0
+  index: -1
+effect/skill/fty_skill_hit/fty_skill_hit_16
+  rotate: true
+  xy: 726, 484
+  size: 480, 360
+  orig: 480, 360
+  offset: 0, 0
+  index: -1
+effect/skill/fty_skill_hit/fty_skill_hit_20
+  rotate: true
+  xy: 726, 2
+  size: 480, 360
+  orig: 480, 360
+  offset: 0, 0
+  index: -1
+effect/skill/fty_skill_hit/fty_skill_hit_24
+  rotate: false
+  xy: 1088, 604
+  size: 480, 360
+  orig: 480, 360
+  offset: 0, 0
+  index: -1
+effect/skill/fty_skill_hit/fty_skill_hit_28
+  rotate: true
+  xy: 1570, 484
+  size: 480, 360
+  orig: 480, 360
+  offset: 0, 0
+  index: -1
+effect/skill/fty_skill_hit/fty_skill_hit_32
+  rotate: false
+  xy: 1088, 242
+  size: 480, 360
+  orig: 480, 360
+  offset: 0, 0
+  index: -1
+effect/skill/fty_skill_hit/fty_skill_hit_36
+  rotate: true
+  xy: 1570, 2
+  size: 480, 360
+  orig: 480, 360
+  offset: 0, 0
+  index: -1

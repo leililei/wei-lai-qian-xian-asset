@@ -1,0 +1,90 @@
+
+teshukuang.png
+size: 1532,96
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+image/00000
+  rotate: true
+  xy: 132, 4
+  size: 88, 128
+  orig: 200, 200
+  offset: 56, 37
+  index: -1
+image/00001
+  rotate: true
+  xy: 392, 2
+  size: 90, 128
+  orig: 200, 200
+  offset: 55, 37
+  index: -1
+image/00002
+  rotate: true
+  xy: 522, 2
+  size: 90, 126
+  orig: 200, 200
+  offset: 55, 38
+  index: -1
+image/00003
+  rotate: true
+  xy: 650, 2
+  size: 90, 126
+  orig: 200, 200
+  offset: 55, 38
+  index: -1
+image/00004
+  rotate: true
+  xy: 778, 2
+  size: 90, 116
+  orig: 200, 200
+  offset: 55, 43
+  index: -1
+image/00005
+  rotate: true
+  xy: 896, 2
+  size: 90, 120
+  orig: 200, 200
+  offset: 55, 41
+  index: -1
+image/00006
+  rotate: true
+  xy: 1018, 2
+  size: 90, 124
+  orig: 200, 200
+  offset: 55, 39
+  index: -1
+image/00007
+  rotate: true
+  xy: 1144, 2
+  size: 90, 126
+  orig: 200, 200
+  offset: 55, 38
+  index: -1
+image/00008
+  rotate: true
+  xy: 1272, 2
+  size: 90, 128
+  orig: 200, 200
+  offset: 55, 37
+  index: -1
+image/00009
+  rotate: true
+  xy: 1402, 2
+  size: 90, 128
+  orig: 200, 200
+  offset: 55, 37
+  index: -1
+image/00010
+  rotate: true
+  xy: 262, 4
+  size: 88, 128
+  orig: 200, 200
+  offset: 56, 37
+  index: -1
+image/00011
+  rotate: true
+  xy: 2, 4
+  size: 88, 128
+  orig: 200, 200
+  offset: 56, 37
+  index: -1

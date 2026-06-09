@@ -1,0 +1,83 @@
+
+skill2_3.png
+size: 644,340
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+TX/guangyun
+  rotate: false
+  xy: 2, 2
+  size: 336, 336
+  orig: 336, 336
+  offset: 0, 0
+  index: -1
+TX/shichuan
+  rotate: true
+  xy: 510, 202
+  size: 136, 90
+  orig: 136, 90
+  offset: 0, 0
+  index: -1
+TX/shouji
+  rotate: true
+  xy: 340, 2
+  size: 336, 168
+  orig: 336, 168
+  offset: 0, 0
+  index: -1
+TX/wargolem_cannon_impact_a_sheet_blue_bright2_001
+  rotate: false
+  xy: 598, 134
+  size: 39, 66
+  orig: 39, 66
+  offset: 0, 0
+  index: -1
+TX/wargolem_cannon_impact_a_sheet_blue_bright2_002
+  rotate: true
+  xy: 510, 69
+  size: 43, 70
+  orig: 43, 70
+  offset: 0, 0
+  index: -1
+TX/wargolem_cannon_impact_a_sheet_blue_bright2_003
+  rotate: false
+  xy: 582, 47
+  size: 43, 65
+  orig: 43, 65
+  offset: 0, 0
+  index: -1
+TX/wargolem_cannon_impact_a_sheet_blue_bright2_004
+  rotate: true
+  xy: 510, 25
+  size: 42, 58
+  orig: 42, 58
+  offset: 0, 0
+  index: -1
+TX/wargolem_cannon_impact_a_sheet_blue_bright2_005
+  rotate: true
+  xy: 570, 3
+  size: 42, 50
+  orig: 42, 50
+  offset: 0, 0
+  index: -1
+TX/wargolem_cannon_impact_a_sheet_blue_bright2_006
+  rotate: true
+  xy: 602, 295
+  size: 43, 39
+  orig: 43, 39
+  offset: 0, 0
+  index: -1
+TX/wargolem_cannon_impact_a_sheet_blue_bright2_007
+  rotate: true
+  xy: 602, 252
+  size: 41, 33
+  orig: 41, 33
+  offset: 0, 0
+  index: -1
+TX/xiaoshitou
+  rotate: false
+  xy: 510, 114
+  size: 86, 86
+  orig: 86, 86
+  offset: 0, 0
+  index: -1

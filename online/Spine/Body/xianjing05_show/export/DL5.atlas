@@ -1,0 +1,83 @@
+
+DL5.png
+size: 976,348
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+DL5
+  rotate: false
+  xy: 0, 139
+  size: 406, 209
+  orig: 720, 720
+  offset: 158, 83
+  index: -1
+images/00000
+  rotate: false
+  xy: 0, 0
+  size: 270, 137
+  orig: 720, 720
+  offset: 256, 141
+  index: -1
+images/00001
+  rotate: true
+  xy: 719, 12
+  size: 177, 120
+  orig: 720, 720
+  offset: 310, 195
+  index: -1
+images/1/00000
+  rotate: true
+  xy: 272, 5
+  size: 132, 162
+  orig: 720, 720
+  offset: 309, 241
+  index: -1
+images/1/00001
+  rotate: false
+  xy: 841, 37
+  size: 134, 153
+  orig: 720, 720
+  offset: 306, 241
+  index: -1
+images/1/00002
+  rotate: false
+  xy: 829, 192
+  size: 135, 156
+  orig: 720, 720
+  offset: 304, 241
+  index: -1
+images/1/00003
+  rotate: false
+  xy: 691, 191
+  size: 136, 157
+  orig: 720, 720
+  offset: 305, 241
+  index: -1
+images/1/00004
+  rotate: false
+  xy: 551, 186
+  size: 138, 162
+  orig: 720, 720
+  offset: 305, 241
+  index: -1
+images/1/00005
+  rotate: false
+  xy: 578, 26
+  size: 139, 158
+  orig: 720, 720
+  offset: 305, 241
+  index: -1
+images/1/00006
+  rotate: false
+  xy: 436, 0
+  size: 140, 169
+  orig: 720, 720
+  offset: 305, 241
+  index: -1
+images/1/00007
+  rotate: false
+  xy: 408, 171
+  size: 141, 177
+  orig: 720, 720
+  offset: 305, 241
+  index: -1

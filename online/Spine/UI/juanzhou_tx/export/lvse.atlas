@@ -1,0 +1,90 @@
+
+lvse.png
+size: 932,348
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+lvse/00000
+  rotate: false
+  xy: 453, 9
+  size: 144, 159
+  orig: 300, 300
+  offset: 68, 70
+  index: -1
+lvse/00001
+  rotate: false
+  xy: 2, 2
+  size: 149, 163
+  orig: 300, 300
+  offset: 68, 70
+  index: -1
+lvse/00002
+  rotate: false
+  xy: 599, 2
+  size: 152, 167
+  orig: 300, 300
+  offset: 68, 69
+  index: -1
+lvse/00003
+  rotate: false
+  xy: 753, 4
+  size: 151, 169
+  orig: 300, 300
+  offset: 71, 69
+  index: -1
+lvse/00004
+  rotate: false
+  xy: 784, 177
+  size: 145, 169
+  orig: 300, 300
+  offset: 77, 69
+  index: -1
+lvse/00005
+  rotate: false
+  xy: 321, 170
+  size: 149, 176
+  orig: 300, 300
+  offset: 78, 64
+  index: -1
+lvse/00006
+  rotate: false
+  xy: 2, 167
+  size: 157, 179
+  orig: 300, 300
+  offset: 76, 61
+  index: -1
+lvse/00007
+  rotate: false
+  xy: 161, 170
+  size: 158, 176
+  orig: 300, 300
+  offset: 78, 64
+  index: -1
+lvse/00008
+  rotate: false
+  xy: 472, 171
+  size: 154, 175
+  orig: 300, 300
+  offset: 79, 64
+  index: -1
+lvse/00009
+  rotate: false
+  xy: 628, 175
+  size: 154, 171
+  orig: 300, 300
+  offset: 75, 64
+  index: -1
+lvse/00010
+  rotate: false
+  xy: 299, 4
+  size: 152, 164
+  orig: 300, 300
+  offset: 71, 66
+  index: -1
+lvse/00011
+  rotate: false
+  xy: 153, 6
+  size: 144, 159
+  orig: 300, 300
+  offset: 70, 70
+  index: -1

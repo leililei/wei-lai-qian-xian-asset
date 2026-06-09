@@ -1,0 +1,83 @@
+
+gjsy.png
+size: 888,188
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+jianti/00000
+  rotate: false
+  xy: 825, 18
+  size: 60, 83
+  orig: 370, 114
+  offset: 16, 14
+  index: -1
+jianti/00001
+  rotate: false
+  xy: 591, 3
+  size: 107, 89
+  orig: 370, 114
+  offset: 16, 13
+  index: -1
+jianti/00002
+  rotate: false
+  xy: 667, 95
+  size: 146, 89
+  orig: 370, 114
+  offset: 16, 13
+  index: -1
+jianti/00003
+  rotate: false
+  xy: 469, 94
+  size: 196, 90
+  orig: 370, 114
+  offset: 17, 12
+  index: -1
+jianti/00004
+  rotate: false
+  xy: 239, 94
+  size: 228, 90
+  orig: 370, 114
+  offset: 26, 12
+  index: -1
+jianti/00005
+  rotate: false
+  xy: 2, 94
+  size: 235, 90
+  orig: 370, 114
+  offset: 63, 12
+  index: -1
+jianti/00006
+  rotate: false
+  xy: 2, 2
+  size: 229, 90
+  orig: 370, 114
+  offset: 111, 12
+  index: -1
+jianti/00007
+  rotate: false
+  xy: 233, 3
+  size: 200, 89
+  orig: 370, 114
+  offset: 152, 13
+  index: -1
+jianti/00008
+  rotate: false
+  xy: 435, 3
+  size: 154, 89
+  orig: 370, 114
+  offset: 199, 13
+  index: -1
+jianti/00009
+  rotate: false
+  xy: 700, 7
+  size: 123, 86
+  orig: 370, 114
+  offset: 230, 16
+  index: -1
+jianti/00010
+  rotate: false
+  xy: 815, 103
+  size: 67, 81
+  orig: 370, 114
+  offset: 285, 21
+  index: -1

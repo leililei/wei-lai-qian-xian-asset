@@ -1,0 +1,48 @@
+
+skill2_8.png
+size: 320,564
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+tx/shui012_penshe_6
+  rotate: false
+  xy: 229, 220
+  size: 71, 157
+  orig: 71, 157
+  offset: 0, 0
+  index: -1
+tx/shui2
+  rotate: false
+  xy: 101, 28
+  size: 190, 190
+  orig: 190, 190
+  offset: 0, 0
+  index: -1
+tx/shuidi_012
+  rotate: false
+  xy: 229, 379
+  size: 89, 181
+  orig: 89, 181
+  offset: 0, 0
+  index: -1
+tx/yuan
+  rotate: false
+  xy: 101, 238
+  size: 106, 106
+  orig: 106, 106
+  offset: 0, 0
+  index: -1
+tx/yun_5
+  rotate: true
+  xy: 2, 2
+  size: 342, 97
+  orig: 342, 97
+  offset: 0, 0
+  index: -1
+tx/yun_w1
+  rotate: false
+  xy: 2, 346
+  size: 225, 214
+  orig: 225, 214
+  offset: 0, 0
+  index: -1

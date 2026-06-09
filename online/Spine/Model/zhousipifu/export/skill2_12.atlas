@@ -1,0 +1,27 @@
+
+skill2_12.png
+size: 440,296
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+images/effect/ql00
+  rotate: false
+  xy: 2, 2
+  size: 265, 68
+  orig: 350, 102
+  offset: 48, 6
+  index: -1
+images/effect/qp00
+  rotate: true
+  xy: 2, 72
+  size: 221, 338
+  orig: 232, 350
+  offset: 3, 12
+  index: -1
+images/effect/qp200
+  rotate: false
+  xy: 342, 96
+  size: 95, 197
+  orig: 102, 210
+  offset: 3, 7
+  index: -1

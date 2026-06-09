@@ -1,0 +1,76 @@
+
+skill2_5.png
+size: 456,272
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+TX/1chen
+  rotate: true
+  xy: 421, 48
+  size: 53, 32
+  orig: 53, 32
+  offset: 0, 0
+  index: -1
+TX/chenquan4_000
+  rotate: false
+  xy: 334, 2
+  size: 57, 19
+  orig: 57, 19
+  offset: 0, 0
+  index: -1
+TX/chenquan4_001
+  rotate: false
+  xy: 2, 11
+  size: 92, 33
+  orig: 92, 33
+  offset: 0, 0
+  index: -1
+TX/chenquan4_002
+  rotate: false
+  xy: 96, 6
+  size: 79, 38
+  orig: 79, 38
+  offset: 0, 0
+  index: -1
+TX/chenquan4_003
+  rotate: false
+  xy: 334, 23
+  size: 84, 38
+  orig: 84, 38
+  offset: 0, 0
+  index: -1
+TX/chenquan4_004
+  rotate: false
+  xy: 334, 63
+  size: 85, 38
+  orig: 85, 38
+  offset: 0, 0
+  index: -1
+TX/didong
+  rotate: false
+  xy: 2, 46
+  size: 203, 222
+  orig: 203, 222
+  offset: 0, 0
+  index: -1
+TX/dilie
+  rotate: false
+  xy: 334, 159
+  size: 111, 109
+  orig: 111, 109
+  offset: 0, 0
+  index: -1
+TX/qw1
+  rotate: true
+  xy: 207, 7
+  size: 261, 125
+  orig: 261, 125
+  offset: 0, 0
+  index: -1
+TX/yc_1
+  rotate: false
+  xy: 334, 103
+  size: 108, 54
+  orig: 108, 54
+  offset: 0, 0
+  index: -1

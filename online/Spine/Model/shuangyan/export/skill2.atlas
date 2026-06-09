@@ -1,0 +1,83 @@
+
+skill2.png
+size: 1680,204
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+dibuyinying
+  rotate: true
+  xy: 1461, 19
+  size: 72, 33
+  orig: 76, 34
+  offset: 2, 1
+  index: -1
+effect/skill2_eff/XuLiShanGuang_add/00
+  rotate: false
+  xy: 1461, 93
+  size: 106, 106
+  orig: 240, 240
+  offset: 67, 67
+  index: -1
+effect/skill2_eff/XuLiShanGuang_add/01
+  rotate: false
+  xy: 1569, 93
+  size: 106, 106
+  orig: 240, 240
+  offset: 67, 67
+  index: -1
+skill2/00000
+  rotate: false
+  xy: 1129, 8
+  size: 164, 191
+  orig: 800, 800
+  offset: 257, 304
+  index: -1
+skill2/00090
+  rotate: false
+  xy: 954, 17
+  size: 173, 182
+  orig: 800, 800
+  offset: 333, 301
+  index: -1
+skill2/00098
+  rotate: false
+  xy: 589, 13
+  size: 186, 186
+  orig: 800, 800
+  offset: 316, 301
+  index: -1
+skill2/00106
+  rotate: false
+  xy: 200, 4
+  size: 194, 195
+  orig: 800, 800
+  offset: 290, 301
+  index: -1
+skill2/00108
+  rotate: true
+  xy: 2, 2
+  size: 197, 196
+  orig: 800, 800
+  offset: 278, 301
+  index: -1
+skill2/00110
+  rotate: false
+  xy: 396, 2
+  size: 191, 197
+  orig: 800, 800
+  offset: 273, 301
+  index: -1
+skill2/00112
+  rotate: false
+  xy: 777, 5
+  size: 175, 194
+  orig: 800, 800
+  offset: 270, 303
+  index: -1
+skill2/00114
+  rotate: false
+  xy: 1295, 8
+  size: 164, 191
+  orig: 800, 800
+  offset: 257, 304
+  index: -1

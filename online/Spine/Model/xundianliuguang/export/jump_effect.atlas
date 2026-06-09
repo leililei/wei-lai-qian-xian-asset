@@ -1,0 +1,209 @@
+
+jump_effect.png
+size: 1008,204
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+effect/skill2/qiangkoushanguangadd/qksg_00023
+  rotate: false
+  xy: 595, 21
+  size: 88, 88
+  orig: 336, 166
+  offset: 94, 50
+  index: -1
+effect/skill2/qiangkoushanguangadd/qksg_00025
+  rotate: false
+  xy: 2, 50
+  size: 230, 152
+  orig: 336, 166
+  offset: 22, 14
+  index: -1
+effect/skill2/qiangkoushanguangadd/qksg_00027
+  rotate: false
+  xy: 234, 66
+  size: 224, 136
+  orig: 336, 166
+  offset: 14, 30
+  index: -1
+effect/skill2/qiangkoushanguangadd/qksg_00029
+  rotate: false
+  xy: 268, 11
+  size: 199, 53
+  orig: 336, 166
+  offset: 25, 74
+  index: -1
+effect/skill2/qiangkoushanguangadd/qksg_00031
+  rotate: false
+  xy: 234, 54
+  size: 17, 10
+  orig: 336, 166
+  offset: 114, 96
+  index: -1
+effect/skill2/qiangshenfaguangadd/qsfg_00023
+  rotate: false
+  xy: 145, 8
+  size: 39, 40
+  orig: 100, 70
+  offset: 38, 14
+  index: -1
+effect/skill2/qiangshenfaguangadd/qsfg_00025
+  rotate: false
+  xy: 104, 7
+  size: 39, 41
+  orig: 100, 70
+  offset: 36, 13
+  index: -1
+effect/skill2/qiangshenfaguangadd/qsfg_00027
+  rotate: false
+  xy: 760, 3
+  size: 39, 39
+  orig: 100, 70
+  offset: 25, 18
+  index: -1
+effect/skill2/qiangshenfaguangadd/qsfg_00029
+  rotate: false
+  xy: 186, 8
+  size: 39, 40
+  orig: 100, 70
+  offset: 25, 18
+  index: -1
+effect/skill2/qiangshenfaguangadd/qsfg_00031
+  rotate: false
+  xy: 227, 8
+  size: 39, 40
+  orig: 100, 70
+  offset: 25, 18
+  index: -1
+effect/skill2/qiangshenfaguangadd/qsfg_00033
+  rotate: false
+  xy: 801, 4
+  size: 37, 38
+  orig: 100, 70
+  offset: 25, 19
+  index: -1
+effect/skill2/qiangshenshandianadd/qssd_00010
+  rotate: false
+  xy: 954, 16
+  size: 49, 51
+  orig: 142, 125
+  offset: 52, 35
+  index: -1
+effect/skill2/qiangshenshandianadd/qssd_00012
+  rotate: false
+  xy: 685, 33
+  size: 73, 82
+  orig: 142, 125
+  offset: 38, 31
+  index: -1
+effect/skill2/qiangshenshandianadd/qssd_00014
+  rotate: false
+  xy: 548, 111
+  size: 91, 91
+  orig: 142, 125
+  offset: 33, 26
+  index: -1
+effect/skill2/qiangshenshandianadd/qssd_00016
+  rotate: false
+  xy: 920, 141
+  size: 66, 61
+  orig: 142, 125
+  offset: 45, 44
+  index: -1
+effect/skill2/qiangshenshandianadd/qssd_00018
+  rotate: true
+  xy: 840, 5
+  size: 57, 56
+  orig: 142, 125
+  offset: 48, 45
+  index: -1
+effect/skill2/qiangshenshandianadd/qssd_00020
+  rotate: false
+  xy: 55, 7
+  size: 47, 41
+  orig: 142, 125
+  offset: 52, 40
+  index: -1
+effect/skill2/shandian03add/fxqsd02_00003
+  rotate: true
+  xy: 955, 89
+  size: 50, 48
+  orig: 225, 206
+  offset: 45, 23
+  index: -1
+effect/skill2/shandian03add/fxqsd02_00005
+  rotate: false
+  xy: 2, 2
+  size: 51, 46
+  orig: 225, 206
+  offset: 52, 93
+  index: -1
+effect/skill2/shandian03add/fxqsd02_00008
+  rotate: true
+  xy: 460, 86
+  size: 116, 86
+  orig: 225, 206
+  offset: 46, 105
+  index: -1
+effect/skill2/shandian03add/fxqsd02_00010
+  rotate: false
+  xy: 469, 11
+  size: 124, 73
+  orig: 225, 206
+  offset: 34, 101
+  index: -1
+effect/skill2/shandian03add/fxqsd02_00012
+  rotate: true
+  xy: 892, 69
+  size: 67, 61
+  orig: 225, 206
+  offset: 87, 107
+  index: -1
+effect/skill2/shandian03add/fxqsd02_00014
+  rotate: true
+  xy: 716, 118
+  size: 84, 70
+  orig: 225, 206
+  offset: 38, 93
+  index: -1
+effect/skill2/shandian03add/fxqsd02_00016
+  rotate: false
+  xy: 854, 138
+  size: 64, 64
+  orig: 225, 206
+  offset: 82, 109
+  index: -1
+effect/skill2/shandian03add/fxqsd02_00026
+  rotate: true
+  xy: 641, 117
+  size: 85, 73
+  orig: 225, 206
+  offset: 65, 102
+  index: -1
+effect/skill2/shandian03add/fxqsd02_00028
+  rotate: true
+  xy: 788, 133
+  size: 69, 64
+  orig: 225, 206
+  offset: 67, 104
+  index: -1
+effect/skill2/shandian03add/fxqsd02_00032
+  rotate: false
+  xy: 898, 10
+  size: 54, 57
+  orig: 225, 206
+  offset: 74, 115
+  index: -1
+effect/skill2/shandian03add/fxqsd02_00036
+  rotate: false
+  xy: 827, 64
+  size: 63, 67
+  orig: 225, 206
+  offset: 20, 97
+  index: -1
+effect/skill2/shandian03add/fxqsd02_00038
+  rotate: true
+  xy: 760, 44
+  size: 72, 65
+  orig: 225, 206
+  offset: 47, 107
+  index: -1

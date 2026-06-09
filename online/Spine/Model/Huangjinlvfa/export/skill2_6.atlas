@@ -1,0 +1,20 @@
+
+skill2_6.png
+size: 380,176
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+effect/huaban1
+  rotate: true
+  xy: 269, 2
+  size: 170, 109
+  orig: 170, 109
+  offset: 0, 0
+  index: -1
+effect/huaban4
+  rotate: false
+  xy: 2, 6
+  size: 265, 166
+  orig: 265, 166
+  offset: 0, 0
+  index: -1

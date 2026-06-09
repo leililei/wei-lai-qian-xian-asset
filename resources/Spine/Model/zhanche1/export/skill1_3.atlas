@@ -1,0 +1,139 @@
+
+skill1_3.png
+size: 1940,364
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+image/eff/00002
+  rotate: false
+  xy: 1897, 134
+  size: 35, 35
+  orig: 44, 44
+  offset: 5, 4
+  index: -1
+image/eff/bao/00000
+  rotate: false
+  xy: 332, 4
+  size: 83, 82
+  orig: 205, 205
+  offset: 64, 62
+  index: -1
+image/eff/bao/00001
+  rotate: true
+  xy: 1611, 35
+  size: 134, 177
+  orig: 205, 205
+  offset: 60, 19
+  index: -1
+image/eff/bao/00002
+  rotate: false
+  xy: 1790, 22
+  size: 105, 147
+  orig: 205, 205
+  offset: 65, 33
+  index: -1
+image/eff/bao/00003
+  rotate: false
+  xy: 502, 33
+  size: 44, 53
+  orig: 205, 205
+  offset: 78, 66
+  index: -1
+image/eff/jj1002skill_001_3(12)/10001
+  rotate: false
+  xy: 1934, 359
+  size: 1, 1
+  orig: 1, 1
+  offset: 0, 0
+  index: -1
+image/eff/jj1002skill_001_3(12)/10002
+  rotate: false
+  xy: 1934, 359
+  size: 1, 1
+  orig: 1, 1
+  offset: 0, 0
+  index: -1
+image/eff/jj1002skill_001_3(12)/10003
+  rotate: false
+  xy: 2, 4
+  size: 328, 76
+  orig: 1600, 1200
+  offset: 819, 683
+  index: -1
+image/eff/jj1002skill_001_3(12)/10004
+  rotate: false
+  xy: 1510, 283
+  size: 422, 77
+  orig: 1600, 1200
+  offset: 820, 692
+  index: -1
+image/eff/jj1002skill_001_3(12)/10005
+  rotate: false
+  xy: 577, 2
+  size: 331, 104
+  orig: 1600, 1200
+  offset: 820, 673
+  index: -1
+image/eff/jj1002skill_001_3(12)/10006
+  rotate: false
+  xy: 1510, 171
+  size: 415, 110
+  orig: 1600, 1200
+  offset: 820, 669
+  index: -1
+image/eff/jj1002skill_001_3(12)/10007
+  rotate: false
+  xy: 1298, 30
+  size: 311, 139
+  orig: 1600, 1200
+  offset: 820, 632
+  index: -1
+image/eff/jj1002skill_001_3(12)/10008
+  rotate: false
+  xy: 913, 34
+  size: 383, 151
+  orig: 1600, 1200
+  offset: 827, 615
+  index: -1
+image/eff/jj1008skill_002_3(12)/10004
+  rotate: false
+  xy: 417, 18
+  size: 83, 68
+  orig: 1360, 1200
+  offset: 816, 716
+  index: -1
+image/eff/jj1008skill_002_3(12)/10005
+  rotate: false
+  xy: 577, 108
+  size: 334, 252
+  orig: 1360, 1200
+  offset: 805, 613
+  index: -1
+image/eff/jj1008skill_002_3(12)/10006
+  rotate: true
+  xy: 294, 88
+  size: 272, 281
+  orig: 1360, 1200
+  offset: 807, 595
+  index: -1
+image/eff/jj1008skill_002_3(12)/10007
+  rotate: true
+  xy: 2, 82
+  size: 278, 290
+  orig: 1360, 1200
+  offset: 812, 590
+  index: -1
+image/eff/jj1008skill_002_3(12)/10008
+  rotate: true
+  xy: 913, 187
+  size: 173, 296
+  orig: 1360, 1200
+  offset: 878, 586
+  index: -1
+image/eff/jj1008skill_002_3(12)/10009
+  rotate: true
+  xy: 1211, 191
+  size: 169, 297
+  orig: 1360, 1200
+  offset: 881, 586
+  index: -1

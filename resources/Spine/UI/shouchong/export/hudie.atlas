@@ -1,0 +1,27 @@
+
+hudie.png
+size: 200,116
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+fx_guanban1
+  rotate: false
+  xy: 132, 48
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+fx_hudie
+  rotate: true
+  xy: 2, 44
+  size: 68, 128
+  orig: 68, 128
+  offset: 0, 0
+  index: -1
+fx_hudiea
+  rotate: true
+  xy: 2, 2
+  size: 40, 128
+  orig: 40, 128
+  offset: 0, 0
+  index: -1

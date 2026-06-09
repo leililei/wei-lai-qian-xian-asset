@@ -1,0 +1,69 @@
+
+skill1_baodian.png
+size: 1536,184
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+skill_effect/bd_xiao/nor/00000
+  rotate: false
+  xy: 1151, 27
+  size: 191, 154
+  orig: 435, 409
+  offset: 120, 127
+  index: -1
+skill_effect/bd_xiao/nor/00001
+  rotate: false
+  xy: 411, 4
+  size: 196, 177
+  orig: 435, 409
+  offset: 125, 116
+  index: -1
+skill_effect/bd_xiao/nor/00002
+  rotate: false
+  xy: 2, 4
+  size: 204, 177
+  orig: 435, 409
+  offset: 112, 116
+  index: -1
+skill_effect/bd_xiao/nor/00003
+  rotate: false
+  xy: 208, 4
+  size: 201, 177
+  orig: 435, 409
+  offset: 114, 116
+  index: -1
+skill_effect/bd_xiao/nor/00004
+  rotate: false
+  xy: 609, 8
+  size: 199, 173
+  orig: 435, 409
+  offset: 115, 118
+  index: -1
+skill_effect/bd_xiao/nor/00005
+  rotate: false
+  xy: 810, 12
+  size: 169, 169
+  orig: 435, 409
+  offset: 134, 120
+  index: -1
+skill_effect/bd_xiao/nor/00006
+  rotate: false
+  xy: 981, 20
+  size: 168, 161
+  orig: 435, 409
+  offset: 138, 124
+  index: -1
+skill_effect/bd_xiao/nor/00007
+  rotate: false
+  xy: 1344, 36
+  size: 161, 145
+  orig: 435, 409
+  offset: 145, 132
+  index: -1
+skill_effect/bd_xiao/zhong/00000
+  rotate: false
+  xy: 1151, 2
+  size: 380, 23
+  orig: 389, 31
+  offset: 4, 4
+  index: -1

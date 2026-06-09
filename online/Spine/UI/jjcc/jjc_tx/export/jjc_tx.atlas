@@ -1,0 +1,167 @@
+
+jjc_tx.png
+size: 1444,152
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+biankuang/00000
+  rotate: false
+  xy: 100, 2
+  size: 96, 148
+  orig: 97, 150
+  offset: 1, 1
+  index: -1
+biankuang/00001
+  rotate: false
+  xy: 198, 2
+  size: 96, 148
+  orig: 97, 150
+  offset: 1, 1
+  index: -1
+biankuang/00002
+  rotate: false
+  xy: 296, 2
+  size: 96, 148
+  orig: 97, 150
+  offset: 1, 1
+  index: -1
+biankuang/00003
+  rotate: false
+  xy: 394, 2
+  size: 96, 148
+  orig: 97, 150
+  offset: 1, 1
+  index: -1
+biankuang/00004
+  rotate: false
+  xy: 492, 2
+  size: 96, 148
+  orig: 97, 150
+  offset: 1, 1
+  index: -1
+biankuang/00005
+  rotate: false
+  xy: 884, 2
+  size: 95, 148
+  orig: 97, 150
+  offset: 1, 1
+  index: -1
+biankuang/00006
+  rotate: false
+  xy: 981, 2
+  size: 95, 148
+  orig: 97, 150
+  offset: 1, 1
+  index: -1
+biankuang/00007
+  rotate: false
+  xy: 1078, 2
+  size: 95, 148
+  orig: 97, 150
+  offset: 1, 1
+  index: -1
+biankuang/00008
+  rotate: false
+  xy: 590, 2
+  size: 96, 148
+  orig: 97, 150
+  offset: 1, 1
+  index: -1
+biankuang/00009
+  rotate: false
+  xy: 688, 2
+  size: 96, 148
+  orig: 97, 150
+  offset: 1, 1
+  index: -1
+biankuang/00010
+  rotate: false
+  xy: 786, 2
+  size: 96, 148
+  orig: 97, 150
+  offset: 1, 1
+  index: -1
+biankuang/00011
+  rotate: false
+  xy: 2, 2
+  size: 96, 148
+  orig: 97, 150
+  offset: 1, 1
+  index: -1
+saoguang/00001
+  rotate: false
+  xy: 1303, 14
+  size: 70, 44
+  orig: 194, 62
+  offset: 9, 9
+  index: -1
+saoguang/00002
+  rotate: false
+  xy: 1333, 106
+  size: 104, 44
+  orig: 194, 62
+  offset: 9, 9
+  index: -1
+saoguang/00003
+  rotate: false
+  xy: 1175, 60
+  size: 139, 44
+  orig: 194, 62
+  offset: 9, 9
+  index: -1
+saoguang/00004
+  rotate: false
+  xy: 1175, 106
+  size: 156, 44
+  orig: 194, 62
+  offset: 25, 9
+  index: -1
+saoguang/00005
+  rotate: false
+  xy: 1175, 14
+  size: 126, 44
+  orig: 194, 62
+  offset: 60, 9
+  index: -1
+saoguang/00006
+  rotate: false
+  xy: 1316, 60
+  size: 92, 44
+  orig: 194, 62
+  offset: 94, 9
+  index: -1
+saoguang/00007
+  rotate: false
+  xy: 1375, 14
+  size: 57, 44
+  orig: 194, 62
+  offset: 129, 9
+  index: -1
+saoguang/00008
+  rotate: false
+  xy: 1410, 62
+  size: 23, 42
+  orig: 194, 62
+  offset: 163, 11
+  index: -1
+saoguang/00009
+  rotate: false
+  xy: 1439, 145
+  size: 3, 5
+  orig: 194, 62
+  offset: 183, 47
+  index: -1
+saoguang/00010
+  rotate: false
+  xy: 1439, 145
+  size: 3, 5
+  orig: 194, 62
+  offset: 183, 47
+  index: -1
+saoguang/00011
+  rotate: false
+  xy: 1439, 145
+  size: 3, 5
+  orig: 194, 62
+  offset: 183, 47
+  index: -1

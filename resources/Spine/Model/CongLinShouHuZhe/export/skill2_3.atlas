@@ -1,0 +1,125 @@
+
+skill2_3.png
+size: 1140,396
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+effect/ci
+  rotate: false
+  xy: 295, 5
+  size: 138, 306
+  orig: 138, 306
+  offset: 0, 0
+  index: -1
+effect/daoguang_2
+  rotate: false
+  xy: 1086, 198
+  size: 51, 194
+  orig: 51, 194
+  offset: 0, 0
+  index: -1
+effect/dilie
+  rotate: false
+  xy: 892, 55
+  size: 149, 149
+  orig: 149, 149
+  offset: 0, 0
+  index: -1
+effect/gqq_1
+  rotate: false
+  xy: 571, 78
+  size: 319, 314
+  orig: 319, 314
+  offset: 0, 0
+  index: -1
+effect/guangyun
+  rotate: false
+  xy: 2, 20
+  size: 291, 291
+  orig: 291, 291
+  offset: 0, 0
+  index: -1
+effect/hei
+  rotate: false
+  xy: 2, 14
+  size: 7, 4
+  orig: 7, 4
+  offset: 0, 0
+  index: -1
+effect/leid_3
+  rotate: false
+  xy: 435, 49
+  size: 103, 262
+  orig: 103, 262
+  offset: 0, 0
+  index: -1
+effect/lizi
+  rotate: false
+  xy: 892, 206
+  size: 192, 186
+  orig: 192, 186
+  offset: 0, 0
+  index: -1
+effect/shitou4
+  rotate: false
+  xy: 435, 7
+  size: 72, 40
+  orig: 72, 40
+  offset: 0, 0
+  index: -1
+effect/shitou5
+  rotate: true
+  xy: 540, 257
+  size: 54, 28
+  orig: 54, 28
+  offset: 0, 0
+  index: -1
+effect/shouji001
+  rotate: true
+  xy: 540, 9
+  size: 67, 110
+  orig: 67, 110
+  offset: 0, 0
+  index: -1
+effect/shouji003
+  rotate: false
+  xy: 1043, 86
+  size: 74, 110
+  orig: 74, 110
+  offset: 0, 0
+  index: -1
+effect/shouji005
+  rotate: true
+  xy: 652, 2
+  size: 74, 86
+  orig: 74, 86
+  offset: 0, 0
+  index: -1
+effect/shouji006
+  rotate: true
+  xy: 822, 2
+  size: 74, 67
+  orig: 74, 67
+  offset: 0, 0
+  index: -1
+effect/shouji007
+  rotate: false
+  xy: 1043, 29
+  size: 70, 55
+  orig: 70, 55
+  offset: 0, 0
+  index: -1
+effect/shuye
+  rotate: true
+  xy: 740, 13
+  size: 63, 80
+  orig: 63, 80
+  offset: 0, 0
+  index: -1
+effect/tengman
+  rotate: false
+  xy: 2, 313
+  size: 567, 79
+  orig: 567, 79
+  offset: 0, 0
+  index: -1

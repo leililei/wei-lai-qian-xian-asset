@@ -1,0 +1,76 @@
+
+skill2_4_skill1_2_skill1bd_attack.png
+size: 1384,572
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+effect/kuosan/00047
+  rotate: true
+  xy: 343, 243
+  size: 327, 281
+  orig: 410, 410
+  offset: 57, 75
+  index: -1
+effect/kuosan/00048
+  rotate: true
+  xy: 626, 244
+  size: 326, 279
+  orig: 410, 410
+  offset: 54, 78
+  index: -1
+effect/kuosan/00049
+  rotate: true
+  xy: 907, 257
+  size: 313, 275
+  orig: 410, 410
+  offset: 57, 80
+  index: -1
+effect/kuosan/00050
+  rotate: false
+  xy: 1086, 5
+  size: 294, 250
+  orig: 410, 410
+  offset: 85, 98
+  index: -1
+effect/kuosan/00051
+  rotate: true
+  xy: 674, 6
+  size: 236, 216
+  orig: 410, 410
+  offset: 150, 100
+  index: -1
+effect/kuosan/00052
+  rotate: true
+  xy: 892, 2
+  size: 240, 192
+  orig: 410, 410
+  offset: 149, 107
+  index: -1
+effect/qiliu
+  rotate: false
+  xy: 2, 212
+  size: 339, 358
+  orig: 339, 358
+  offset: 0, 0
+  index: -1
+effect/quantou/00001
+  rotate: false
+  xy: 1184, 270
+  size: 120, 136
+  orig: 320, 320
+  offset: 79, 94
+  index: -1
+effect/quantou/00003
+  rotate: true
+  xy: 1184, 408
+  size: 162, 184
+  orig: 320, 320
+  offset: 66, 71
+  index: -1
+effect/yanl_1
+  rotate: false
+  xy: 2, 37
+  size: 670, 173
+  orig: 670, 177
+  offset: 0, 2
+  index: -1

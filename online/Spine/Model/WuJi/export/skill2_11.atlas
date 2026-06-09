@@ -1,0 +1,34 @@
+
+skill2_11.png
+size: 180,220
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+fx_cy
+  rotate: false
+  xy: 73, 55
+  size: 51, 58
+  orig: 51, 58
+  offset: 0, 0
+  index: -1
+fx_dg_a1
+  rotate: true
+  xy: 2, 12
+  size: 205, 69
+  orig: 205, 69
+  offset: 0, 0
+  index: -1
+fx_guanban1
+  rotate: false
+  xy: 73, 2
+  size: 51, 51
+  orig: 51, 51
+  offset: 0, 0
+  index: -1
+fx_yuanguangci
+  rotate: false
+  xy: 73, 115
+  size: 102, 102
+  orig: 102, 102
+  offset: 0, 0
+  index: -1

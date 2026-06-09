@@ -1,0 +1,13 @@
+
+gaizhuang.png
+size: 172,104
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+effect/00008
+  rotate: false
+  xy: 2, 2
+  size: 166, 100
+  orig: 170, 102
+  offset: 2, 1
+  index: -1

@@ -1,0 +1,20 @@
+
+gift_wenzi.png
+size: 248,80
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+dneg1
+  rotate: false
+  xy: 217, 49
+  size: 26, 28
+  orig: 85, 41
+  offset: 39, 12
+  index: -1
+zi
+  rotate: false
+  xy: 2, 2
+  size: 213, 75
+  orig: 253, 139
+  offset: 22, 37
+  index: -1

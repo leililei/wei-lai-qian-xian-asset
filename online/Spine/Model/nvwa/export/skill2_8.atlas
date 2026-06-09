@@ -1,0 +1,139 @@
+
+skill2_8.png
+size: 1576,300
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+tx/00000
+  rotate: true
+  xy: 1223, 58
+  size: 100, 84
+  orig: 160, 160
+  offset: 30, 38
+  index: -1
+tx/00001
+  rotate: true
+  xy: 178, 11
+  size: 118, 80
+  orig: 160, 160
+  offset: 21, 40
+  index: -1
+tx/00002
+  rotate: true
+  xy: 92, 7
+  size: 122, 84
+  orig: 160, 160
+  offset: 19, 38
+  index: -1
+tx/00003
+  rotate: true
+  xy: 2, 5
+  size: 124, 88
+  orig: 160, 160
+  offset: 18, 36
+  index: -1
+tx/00004
+  rotate: true
+  xy: 403, 19
+  size: 110, 56
+  orig: 160, 160
+  offset: 26, 70
+  index: -1
+tx/cc/15_00000
+  rotate: false
+  xy: 260, 18
+  size: 141, 111
+  orig: 325, 326
+  offset: 93, 92
+  index: -1
+tx/cc/15_00001
+  rotate: false
+  xy: 658, 134
+  size: 157, 162
+  orig: 325, 326
+  offset: 88, 81
+  index: -1
+tx/cc/15_00002
+  rotate: true
+  xy: 494, 132
+  size: 164, 162
+  orig: 325, 326
+  offset: 80, 81
+  index: -1
+tx/cc/15_00003
+  rotate: true
+  xy: 2, 131
+  size: 165, 162
+  orig: 325, 326
+  offset: 80, 81
+  index: -1
+tx/cc/15_00004
+  rotate: true
+  xy: 166, 131
+  size: 165, 162
+  orig: 325, 326
+  offset: 80, 81
+  index: -1
+tx/cc/15_00005
+  rotate: true
+  xy: 330, 131
+  size: 165, 162
+  orig: 325, 326
+  offset: 80, 81
+  index: -1
+tx/d/00000
+  rotate: false
+  xy: 845, 2
+  size: 376, 133
+  orig: 578, 320
+  offset: 123, 113
+  index: -1
+tx/d/00001
+  rotate: false
+  xy: 461, 27
+  size: 382, 102
+  orig: 578, 320
+  offset: 124, 81
+  index: -1
+tx/d/00002
+  rotate: false
+  xy: 817, 137
+  size: 398, 159
+  orig: 578, 320
+  offset: 125, 107
+  index: -1
+tx/d/00003
+  rotate: false
+  xy: 1217, 160
+  size: 355, 136
+  orig: 578, 320
+  offset: 125, 54
+  index: -1
+tx/d1/00000
+  rotate: true
+  xy: 1309, 62
+  size: 96, 63
+  orig: 150, 102
+  offset: 31, 25
+  index: -1
+tx/d1/00001
+  rotate: true
+  xy: 1374, 68
+  size: 90, 70
+  orig: 150, 102
+  offset: 38, 22
+  index: -1
+tx/d1/00002
+  rotate: false
+  xy: 1446, 79
+  size: 76, 79
+  orig: 150, 102
+  offset: 61, 13
+  index: -1
+tx/d1/00003
+  rotate: true
+  xy: 1374, 2
+  size: 64, 70
+  orig: 150, 102
+  offset: 78, 11
+  index: -1

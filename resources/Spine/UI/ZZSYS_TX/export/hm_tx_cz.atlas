@@ -1,0 +1,286 @@
+
+hm_tx_cz.png
+size: 276,1936
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+texiao/changjing/changjing_00000
+  rotate: true
+  xy: 2, 1306
+  size: 161, 158
+  orig: 720, 1560
+  offset: 276, 894
+  index: -1
+texiao/changjing/changjing_00001
+  rotate: true
+  xy: 2, 1143
+  size: 161, 158
+  orig: 720, 1560
+  offset: 276, 894
+  index: -1
+texiao/changjing/changjing_00002
+  rotate: true
+  xy: 2, 980
+  size: 161, 158
+  orig: 720, 1560
+  offset: 276, 894
+  index: -1
+texiao/changjing/changjing_00003
+  rotate: true
+  xy: 2, 817
+  size: 161, 158
+  orig: 720, 1560
+  offset: 276, 894
+  index: -1
+texiao/changjing/changjing_00004
+  rotate: true
+  xy: 2, 654
+  size: 161, 158
+  orig: 720, 1560
+  offset: 276, 894
+  index: -1
+texiao/changjing/changjing_00005
+  rotate: true
+  xy: 2, 491
+  size: 161, 158
+  orig: 720, 1560
+  offset: 276, 894
+  index: -1
+texiao/changjing/changjing_00006
+  rotate: true
+  xy: 2, 328
+  size: 161, 158
+  orig: 720, 1560
+  offset: 276, 894
+  index: -1
+texiao/changjing/changjing_00007
+  rotate: true
+  xy: 2, 165
+  size: 161, 158
+  orig: 720, 1560
+  offset: 276, 894
+  index: -1
+texiao/changjing/changjing_00008
+  rotate: true
+  xy: 2, 2
+  size: 161, 158
+  orig: 720, 1560
+  offset: 276, 894
+  index: -1
+texiao/changjing/changjing_00009
+  rotate: true
+  xy: 115, 1771
+  size: 161, 158
+  orig: 720, 1560
+  offset: 276, 894
+  index: -1
+texiao/liuguang/liuguang2_00000
+  rotate: false
+  xy: 162, 9
+  size: 61, 22
+  orig: 720, 1560
+  offset: 391, 1112
+  index: -1
+texiao/liuguang/liuguang2_00001
+  rotate: false
+  xy: 194, 284
+  size: 57, 12
+  orig: 720, 1560
+  offset: 396, 1122
+  index: -1
+texiao/liuguang/liuguang2_00002
+  rotate: false
+  xy: 200, 397
+  size: 37, 12
+  orig: 720, 1560
+  offset: 415, 1122
+  index: -1
+texiao/liuguang/liuguang2_00003
+  rotate: false
+  xy: 267, 67
+  size: 6, 14
+  orig: 720, 1560
+  offset: 391, 1038
+  index: -1
+texiao/liuguang/liuguang2_00004
+  rotate: false
+  xy: 239, 7
+  size: 10, 33
+  orig: 720, 1560
+  offset: 389, 1037
+  index: -1
+texiao/liuguang/liuguang2_00005
+  rotate: false
+  xy: 239, 342
+  size: 12, 53
+  orig: 720, 1560
+  offset: 388, 1037
+  index: -1
+texiao/liuguang/liuguang2_00006
+  rotate: false
+  xy: 253, 140
+  size: 12, 71
+  orig: 720, 1560
+  offset: 388, 1039
+  index: -1
+texiao/liuguang/liuguang2_00007
+  rotate: false
+  xy: 162, 33
+  size: 20, 81
+  orig: 720, 1560
+  offset: 388, 1050
+  index: -1
+texiao/liuguang/liuguang2_00008
+  rotate: false
+  xy: 162, 116
+  size: 40, 61
+  orig: 720, 1560
+  offset: 388, 1072
+  index: -1
+texiao/liuguang/liuguang2_00009
+  rotate: false
+  xy: 162, 179
+  size: 60, 42
+  orig: 720, 1560
+  offset: 389, 1092
+  index: -1
+texiao/liuguang/liuguang4_00000
+  rotate: false
+  xy: 162, 2
+  size: 2, 5
+  orig: 720, 1560
+  offset: 358, 1045
+  index: -1
+texiao/liuguang/liuguang4_00001
+  rotate: false
+  xy: 225, 8
+  size: 8, 23
+  orig: 720, 1560
+  offset: 355, 1043
+  index: -1
+texiao/liuguang/liuguang4_00002
+  rotate: false
+  xy: 253, 342
+  size: 12, 38
+  orig: 720, 1560
+  offset: 353, 1043
+  index: -1
+texiao/liuguang/liuguang4_00003
+  rotate: false
+  xy: 253, 284
+  size: 12, 56
+  orig: 720, 1560
+  offset: 353, 1042
+  index: -1
+texiao/liuguang/liuguang4_00004
+  rotate: false
+  xy: 253, 67
+  size: 12, 71
+  orig: 720, 1560
+  offset: 353, 1043
+  index: -1
+texiao/liuguang/liuguang4_00005
+  rotate: false
+  xy: 239, 126
+  size: 12, 85
+  orig: 720, 1560
+  offset: 353, 1045
+  index: -1
+texiao/liuguang/liuguang4_00006
+  rotate: false
+  xy: 225, 33
+  size: 12, 91
+  orig: 720, 1560
+  offset: 353, 1055
+  index: -1
+texiao/liuguang/liuguang4_00007
+  rotate: false
+  xy: 239, 42
+  size: 12, 82
+  orig: 720, 1560
+  offset: 353, 1070
+  index: -1
+texiao/liuguang/liuguang4_00008
+  rotate: false
+  xy: 253, 213
+  size: 13, 69
+  orig: 720, 1560
+  offset: 353, 1084
+  index: -1
+texiao/liuguang/liuguang4_00009
+  rotate: false
+  xy: 253, 9
+  size: 13, 56
+  orig: 720, 1560
+  offset: 353, 1098
+  index: -1
+texiao/liuguang/liuguang_00000
+  rotate: false
+  xy: 162, 1240
+  size: 73, 189
+  orig: 720, 1560
+  offset: 505, 737
+  index: -1
+texiao/liuguang/liuguang_00001
+  rotate: false
+  xy: 162, 888
+  size: 55, 203
+  orig: 720, 1560
+  offset: 523, 737
+  index: -1
+texiao/liuguang/liuguang_00002
+  rotate: false
+  xy: 162, 665
+  size: 38, 221
+  orig: 720, 1560
+  offset: 540, 738
+  index: -1
+texiao/liuguang/liuguang_00003
+  rotate: false
+  xy: 162, 437
+  size: 31, 226
+  orig: 720, 1560
+  offset: 557, 740
+  index: -1
+texiao/liuguang/liuguang_00004
+  rotate: false
+  xy: 162, 223
+  size: 27, 212
+  orig: 720, 1560
+  offset: 565, 756
+  index: -1
+texiao/liuguang/liuguang_00005
+  rotate: false
+  xy: 2, 1469
+  size: 111, 230
+  orig: 720, 1560
+  offset: 482, 739
+  index: -1
+texiao/liuguang/liuguang_00006
+  rotate: false
+  xy: 2, 1701
+  size: 111, 231
+  orig: 720, 1560
+  offset: 481, 737
+  index: -1
+texiao/liuguang/liuguang_00007
+  rotate: false
+  xy: 162, 1093
+  size: 94, 145
+  orig: 720, 1560
+  offset: 481, 737
+  index: -1
+texiao/liuguang/liuguang_00008
+  rotate: false
+  xy: 162, 1431
+  size: 95, 161
+  orig: 720, 1560
+  offset: 482, 737
+  index: -1
+texiao/liuguang/liuguang_00009
+  rotate: false
+  xy: 115, 1594
+  size: 90, 175
+  orig: 720, 1560
+  offset: 488, 737
+  index: -1

@@ -1,0 +1,160 @@
+
+skill2_2.png
+size: 356,520
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+fx_bzguang
+  rotate: false
+  xy: 210, 126
+  size: 80, 80
+  orig: 80, 80
+  offset: 0, 0
+  index: -1
+fx_dq_00000
+  rotate: false
+  xy: 209, 416
+  size: 102, 102
+  orig: 102, 102
+  offset: 0, 0
+  index: -1
+fx_dq_00001
+  rotate: false
+  xy: 2, 300
+  size: 102, 102
+  orig: 102, 102
+  offset: 0, 0
+  index: -1
+fx_dq_00002
+  rotate: false
+  xy: 2, 196
+  size: 102, 102
+  orig: 102, 102
+  offset: 0, 0
+  index: -1
+fx_dq_00003
+  rotate: false
+  xy: 2, 92
+  size: 102, 102
+  orig: 102, 102
+  offset: 0, 0
+  index: -1
+fx_dq_00004
+  rotate: false
+  xy: 106, 300
+  size: 102, 102
+  orig: 102, 102
+  offset: 0, 0
+  index: -1
+fx_dq_00005
+  rotate: false
+  xy: 106, 196
+  size: 102, 102
+  orig: 102, 102
+  offset: 0, 0
+  index: -1
+fx_dq_00006
+  rotate: false
+  xy: 106, 92
+  size: 102, 102
+  orig: 102, 102
+  offset: 0, 0
+  index: -1
+fx_dq_00007
+  rotate: false
+  xy: 210, 312
+  size: 102, 102
+  orig: 102, 102
+  offset: 0, 0
+  index: -1
+fx_fangshe
+  rotate: false
+  xy: 94, 14
+  size: 71, 76
+  orig: 71, 76
+  offset: 0, 0
+  index: -1
+fx_guanban1
+  rotate: false
+  xy: 238, 73
+  size: 51, 51
+  orig: 51, 51
+  offset: 0, 0
+  index: -1
+fx_guangdian_a1
+  rotate: false
+  xy: 291, 54
+  size: 48, 48
+  orig: 48, 48
+  offset: 0, 0
+  index: -1
+fx_guantiao1
+  rotate: false
+  xy: 2, 462
+  size: 205, 56
+  orig: 205, 56
+  offset: 0, 0
+  index: -1
+fx_guantiao2
+  rotate: false
+  xy: 2, 404
+  size: 205, 56
+  orig: 205, 56
+  offset: 0, 0
+  index: -1
+fx_line1
+  rotate: false
+  xy: 167, 16
+  size: 69, 74
+  orig: 69, 74
+  offset: 0, 0
+  index: -1
+fx_lizi_a1
+  rotate: false
+  xy: 238, 20
+  size: 51, 51
+  orig: 51, 51
+  offset: 0, 0
+  index: -1
+fx_quanwl_a1
+  rotate: false
+  xy: 2, 2
+  size: 90, 88
+  orig: 90, 88
+  offset: 0, 0
+  index: -1
+fx_twpiaodai1
+  rotate: true
+  xy: 313, 416
+  size: 102, 40
+  orig: 102, 40
+  offset: 0, 0
+  index: -1
+fx_twpiaodai2
+  rotate: true
+  xy: 314, 312
+  size: 102, 40
+  orig: 102, 40
+  offset: 0, 0
+  index: -1
+fx_twpiaodai3
+  rotate: true
+  xy: 314, 208
+  size: 102, 40
+  orig: 102, 40
+  offset: 0, 0
+  index: -1
+fx_twpiaodai4
+  rotate: true
+  xy: 292, 104
+  size: 102, 40
+  orig: 102, 40
+  offset: 0, 0
+  index: -1
+fx_yanwu
+  rotate: false
+  xy: 210, 208
+  size: 102, 102
+  orig: 102, 102
+  offset: 0, 0
+  index: -1

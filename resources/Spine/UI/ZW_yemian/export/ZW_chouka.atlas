@@ -1,0 +1,495 @@
+
+ZW_chouka.png
+size: 2028,1024
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+images/chouwuqi/0/fazhenggaa_0000
+  rotate: true
+  xy: 1869, 860
+  size: 162, 156
+  orig: 254, 254
+  offset: 46, 46
+  index: -1
+images/chouwuqi/0/guangtiaoa_0000
+  rotate: false
+  xy: 90, 9
+  size: 76, 17
+  orig: 95, 22
+  offset: 10, 3
+  index: -1
+images/chouwuqi/0/guangyuna_0000
+  rotate: false
+  xy: 2, 521
+  size: 498, 501
+  orig: 684, 684
+  offset: 94, 90
+  index: -1
+images/chouwuqi/0/kejiquanlan_0002
+  rotate: false
+  xy: 785, 740
+  size: 255, 92
+  orig: 431, 136
+  offset: 88, 25
+  index: -1
+images/chouwuqi/0/kejiquanlan_0003
+  rotate: false
+  xy: 1723, 755
+  size: 256, 97
+  orig: 431, 136
+  offset: 88, 19
+  index: -1
+images/chouwuqi/0/kejiquanlan_0004
+  rotate: false
+  xy: 592, 6
+  size: 255, 99
+  orig: 431, 136
+  offset: 89, 16
+  index: -1
+images/chouwuqi/0/kejiquanlan_0005
+  rotate: false
+  xy: 1470, 745
+  size: 251, 99
+  orig: 431, 136
+  offset: 92, 16
+  index: -1
+images/chouwuqi/0/kejiquanlan_0006
+  rotate: false
+  xy: 1218, 744
+  size: 250, 100
+  orig: 431, 136
+  offset: 92, 16
+  index: -1
+images/chouwuqi/0/qi_0001
+  rotate: false
+  xy: 1722, 236
+  size: 245, 158
+  orig: 356, 356
+  offset: 56, 46
+  index: -1
+images/chouwuqi/0/qi_0002
+  rotate: false
+  xy: 1181, 222
+  size: 269, 153
+  orig: 356, 356
+  offset: 42, 46
+  index: -1
+images/chouwuqi/0/qi_0003
+  rotate: false
+  xy: 1452, 227
+  size: 268, 148
+  orig: 356, 356
+  offset: 42, 46
+  index: -1
+images/chouwuqi/0/qi_0004
+  rotate: false
+  xy: 849, 16
+  size: 252, 125
+  orig: 356, 356
+  offset: 52, 46
+  index: -1
+images/chouwuqi/0/qi_0006
+  rotate: false
+  xy: 2, 28
+  size: 229, 51
+  orig: 356, 356
+  offset: 61, 87
+  index: -1
+images/chouwuqi/baocia_0000
+  rotate: false
+  xy: 524, 107
+  size: 96, 52
+  orig: 408, 196
+  offset: 155, 73
+  index: -1
+images/chouwuqi/baocia_0002
+  rotate: false
+  xy: 1289, 568
+  size: 341, 174
+  orig: 408, 196
+  offset: 31, 6
+  index: -1
+images/chouwuqi/baocia_0003
+  rotate: false
+  xy: 912, 552
+  size: 375, 186
+  orig: 408, 196
+  offset: 12, 0
+  index: -1
+images/chouwuqi/baocia_0004
+  rotate: false
+  xy: 785, 834
+  size: 401, 188
+  orig: 408, 196
+  offset: 5, 0
+  index: -1
+images/chouwuqi/baocia_0005
+  rotate: true
+  xy: 800, 143
+  size: 401, 188
+  orig: 408, 196
+  offset: 6, 0
+  index: -1
+images/chouwuqi/baocia_0006
+  rotate: false
+  xy: 502, 546
+  size: 408, 190
+  orig: 408, 196
+  offset: 0, 0
+  index: -1
+images/chouwuqi/baocia_0007
+  rotate: false
+  xy: 1526, 396
+  size: 334, 170
+  orig: 408, 196
+  offset: 34, 14
+  index: -1
+images/chouwuqi/baoguanga_0000
+  rotate: false
+  xy: 502, 738
+  size: 281, 284
+  orig: 332, 332
+  offset: 28, 31
+  index: -1
+images/chouwuqi/guangcia_0000
+  rotate: false
+  xy: 2, 4
+  size: 86, 22
+  orig: 119, 34
+  offset: 17, 6
+  index: -1
+images/chouwuqi/guangyuna_0000
+  rotate: false
+  xy: 2, 81
+  size: 436, 438
+  orig: 598, 598
+  offset: 81, 79
+  index: -1
+images/chouwuqi/guangyunb_0000
+  rotate: false
+  xy: 440, 161
+  size: 358, 358
+  orig: 598, 598
+  offset: 120, 120
+  index: -1
+images/chouwuqi/lizi_0000
+  rotate: false
+  xy: 168, 11
+  size: 15, 15
+  orig: 25, 25
+  offset: 5, 5
+  index: -1
+images/chouwuqi/shandiana_0000
+  rotate: true
+  xy: 431, 11
+  size: 68, 84
+  orig: 106, 106
+  offset: 0, 22
+  index: -1
+images/chouwuqi/shandiana_0001
+  rotate: false
+  xy: 1099, 759
+  size: 59, 73
+  orig: 106, 106
+  offset: 0, 33
+  index: -1
+images/chouwuqi/shandiana_0002
+  rotate: false
+  xy: 1160, 769
+  size: 56, 63
+  orig: 106, 106
+  offset: 0, 43
+  index: -1
+images/chouwuqi/shandiana_0005
+  rotate: false
+  xy: 233, 7
+  size: 105, 72
+  orig: 106, 106
+  offset: 0, 0
+  index: -1
+images/chouwuqi/shandiana_0006
+  rotate: true
+  xy: 517, 2
+  size: 77, 73
+  orig: 106, 106
+  offset: 6, 0
+  index: -1
+images/chouwuqi/shandiana_0009
+  rotate: true
+  xy: 440, 81
+  size: 78, 82
+  orig: 106, 106
+  offset: 0, 0
+  index: -1
+images/chouwuqi/shandiana_0012
+  rotate: true
+  xy: 340, 10
+  size: 69, 89
+  orig: 106, 106
+  offset: 37, 17
+  index: -1
+images/chouwuqi/shandiana_0015
+  rotate: true
+  xy: 990, 159
+  size: 57, 55
+  orig: 106, 106
+  offset: 0, 0
+  index: -1
+images/chouwuqi/shandiangga_0002
+  rotate: true
+  xy: 1528, 854
+  size: 168, 339
+  orig: 340, 368
+  offset: 90, 15
+  index: -1
+images/chouwuqi/shandiangga_0003
+  rotate: true
+  xy: 1181, 377
+  size: 173, 343
+  orig: 340, 368
+  offset: 86, 15
+  index: -1
+images/chouwuqi/shandiangga_0004
+  rotate: true
+  xy: 1188, 846
+  size: 176, 338
+  orig: 340, 368
+  offset: 94, 18
+  index: -1
+images/chouwuqi/shandiangga_0005
+  rotate: false
+  xy: 990, 218
+  size: 189, 332
+  orig: 340, 368
+  offset: 76, 10
+  index: -1
+images/chouwuqi/shandiangga_0006
+  rotate: true
+  xy: 1103, 26
+  size: 190, 326
+  orig: 340, 368
+  offset: 75, 7
+  index: -1
+images/chouwuqi/shandiangga_0007
+  rotate: true
+  xy: 1632, 572
+  size: 171, 327
+  orig: 340, 368
+  offset: 79, 10
+  index: -1
+images/chouwuqi/shandiangga_0009
+  rotate: true
+  xy: 1431, 36
+  size: 184, 315
+  orig: 340, 368
+  offset: 81, 27
+  index: -1
+images/chouwuqi/shandiangga_0010
+  rotate: true
+  xy: 1748, 46
+  size: 188, 250
+  orig: 340, 368
+  offset: 80, 31
+  index: -1
+images/chouwuqi/shandiangga_0011
+  rotate: true
+  xy: 1862, 403
+  size: 167, 146
+  orig: 340, 368
+  offset: 93, 111
+  index: -1
+images/chouwuqi/suipianaa_0000
+  rotate: true
+  xy: 1042, 742
+  size: 90, 55
+  orig: 127, 86
+  offset: 15, 15
+  index: -1
+
+ZW_chouka2.png
+size: 1452,444
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+images/chouwuqi/0/fazhenaadd_0000
+  rotate: false
+  xy: 748, 6
+  size: 191, 191
+  orig: 247, 247
+  offset: 28, 28
+  index: -1
+images/chouwuqi/0/guangyunc_0000
+  rotate: true
+  xy: 1043, 6
+  size: 208, 207
+  orig: 342, 342
+  offset: 67, 67
+  index: -1
+images/chouwuqi/0/guangzhulan_0000
+  rotate: true
+  xy: 364, 2
+  size: 186, 235
+  orig: 243, 235
+  offset: 29, 0
+  index: -1
+images/chouwuqi/0/kejiquanlan_0000
+  rotate: true
+  xy: 177, 188
+  size: 254, 96
+  orig: 431, 136
+  offset: 88, 21
+  index: -1
+images/chouwuqi/0/kejiquanlan_0001
+  rotate: true
+  xy: 275, 190
+  size: 252, 93
+  orig: 431, 136
+  offset: 89, 23
+  index: -1
+images/chouwuqi/0/kejiquanlan_0007
+  rotate: true
+  xy: 468, 198
+  size: 244, 95
+  orig: 431, 136
+  offset: 95, 18
+  index: -1
+images/chouwuqi/0/kejiquanlan_0008
+  rotate: true
+  xy: 565, 199
+  size: 243, 97
+  orig: 431, 136
+  offset: 95, 18
+  index: -1
+images/chouwuqi/0/kejiquanlan_0009
+  rotate: true
+  xy: 664, 199
+  size: 243, 96
+  orig: 431, 136
+  offset: 95, 17
+  index: -1
+images/chouwuqi/0/kejiquanlan_0010
+  rotate: true
+  xy: 370, 198
+  size: 244, 96
+  orig: 431, 136
+  offset: 93, 19
+  index: -1
+images/chouwuqi/0/qi_0000
+  rotate: true
+  xy: 1028, 216
+  size: 226, 97
+  orig: 356, 356
+  offset: 65, 47
+  index: -1
+images/chouwuqi/0/qi_0005
+  rotate: true
+  xy: 762, 202
+  size: 240, 103
+  orig: 356, 356
+  offset: 55, 52
+  index: -1
+images/chouwuqi/baiping_0000
+  rotate: true
+  xy: 1348, 39
+  size: 96, 94
+  orig: 106, 106
+  offset: 5, 7
+  index: -1
+images/chouwuqi/fazhenaa_0000
+  rotate: true
+  xy: 601, 5
+  size: 192, 145
+  orig: 192, 192
+  offset: 0, 0
+  index: -1
+images/chouwuqi/kuoquanda_0000
+  rotate: false
+  xy: 867, 207
+  size: 159, 235
+  orig: 206, 281
+  offset: 47, 0
+  index: -1
+images/chouwuqi/quanhh_0000
+  rotate: false
+  xy: 181, 5
+  size: 181, 181
+  orig: 299, 299
+  offset: 118, 0
+  index: -1
+images/chouwuqi/shandiana_0003
+  rotate: false
+  xy: 1127, 336
+  size: 106, 106
+  orig: 106, 106
+  offset: 0, 0
+  index: -1
+images/chouwuqi/shandiana_0004
+  rotate: false
+  xy: 1127, 228
+  size: 106, 106
+  orig: 106, 106
+  offset: 0, 0
+  index: -1
+images/chouwuqi/shandiana_0007
+  rotate: false
+  xy: 1235, 336
+  size: 106, 106
+  orig: 106, 106
+  offset: 0, 0
+  index: -1
+images/chouwuqi/shandiana_0008
+  rotate: false
+  xy: 1252, 29
+  size: 94, 106
+  orig: 106, 106
+  offset: 2, 0
+  index: -1
+images/chouwuqi/shandiana_0010
+  rotate: false
+  xy: 1235, 228
+  size: 106, 106
+  orig: 106, 106
+  offset: 0, 0
+  index: -1
+images/chouwuqi/shandiana_0011
+  rotate: false
+  xy: 1343, 137
+  size: 106, 96
+  orig: 106, 106
+  offset: 0, 10
+  index: -1
+images/chouwuqi/shandiana_0013
+  rotate: false
+  xy: 1343, 336
+  size: 106, 106
+  orig: 106, 106
+  offset: 0, 0
+  index: -1
+images/chouwuqi/shandiana_0014
+  rotate: true
+  xy: 1343, 235
+  size: 99, 106
+  orig: 106, 106
+  offset: 0, 0
+  index: -1
+images/chouwuqi/shandiangga_0001
+  rotate: true
+  xy: 2, 2
+  size: 118, 177
+  orig: 340, 368
+  offset: 108, 131
+  index: -1
+images/chouwuqi/shandiangga_0008
+  rotate: false
+  xy: 2, 122
+  size: 173, 320
+  orig: 340, 368
+  offset: 82, 24
+  index: -1
+images/chouwuqi/shandiangga_0012
+  rotate: true
+  xy: 941, 70
+  size: 135, 100
+  orig: 340, 368
+  offset: 129, 120
+  index: -1

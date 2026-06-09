@@ -1,0 +1,90 @@
+
+attack_bd.png
+size: 1836,224
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+skill1_effect/skill1_bd_1/0021
+  rotate: false
+  xy: 702, 11
+  size: 194, 208
+  orig: 222, 251
+  offset: 1, 41
+  index: -1
+skill1_effect/skill1_bd_1/0022
+  rotate: true
+  xy: 473, 7
+  size: 212, 227
+  orig: 222, 251
+  offset: 0, 23
+  index: -1
+skill1_effect/skill1_bd_1/0023
+  rotate: true
+  xy: 2, 10
+  size: 209, 233
+  orig: 222, 251
+  offset: 6, 17
+  index: -1
+skill1_effect/skill1_bd_1/0024
+  rotate: true
+  xy: 237, 11
+  size: 208, 234
+  orig: 222, 251
+  offset: 12, 13
+  index: -1
+skill1_effect/skill1_bd_1/0025
+  rotate: false
+  xy: 898, 14
+  size: 189, 205
+  orig: 222, 251
+  offset: 31, 13
+  index: -1
+skill1_effect/skill1_bd_1/0026
+  rotate: false
+  xy: 1089, 31
+  size: 174, 188
+  orig: 222, 251
+  offset: 47, 13
+  index: -1
+skill1_effect/skill1_bd_2/0021
+  rotate: true
+  xy: 1725, 3
+  size: 93, 105
+  orig: 189, 198
+  offset: 47, 45
+  index: -1
+skill1_effect/skill1_bd_2/0022
+  rotate: false
+  xy: 1265, 41
+  size: 158, 178
+  orig: 189, 198
+  offset: 14, 8
+  index: -1
+skill1_effect/skill1_bd_2/0023
+  rotate: false
+  xy: 1425, 47
+  size: 152, 172
+  orig: 189, 198
+  offset: 17, 11
+  index: -1
+skill1_effect/skill1_bd_2/0024
+  rotate: false
+  xy: 1579, 56
+  size: 144, 163
+  orig: 189, 198
+  offset: 23, 14
+  index: -1
+skill1_effect/skill1_bd_2/0025
+  rotate: false
+  xy: 1725, 98
+  size: 108, 121
+  orig: 189, 198
+  offset: 33, 44
+  index: -1
+skill1_effect/skill1_bd_2/0026
+  rotate: true
+  xy: 1579, 2
+  size: 52, 77
+  orig: 189, 198
+  offset: 88, 44
+  index: -1

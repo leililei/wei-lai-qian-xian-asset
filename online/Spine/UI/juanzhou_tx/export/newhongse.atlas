@@ -1,0 +1,90 @@
+
+newhongse.png
+size: 360,556
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+newhongse/00000
+  rotate: true
+  xy: 269, 12
+  size: 159, 87
+  orig: 202, 122
+  offset: 35, 15
+  index: -1
+newhongse/00001
+  rotate: true
+  xy: 181, 8
+  size: 163, 86
+  orig: 202, 122
+  offset: 33, 15
+  index: -1
+newhongse/00002
+  rotate: true
+  xy: 93, 5
+  size: 166, 86
+  orig: 202, 122
+  offset: 30, 15
+  index: -1
+newhongse/00003
+  rotate: true
+  xy: 2, 2
+  size: 169, 89
+  orig: 202, 122
+  offset: 27, 13
+  index: -1
+newhongse/00004
+  rotate: false
+  xy: 179, 357
+  size: 172, 93
+  orig: 202, 122
+  offset: 24, 9
+  index: -1
+newhongse/00005
+  rotate: false
+  xy: 176, 173
+  size: 170, 94
+  orig: 202, 122
+  offset: 25, 8
+  index: -1
+newhongse/00006
+  rotate: false
+  xy: 2, 265
+  size: 172, 93
+  orig: 202, 122
+  offset: 23, 9
+  index: -1
+newhongse/00007
+  rotate: false
+  xy: 181, 452
+  size: 175, 102
+  orig: 202, 122
+  offset: 20, 0
+  index: -1
+newhongse/00008
+  rotate: false
+  xy: 2, 453
+  size: 177, 101
+  orig: 202, 122
+  offset: 17, 0
+  index: -1
+newhongse/00009
+  rotate: false
+  xy: 2, 360
+  size: 175, 91
+  orig: 202, 122
+  offset: 19, 11
+  index: -1
+newhongse/00010
+  rotate: false
+  xy: 2, 176
+  size: 170, 87
+  orig: 202, 122
+  offset: 24, 15
+  index: -1
+newhongse/00011
+  rotate: false
+  xy: 176, 269
+  size: 171, 86
+  orig: 202, 122
+  offset: 22, 16
+  index: -1

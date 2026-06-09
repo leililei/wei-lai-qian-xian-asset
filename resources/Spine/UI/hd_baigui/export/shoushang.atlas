@@ -1,0 +1,27 @@
+
+shoushang.png
+size: 756,428
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+shoushang/1
+  rotate: false
+  xy: 2, 282
+  size: 750, 142
+  orig: 750, 142
+  offset: 0, 0
+  index: -1
+shoushang/2
+  rotate: false
+  xy: 2, 138
+  size: 750, 142
+  orig: 750, 142
+  offset: 0, 0
+  index: -1
+shoushang/3
+  rotate: false
+  xy: 2, 2
+  size: 750, 134
+  orig: 750, 142
+  offset: 0, 0
+  index: -1

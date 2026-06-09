@@ -1,0 +1,111 @@
+
+attack.png
+size: 788,284
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+images/B_baixian
+  rotate: true
+  xy: 220, 94
+  size: 187, 40
+  orig: 205, 60
+  offset: 9, 10
+  index: -1
+images/B_heixian
+  rotate: true
+  xy: 2, 91
+  size: 190, 38
+  orig: 205, 60
+  offset: 8, 11
+  index: -1
+images/glow
+  rotate: false
+  xy: 149, 5
+  size: 86, 86
+  orig: 102, 102
+  offset: 8, 8
+  index: -1
+images/hit/000
+  rotate: false
+  xy: 603, 25
+  size: 134, 105
+  orig: 240, 240
+  offset: 55, 72
+  index: -1
+images/hit/001
+  rotate: false
+  xy: 262, 126
+  size: 124, 155
+  orig: 240, 240
+  offset: 55, 39
+  index: -1
+images/hit/002
+  rotate: false
+  xy: 388, 128
+  size: 110, 153
+  orig: 240, 240
+  offset: 64, 42
+  index: -1
+images/hit/003
+  rotate: true
+  xy: 454, 17
+  size: 109, 147
+  orig: 240, 240
+  offset: 60, 46
+  index: -1
+images/hit/004
+  rotate: false
+  xy: 500, 132
+  size: 107, 149
+  orig: 240, 240
+  offset: 56, 50
+  index: -1
+images/hit/005
+  rotate: true
+  xy: 307, 11
+  size: 113, 145
+  orig: 240, 240
+  offset: 54, 53
+  index: -1
+images/hit/006
+  rotate: false
+  xy: 609, 136
+  size: 96, 145
+  orig: 240, 240
+  offset: 63, 53
+  index: -1
+images/hit/007
+  rotate: true
+  xy: 2, 2
+  size: 87, 145
+  orig: 240, 240
+  offset: 73, 53
+  index: -1
+images/hit/008
+  rotate: true
+  xy: 237, 6
+  size: 86, 68
+  orig: 240, 240
+  offset: 73, 93
+  index: -1
+images/hit/009
+  rotate: true
+  xy: 707, 203
+  size: 78, 67
+  orig: 240, 240
+  offset: 81, 94
+  index: -1
+images/hit/010
+  rotate: false
+  xy: 707, 134
+  size: 76, 67
+  orig: 240, 240
+  offset: 82, 95
+  index: -1
+images/hit_di
+  rotate: false
+  xy: 42, 93
+  size: 176, 188
+  orig: 205, 205
+  offset: 21, 7
+  index: -1

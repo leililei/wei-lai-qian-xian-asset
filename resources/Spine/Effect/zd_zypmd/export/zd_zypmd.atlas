@@ -1,0 +1,76 @@
+
+zd_zypmd.png
+size: 40,368
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+effect/cankao/gg_zhenying_s1
+  rotate: false
+  xy: 2, 170
+  size: 36, 40
+  orig: 36, 40
+  offset: 0, 0
+  index: -1
+effect/cankao/gg_zhenying_s2
+  rotate: false
+  xy: 2, 128
+  size: 36, 40
+  orig: 36, 40
+  offset: 0, 0
+  index: -1
+effect/cankao/gg_zhenying_s3
+  rotate: false
+  xy: 2, 86
+  size: 36, 40
+  orig: 36, 40
+  offset: 0, 0
+  index: -1
+effect/cankao/gg_zhenying_s4
+  rotate: false
+  xy: 2, 44
+  size: 36, 40
+  orig: 36, 40
+  offset: 0, 0
+  index: -1
+effect/cankao/gg_zhenying_s5
+  rotate: false
+  xy: 2, 2
+  size: 36, 40
+  orig: 36, 40
+  offset: 0, 0
+  index: -1
+effect/tubiao/feng1
+  rotate: true
+  xy: 2, 341
+  size: 23, 28
+  orig: 46, 38
+  offset: 11, 8
+  index: -1
+effect/tubiao/huo_00006
+  rotate: true
+  xy: 2, 279
+  size: 30, 32
+  orig: 46, 38
+  offset: 8, 4
+  index: -1
+effect/tubiao/mo_00006
+  rotate: false
+  xy: 2, 212
+  size: 33, 33
+  orig: 46, 42
+  offset: 6, 5
+  index: -1
+effect/tubiao/shui_00006
+  rotate: true
+  xy: 2, 311
+  size: 28, 31
+  orig: 46, 38
+  offset: 9, 7
+  index: -1
+effect/tubiao/xian_00006
+  rotate: false
+  xy: 2, 247
+  size: 30, 30
+  orig: 46, 38
+  offset: 8, 5
+  index: -1

@@ -1,0 +1,258 @@
+
+benti.png
+size: 2016,208
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+ren/1/body1/0000
+  rotate: true
+  xy: 2, 3
+  size: 78, 166
+  orig: 800, 800
+  offset: 361, 265
+  index: -1
+ren/1/body1/0002
+  rotate: true
+  xy: 170, 3
+  size: 78, 165
+  orig: 800, 800
+  offset: 361, 266
+  index: -1
+ren/1/body1/0004
+  rotate: true
+  xy: 337, 3
+  size: 78, 166
+  orig: 800, 800
+  offset: 361, 266
+  index: -1
+ren/1/body1/0006
+  rotate: true
+  xy: 505, 2
+  size: 78, 166
+  orig: 800, 800
+  offset: 361, 266
+  index: -1
+ren/1/body1/0008
+  rotate: true
+  xy: 673, 2
+  size: 78, 166
+  orig: 800, 800
+  offset: 361, 266
+  index: -1
+ren/1/body1/0010
+  rotate: true
+  xy: 841, 2
+  size: 78, 166
+  orig: 800, 800
+  offset: 361, 266
+  index: -1
+ren/1/body1/0012
+  rotate: true
+  xy: 1009, 2
+  size: 78, 165
+  orig: 800, 800
+  offset: 361, 267
+  index: -1
+ren/1/body1/0014
+  rotate: true
+  xy: 1176, 2
+  size: 78, 166
+  orig: 800, 800
+  offset: 361, 266
+  index: -1
+ren/1/body1/0016
+  rotate: true
+  xy: 1344, 2
+  size: 78, 166
+  orig: 800, 800
+  offset: 361, 266
+  index: -1
+ren/1/body1/0018
+  rotate: true
+  xy: 1512, 2
+  size: 78, 166
+  orig: 800, 800
+  offset: 361, 266
+  index: -1
+ren/1/body1/0020
+  rotate: true
+  xy: 1680, 2
+  size: 78, 165
+  orig: 800, 800
+  offset: 361, 266
+  index: -1
+ren/1/body1/0022
+  rotate: true
+  xy: 1847, 2
+  size: 78, 165
+  orig: 800, 800
+  offset: 361, 266
+  index: -1
+ren/2/body2/0000
+  rotate: true
+  xy: 2, 83
+  size: 63, 164
+  orig: 800, 800
+  offset: 371, 264
+  index: -1
+ren/2/body2/0002
+  rotate: true
+  xy: 168, 83
+  size: 63, 164
+  orig: 800, 800
+  offset: 371, 264
+  index: -1
+ren/2/body2/0004
+  rotate: true
+  xy: 334, 83
+  size: 63, 164
+  orig: 800, 800
+  offset: 371, 264
+  index: -1
+ren/2/body2/0006
+  rotate: true
+  xy: 500, 83
+  size: 63, 165
+  orig: 800, 800
+  offset: 371, 264
+  index: -1
+ren/2/body2/0008
+  rotate: true
+  xy: 667, 82
+  size: 63, 165
+  orig: 800, 800
+  offset: 371, 264
+  index: -1
+ren/2/body2/0010
+  rotate: true
+  xy: 834, 82
+  size: 63, 165
+  orig: 800, 800
+  offset: 371, 264
+  index: -1
+ren/2/body2/0012
+  rotate: true
+  xy: 1001, 82
+  size: 63, 165
+  orig: 800, 800
+  offset: 371, 264
+  index: -1
+ren/2/body2/0014
+  rotate: true
+  xy: 1168, 82
+  size: 63, 165
+  orig: 800, 800
+  offset: 371, 264
+  index: -1
+ren/2/body2/0016
+  rotate: true
+  xy: 1335, 82
+  size: 63, 165
+  orig: 800, 800
+  offset: 371, 264
+  index: -1
+ren/2/body2/0018
+  rotate: true
+  xy: 1502, 82
+  size: 63, 164
+  orig: 800, 800
+  offset: 371, 264
+  index: -1
+ren/2/body2/0020
+  rotate: true
+  xy: 1668, 82
+  size: 63, 164
+  orig: 800, 800
+  offset: 371, 264
+  index: -1
+ren/2/body2/0022
+  rotate: true
+  xy: 1834, 82
+  size: 63, 164
+  orig: 800, 800
+  offset: 371, 264
+  index: -1
+ren/3/body3/0000
+  rotate: true
+  xy: 988, 147
+  size: 59, 161
+  orig: 800, 800
+  offset: 375, 263
+  index: -1
+ren/3/body3/0002
+  rotate: true
+  xy: 1151, 147
+  size: 59, 161
+  orig: 800, 800
+  offset: 375, 263
+  index: -1
+ren/3/body3/0004
+  rotate: true
+  xy: 1314, 147
+  size: 59, 162
+  orig: 800, 800
+  offset: 375, 263
+  index: -1
+ren/3/body3/0006
+  rotate: true
+  xy: 1478, 147
+  size: 59, 162
+  orig: 800, 800
+  offset: 375, 263
+  index: -1
+ren/3/body3/0008
+  rotate: true
+  xy: 2, 148
+  size: 58, 162
+  orig: 800, 800
+  offset: 376, 263
+  index: -1
+ren/3/body3/0010
+  rotate: true
+  xy: 166, 148
+  size: 58, 163
+  orig: 800, 800
+  offset: 376, 263
+  index: -1
+ren/3/body3/0012
+  rotate: true
+  xy: 331, 148
+  size: 58, 163
+  orig: 800, 800
+  offset: 376, 263
+  index: -1
+ren/3/body3/0014
+  rotate: true
+  xy: 496, 148
+  size: 58, 163
+  orig: 800, 800
+  offset: 376, 263
+  index: -1
+ren/3/body3/0016
+  rotate: true
+  xy: 661, 148
+  size: 58, 162
+  orig: 800, 800
+  offset: 376, 263
+  index: -1
+ren/3/body3/0018
+  rotate: true
+  xy: 1642, 147
+  size: 59, 162
+  orig: 800, 800
+  offset: 375, 263
+  index: -1
+ren/3/body3/0020
+  rotate: true
+  xy: 1806, 147
+  size: 59, 162
+  orig: 800, 800
+  offset: 375, 263
+  index: -1
+ren/3/body3/0022
+  rotate: true
+  xy: 825, 147
+  size: 59, 161
+  orig: 800, 800
+  offset: 375, 263
+  index: -1

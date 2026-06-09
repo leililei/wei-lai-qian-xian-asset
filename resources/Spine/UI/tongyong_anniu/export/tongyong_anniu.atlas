@@ -1,0 +1,146 @@
+
+tongyong_anniu.png
+size: 684,492
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+c1/c1_00000
+  rotate: true
+  xy: 273, 6
+  size: 240, 87
+  orig: 250, 100
+  offset: 6, 8
+  index: -1
+c1/c1_00001
+  rotate: true
+  xy: 91, 4
+  size: 240, 89
+  orig: 250, 100
+  offset: 6, 7
+  index: -1
+c1/c1_00002
+  rotate: true
+  xy: 92, 248
+  size: 240, 89
+  orig: 250, 100
+  offset: 6, 7
+  index: -1
+c1/c1_00003
+  rotate: true
+  xy: 182, 6
+  size: 240, 89
+  orig: 250, 100
+  offset: 6, 7
+  index: -1
+c1/c1_00004
+  rotate: true
+  xy: 183, 248
+  size: 240, 89
+  orig: 250, 100
+  offset: 6, 7
+  index: -1
+c1/c1_00005
+  rotate: true
+  xy: 2, 246
+  size: 242, 88
+  orig: 250, 100
+  offset: 5, 8
+  index: -1
+c1/c1_00006
+  rotate: true
+  xy: 2, 2
+  size: 242, 87
+  orig: 250, 100
+  offset: 5, 8
+  index: -1
+c1/c1_00007
+  rotate: true
+  xy: 274, 248
+  size: 240, 87
+  orig: 250, 100
+  offset: 6, 8
+  index: -1
+c1/c1_00008
+  rotate: true
+  xy: 362, 6
+  size: 240, 87
+  orig: 250, 100
+  offset: 6, 8
+  index: -1
+c1/c1_00009
+  rotate: true
+  xy: 363, 248
+  size: 240, 87
+  orig: 250, 100
+  offset: 6, 8
+  index: -1
+c2/c2_00000
+  rotate: false
+  xy: 452, 423
+  size: 161, 65
+  orig: 180, 80
+  offset: 10, 7
+  index: -1
+c2/c2_00001
+  rotate: true
+  xy: 615, 329
+  size: 159, 66
+  orig: 180, 80
+  offset: 11, 6
+  index: -1
+c2/c2_00002
+  rotate: true
+  xy: 613, 170
+  size: 157, 66
+  orig: 180, 80
+  offset: 12, 6
+  index: -1
+c2/c2_00003
+  rotate: false
+  xy: 451, 86
+  size: 155, 66
+  orig: 180, 80
+  offset: 13, 6
+  index: -1
+c2/c2_00004
+  rotate: false
+  xy: 452, 221
+  size: 159, 65
+  orig: 180, 80
+  offset: 11, 7
+  index: -1
+c2/c2_00005
+  rotate: false
+  xy: 452, 356
+  size: 161, 65
+  orig: 180, 80
+  offset: 10, 7
+  index: -1
+c2/c2_00006
+  rotate: false
+  xy: 452, 288
+  size: 159, 66
+  orig: 180, 80
+  offset: 11, 6
+  index: -1
+c2/c2_00007
+  rotate: true
+  xy: 612, 11
+  size: 157, 66
+  orig: 180, 80
+  offset: 12, 6
+  index: -1
+c2/c2_00008
+  rotate: false
+  xy: 451, 18
+  size: 155, 66
+  orig: 180, 80
+  offset: 13, 6
+  index: -1
+c2/c2_00009
+  rotate: false
+  xy: 451, 154
+  size: 159, 65
+  orig: 180, 80
+  offset: 11, 7
+  index: -1

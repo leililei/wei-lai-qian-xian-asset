@@ -1,0 +1,90 @@
+
+youtian_TX.png
+size: 612,144
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+huo_00000
+  rotate: true
+  xy: 109, 73
+  size: 71, 96
+  orig: 200, 300
+  offset: 64, 82
+  index: -1
+huo_00001
+  rotate: true
+  xy: 207, 73
+  size: 71, 100
+  orig: 200, 300
+  offset: 64, 82
+  index: -1
+huo_00002
+  rotate: true
+  xy: 309, 73
+  size: 71, 102
+  orig: 200, 300
+  offset: 64, 82
+  index: -1
+huo_00003
+  rotate: true
+  xy: 413, 73
+  size: 71, 99
+  orig: 200, 300
+  offset: 64, 82
+  index: -1
+huo_00004
+  rotate: true
+  xy: 0, 0
+  size: 71, 99
+  orig: 200, 300
+  offset: 64, 82
+  index: -1
+huo_00005
+  rotate: true
+  xy: 101, 0
+  size: 71, 99
+  orig: 200, 300
+  offset: 64, 82
+  index: -1
+huo_00006
+  rotate: true
+  xy: 202, 0
+  size: 71, 99
+  orig: 200, 300
+  offset: 64, 82
+  index: -1
+huo_00007
+  rotate: true
+  xy: 514, 73
+  size: 71, 96
+  orig: 200, 300
+  offset: 64, 82
+  index: -1
+huo_00008
+  rotate: true
+  xy: 303, 0
+  size: 71, 97
+  orig: 200, 300
+  offset: 64, 82
+  index: -1
+huo_00009
+  rotate: true
+  xy: 402, 0
+  size: 71, 98
+  orig: 200, 300
+  offset: 64, 82
+  index: -1
+huo_00010
+  rotate: true
+  xy: 502, 0
+  size: 71, 105
+  orig: 200, 300
+  offset: 64, 82
+  index: -1
+huo_00011
+  rotate: true
+  xy: 0, 73
+  size: 71, 107
+  orig: 200, 300
+  offset: 64, 82
+  index: -1

@@ -1,0 +1,384 @@
+
+strike.png
+size: 1968,488
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+0000
+  rotate: false
+  xy: 1261, 163
+  size: 72, 33
+  orig: 76, 34
+  offset: 2, 1
+  index: -1
+attack/10000
+  rotate: true
+  xy: 2, 6
+  size: 88, 158
+  orig: 728, 728
+  offset: 332, 233
+  index: -1
+attack/10001
+  rotate: false
+  xy: 1115, 335
+  size: 108, 151
+  orig: 728, 728
+  offset: 324, 229
+  index: -1
+attack/10002
+  rotate: false
+  xy: 1251, 198
+  size: 110, 140
+  orig: 728, 728
+  offset: 323, 229
+  index: -1
+attack/10003
+  rotate: false
+  xy: 1469, 347
+  size: 113, 139
+  orig: 728, 728
+  offset: 324, 229
+  index: -1
+attack/10004
+  rotate: false
+  xy: 1111, 2
+  size: 117, 140
+  orig: 728, 728
+  offset: 324, 229
+  index: -1
+attack/10005
+  rotate: false
+  xy: 1363, 206
+  size: 119, 139
+  orig: 728, 728
+  offset: 324, 229
+  index: -1
+attack/10006
+  rotate: false
+  xy: 1350, 57
+  size: 121, 139
+  orig: 728, 728
+  offset: 324, 229
+  index: -1
+attack/10007
+  rotate: false
+  xy: 1344, 347
+  size: 123, 139
+  orig: 728, 728
+  offset: 323, 229
+  index: -1
+attack/10008
+  rotate: false
+  xy: 738, 2
+  size: 124, 136
+  orig: 728, 728
+  offset: 320, 229
+  index: -1
+attack/10009
+  rotate: false
+  xy: 1149, 186
+  size: 100, 147
+  orig: 728, 728
+  offset: 312, 229
+  index: -1
+attack/10010
+  rotate: false
+  xy: 895, 327
+  size: 112, 159
+  orig: 728, 728
+  offset: 300, 229
+  index: -1
+attack/10011
+  rotate: false
+  xy: 1009, 334
+  size: 104, 152
+  orig: 728, 728
+  offset: 308, 229
+  index: -1
+attack/10012
+  rotate: false
+  xy: 1230, 7
+  size: 118, 141
+  orig: 728, 728
+  offset: 317, 229
+  index: -1
+attack/10013
+  rotate: false
+  xy: 1225, 340
+  size: 117, 146
+  orig: 728, 728
+  offset: 327, 232
+  index: -1
+attack/10014
+  rotate: false
+  xy: 1043, 180
+  size: 104, 152
+  orig: 728, 728
+  offset: 329, 232
+  index: -1
+attack_effect/guiji_nor/suoxiao/00000
+  rotate: false
+  xy: 1043, 144
+  size: 128, 34
+  orig: 160, 40
+  offset: 14, 4
+  index: -1
+attack_effect/hit_add/00000
+  rotate: true
+  xy: 606, 3
+  size: 131, 130
+  orig: 200, 200
+  offset: 31, 36
+  index: -1
+attack_effect/hit_add/00001
+  rotate: false
+  xy: 563, 136
+  size: 167, 172
+  orig: 200, 200
+  offset: 15, 14
+  index: -1
+attack_effect/hit_add/00002
+  rotate: false
+  xy: 732, 140
+  size: 163, 168
+  orig: 200, 200
+  offset: 17, 17
+  index: -1
+attack_effect/hit_add/00003
+  rotate: false
+  xy: 736, 326
+  size: 157, 160
+  orig: 200, 200
+  offset: 20, 21
+  index: -1
+attack_effect/hit_add/00004
+  rotate: true
+  xy: 897, 172
+  size: 153, 144
+  orig: 200, 200
+  offset: 27, 29
+  index: -1
+attack_effect/hit_add/00005
+  rotate: true
+  xy: 864, 2
+  size: 136, 104
+  orig: 200, 200
+  offset: 46, 42
+  index: -1
+attack_effect/hit_add/00006
+  rotate: false
+  xy: 249, 4
+  size: 135, 96
+  orig: 200, 200
+  offset: 47, 52
+  index: -1
+attack_effect/hit_nor/00000
+  rotate: true
+  xy: 970, 5
+  size: 134, 139
+  orig: 200, 200
+  offset: 31, 38
+  index: -1
+attack_effect/hit_nor/00001
+  rotate: false
+  xy: 2, 292
+  size: 187, 194
+  orig: 200, 200
+  offset: 0, 6
+  index: -1
+attack_effect/hit_nor/00002
+  rotate: false
+  xy: 2, 96
+  size: 187, 194
+  orig: 200, 200
+  offset: 0, 6
+  index: -1
+attack_effect/hit_nor/00003
+  rotate: false
+  xy: 191, 294
+  size: 185, 192
+  orig: 200, 200
+  offset: 2, 8
+  index: -1
+attack_effect/hit_nor/00004
+  rotate: false
+  xy: 191, 102
+  size: 184, 190
+  orig: 200, 200
+  offset: 3, 10
+  index: -1
+attack_effect/hit_nor/00005
+  rotate: false
+  xy: 377, 102
+  size: 184, 190
+  orig: 200, 200
+  offset: 3, 10
+  index: -1
+attack_effect/hit_nor/00006
+  rotate: false
+  xy: 378, 300
+  size: 181, 186
+  orig: 200, 200
+  offset: 6, 14
+  index: -1
+attack_effect/hit_nor/00007
+  rotate: false
+  xy: 561, 310
+  size: 173, 176
+  orig: 200, 200
+  offset: 11, 19
+  index: -1
+attack_effect/kuosan_nor/00000
+  rotate: true
+  xy: 563, 118
+  size: 16, 40
+  orig: 120, 120
+  offset: 61, 41
+  index: -1
+attack_effect/kuosan_nor/00001
+  rotate: true
+  xy: 897, 141
+  size: 29, 78
+  orig: 120, 120
+  offset: 49, 22
+  index: -1
+attack_effect/kuosan_nor/00002
+  rotate: true
+  xy: 1173, 150
+  size: 34, 86
+  orig: 120, 120
+  offset: 45, 18
+  index: -1
+attack_effect/kuosan_nor/00003
+  rotate: false
+  xy: 2, 3
+  size: 1, 1
+  orig: 1, 1
+  offset: 0, 0
+  index: -1
+attack_effect/xishou_add/00000
+  rotate: true
+  xy: 1473, 66
+  size: 138, 133
+  orig: 200, 200
+  offset: 36, 25
+  index: -1
+attack_effect/xishou_add/00001
+  rotate: false
+  xy: 1484, 211
+  size: 126, 134
+  orig: 200, 200
+  offset: 41, 31
+  index: -1
+attack_effect/xishou_add/00002
+  rotate: true
+  xy: 1584, 356
+  size: 130, 128
+  orig: 200, 200
+  offset: 33, 34
+  index: -1
+attack_effect/xishou_add/00003
+  rotate: false
+  xy: 1612, 225
+  size: 116, 129
+  orig: 200, 200
+  offset: 37, 32
+  index: -1
+attack_effect/xishou_add/00004
+  rotate: false
+  xy: 1841, 242
+  size: 120, 120
+  orig: 200, 200
+  offset: 44, 37
+  index: -1
+attack_effect/xishou_add/00005
+  rotate: true
+  xy: 1730, 246
+  size: 111, 109
+  orig: 200, 200
+  offset: 50, 44
+  index: -1
+attack_effect/xishou_add/00006
+  rotate: false
+  xy: 386, 6
+  size: 108, 94
+  orig: 200, 200
+  offset: 49, 50
+  index: -1
+attack_effect/xishou_add/00007
+  rotate: false
+  xy: 162, 6
+  size: 85, 88
+  orig: 200, 200
+  offset: 56, 52
+  index: -1
+attack_effect/xishou_add/00008
+  rotate: false
+  xy: 496, 13
+  size: 108, 87
+  orig: 200, 200
+  offset: 44, 60
+  index: -1
+attack_effect/xishou_nor/00000
+  rotate: false
+  xy: 1738, 120
+  size: 120, 120
+  orig: 200, 200
+  offset: 39, 38
+  index: -1
+attack_effect/xishou_nor/00001
+  rotate: false
+  xy: 1608, 80
+  size: 128, 129
+  orig: 200, 200
+  offset: 35, 33
+  index: -1
+attack_effect/xishou_nor/00002
+  rotate: false
+  xy: 1608, 80
+  size: 128, 129
+  orig: 200, 200
+  offset: 35, 33
+  index: -1
+attack_effect/xishou_nor/00003
+  rotate: false
+  xy: 1608, 80
+  size: 128, 129
+  orig: 200, 200
+  offset: 35, 33
+  index: -1
+attack_effect/xishou_nor/00004
+  rotate: false
+  xy: 1608, 80
+  size: 128, 129
+  orig: 200, 200
+  offset: 35, 33
+  index: -1
+attack_effect/xishou_nor/00005
+  rotate: false
+  xy: 1714, 359
+  size: 125, 127
+  orig: 200, 200
+  offset: 37, 34
+  index: -1
+attack_effect/xishou_nor/00006
+  rotate: true
+  xy: 1841, 364
+  size: 122, 123
+  orig: 200, 200
+  offset: 38, 36
+  index: -1
+attack_effect/xishou_nor/00007
+  rotate: true
+  xy: 1738, 3
+  size: 115, 117
+  orig: 200, 200
+  offset: 42, 39
+  index: -1
+attack_effect/xishou_nor/00008
+  rotate: false
+  xy: 1860, 136
+  size: 104, 104
+  orig: 200, 200
+  offset: 47, 46
+  index: -1

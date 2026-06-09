@@ -1,0 +1,62 @@
+
+skill2_7.png
+size: 892,156
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+images/effect/bzlzd
+  rotate: true
+  xy: 847, 100
+  size: 53, 39
+  orig: 64, 50
+  offset: 6, 6
+  index: -1
+images/effect/gybd0002
+  rotate: false
+  xy: 847, 55
+  size: 43, 43
+  orig: 45, 45
+  offset: 1, 1
+  index: -1
+images/effect/gybd0003
+  rotate: false
+  xy: 809, 12
+  size: 41, 41
+  orig: 45, 45
+  offset: 2, 2
+  index: -1
+images/effect/jc100
+  rotate: false
+  xy: 474, 10
+  size: 201, 143
+  orig: 253, 155
+  offset: 11, 7
+  index: -1
+images/effect/jc101
+  rotate: false
+  xy: 248, 2
+  size: 224, 151
+  orig: 253, 155
+  offset: 6, 2
+  index: -1
+images/effect/jc102
+  rotate: false
+  xy: 2, 4
+  size: 244, 149
+  orig: 253, 155
+  offset: 2, 3
+  index: -1
+images/effect/jnxt0004
+  rotate: false
+  xy: 677, 18
+  size: 130, 135
+  orig: 148, 180
+  offset: 9, 42
+  index: -1
+images/effect/ksq1
+  rotate: false
+  xy: 809, 59
+  size: 36, 94
+  orig: 46, 102
+  offset: 6, 4
+  index: -1

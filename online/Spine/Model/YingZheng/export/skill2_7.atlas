@@ -1,0 +1,20 @@
+
+skill2_7.png
+size: 176,96
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+fx_dmxz_00000
+  rotate: true
+  xy: 96, 15
+  size: 79, 78
+  orig: 92, 92
+  offset: 5, 7
+  index: -1
+fx_ksquan_a1
+  rotate: false
+  xy: 2, 2
+  size: 92, 92
+  orig: 92, 92
+  offset: 0, 0
+  index: -1

@@ -1,0 +1,90 @@
+
+skill1_1_skill2_1.png
+size: 2032,152
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+effect/f04
+  rotate: false
+  xy: 2, 2
+  size: 179, 148
+  orig: 180, 148
+  offset: 1, 0
+  index: -1
+effect/f05
+  rotate: false
+  xy: 183, 2
+  size: 179, 148
+  orig: 180, 148
+  offset: 1, 0
+  index: -1
+effect/f06
+  rotate: false
+  xy: 364, 2
+  size: 179, 148
+  orig: 180, 148
+  offset: 1, 0
+  index: -1
+effect/f07
+  rotate: false
+  xy: 545, 2
+  size: 179, 148
+  orig: 180, 148
+  offset: 1, 0
+  index: -1
+effect/f08
+  rotate: false
+  xy: 726, 2
+  size: 179, 148
+  orig: 180, 148
+  offset: 1, 0
+  index: -1
+effect/f09
+  rotate: false
+  xy: 907, 2
+  size: 179, 148
+  orig: 180, 148
+  offset: 1, 0
+  index: -1
+effect/f10
+  rotate: false
+  xy: 1088, 2
+  size: 179, 148
+  orig: 180, 148
+  offset: 1, 0
+  index: -1
+effect/f11
+  rotate: false
+  xy: 1269, 2
+  size: 179, 148
+  orig: 180, 148
+  offset: 1, 0
+  index: -1
+effect/fq3
+  rotate: true
+  xy: 1450, 2
+  size: 148, 142
+  orig: 148, 142
+  offset: 0, 0
+  index: -1
+effect/fq4
+  rotate: true
+  xy: 1594, 2
+  size: 148, 142
+  orig: 148, 142
+  offset: 0, 0
+  index: -1
+effect/fq5
+  rotate: true
+  xy: 1738, 2
+  size: 148, 142
+  orig: 148, 142
+  offset: 0, 0
+  index: -1
+effect/fq6
+  rotate: false
+  xy: 1882, 8
+  size: 148, 142
+  orig: 148, 142
+  offset: 0, 0
+  index: -1

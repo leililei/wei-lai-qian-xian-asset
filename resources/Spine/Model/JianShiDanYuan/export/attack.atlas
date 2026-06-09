@@ -1,0 +1,195 @@
+
+attack.png
+size: 1248,524
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+attack/00000
+  rotate: true
+  xy: 900, 198
+  size: 159, 136
+  orig: 800, 800
+  offset: 293, 358
+  index: -1
+attack/00003
+  rotate: true
+  xy: 761, 194
+  size: 161, 137
+  orig: 800, 800
+  offset: 329, 352
+  index: -1
+attack/00006
+  rotate: true
+  xy: 722, 24
+  size: 162, 140
+  orig: 800, 800
+  offset: 410, 339
+  index: -1
+attack/00009
+  rotate: true
+  xy: 711, 357
+  size: 163, 139
+  orig: 800, 800
+  offset: 493, 327
+  index: -1
+attack/00012
+  rotate: true
+  xy: 852, 359
+  size: 161, 134
+  orig: 800, 800
+  offset: 532, 322
+  index: -1
+attack/00015
+  rotate: true
+  xy: 408, 339
+  size: 181, 97
+  orig: 800, 800
+  offset: 470, 352
+  index: -1
+attack/00018
+  rotate: true
+  xy: 507, 344
+  size: 176, 97
+  orig: 800, 800
+  offset: 442, 357
+  index: -1
+attack/00021
+  rotate: true
+  xy: 550, 170
+  size: 172, 97
+  orig: 800, 800
+  offset: 436, 356
+  index: -1
+attack/00024
+  rotate: true
+  xy: 606, 354
+  size: 166, 103
+  orig: 800, 800
+  offset: 446, 348
+  index: -1
+attack/00027
+  rotate: true
+  xy: 864, 31
+  size: 161, 107
+  orig: 800, 800
+  offset: 463, 340
+  index: -1
+attack/00030
+  rotate: true
+  xy: 649, 188
+  size: 164, 110
+  orig: 800, 800
+  offset: 464, 333
+  index: -1
+attack/00033
+  rotate: true
+  xy: 988, 361
+  size: 159, 114
+  orig: 800, 800
+  offset: 466, 326
+  index: -1
+attack/00036
+  rotate: true
+  xy: 973, 44
+  size: 152, 124
+  orig: 800, 800
+  offset: 460, 324
+  index: -1
+attack/00039
+  rotate: false
+  xy: 1099, 79
+  size: 145, 132
+  orig: 800, 800
+  offset: 420, 330
+  index: -1
+attack/00042
+  rotate: true
+  xy: 1104, 371
+  size: 149, 139
+  orig: 800, 800
+  offset: 359, 341
+  index: -1
+attack/00045
+  rotate: true
+  xy: 1104, 213
+  size: 156, 138
+  orig: 800, 800
+  offset: 306, 354
+  index: -1
+dibuyinying
+  rotate: false
+  xy: 170, 44
+  size: 72, 33
+  orig: 76, 34
+  offset: 2, 1
+  index: -1
+effect/attack_eff/middleadd/chuxian/00000
+  rotate: false
+  xy: 366, 32
+  size: 162, 62
+  orig: 536, 88
+  offset: 26, 15
+  index: -1
+effect/attack_eff/middleadd/chuxian/00001
+  rotate: true
+  xy: 79, 63
+  size: 457, 56
+  orig: 536, 88
+  offset: 23, 18
+  index: -1
+effect/attack_eff/middleadd/xiaoshi/00023
+  rotate: true
+  xy: 2, 2
+  size: 518, 43
+  orig: 536, 88
+  offset: 9, 24
+  index: -1
+effect/attack_eff/middleadd/xiaoshi/00024
+  rotate: true
+  xy: 47, 32
+  size: 488, 30
+  orig: 536, 88
+  offset: 34, 32
+  index: -1
+effect/attack_eff/middleadd/xiaoshi/00026
+  rotate: true
+  xy: 137, 65
+  size: 455, 31
+  orig: 536, 88
+  offset: 62, 31
+  index: -1
+effect/attack_eff/middleadd/xiaoshi/00031
+  rotate: false
+  xy: 47, 9
+  size: 432, 21
+  orig: 536, 88
+  offset: 77, 36
+  index: -1
+effect/attack_eff/skill_gunfire/00000
+  rotate: false
+  xy: 170, 79
+  size: 194, 199
+  orig: 400, 400
+  offset: 106, 99
+  index: -1
+effect/attack_eff/skill_gunfire/00001
+  rotate: false
+  xy: 170, 280
+  size: 236, 240
+  orig: 400, 400
+  offset: 84, 81
+  index: -1
+effect/attack_eff/skill_gunfire/00002
+  rotate: false
+  xy: 366, 96
+  size: 182, 182
+  orig: 400, 400
+  offset: 115, 107
+  index: -1
+effect/skill1_eff/guang
+  rotate: false
+  xy: 550, 2
+  size: 170, 166
+  orig: 181, 178
+  offset: 5, 6
+  index: -1

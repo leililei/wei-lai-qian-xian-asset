@@ -1,0 +1,55 @@
+
+skill1_12.png
+size: 1060,268
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+images/effect/ch00
+  rotate: true
+  xy: 2, 7
+  size: 257, 269
+  orig: 270, 287
+  offset: 5, 9
+  index: -1
+images/effect/dgq00
+  rotate: false
+  xy: 509, 24
+  size: 230, 240
+  orig: 259, 270
+  offset: 10, 15
+  index: -1
+images/effect/fg00
+  rotate: true
+  xy: 921, 43
+  size: 221, 136
+  orig: 270, 169
+  offset: 24, 17
+  index: -1
+images/effect/gq00
+  rotate: false
+  xy: 741, 86
+  size: 178, 178
+  orig: 180, 180
+  offset: 1, 1
+  index: -1
+images/effect/hg00
+  rotate: false
+  xy: 741, 41
+  size: 43, 43
+  orig: 45, 45
+  offset: 1, 1
+  index: -1
+images/effect/qpg00
+  rotate: true
+  xy: 509, 2
+  size: 20, 45
+  orig: 20, 45
+  offset: 0, 0
+  index: -1
+images/effect/xg00
+  rotate: false
+  xy: 273, 14
+  size: 234, 250
+  orig: 270, 260
+  offset: 15, 1
+  index: -1

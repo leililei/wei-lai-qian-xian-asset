@@ -1,0 +1,55 @@
+
+effect_zhanchezhang1.png
+size: 988,980
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+effect/00000
+  rotate: false
+  xy: 567, 2
+  size: 411, 279
+  orig: 512, 512
+  offset: 33, 103
+  index: -1
+effect/00002
+  rotate: true
+  xy: 2, 558
+  size: 418, 291
+  orig: 512, 512
+  offset: 35, 93
+  index: -1
+effect/00004
+  rotate: true
+  xy: 295, 572
+  size: 404, 288
+  orig: 512, 512
+  offset: 54, 95
+  index: -1
+effect/00006
+  rotate: true
+  xy: 284, 138
+  size: 418, 281
+  orig: 512, 512
+  offset: 34, 99
+  index: -1
+effect/00008
+  rotate: false
+  xy: 585, 687
+  size: 399, 289
+  orig: 512, 512
+  offset: 33, 91
+  index: -1
+effect/00010
+  rotate: false
+  xy: 567, 283
+  size: 405, 287
+  orig: 512, 512
+  offset: 49, 94
+  index: -1
+effect/00012
+  rotate: true
+  xy: 2, 126
+  size: 430, 280
+  orig: 512, 512
+  offset: 32, 102
+  index: -1

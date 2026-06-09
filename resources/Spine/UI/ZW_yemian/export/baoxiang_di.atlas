@@ -1,0 +1,13 @@
+
+baoxiang_di.png
+size: 36,36
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+texiao/glow_01
+  rotate: false
+  xy: 2, 2
+  size: 30, 29
+  orig: 32, 32
+  offset: 1, 1
+  index: -1

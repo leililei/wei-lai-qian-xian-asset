@@ -1,0 +1,27 @@
+
+skill1_3.png
+size: 580,256
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+TX/guangtiao
+  rotate: false
+  xy: 495, 69
+  size: 81, 185
+  orig: 81, 185
+  offset: 0, 0
+  index: -1
+TX/xingxing
+  rotate: false
+  xy: 495, 18
+  size: 51, 49
+  orig: 51, 49
+  offset: 0, 0
+  index: -1
+TX/yuanguang
+  rotate: true
+  xy: 2, 2
+  size: 252, 491
+  orig: 252, 491
+  offset: 0, 0
+  index: -1

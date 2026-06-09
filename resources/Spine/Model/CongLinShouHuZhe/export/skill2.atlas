@@ -1,0 +1,139 @@
+
+skill2.png
+size: 1612,360
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+0000
+  rotate: true
+  xy: 188, 30
+  size: 122, 56
+  orig: 126, 58
+  offset: 3, 2
+  index: -1
+benti/010000
+  rotate: false
+  xy: 167, 154
+  size: 152, 204
+  orig: 792, 792
+  offset: 308, 248
+  index: -1
+benti/010012
+  rotate: false
+  xy: 801, 170
+  size: 152, 188
+  orig: 792, 792
+  offset: 308, 248
+  index: -1
+benti/010015
+  rotate: false
+  xy: 955, 173
+  size: 152, 185
+  orig: 792, 792
+  offset: 308, 248
+  index: -1
+benti/010018
+  rotate: false
+  xy: 1109, 177
+  size: 172, 181
+  orig: 792, 792
+  offset: 288, 248
+  index: -1
+benti/010021
+  rotate: true
+  xy: 1217, 3
+  size: 172, 180
+  orig: 792, 792
+  offset: 288, 248
+  index: -1
+benti/010024
+  rotate: true
+  xy: 856, 11
+  size: 157, 180
+  orig: 792, 792
+  offset: 303, 248
+  index: -1
+benti/010027
+  rotate: false
+  xy: 647, 168
+  size: 152, 190
+  orig: 792, 792
+  offset: 308, 248
+  index: -1
+benti/010030
+  rotate: true
+  xy: 321, 2
+  size: 152, 193
+  orig: 792, 792
+  offset: 308, 248
+  index: -1
+benti/010033
+  rotate: true
+  xy: 516, 2
+  size: 161, 171
+  orig: 792, 792
+  offset: 303, 251
+  index: -1
+benti/010051
+  rotate: true
+  xy: 2, 153
+  size: 205, 163
+  orig: 792, 792
+  offset: 302, 247
+  index: -1
+benti/010063
+  rotate: true
+  xy: 321, 156
+  size: 202, 167
+  orig: 792, 792
+  offset: 299, 252
+  index: -1
+benti/010066
+  rotate: true
+  xy: 490, 165
+  size: 193, 155
+  orig: 792, 792
+  offset: 300, 252
+  index: -1
+benti/010069
+  rotate: false
+  xy: 2, 2
+  size: 184, 149
+  orig: 792, 792
+  offset: 300, 252
+  index: -1
+benti/010072
+  rotate: true
+  xy: 1453, 190
+  size: 168, 157
+  orig: 792, 792
+  offset: 301, 252
+  index: -1
+benti/010075
+  rotate: false
+  xy: 689, 4
+  size: 165, 162
+  orig: 792, 792
+  offset: 300, 252
+  index: -1
+benti/010078
+  rotate: false
+  xy: 1399, 6
+  size: 167, 172
+  orig: 792, 792
+  offset: 300, 252
+  index: -1
+benti/010081
+  rotate: true
+  xy: 1038, 2
+  size: 169, 177
+  orig: 792, 792
+  offset: 300, 252
+  index: -1
+benti/010084
+  rotate: false
+  xy: 1283, 180
+  size: 168, 178
+  orig: 792, 792
+  offset: 300, 252
+  index: -1

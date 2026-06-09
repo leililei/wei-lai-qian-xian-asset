@@ -1,0 +1,41 @@
+
+zy.png
+size: 136,32
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+png/gg_zhenying1_1
+  rotate: false
+  xy: 62, 4
+  size: 24, 26
+  orig: 30, 30
+  offset: 3, 2
+  index: -1
+png/gg_zhenying1_2
+  rotate: false
+  xy: 114, 2
+  size: 18, 28
+  orig: 30, 30
+  offset: 6, 1
+  index: -1
+png/gg_zhenying1_3
+  rotate: false
+  xy: 2, 2
+  size: 28, 28
+  orig: 30, 30
+  offset: 1, 1
+  index: -1
+png/gg_zhenying1_4
+  rotate: false
+  xy: 32, 2
+  size: 28, 28
+  orig: 30, 30
+  offset: 1, 1
+  index: -1
+png/gg_zhenying1_5
+  rotate: false
+  xy: 88, 4
+  size: 24, 26
+  orig: 30, 30
+  offset: 3, 2
+  index: -1

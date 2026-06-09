@@ -1,0 +1,27 @@
+
+skill1_1.png
+size: 472,184
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+images/effect/bp
+  rotate: false
+  xy: 396, 2
+  size: 50, 50
+  orig: 50, 50
+  offset: 0, 0
+  index: -1
+images/effect/bp2
+  rotate: false
+  xy: 396, 54
+  size: 72, 128
+  orig: 72, 128
+  offset: 0, 0
+  index: -1
+images/effect/ksq1
+  rotate: false
+  xy: 2, 7
+  size: 392, 175
+  orig: 400, 185
+  offset: 3, 5
+  index: -1

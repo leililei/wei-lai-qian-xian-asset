@@ -1,0 +1,111 @@
+
+skill1_6.png
+size: 580,296
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+effect/atk_li_zi_S_0027
+  rotate: true
+  xy: 447, 2
+  size: 43, 50
+  orig: 43, 50
+  offset: 0, 0
+  index: -1
+effect/atk_li_zi_S_0029
+  rotate: false
+  xy: 447, 47
+  size: 50, 69
+  orig: 50, 69
+  offset: 0, 0
+  index: -1
+effect/atk_li_zi_S_0031
+  rotate: false
+  xy: 506, 133
+  size: 72, 78
+  orig: 72, 78
+  offset: 0, 0
+  index: -1
+effect/atk_li_zi_S_0033
+  rotate: false
+  xy: 348, 114
+  size: 77, 86
+  orig: 77, 86
+  offset: 0, 0
+  index: -1
+effect/atk_li_zi_S_0035
+  rotate: false
+  xy: 427, 118
+  size: 77, 86
+  orig: 77, 86
+  offset: 0, 0
+  index: -1
+effect/attack_2_0001
+  rotate: false
+  xy: 313, 2
+  size: 83, 81
+  orig: 83, 81
+  offset: 0, 0
+  index: -1
+effect/attack_2_0003
+  rotate: false
+  xy: 227, 2
+  size: 84, 81
+  orig: 84, 81
+  offset: 0, 0
+  index: -1
+effect/attack_2_0005
+  rotate: false
+  xy: 495, 213
+  size: 83, 81
+  orig: 83, 81
+  offset: 0, 0
+  index: -1
+effect/attack_2_0007
+  rotate: true
+  xy: 506, 62
+  size: 69, 72
+  orig: 69, 72
+  offset: 0, 0
+  index: -1
+effect/ayan_4
+  rotate: false
+  xy: 2, 19
+  size: 182, 50
+  orig: 182, 50
+  offset: 0, 0
+  index: -1
+effect/ayan_6
+  rotate: false
+  xy: 376, 206
+  size: 117, 88
+  orig: 117, 88
+  offset: 0, 0
+  index: -1
+effect/canyingshu
+  rotate: false
+  xy: 398, 30
+  size: 47, 82
+  orig: 47, 82
+  offset: 0, 0
+  index: -1
+effect/guangyun
+  rotate: false
+  xy: 2, 71
+  size: 223, 223
+  orig: 223, 223
+  offset: 0, 0
+  index: -1
+effect/smoke
+  rotate: false
+  xy: 227, 85
+  size: 119, 115
+  orig: 119, 115
+  offset: 0, 0
+  index: -1
+effect/xingyun1
+  rotate: false
+  xy: 227, 202
+  size: 147, 92
+  orig: 147, 92
+  offset: 0, 0
+  index: -1

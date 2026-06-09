@@ -1,0 +1,111 @@
+
+WaiKuang2.png
+size: 1370,378
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+png/waikuang2/00000
+  rotate: false
+  xy: 150, 150
+  size: 146, 226
+  orig: 160, 230
+  offset: 7, 1
+  index: -1
+png/waikuang2/00001
+  rotate: true
+  xy: 2, 2
+  size: 146, 226
+  orig: 160, 230
+  offset: 7, 1
+  index: -1
+png/waikuang2/00002
+  rotate: false
+  xy: 298, 150
+  size: 146, 226
+  orig: 160, 230
+  offset: 7, 1
+  index: -1
+png/waikuang2/00003
+  rotate: false
+  xy: 446, 150
+  size: 146, 226
+  orig: 160, 230
+  offset: 7, 1
+  index: -1
+png/waikuang2/00004
+  rotate: true
+  xy: 230, 2
+  size: 146, 226
+  orig: 160, 230
+  offset: 7, 1
+  index: -1
+png/waikuang2/00005
+  rotate: false
+  xy: 594, 150
+  size: 146, 226
+  orig: 160, 230
+  offset: 7, 1
+  index: -1
+png/waikuang2/00006
+  rotate: true
+  xy: 458, 2
+  size: 146, 226
+  orig: 160, 230
+  offset: 7, 1
+  index: -1
+png/waikuang2/00007
+  rotate: false
+  xy: 742, 150
+  size: 146, 226
+  orig: 160, 230
+  offset: 7, 1
+  index: -1
+png/waikuang2/00008
+  rotate: false
+  xy: 890, 150
+  size: 146, 226
+  orig: 160, 230
+  offset: 7, 1
+  index: -1
+png/waikuang2/00009
+  rotate: true
+  xy: 686, 2
+  size: 146, 226
+  orig: 160, 230
+  offset: 7, 1
+  index: -1
+png/waikuang2/00010
+  rotate: false
+  xy: 1038, 150
+  size: 146, 226
+  orig: 160, 230
+  offset: 7, 1
+  index: -1
+png/waikuang2/00011
+  rotate: true
+  xy: 914, 2
+  size: 146, 226
+  orig: 160, 230
+  offset: 7, 1
+  index: -1
+png/waikuang2/00012
+  rotate: false
+  xy: 1186, 150
+  size: 146, 226
+  orig: 160, 230
+  offset: 7, 1
+  index: -1
+png/waikuang2/00013
+  rotate: true
+  xy: 1142, 2
+  size: 146, 226
+  orig: 160, 230
+  offset: 7, 1
+  index: -1
+png/waikuang2/00014
+  rotate: false
+  xy: 2, 150
+  size: 146, 226
+  orig: 160, 230
+  offset: 7, 1
+  index: -1

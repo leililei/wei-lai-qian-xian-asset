@@ -1,0 +1,76 @@
+
+skill2_5.png
+size: 1296,100
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+attacl_effect/yan/yan_xunhuan1
+  rotate: false
+  xy: 667, 4
+  size: 126, 93
+  orig: 205, 205
+  offset: 39, 58
+  index: -1
+attacl_effect/yan/yan_xunhuan10
+  rotate: false
+  xy: 272, 4
+  size: 129, 93
+  orig: 205, 205
+  offset: 36, 58
+  index: -1
+attacl_effect/yan/yan_xunhuan2
+  rotate: false
+  xy: 921, 3
+  size: 122, 94
+  orig: 205, 205
+  offset: 41, 59
+  index: -1
+attacl_effect/yan/yan_xunhuan3
+  rotate: false
+  xy: 1045, 3
+  size: 120, 94
+  orig: 205, 205
+  offset: 41, 59
+  index: -1
+attacl_effect/yan/yan_xunhuan4
+  rotate: false
+  xy: 795, 2
+  size: 124, 95
+  orig: 205, 205
+  offset: 39, 60
+  index: -1
+attacl_effect/yan/yan_xunhuan5
+  rotate: false
+  xy: 1167, 13
+  size: 127, 84
+  orig: 205, 205
+  offset: 38, 64
+  index: -1
+attacl_effect/yan/yan_xunhuan6
+  rotate: false
+  xy: 534, 10
+  size: 131, 87
+  orig: 205, 205
+  offset: 36, 62
+  index: -1
+attacl_effect/yan/yan_xunhuan7
+  rotate: false
+  xy: 2, 7
+  size: 133, 90
+  orig: 205, 205
+  offset: 35, 60
+  index: -1
+attacl_effect/yan/yan_xunhuan8
+  rotate: false
+  xy: 137, 8
+  size: 133, 89
+  orig: 205, 205
+  offset: 34, 59
+  index: -1
+attacl_effect/yan/yan_xunhuan9
+  rotate: false
+  xy: 403, 6
+  size: 129, 91
+  orig: 205, 205
+  offset: 36, 58
+  index: -1

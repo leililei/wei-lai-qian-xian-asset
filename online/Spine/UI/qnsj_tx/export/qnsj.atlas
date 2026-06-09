@@ -1,0 +1,27 @@
+
+qnsj.png
+size: 260,444
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+injured1/101
+  rotate: false
+  xy: 2, 152
+  size: 256, 118
+  orig: 256, 256
+  offset: 0, 69
+  index: -1
+injured1/102
+  rotate: false
+  xy: 2, 272
+  size: 256, 169
+  orig: 256, 256
+  offset: 0, 60
+  index: -1
+injured1/103
+  rotate: false
+  xy: 2, 2
+  size: 223, 148
+  orig: 256, 256
+  offset: 20, 57
+  index: -1

@@ -1,0 +1,636 @@
+
+hm_tx_kuang.png
+size: 1928,728
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+images/texiao/kuang/kuang1_00000
+  rotate: true
+  xy: 1288, 125
+  size: 121, 128
+  orig: 256, 256
+  offset: 69, 65
+  index: -1
+images/texiao/kuang/kuang1_00001
+  rotate: false
+  xy: 608, 371
+  size: 121, 119
+  orig: 256, 256
+  offset: 69, 65
+  index: -1
+images/texiao/kuang/kuang1_00002
+  rotate: true
+  xy: 1418, 125
+  size: 121, 122
+  orig: 256, 256
+  offset: 69, 65
+  index: -1
+images/texiao/kuang/kuang1_00003
+  rotate: true
+  xy: 2, 609
+  size: 115, 117
+  orig: 256, 256
+  offset: 71, 70
+  index: -1
+images/texiao/kuang/kuang1_00004
+  rotate: true
+  xy: 121, 609
+  size: 115, 118
+  orig: 256, 256
+  offset: 71, 69
+  index: -1
+images/texiao/kuang/kuang1_00005
+  rotate: true
+  xy: 241, 609
+  size: 115, 118
+  orig: 256, 256
+  offset: 71, 69
+  index: -1
+images/texiao/kuang/kuang1_00006
+  rotate: false
+  xy: 1319, 490
+  size: 117, 117
+  orig: 256, 256
+  offset: 71, 70
+  index: -1
+images/texiao/kuang/kuang1_00007
+  rotate: true
+  xy: 731, 371
+  size: 119, 128
+  orig: 256, 256
+  offset: 71, 65
+  index: -1
+images/texiao/kuang/kuang1_00008
+  rotate: true
+  xy: 861, 371
+  size: 119, 128
+  orig: 256, 256
+  offset: 71, 65
+  index: -1
+images/texiao/kuang/kuang1_00009
+  rotate: true
+  xy: 991, 371
+  size: 119, 128
+  orig: 256, 256
+  offset: 71, 65
+  index: -1
+images/texiao/kuang/kuang1_00010
+  rotate: true
+  xy: 1542, 125
+  size: 121, 128
+  orig: 256, 256
+  offset: 69, 65
+  index: -1
+images/texiao/kuang/kuang1_00011
+  rotate: false
+  xy: 1121, 371
+  size: 121, 119
+  orig: 256, 256
+  offset: 69, 65
+  index: -1
+images/texiao/kuang/kuang1_00012
+  rotate: true
+  xy: 1672, 125
+  size: 121, 122
+  orig: 256, 256
+  offset: 69, 65
+  index: -1
+images/texiao/kuang/kuang1_00013
+  rotate: true
+  xy: 361, 609
+  size: 115, 117
+  orig: 256, 256
+  offset: 71, 70
+  index: -1
+images/texiao/kuang/kuang1_00014
+  rotate: true
+  xy: 480, 609
+  size: 115, 118
+  orig: 256, 256
+  offset: 71, 69
+  index: -1
+images/texiao/kuang/kuang1_00015
+  rotate: true
+  xy: 600, 609
+  size: 115, 118
+  orig: 256, 256
+  offset: 71, 69
+  index: -1
+images/texiao/kuang/kuang1_00016
+  rotate: false
+  xy: 1438, 490
+  size: 117, 117
+  orig: 256, 256
+  offset: 71, 70
+  index: -1
+images/texiao/kuang/kuang1_00017
+  rotate: true
+  xy: 1244, 369
+  size: 119, 128
+  orig: 256, 256
+  offset: 71, 65
+  index: -1
+images/texiao/kuang/kuang1_00018
+  rotate: true
+  xy: 1374, 369
+  size: 119, 128
+  orig: 256, 256
+  offset: 71, 65
+  index: -1
+images/texiao/kuang/kuang1_00019
+  rotate: true
+  xy: 1504, 369
+  size: 119, 128
+  orig: 256, 256
+  offset: 71, 65
+  index: -1
+images/texiao/kuang/kuang1_00020
+  rotate: true
+  xy: 1796, 125
+  size: 121, 128
+  orig: 256, 256
+  offset: 69, 65
+  index: -1
+images/texiao/kuang/kuang1_00021
+  rotate: false
+  xy: 1634, 369
+  size: 121, 119
+  orig: 256, 256
+  offset: 69, 65
+  index: -1
+images/texiao/kuang/kuang1_00022
+  rotate: true
+  xy: 2, 8
+  size: 121, 122
+  orig: 256, 256
+  offset: 69, 65
+  index: -1
+images/texiao/kuang/kuang1_00023
+  rotate: true
+  xy: 720, 609
+  size: 115, 117
+  orig: 256, 256
+  offset: 71, 70
+  index: -1
+images/texiao/kuang/kuang1_00024
+  rotate: true
+  xy: 839, 609
+  size: 115, 118
+  orig: 256, 256
+  offset: 71, 69
+  index: -1
+images/texiao/kuang/kuang1_00025
+  rotate: true
+  xy: 959, 609
+  size: 115, 118
+  orig: 256, 256
+  offset: 71, 69
+  index: -1
+images/texiao/kuang/kuang1_00026
+  rotate: false
+  xy: 1557, 490
+  size: 117, 117
+  orig: 256, 256
+  offset: 71, 70
+  index: -1
+images/texiao/kuang/kuang1_00027
+  rotate: true
+  xy: 1757, 369
+  size: 119, 128
+  orig: 256, 256
+  offset: 71, 65
+  index: -1
+images/texiao/kuang/kuang1_00028
+  rotate: true
+  xy: 2, 252
+  size: 119, 128
+  orig: 256, 256
+  offset: 71, 65
+  index: -1
+images/texiao/kuang/kuang1_00029
+  rotate: true
+  xy: 132, 252
+  size: 119, 128
+  orig: 256, 256
+  offset: 71, 65
+  index: -1
+images/texiao/kuang/kuang1_00030
+  rotate: true
+  xy: 126, 8
+  size: 121, 128
+  orig: 256, 256
+  offset: 69, 65
+  index: -1
+images/texiao/kuang/kuang1_00031
+  rotate: false
+  xy: 262, 252
+  size: 121, 119
+  orig: 256, 256
+  offset: 69, 65
+  index: -1
+images/texiao/kuang/kuang1_00032
+  rotate: true
+  xy: 256, 8
+  size: 121, 122
+  orig: 256, 256
+  offset: 69, 65
+  index: -1
+images/texiao/kuang/kuang1_00033
+  rotate: true
+  xy: 1079, 609
+  size: 115, 117
+  orig: 256, 256
+  offset: 71, 70
+  index: -1
+images/texiao/kuang/kuang1_00034
+  rotate: true
+  xy: 1198, 609
+  size: 115, 118
+  orig: 256, 256
+  offset: 71, 69
+  index: -1
+images/texiao/kuang/kuang1_00035
+  rotate: true
+  xy: 1318, 609
+  size: 115, 118
+  orig: 256, 256
+  offset: 71, 69
+  index: -1
+images/texiao/kuang/kuang1_00036
+  rotate: false
+  xy: 1676, 490
+  size: 117, 117
+  orig: 256, 256
+  offset: 71, 70
+  index: -1
+images/texiao/kuang/kuang1_00037
+  rotate: true
+  xy: 385, 250
+  size: 119, 128
+  orig: 256, 256
+  offset: 71, 65
+  index: -1
+images/texiao/kuang/kuang1_00038
+  rotate: true
+  xy: 515, 250
+  size: 119, 128
+  orig: 256, 256
+  offset: 71, 65
+  index: -1
+images/texiao/kuang/kuang1_00039
+  rotate: true
+  xy: 645, 250
+  size: 119, 128
+  orig: 256, 256
+  offset: 71, 65
+  index: -1
+images/texiao/kuang/kuang1_00040
+  rotate: true
+  xy: 380, 6
+  size: 121, 128
+  orig: 256, 256
+  offset: 69, 65
+  index: -1
+images/texiao/kuang/kuang1_00041
+  rotate: false
+  xy: 775, 250
+  size: 121, 119
+  orig: 256, 256
+  offset: 69, 65
+  index: -1
+images/texiao/kuang/kuang1_00042
+  rotate: true
+  xy: 510, 6
+  size: 121, 122
+  orig: 256, 256
+  offset: 69, 65
+  index: -1
+images/texiao/kuang/kuang1_00043
+  rotate: true
+  xy: 1438, 609
+  size: 115, 117
+  orig: 256, 256
+  offset: 71, 70
+  index: -1
+images/texiao/kuang/kuang1_00044
+  rotate: true
+  xy: 1557, 609
+  size: 115, 118
+  orig: 256, 256
+  offset: 71, 69
+  index: -1
+images/texiao/kuang/kuang1_00045
+  rotate: true
+  xy: 1677, 609
+  size: 115, 118
+  orig: 256, 256
+  offset: 71, 69
+  index: -1
+images/texiao/kuang/kuang1_00046
+  rotate: false
+  xy: 1795, 490
+  size: 117, 117
+  orig: 256, 256
+  offset: 71, 70
+  index: -1
+images/texiao/kuang/kuang1_00047
+  rotate: true
+  xy: 898, 250
+  size: 119, 128
+  orig: 256, 256
+  offset: 71, 65
+  index: -1
+images/texiao/kuang/kuang1_00048
+  rotate: true
+  xy: 1028, 250
+  size: 119, 128
+  orig: 256, 256
+  offset: 71, 65
+  index: -1
+images/texiao/kuang/kuang1_00049
+  rotate: true
+  xy: 1158, 248
+  size: 119, 128
+  orig: 256, 256
+  offset: 71, 65
+  index: -1
+images/texiao/kuang/kuang1_00050
+  rotate: true
+  xy: 634, 6
+  size: 121, 128
+  orig: 256, 256
+  offset: 69, 65
+  index: -1
+images/texiao/kuang/kuang1_00051
+  rotate: false
+  xy: 1288, 248
+  size: 121, 119
+  orig: 256, 256
+  offset: 69, 65
+  index: -1
+images/texiao/kuang/kuang1_00052
+  rotate: true
+  xy: 764, 6
+  size: 121, 122
+  orig: 256, 256
+  offset: 69, 65
+  index: -1
+images/texiao/kuang/kuang1_00053
+  rotate: true
+  xy: 1797, 609
+  size: 115, 117
+  orig: 256, 256
+  offset: 71, 70
+  index: -1
+images/texiao/kuang/kuang1_00054
+  rotate: true
+  xy: 2, 492
+  size: 115, 118
+  orig: 256, 256
+  offset: 71, 69
+  index: -1
+images/texiao/kuang/kuang1_00055
+  rotate: true
+  xy: 122, 492
+  size: 115, 118
+  orig: 256, 256
+  offset: 71, 69
+  index: -1
+images/texiao/kuang/kuang1_00056
+  rotate: false
+  xy: 2, 373
+  size: 117, 117
+  orig: 256, 256
+  offset: 71, 70
+  index: -1
+images/texiao/kuang/kuang1_00057
+  rotate: true
+  xy: 1411, 248
+  size: 119, 128
+  orig: 256, 256
+  offset: 71, 65
+  index: -1
+images/texiao/kuang/kuang1_00058
+  rotate: true
+  xy: 1541, 248
+  size: 119, 128
+  orig: 256, 256
+  offset: 71, 65
+  index: -1
+images/texiao/kuang/kuang1_00059
+  rotate: true
+  xy: 1671, 248
+  size: 119, 128
+  orig: 256, 256
+  offset: 71, 65
+  index: -1
+images/texiao/kuang/kuang1_00060
+  rotate: true
+  xy: 888, 6
+  size: 121, 128
+  orig: 256, 256
+  offset: 69, 65
+  index: -1
+images/texiao/kuang/kuang1_00061
+  rotate: false
+  xy: 1801, 248
+  size: 121, 119
+  orig: 256, 256
+  offset: 69, 65
+  index: -1
+images/texiao/kuang/kuang1_00062
+  rotate: true
+  xy: 1018, 6
+  size: 121, 122
+  orig: 256, 256
+  offset: 69, 65
+  index: -1
+images/texiao/kuang/kuang1_00063
+  rotate: true
+  xy: 242, 492
+  size: 115, 117
+  orig: 256, 256
+  offset: 71, 70
+  index: -1
+images/texiao/kuang/kuang1_00064
+  rotate: true
+  xy: 361, 492
+  size: 115, 118
+  orig: 256, 256
+  offset: 71, 69
+  index: -1
+images/texiao/kuang/kuang1_00065
+  rotate: true
+  xy: 481, 492
+  size: 115, 118
+  orig: 256, 256
+  offset: 71, 69
+  index: -1
+images/texiao/kuang/kuang1_00066
+  rotate: false
+  xy: 121, 373
+  size: 117, 117
+  orig: 256, 256
+  offset: 71, 70
+  index: -1
+images/texiao/kuang/kuang1_00067
+  rotate: true
+  xy: 2, 131
+  size: 119, 128
+  orig: 256, 256
+  offset: 71, 65
+  index: -1
+images/texiao/kuang/kuang1_00068
+  rotate: true
+  xy: 132, 131
+  size: 119, 128
+  orig: 256, 256
+  offset: 71, 65
+  index: -1
+images/texiao/kuang/kuang1_00069
+  rotate: true
+  xy: 385, 129
+  size: 119, 128
+  orig: 256, 256
+  offset: 71, 65
+  index: -1
+images/texiao/kuang/kuang1_00070
+  rotate: true
+  xy: 1142, 4
+  size: 121, 128
+  orig: 256, 256
+  offset: 69, 65
+  index: -1
+images/texiao/kuang/kuang1_00071
+  rotate: false
+  xy: 262, 131
+  size: 121, 119
+  orig: 256, 256
+  offset: 69, 65
+  index: -1
+images/texiao/kuang/kuang1_00072
+  rotate: true
+  xy: 1272, 2
+  size: 121, 122
+  orig: 256, 256
+  offset: 69, 65
+  index: -1
+images/texiao/kuang/kuang1_00073
+  rotate: true
+  xy: 601, 492
+  size: 115, 117
+  orig: 256, 256
+  offset: 71, 70
+  index: -1
+images/texiao/kuang/kuang1_00074
+  rotate: true
+  xy: 720, 492
+  size: 115, 118
+  orig: 256, 256
+  offset: 71, 69
+  index: -1
+images/texiao/kuang/kuang1_00075
+  rotate: true
+  xy: 840, 492
+  size: 115, 118
+  orig: 256, 256
+  offset: 71, 69
+  index: -1
+images/texiao/kuang/kuang1_00076
+  rotate: false
+  xy: 240, 373
+  size: 117, 117
+  orig: 256, 256
+  offset: 71, 70
+  index: -1
+images/texiao/kuang/kuang1_00077
+  rotate: true
+  xy: 515, 129
+  size: 119, 128
+  orig: 256, 256
+  offset: 71, 65
+  index: -1
+images/texiao/kuang/kuang1_00078
+  rotate: true
+  xy: 645, 129
+  size: 119, 128
+  orig: 256, 256
+  offset: 71, 65
+  index: -1
+images/texiao/kuang/kuang1_00079
+  rotate: true
+  xy: 775, 129
+  size: 119, 128
+  orig: 256, 256
+  offset: 71, 65
+  index: -1
+images/texiao/kuang/kuang1_00080
+  rotate: true
+  xy: 1396, 2
+  size: 121, 128
+  orig: 256, 256
+  offset: 69, 65
+  index: -1
+images/texiao/kuang/kuang1_00081
+  rotate: false
+  xy: 905, 129
+  size: 121, 119
+  orig: 256, 256
+  offset: 69, 65
+  index: -1
+images/texiao/kuang/kuang1_00082
+  rotate: true
+  xy: 1526, 2
+  size: 121, 122
+  orig: 256, 256
+  offset: 69, 65
+  index: -1
+images/texiao/kuang/kuang1_00083
+  rotate: true
+  xy: 960, 492
+  size: 115, 117
+  orig: 256, 256
+  offset: 71, 70
+  index: -1
+images/texiao/kuang/kuang1_00084
+  rotate: true
+  xy: 1079, 492
+  size: 115, 118
+  orig: 256, 256
+  offset: 71, 69
+  index: -1
+images/texiao/kuang/kuang1_00085
+  rotate: true
+  xy: 1199, 492
+  size: 115, 118
+  orig: 256, 256
+  offset: 71, 69
+  index: -1
+images/texiao/kuang/kuang1_00086
+  rotate: false
+  xy: 359, 373
+  size: 117, 117
+  orig: 256, 256
+  offset: 71, 70
+  index: -1
+images/texiao/kuang/kuang1_00087
+  rotate: true
+  xy: 1028, 129
+  size: 119, 128
+  orig: 256, 256
+  offset: 71, 65
+  index: -1
+images/texiao/kuang/kuang1_00088
+  rotate: true
+  xy: 1158, 127
+  size: 119, 128
+  orig: 256, 256
+  offset: 71, 65
+  index: -1
+images/texiao/kuang/kuang1_00089
+  rotate: true
+  xy: 478, 371
+  size: 119, 128
+  orig: 256, 256
+  offset: 71, 65
+  index: -1

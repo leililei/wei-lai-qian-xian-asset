@@ -1,0 +1,83 @@
+
+skill1_2.png
+size: 2032,552
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+guangyuna_0000
+  rotate: false
+  xy: 1016, 6
+  size: 209, 209
+  orig: 513, 513
+  offset: 152, 152
+  index: -1
+shouji_0000
+  rotate: false
+  xy: 1287, 227
+  size: 320, 320
+  orig: 640, 640
+  offset: 159, 160
+  index: -1
+shouji_0001
+  rotate: true
+  xy: 658, 144
+  size: 403, 356
+  orig: 640, 640
+  offset: 141, 142
+  index: -1
+shouji_0002
+  rotate: true
+  xy: 2, 128
+  size: 419, 340
+  orig: 640, 640
+  offset: 150, 150
+  index: -1
+shouji_0003
+  rotate: true
+  xy: 344, 138
+  size: 409, 312
+  orig: 640, 640
+  offset: 168, 162
+  index: -1
+shouji_0004
+  rotate: true
+  xy: 1016, 217
+  size: 330, 269
+  orig: 640, 640
+  offset: 189, 198
+  index: -1
+shouji_0005
+  rotate: true
+  xy: 1609, 236
+  size: 311, 261
+  orig: 640, 640
+  offset: 211, 201
+  index: -1
+shouji_0006
+  rotate: false
+  xy: 1525, 2
+  size: 303, 223
+  orig: 640, 640
+  offset: 224, 202
+  index: -1
+shouji_0007
+  rotate: false
+  xy: 1227, 54
+  size: 296, 161
+  orig: 640, 640
+  offset: 236, 239
+  index: -1
+shouji_0008
+  rotate: true
+  xy: 1872, 249
+  size: 298, 156
+  orig: 640, 640
+  offset: 235, 240
+  index: -1
+shouji_0009
+  rotate: false
+  xy: 2, 47
+  size: 236, 79
+  orig: 640, 640
+  offset: 299, 262
+  index: -1

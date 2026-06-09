@@ -1,0 +1,139 @@
+
+feixingqi_15.png
+size: 1512,416
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+010
+  rotate: true
+  xy: 598, 125
+  size: 288, 135
+  orig: 288, 135
+  offset: 0, 0
+  index: -1
+011
+  rotate: true
+  xy: 598, 2
+  size: 121, 63
+  orig: 121, 63
+  offset: 0, 0
+  index: -1
+012
+  rotate: false
+  xy: 254, 55
+  size: 342, 358
+  orig: 342, 365
+  offset: 0, 7
+  index: -1
+013
+  rotate: false
+  xy: 299, 3
+  size: 39, 50
+  orig: 41, 52
+  offset: 1, 1
+  index: -1
+014
+  rotate: true
+  xy: 1275, 201
+  size: 120, 79
+  orig: 120, 79
+  offset: 0, 0
+  index: -1
+015
+  rotate: true
+  xy: 1013, 165
+  size: 248, 128
+  orig: 250, 130
+  offset: 1, 1
+  index: -1
+016
+  rotate: false
+  xy: 663, 3
+  size: 221, 120
+  orig: 223, 122
+  offset: 1, 1
+  index: -1
+017
+  rotate: false
+  xy: 1241, 25
+  size: 130, 157
+  orig: 230, 218
+  offset: 100, 51
+  index: -1
+018
+  rotate: true
+  xy: 340, 8
+  size: 45, 95
+  orig: 47, 97
+  offset: 1, 1
+  index: -1
+019
+  rotate: true
+  xy: 867, 142
+  size: 271, 144
+  orig: 273, 146
+  offset: 1, 1
+  index: -1
+020
+  rotate: false
+  xy: 886, 2
+  size: 263, 138
+  orig: 342, 365
+  offset: 0, 40
+  index: -1
+021
+  rotate: true
+  xy: 1356, 244
+  size: 77, 153
+  orig: 77, 153
+  offset: 0, 0
+  index: -1
+022
+  rotate: false
+  xy: 1151, 21
+  size: 88, 161
+  orig: 90, 165
+  offset: 1, 2
+  index: -1
+03
+  rotate: false
+  xy: 2, 26
+  size: 250, 387
+  orig: 250, 387
+  offset: 0, 0
+  index: -1
+04
+  rotate: false
+  xy: 1373, 50
+  size: 119, 192
+  orig: 119, 192
+  offset: 0, 0
+  index: -1
+05
+  rotate: false
+  xy: 1275, 323
+  size: 219, 90
+  orig: 252, 389
+  offset: 0, 0
+  index: -1
+07
+  rotate: false
+  xy: 254, 2
+  size: 43, 51
+  orig: 45, 53
+  offset: 1, 1
+  index: -1
+08
+  rotate: true
+  xy: 735, 125
+  size: 288, 130
+  orig: 288, 130
+  offset: 0, 0
+  index: -1
+09
+  rotate: true
+  xy: 1143, 184
+  size: 229, 130
+  orig: 229, 130
+  offset: 0, 0
+  index: -1

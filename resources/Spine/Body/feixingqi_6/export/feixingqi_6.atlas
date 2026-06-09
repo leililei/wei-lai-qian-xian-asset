@@ -1,0 +1,188 @@
+
+feixingqi_6.png
+size: 1940,576
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+a0
+  rotate: true
+  xy: 1652, 4
+  size: 32, 75
+  orig: 32, 75
+  offset: 0, 0
+  index: -1
+a1
+  rotate: true
+  xy: 1652, 38
+  size: 77, 135
+  orig: 77, 135
+  offset: 0, 0
+  index: -1
+a10
+  rotate: false
+  xy: 1624, 288
+  size: 199, 286
+  orig: 199, 286
+  offset: 0, 0
+  index: -1
+a11
+  rotate: false
+  xy: 419, 171
+  size: 415, 403
+  orig: 415, 403
+  offset: 0, 0
+  index: -1
+a12
+  rotate: false
+  xy: 195, 48
+  size: 193, 100
+  orig: 193, 100
+  offset: 0, 0
+  index: -1
+a13
+  rotate: false
+  xy: 1505, 117
+  size: 289, 150
+  orig: 290, 151
+  offset: 0, 0
+  index: -1
+a14
+  rotate: true
+  xy: 1214, 115
+  size: 152, 289
+  orig: 153, 289
+  offset: 1, 0
+  index: -1
+a15
+  rotate: true
+  xy: 1212, 269
+  size: 305, 410
+  orig: 305, 411
+  offset: 0, 0
+  index: -1
+a16
+  rotate: true
+  xy: 936, 16
+  size: 153, 276
+  orig: 154, 276
+  offset: 0, 0
+  index: -1
+a17
+  rotate: false
+  xy: 2, 150
+  size: 415, 424
+  orig: 415, 424
+  offset: 0, 0
+  index: -1
+a18
+  rotate: false
+  xy: 1796, 148
+  size: 133, 133
+  orig: 133, 134
+  offset: 0, 1
+  index: -1
+a19
+  rotate: true
+  xy: 333, 11
+  size: 35, 73
+  orig: 35, 73
+  offset: 0, 0
+  index: -1
+a2
+  rotate: true
+  xy: 1796, 96
+  size: 50, 79
+  orig: 51, 80
+  offset: 0, 1
+  index: -1
+a20
+  rotate: false
+  xy: 1214, 2
+  size: 85, 111
+  orig: 85, 111
+  offset: 0, 0
+  index: -1
+a21
+  rotate: true
+  xy: 1789, 37
+  size: 57, 64
+  orig: 59, 64
+  offset: 1, 0
+  index: -1
+a22
+  rotate: true
+  xy: 1825, 283
+  size: 96, 103
+  orig: 96, 103
+  offset: 0, 0
+  index: -1
+a23
+  rotate: true
+  xy: 419, 2
+  size: 167, 220
+  orig: 167, 220
+  offset: 0, 0
+  index: -1
+a24
+  rotate: false
+  xy: 1877, 84
+  size: 58, 62
+  orig: 59, 64
+  offset: 0, 1
+  index: -1
+a25
+  rotate: false
+  xy: 1432, 8
+  size: 88, 105
+  orig: 88, 105
+  offset: 0, 0
+  index: -1
+a3
+  rotate: false
+  xy: 641, 11
+  size: 293, 158
+  orig: 293, 158
+  offset: 0, 0
+  index: -1
+a4
+  rotate: true
+  xy: 1522, 13
+  size: 102, 128
+  orig: 104, 128
+  offset: 2, 0
+  index: -1
+a5
+  rotate: true
+  xy: 1825, 381
+  size: 193, 105
+  orig: 194, 106
+  offset: 0, 0
+  index: -1
+a6
+  rotate: false
+  xy: 836, 171
+  size: 374, 403
+  orig: 374, 403
+  offset: 0, 0
+  index: -1
+a7
+  rotate: true
+  xy: 1301, 9
+  size: 104, 129
+  orig: 104, 131
+  offset: 0, 1
+  index: -1
+a8
+  rotate: true
+  xy: 2, 28
+  size: 120, 191
+  orig: 120, 191
+  offset: 0, 0
+  index: -1
+a9
+  rotate: true
+  xy: 195, 2
+  size: 44, 136
+  orig: 45, 136
+  offset: 1, 0
+  index: -1

@@ -1,0 +1,132 @@
+
+skill2.png
+size: 680,524
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+0000
+  rotate: false
+  xy: 600, 364
+  size: 72, 33
+  orig: 76, 34
+  offset: 2, 1
+  index: -1
+attack/010000
+  rotate: true
+  xy: 252, 349
+  size: 171, 172
+  orig: 891, 891
+  offset: 352, 267
+  index: -1
+attack/010051
+  rotate: true
+  xy: 197, 194
+  size: 153, 173
+  orig: 891, 891
+  offset: 390, 269
+  index: -1
+attack/010054
+  rotate: false
+  xy: 2, 366
+  size: 248, 154
+  orig: 891, 891
+  offset: 409, 266
+  index: -1
+attack/010078
+  rotate: false
+  xy: 2, 196
+  size: 193, 168
+  orig: 891, 891
+  offset: 408, 266
+  index: -1
+attack/010081
+  rotate: false
+  xy: 2, 25
+  size: 178, 169
+  orig: 891, 891
+  offset: 408, 266
+  index: -1
+attack/010084
+  rotate: false
+  xy: 182, 25
+  size: 139, 167
+  orig: 891, 891
+  offset: 401, 266
+  index: -1
+attack/010087
+  rotate: true
+  xy: 372, 206
+  size: 141, 174
+  orig: 891, 891
+  offset: 369, 267
+  index: -1
+attack/010090
+  rotate: true
+  xy: 426, 349
+  size: 171, 172
+  orig: 891, 891
+  offset: 352, 267
+  index: -1
+attack_effect/LongJuanBaoFa/glow
+  rotate: false
+  xy: 323, 84
+  size: 108, 108
+  orig: 410, 410
+  offset: 151, 151
+  index: -1
+attack_effect/LongJuanBaoFa/glow_00000
+  rotate: false
+  xy: 433, 96
+  size: 108, 108
+  orig: 410, 410
+  offset: 151, 151
+  index: -1
+attack_effect/fits_ADD/00009
+  rotate: true
+  xy: 548, 217
+  size: 130, 124
+  orig: 640, 400
+  offset: 350, 129
+  index: -1
+attack_effect/quantou
+  rotate: true
+  xy: 600, 399
+  size: 121, 75
+  orig: 121, 75
+  offset: 0, 0
+  index: -1
+attack_effect/zhengqi_nor/00001
+  rotate: false
+  xy: 543, 52
+  size: 80, 69
+  orig: 400, 400
+  offset: 142, 184
+  index: -1
+attack_effect/zhengqi_nor/00003
+  rotate: false
+  xy: 548, 123
+  size: 96, 92
+  orig: 400, 400
+  offset: 144, 171
+  index: -1
+attack_effect/zhengqi_nor/00005
+  rotate: false
+  xy: 433, 2
+  size: 100, 92
+  orig: 400, 400
+  offset: 142, 170
+  index: -1
+attack_effect/zhengqi_nor/00006
+  rotate: false
+  xy: 323, 3
+  size: 95, 79
+  orig: 400, 400
+  offset: 144, 173
+  index: -1
+attack_effect/zhengqi_nor/00007
+  rotate: false
+  xy: 535, 6
+  size: 50, 44
+  orig: 400, 400
+  offset: 163, 180
+  index: -1

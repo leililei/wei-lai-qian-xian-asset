@@ -1,0 +1,90 @@
+
+skill1_3.png
+size: 1176,124
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+effect/attack0001
+  rotate: true
+  xy: 613, 17
+  size: 105, 102
+  orig: 105, 102
+  offset: 0, 0
+  index: -1
+effect/attack0003
+  rotate: true
+  xy: 509, 16
+  size: 106, 102
+  orig: 106, 102
+  offset: 0, 0
+  index: -1
+effect/attack0005
+  rotate: true
+  xy: 717, 17
+  size: 105, 102
+  orig: 105, 102
+  offset: 0, 0
+  index: -1
+effect/attack0007
+  rotate: false
+  xy: 915, 32
+  size: 86, 90
+  orig: 86, 90
+  offset: 0, 0
+  index: -1
+effect/ps1
+  rotate: true
+  xy: 1003, 27
+  size: 95, 66
+  orig: 95, 66
+  offset: 0, 0
+  index: -1
+effect/ps2
+  rotate: true
+  xy: 821, 8
+  size: 114, 92
+  orig: 114, 92
+  offset: 0, 0
+  index: -1
+effect/ps3
+  rotate: true
+  xy: 403, 2
+  size: 120, 104
+  orig: 120, 104
+  offset: 0, 0
+  index: -1
+effect/ps4
+  rotate: false
+  xy: 271, 6
+  size: 130, 116
+  orig: 130, 116
+  offset: 0, 0
+  index: -1
+effect/ps5
+  rotate: false
+  xy: 2, 4
+  size: 133, 118
+  orig: 133, 118
+  offset: 0, 0
+  index: -1
+effect/ps6
+  rotate: false
+  xy: 137, 4
+  size: 132, 118
+  orig: 132, 118
+  offset: 0, 0
+  index: -1
+effect/shouji161
+  rotate: false
+  xy: 1071, 65
+  size: 100, 57
+  orig: 100, 57
+  offset: 0, 0
+  index: -1
+effect/yc_1
+  rotate: false
+  xy: 1071, 15
+  size: 97, 48
+  orig: 97, 48
+  offset: 0, 0
+  index: -1

@@ -1,0 +1,111 @@
+
+bd.png
+size: 180,728
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+effect2_1_00000
+  rotate: true
+  xy: 113, 13
+  size: 72, 38
+  orig: 150, 100
+  offset: 58, 53
+  index: -1
+effect2_1_00001
+  rotate: false
+  xy: 2, 2
+  size: 107, 72
+  orig: 150, 100
+  offset: 29, 28
+  index: -1
+effect2_1_00002
+  rotate: false
+  xy: 123, 474
+  size: 54, 61
+  orig: 150, 100
+  offset: 35, 30
+  index: -1
+effect2_1_00003
+  rotate: true
+  xy: 113, 87
+  size: 68, 63
+  orig: 150, 100
+  offset: 15, 22
+  index: -1
+effect2_1_00004
+  rotate: true
+  xy: 117, 157
+  size: 87, 49
+  orig: 150, 100
+  offset: 14, 17
+  index: -1
+effect2_1_00005
+  rotate: true
+  xy: 133, 537
+  size: 83, 43
+  orig: 150, 100
+  offset: 17, 17
+  index: -1
+effect2_2_00001
+  rotate: true
+  xy: 133, 622
+  size: 102, 44
+  orig: 135, 171
+  offset: 16, 2
+  index: -1
+effect2_2_00002
+  rotate: true
+  xy: 120, 246
+  size: 110, 58
+  orig: 135, 171
+  offset: 16, 8
+  index: -1
+effect2_2_00003
+  rotate: true
+  xy: 122, 358
+  size: 114, 56
+  orig: 135, 171
+  offset: 13, 14
+  index: -1
+effect2_2_00005
+  rotate: false
+  xy: 2, 284
+  size: 116, 94
+  orig: 135, 171
+  offset: 12, 19
+  index: -1
+effect2_2_00007
+  rotate: false
+  xy: 2, 183
+  size: 113, 99
+  orig: 135, 171
+  offset: 13, 24
+  index: -1
+effect2_2_00009
+  rotate: true
+  xy: 2, 380
+  size: 115, 118
+  orig: 135, 171
+  offset: 13, 26
+  index: -1
+effect2_2_00010
+  rotate: true
+  xy: 2, 605
+  size: 119, 129
+  orig: 135, 171
+  offset: 14, 31
+  index: -1
+effect2_2_00012
+  rotate: false
+  xy: 2, 497
+  size: 119, 106
+  orig: 135, 171
+  offset: 14, 62
+  index: -1
+effect2_2_00014
+  rotate: false
+  xy: 2, 76
+  size: 109, 105
+  orig: 135, 171
+  offset: 16, 64
+  index: -1

@@ -1,0 +1,76 @@
+
+bingxuexianfeng.png
+size: 876,360
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+bingxuexianfeng/bingxuexianfeng_00000
+  rotate: true
+  xy: 731, 149
+  size: 209, 140
+  orig: 275, 245
+  offset: 30, 72
+  index: -1
+bingxuexianfeng/bingxuexianfeng_00001
+  rotate: false
+  xy: 430, 4
+  size: 210, 141
+  orig: 275, 245
+  offset: 29, 72
+  index: -1
+bingxuexianfeng/bingxuexianfeng_00002
+  rotate: true
+  xy: 584, 149
+  size: 209, 145
+  orig: 275, 245
+  offset: 30, 69
+  index: -1
+bingxuexianfeng/bingxuexianfeng_00003
+  rotate: true
+  xy: 442, 148
+  size: 210, 140
+  orig: 275, 245
+  offset: 29, 74
+  index: -1
+bingxuexianfeng/bingxuexianfeng_00004
+  rotate: true
+  xy: 296, 147
+  size: 211, 144
+  orig: 275, 245
+  offset: 28, 72
+  index: -1
+bingxuexianfeng/bingxuexianfeng_00005
+  rotate: true
+  xy: 2, 142
+  size: 216, 149
+  orig: 275, 245
+  offset: 26, 65
+  index: -1
+bingxuexianfeng/bingxuexianfeng_00006
+  rotate: false
+  xy: 2, 3
+  size: 213, 137
+  orig: 275, 245
+  offset: 27, 72
+  index: -1
+bingxuexianfeng/bingxuexianfeng_00007
+  rotate: true
+  xy: 153, 143
+  size: 215, 141
+  orig: 275, 245
+  offset: 26, 71
+  index: -1
+bingxuexianfeng/bingxuexianfeng_00008
+  rotate: false
+  xy: 217, 2
+  size: 211, 139
+  orig: 275, 245
+  offset: 28, 74
+  index: -1
+bingxuexianfeng/bingxuexianfeng_00009
+  rotate: false
+  xy: 642, 6
+  size: 209, 141
+  orig: 275, 245
+  offset: 30, 72
+  index: -1

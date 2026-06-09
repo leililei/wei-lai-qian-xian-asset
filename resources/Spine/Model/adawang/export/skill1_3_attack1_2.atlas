@@ -1,0 +1,76 @@
+
+skill1_3_attack1_2.png
+size: 968,316
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+effect/gqq_1
+  rotate: true
+  xy: 839, 25
+  size: 129, 127
+  orig: 129, 127
+  offset: 0, 0
+  index: -1
+effect/guang
+  rotate: false
+  xy: 2, 79
+  size: 233, 233
+  orig: 233, 233
+  offset: 0, 0
+  index: -1
+effect/q2c1
+  rotate: false
+  xy: 395, 3
+  size: 155, 151
+  orig: 155, 151
+  offset: 0, 0
+  index: -1
+effect/q2c2
+  rotate: false
+  xy: 237, 3
+  size: 156, 151
+  orig: 156, 151
+  offset: 0, 0
+  index: -1
+effect/q2c3
+  rotate: false
+  xy: 552, 2
+  size: 155, 152
+  orig: 155, 152
+  offset: 0, 0
+  index: -1
+effect/q2c4
+  rotate: false
+  xy: 709, 21
+  size: 128, 133
+  orig: 128, 133
+  offset: 0, 0
+  index: -1
+effect/shouji20_2
+  rotate: false
+  xy: 237, 156
+  size: 171, 156
+  orig: 171, 156
+  offset: 0, 0
+  index: -1
+effect/shouji20_3
+  rotate: false
+  xy: 410, 156
+  size: 171, 156
+  orig: 171, 156
+  offset: 0, 0
+  index: -1
+effect/shouji20_4
+  rotate: false
+  xy: 583, 156
+  size: 171, 156
+  orig: 171, 156
+  offset: 0, 0
+  index: -1
+effect/shouji20_5
+  rotate: false
+  xy: 756, 156
+  size: 171, 156
+  orig: 171, 156
+  offset: 0, 0
+  index: -1

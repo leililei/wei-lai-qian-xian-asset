@@ -1,0 +1,118 @@
+
+qiandao.png
+size: 924,396
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+baodian/00006
+  rotate: true
+  xy: 1, 162
+  size: 233, 228
+  orig: 254, 248
+  offset: 7, 11
+  index: -1
+baodian/00007
+  rotate: true
+  xy: 276, 20
+  size: 177, 167
+  orig: 254, 248
+  offset: 35, 44
+  index: -1
+baodian/00008
+  rotate: false
+  xy: 688, 121
+  size: 117, 136
+  orig: 254, 248
+  offset: 71, 52
+  index: -1
+baodian/00009
+  rotate: false
+  xy: 676, 258
+  size: 118, 137
+  orig: 254, 248
+  offset: 68, 53
+  index: -1
+baodian/00010
+  rotate: false
+  xy: 566, 118
+  size: 121, 138
+  orig: 254, 248
+  offset: 65, 54
+  index: -1
+baodian/00011
+  rotate: false
+  xy: 551, 257
+  size: 124, 138
+  orig: 254, 248
+  offset: 64, 54
+  index: -1
+baodian/00012
+  rotate: false
+  xy: 795, 259
+  size: 126, 136
+  orig: 254, 248
+  offset: 65, 53
+  index: -1
+baodian/00013
+  rotate: false
+  xy: 444, 113
+  size: 121, 139
+  orig: 254, 248
+  offset: 64, 50
+  index: -1
+baodian/00014
+  rotate: false
+  xy: 426, 253
+  size: 124, 142
+  orig: 254, 248
+  offset: 64, 49
+  index: -1
+baodian/00015
+  rotate: false
+  xy: 147, 15
+  size: 128, 146
+  orig: 254, 248
+  offset: 62, 46
+  index: -1
+baodian/00016
+  rotate: true
+  xy: 696, 2
+  size: 118, 132
+  orig: 254, 248
+  offset: 59, 63
+  index: -1
+baodian/00017
+  rotate: true
+  xy: 557, 17
+  size: 95, 138
+  orig: 254, 248
+  offset: 78, 60
+  index: -1
+di/di
+  rotate: false
+  xy: 444, 1
+  size: 112, 111
+  orig: 126, 124
+  offset: 6, 7
+  index: -1
+yuan/00002
+  rotate: false
+  xy: 230, 198
+  size: 195, 197
+  orig: 400, 410
+  offset: 16, 21
+  index: -1
+yuan/00003
+  rotate: false
+  xy: 1, 15
+  size: 145, 146
+  orig: 400, 410
+  offset: 67, 72
+  index: -1
+yuan/00004
+  rotate: true
+  xy: 806, 146
+  size: 112, 114
+  orig: 400, 410
+  offset: 99, 104
+  index: -1

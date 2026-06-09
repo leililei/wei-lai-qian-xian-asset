@@ -1,0 +1,83 @@
+
+skill1_1.png
+size: 272,1756
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+eff/00001
+  rotate: false
+  xy: 2, 357
+  size: 243, 91
+  orig: 256, 128
+  offset: 8, 18
+  index: -1
+eff/00002
+  rotate: false
+  xy: 2, 237
+  size: 184, 118
+  orig: 225, 138
+  offset: 23, 8
+  index: -1
+eff/daji2/00000
+  rotate: false
+  xy: 2, 450
+  size: 187, 180
+  orig: 300, 215
+  offset: 60, 16
+  index: -1
+eff/daji2/00001
+  rotate: false
+  xy: 2, 1554
+  size: 251, 197
+  orig: 300, 215
+  offset: 26, 16
+  index: -1
+eff/daji2/00002
+  rotate: false
+  xy: 2, 1355
+  size: 251, 197
+  orig: 300, 215
+  offset: 26, 16
+  index: -1
+eff/daji2/00003
+  rotate: false
+  xy: 2, 1170
+  size: 264, 183
+  orig: 300, 215
+  offset: 18, 16
+  index: -1
+eff/daji2/00004
+  rotate: false
+  xy: 2, 985
+  size: 264, 183
+  orig: 300, 215
+  offset: 18, 16
+  index: -1
+eff/daji2/00005
+  rotate: false
+  xy: 2, 807
+  size: 265, 176
+  orig: 300, 215
+  offset: 17, 26
+  index: -1
+eff/daji2/00006
+  rotate: false
+  xy: 2, 632
+  size: 264, 173
+  orig: 300, 215
+  offset: 18, 30
+  index: -1
+eff/daji2/00007
+  rotate: false
+  xy: 2, 120
+  size: 160, 115
+  orig: 300, 215
+  offset: 81, 62
+  index: -1
+eff/daji2/00008
+  rotate: false
+  xy: 2, 2
+  size: 155, 116
+  orig: 300, 215
+  offset: 80, 63
+  index: -1

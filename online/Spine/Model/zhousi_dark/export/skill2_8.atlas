@@ -1,0 +1,20 @@
+
+skill2_8.png
+size: 52,44
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+images/effect/sp2
+  rotate: false
+  xy: 26, 2
+  size: 22, 40
+  orig: 22, 40
+  offset: 0, 0
+  index: -1
+images/effect/sp3
+  rotate: false
+  xy: 2, 2
+  size: 22, 40
+  orig: 22, 40
+  offset: 0, 0
+  index: -1

@@ -1,0 +1,20 @@
+
+zhucheng11.png
+size: 544,220
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+images/deng
+  rotate: false
+  xy: 494, 166
+  size: 45, 49
+  orig: 100, 100
+  offset: 27, 26
+  index: -1
+images/feixing
+  rotate: false
+  xy: 2, 2
+  size: 490, 213
+  orig: 490, 213
+  offset: 0, 0
+  index: -1

@@ -1,0 +1,160 @@
+
+attack_1.png
+size: 476,280
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+fx_fan
+  rotate: true
+  xy: 313, 182
+  size: 94, 47
+  orig: 94, 47
+  offset: 0, 0
+  index: -1
+fx_fangshe
+  rotate: false
+  xy: 406, 206
+  size: 66, 70
+  orig: 66, 70
+  offset: 0, 0
+  index: -1
+fx_flare
+  rotate: true
+  xy: 362, 182
+  size: 94, 42
+  orig: 94, 42
+  offset: 0, 0
+  index: -1
+fx_guanban1
+  rotate: false
+  xy: 363, 143
+  size: 37, 37
+  orig: 47, 47
+  offset: 5, 5
+  index: -1
+fx_guangci1
+  rotate: false
+  xy: 2, 155
+  size: 121, 121
+  orig: 121, 121
+  offset: 0, 0
+  index: -1
+fx_guangci2
+  rotate: false
+  xy: 2, 59
+  size: 94, 94
+  orig: 94, 94
+  offset: 0, 0
+  index: -1
+fx_guangdian_a1
+  rotate: false
+  xy: 393, 29
+  size: 44, 44
+  orig: 44, 44
+  offset: 0, 0
+  index: -1
+fx_lizi
+  rotate: false
+  xy: 406, 143
+  size: 61, 61
+  orig: 65, 66
+  offset: 2, 2
+  index: -1
+fx_lizijianse_a1
+  rotate: false
+  xy: 425, 75
+  size: 47, 31
+  orig: 47, 34
+  offset: 0, 1
+  index: -1
+fx_lizipian
+  rotate: true
+  xy: 290, 86
+  size: 94, 71
+  orig: 94, 71
+  offset: 0, 0
+  index: -1
+fx_quanwl_a1
+  rotate: true
+  xy: 238, 2
+  size: 82, 81
+  orig: 82, 81
+  offset: 0, 0
+  index: -1
+fx_quanyun
+  rotate: true
+  xy: 439, 37
+  size: 36, 35
+  orig: 44, 44
+  offset: 4, 5
+  index: -1
+fx_saber_ring1
+  rotate: false
+  xy: 2, 6
+  size: 91, 51
+  orig: 91, 51
+  offset: 0, 0
+  index: -1
+fx_saber_ring2
+  rotate: false
+  xy: 95, 6
+  size: 77, 51
+  orig: 77, 51
+  offset: 0, 0
+  index: -1
+fx_saber_ring3
+  rotate: false
+  xy: 174, 6
+  size: 62, 51
+  orig: 62, 51
+  offset: 0, 0
+  index: -1
+fx_sheet_a
+  rotate: true
+  xy: 363, 93
+  size: 48, 60
+  orig: 48, 60
+  offset: 0, 0
+  index: -1
+fx_sheet_b
+  rotate: false
+  xy: 321, 13
+  size: 70, 71
+  orig: 70, 71
+  offset: 0, 0
+  index: -1
+fx_shuimo
+  rotate: false
+  xy: 98, 59
+  size: 94, 94
+  orig: 94, 94
+  offset: 0, 0
+  index: -1
+fx_shuimodm
+  rotate: false
+  xy: 425, 108
+  size: 47, 33
+  orig: 47, 33
+  offset: 0, 0
+  index: -1
+fx_shuiquan
+  rotate: true
+  xy: 221, 182
+  size: 94, 90
+  orig: 94, 90
+  offset: 0, 0
+  index: -1
+fx_wl
+  rotate: false
+  xy: 125, 182
+  size: 94, 94
+  orig: 94, 94
+  offset: 0, 0
+  index: -1
+fx_yw
+  rotate: false
+  xy: 194, 86
+  size: 94, 94
+  orig: 94, 94
+  offset: 0, 0
+  index: -1

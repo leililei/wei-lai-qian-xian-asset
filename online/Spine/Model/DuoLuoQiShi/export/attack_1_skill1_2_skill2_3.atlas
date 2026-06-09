@@ -1,0 +1,62 @@
+
+attack_1_skill1_2_skill2_3.png
+size: 1492,272
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+00000
+  rotate: true
+  xy: 2, 16
+  size: 253, 241
+  orig: 264, 269
+  offset: 6, 3
+  index: -1
+daoguang/57/suoxiao/00000
+  rotate: true
+  xy: 1276, 106
+  size: 163, 179
+  orig: 291, 291
+  offset: 122, 15
+  index: -1
+daoguang/57/suoxiao/00001
+  rotate: true
+  xy: 245, 9
+  size: 260, 233
+  orig: 291, 291
+  offset: 22, 6
+  index: -1
+daoguang/57/suoxiao/00002
+  rotate: true
+  xy: 480, 2
+  size: 267, 223
+  orig: 291, 291
+  offset: 15, 8
+  index: -1
+daoguang/57/suoxiao/00003
+  rotate: true
+  xy: 705, 11
+  size: 258, 201
+  orig: 291, 291
+  offset: 17, 15
+  index: -1
+daoguang/57/suoxiao/00004
+  rotate: true
+  xy: 908, 15
+  size: 254, 184
+  orig: 291, 291
+  offset: 18, 16
+  index: -1
+daoguang/57/suoxiao/00005
+  rotate: true
+  xy: 1094, 31
+  size: 238, 180
+  orig: 291, 291
+  offset: 20, 19
+  index: -1
+daoguang/57/suoxiao/00006
+  rotate: false
+  xy: 1276, 8
+  size: 211, 96
+  orig: 291, 291
+  offset: 23, 28
+  index: -1

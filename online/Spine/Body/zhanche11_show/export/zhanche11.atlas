@@ -1,0 +1,27 @@
+
+zhanche11.png
+size: 192,260
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+che
+  rotate: true
+  xy: 2, 71
+  size: 184, 119
+  orig: 184, 119
+  offset: 0, 0
+  index: -1
+cl
+  rotate: true
+  xy: 123, 89
+  size: 166, 65
+  orig: 166, 65
+  offset: 0, 0
+  index: -1
+yy
+  rotate: false
+  xy: 2, 2
+  size: 185, 67
+  orig: 198, 79
+  offset: 4, 8
+  index: -1

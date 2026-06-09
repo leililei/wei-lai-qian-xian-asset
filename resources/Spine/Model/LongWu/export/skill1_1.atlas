@@ -1,0 +1,20 @@
+
+skill1_1.png
+size: 116,76
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+tx/gy6
+  rotate: false
+  xy: 76, 38
+  size: 36, 36
+  orig: 36, 36
+  offset: 0, 0
+  index: -1
+tx/quan1
+  rotate: false
+  xy: 2, 2
+  size: 72, 72
+  orig: 72, 72
+  offset: 0, 0
+  index: -1

@@ -1,0 +1,286 @@
+
+skill1.png
+size: 1900,440
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+0000
+  rotate: false
+  xy: 922, 241
+  size: 72, 33
+  orig: 76, 34
+  offset: 2, 1
+  index: -1
+skill/00000
+  rotate: false
+  xy: 1050, 100
+  size: 97, 175
+  orig: 800, 800
+  offset: 335, 250
+  index: -1
+skill/00003
+  rotate: true
+  xy: 520, 118
+  size: 92, 176
+  orig: 800, 800
+  offset: 344, 250
+  index: -1
+skill/00006
+  rotate: true
+  xy: 1050, 14
+  size: 84, 192
+  orig: 800, 800
+  offset: 352, 249
+  index: -1
+skill/00009
+  rotate: true
+  xy: 384, 5
+  size: 108, 167
+  orig: 800, 800
+  offset: 342, 251
+  index: -1
+skill/00012
+  rotate: true
+  xy: 884, 12
+  size: 106, 164
+  orig: 800, 800
+  offset: 340, 251
+  index: -1
+skill/00015
+  rotate: true
+  xy: 720, 9
+  size: 108, 162
+  orig: 800, 800
+  offset: 340, 251
+  index: -1
+skill/00017
+  rotate: false
+  xy: 1653, 180
+  size: 99, 158
+  orig: 800, 800
+  offset: 339, 251
+  index: -1
+skill/00019
+  rotate: false
+  xy: 1031, 277
+  size: 107, 161
+  orig: 800, 800
+  offset: 332, 251
+  index: -1
+skill/00022
+  rotate: true
+  xy: 553, 9
+  size: 107, 165
+  orig: 800, 800
+  offset: 331, 251
+  index: -1
+skill/00025
+  rotate: false
+  xy: 922, 276
+  size: 107, 162
+  orig: 800, 800
+  offset: 332, 251
+  index: -1
+skill/00028
+  rotate: false
+  xy: 1140, 277
+  size: 105, 161
+  orig: 800, 800
+  offset: 334, 251
+  index: -1
+skill/00031
+  rotate: true
+  xy: 1247, 336
+  size: 102, 162
+  orig: 800, 800
+  offset: 336, 251
+  index: -1
+skill/00034
+  rotate: false
+  xy: 1248, 170
+  size: 100, 164
+  orig: 800, 800
+  offset: 338, 251
+  index: -1
+skill/00037
+  rotate: false
+  xy: 1553, 174
+  size: 98, 164
+  orig: 800, 800
+  offset: 340, 251
+  index: -1
+skill/00039
+  rotate: false
+  xy: 1512, 7
+  size: 98, 165
+  orig: 800, 800
+  offset: 340, 251
+  index: -1
+skill/00042
+  rotate: true
+  xy: 1411, 340
+  size: 98, 166
+  orig: 800, 800
+  offset: 340, 251
+  index: -1
+skill/00045
+  rotate: true
+  xy: 698, 119
+  size: 99, 174
+  orig: 800, 800
+  offset: 340, 250
+  index: -1
+skill/00048
+  rotate: true
+  xy: 1579, 340
+  size: 98, 164
+  orig: 800, 800
+  offset: 340, 251
+  index: -1
+skill/00050
+  rotate: false
+  xy: 1612, 11
+  size: 98, 161
+  orig: 800, 800
+  offset: 340, 251
+  index: -1
+skill/00053
+  rotate: false
+  xy: 1350, 171
+  size: 100, 163
+  orig: 800, 800
+  offset: 339, 251
+  index: -1
+skill/00056
+  rotate: false
+  xy: 1411, 5
+  size: 99, 164
+  orig: 800, 800
+  offset: 339, 251
+  index: -1
+skill/00059
+  rotate: false
+  xy: 1452, 174
+  size: 99, 164
+  orig: 800, 800
+  offset: 340, 251
+  index: -1
+skill/00062
+  rotate: true
+  xy: 1244, 2
+  size: 99, 165
+  orig: 800, 800
+  offset: 340, 251
+  index: -1
+skill/00065
+  rotate: false
+  xy: 1149, 103
+  size: 97, 172
+  orig: 800, 800
+  offset: 340, 250
+  index: -1
+skill/00068
+  rotate: true
+  xy: 330, 115
+  size: 95, 188
+  orig: 800, 800
+  offset: 340, 249
+  index: -1
+skill/00071
+  rotate: true
+  xy: 2, 11
+  size: 97, 195
+  orig: 800, 800
+  offset: 335, 249
+  index: -1
+skill/00074
+  rotate: true
+  xy: 199, 7
+  size: 101, 183
+  orig: 800, 800
+  offset: 331, 250
+  index: -1
+skill/00077
+  rotate: true
+  xy: 874, 120
+  size: 98, 174
+  orig: 800, 800
+  offset: 334, 250
+  index: -1
+skill_effect/hit/0
+  rotate: false
+  xy: 1800, 107
+  size: 95, 85
+  orig: 103, 93
+  offset: 4, 4
+  index: -1
+skill_effect/hit/1
+  rotate: true
+  xy: 2, 110
+  size: 328, 326
+  orig: 346, 337
+  offset: 7, 10
+  index: -1
+skill_effect/hit/2
+  rotate: true
+  xy: 330, 212
+  size: 226, 208
+  orig: 239, 230
+  offset: 10, 13
+  index: -1
+skill_effect/hit/3
+  rotate: true
+  xy: 540, 220
+  size: 218, 189
+  orig: 222, 193
+  offset: 2, 2
+  index: -1
+skill_effect/hit/4
+  rotate: true
+  xy: 731, 220
+  size: 218, 189
+  orig: 222, 193
+  offset: 2, 2
+  index: -1
+skill_effect/hitred/0
+  rotate: false
+  xy: 1248, 108
+  size: 117, 60
+  orig: 135, 100
+  offset: 4, 20
+  index: -1
+skill_effect/hitred/1
+  rotate: false
+  xy: 1754, 194
+  size: 117, 71
+  orig: 135, 100
+  offset: 4, 16
+  index: -1
+skill_effect/hitred/2
+  rotate: false
+  xy: 1754, 267
+  size: 117, 78
+  orig: 135, 100
+  offset: 4, 12
+  index: -1
+skill_effect/hitred/3
+  rotate: true
+  xy: 1712, 71
+  size: 107, 86
+  orig: 135, 100
+  offset: 4, 8
+  index: -1
+skill_effect/hitred/4
+  rotate: false
+  xy: 1745, 347
+  size: 114, 91
+  orig: 135, 100
+  offset: 6, 5
+  index: -1
+skill_effect/hitred/5
+  rotate: false
+  xy: 1800, 8
+  size: 73, 97
+  orig: 135, 100
+  offset: 56, 2
+  index: -1

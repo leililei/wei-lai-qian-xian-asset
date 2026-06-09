@@ -1,0 +1,55 @@
+
+skill1_1.png
+size: 1856,300
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+effect/new_effect/skill2/bd/png_shao/00001
+  rotate: true
+  xy: 1631, 37
+  size: 260, 222
+  orig: 358, 350
+  offset: 78, 42
+  index: -1
+effect/new_effect/skill2/bd/png_shao/00002
+  rotate: true
+  xy: 1398, 39
+  size: 258, 231
+  orig: 358, 350
+  offset: 55, 43
+  index: -1
+effect/new_effect/skill2/bd/png_shao/00003
+  rotate: true
+  xy: 871, 8
+  size: 289, 263
+  orig: 358, 350
+  offset: 65, 43
+  index: -1
+effect/new_effect/skill2/bd/png_shao/00005
+  rotate: false
+  xy: 2, 2
+  size: 319, 295
+  orig: 358, 350
+  offset: 27, 37
+  index: -1
+effect/new_effect/skill2/bd/png_shao/00007
+  rotate: false
+  xy: 323, 6
+  size: 270, 291
+  orig: 358, 350
+  offset: 41, 35
+  index: -1
+effect/new_effect/skill2/bd/png_shao/00009
+  rotate: false
+  xy: 1136, 5
+  size: 260, 292
+  orig: 358, 350
+  offset: 55, 32
+  index: -1
+effect/new_effect/skill2/bd/png_shao/00011
+  rotate: false
+  xy: 595, 18
+  size: 274, 279
+  orig: 358, 350
+  offset: 44, 44
+  index: -1

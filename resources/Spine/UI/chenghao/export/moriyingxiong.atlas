@@ -1,0 +1,76 @@
+
+moriyingxiong.png
+size: 1224,276
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+moriyingxiong/mori_00000
+  rotate: false
+  xy: 2, 143
+  size: 246, 131
+  orig: 275, 245
+  offset: 19, 79
+  index: -1
+moriyingxiong/mori_00001
+  rotate: false
+  xy: 492, 142
+  size: 245, 132
+  orig: 275, 245
+  offset: 20, 79
+  index: -1
+moriyingxiong/mori_00002
+  rotate: false
+  xy: 2, 8
+  size: 245, 133
+  orig: 275, 245
+  offset: 20, 79
+  index: -1
+moriyingxiong/mori_00003
+  rotate: false
+  xy: 491, 5
+  size: 245, 135
+  orig: 275, 245
+  offset: 20, 79
+  index: -1
+moriyingxiong/mori_00004
+  rotate: false
+  xy: 982, 2
+  size: 240, 136
+  orig: 275, 245
+  offset: 25, 79
+  index: -1
+moriyingxiong/mori_00005
+  rotate: false
+  xy: 738, 5
+  size: 242, 135
+  orig: 275, 245
+  offset: 23, 79
+  index: -1
+moriyingxiong/mori_00006
+  rotate: false
+  xy: 249, 6
+  size: 240, 135
+  orig: 275, 245
+  offset: 25, 79
+  index: -1
+moriyingxiong/mori_00007
+  rotate: false
+  xy: 982, 140
+  size: 240, 134
+  orig: 275, 245
+  offset: 25, 79
+  index: -1
+moriyingxiong/mori_00008
+  rotate: false
+  xy: 739, 142
+  size: 241, 132
+  orig: 275, 245
+  offset: 25, 79
+  index: -1
+moriyingxiong/mori_00009
+  rotate: false
+  xy: 250, 143
+  size: 240, 131
+  orig: 275, 245
+  offset: 25, 79
+  index: -1

@@ -1,0 +1,27 @@
+
+skill1_effect.png
+size: 116,76
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+skill1_effect/dimian_dian/up/up1
+  rotate: false
+  xy: 2, 2
+  size: 89, 14
+  orig: 89, 14
+  offset: 0, 0
+  index: -1
+skill1_effect/dimian_dian/up/up2
+  rotate: false
+  xy: 2, 18
+  size: 86, 26
+  orig: 86, 26
+  offset: 0, 0
+  index: -1
+skill1_effect/dimian_dian/up/up3
+  rotate: false
+  xy: 2, 46
+  size: 112, 27
+  orig: 112, 27
+  offset: 0, 0
+  index: -1

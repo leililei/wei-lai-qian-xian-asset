@@ -1,0 +1,76 @@
+
+skill1_3.png
+size: 356,500
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+TX/bingchen3_2
+  rotate: false
+  xy: 297, 106
+  size: 57, 59
+  orig: 57, 59
+  offset: 0, 0
+  index: -1
+TX/bingqiu
+  rotate: false
+  xy: 190, 167
+  size: 153, 155
+  orig: 153, 155
+  offset: 0, 0
+  index: -1
+TX/bingshuang
+  rotate: true
+  xy: 186, 324
+  size: 174, 156
+  orig: 174, 156
+  offset: 0, 0
+  index: -1
+TX/binshuang
+  rotate: false
+  xy: 2, 2
+  size: 173, 90
+  orig: 173, 90
+  offset: 0, 0
+  index: -1
+TX/f_lg
+  rotate: true
+  xy: 2, 94
+  size: 194, 186
+  orig: 194, 186
+  offset: 0, 0
+  index: -1
+TX/lightsoft_d2
+  rotate: false
+  xy: 177, 6
+  size: 86, 86
+  orig: 86, 86
+  offset: 0, 0
+  index: -1
+TX/qiu2_12
+  rotate: true
+  xy: 2, 290
+  size: 208, 182
+  orig: 208, 182
+  offset: 0, 0
+  index: -1
+TX/sparks_05_00002
+  rotate: true
+  xy: 253, 101
+  size: 64, 42
+  orig: 64, 42
+  offset: 0, 0
+  index: -1
+TX/sparks_05_00003
+  rotate: true
+  xy: 265, 13
+  size: 86, 58
+  orig: 86, 58
+  offset: 0, 0
+  index: -1
+TX/sparks_05_00004
+  rotate: true
+  xy: 190, 99
+  size: 66, 61
+  orig: 66, 61
+  offset: 0, 0
+  index: -1

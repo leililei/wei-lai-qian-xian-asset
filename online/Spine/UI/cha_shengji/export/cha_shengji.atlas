@@ -1,0 +1,13 @@
+
+cha_shengji.png
+size: 32,40
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+swsl_icon _jt
+  rotate: false
+  xy: 2, 2
+  size: 27, 34
+  orig: 30, 36
+  offset: 1, 1
+  index: -1

@@ -1,0 +1,391 @@
+
+skill1.png
+size: 2036,1012
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+attack/0000
+  rotate: true
+  xy: 1622, 865
+  size: 145, 217
+  orig: 760, 760
+  offset: 312, 248
+  index: -1
+attack/0001
+  rotate: false
+  xy: 1042, 656
+  size: 140, 215
+  orig: 760, 760
+  offset: 316, 253
+  index: -1
+attack/0002
+  rotate: true
+  xy: 788, 575
+  size: 121, 217
+  orig: 760, 760
+  offset: 322, 255
+  index: -1
+attack/0003
+  rotate: true
+  xy: 1182, 897
+  size: 113, 218
+  orig: 760, 760
+  offset: 325, 256
+  index: -1
+attack/0004
+  rotate: true
+  xy: 1402, 896
+  size: 114, 218
+  orig: 760, 760
+  offset: 324, 257
+  index: -1
+attack/0005
+  rotate: true
+  xy: 394, 509
+  size: 112, 216
+  orig: 760, 760
+  offset: 322, 259
+  index: -1
+attack/0006
+  rotate: true
+  xy: 386, 205
+  size: 110, 213
+  orig: 760, 760
+  offset: 319, 261
+  index: -1
+attack/0007
+  rotate: false
+  xy: 136, 2
+  size: 123, 200
+  orig: 760, 760
+  offset: 309, 271
+  index: -1
+attack/0008
+  rotate: false
+  xy: 1184, 692
+  size: 185, 203
+  orig: 760, 760
+  offset: 300, 262
+  index: -1
+attack/0009
+  rotate: false
+  xy: 1371, 692
+  size: 185, 202
+  orig: 760, 760
+  offset: 300, 261
+  index: -1
+attack/0010
+  rotate: false
+  xy: 261, 4
+  size: 184, 198
+  orig: 760, 760
+  offset: 301, 262
+  index: -1
+attack/0011
+  rotate: true
+  xy: 1558, 680
+  size: 183, 194
+  orig: 760, 760
+  offset: 302, 262
+  index: -1
+attack/0012
+  rotate: true
+  xy: 1841, 829
+  size: 181, 192
+  orig: 760, 760
+  offset: 304, 262
+  index: -1
+attack/0013
+  rotate: true
+  xy: 1557, 497
+  size: 181, 190
+  orig: 760, 760
+  offset: 304, 262
+  index: -1
+attack/0014
+  rotate: false
+  xy: 972, 236
+  size: 183, 190
+  orig: 760, 760
+  offset: 302, 261
+  index: -1
+attack/0015
+  rotate: true
+  xy: 1539, 310
+  size: 185, 189
+  orig: 760, 760
+  offset: 300, 260
+  index: -1
+attack/0016
+  rotate: false
+  xy: 1349, 307
+  size: 188, 189
+  orig: 760, 760
+  offset: 297, 259
+  index: -1
+attack/0017
+  rotate: true
+  xy: 780, 237
+  size: 189, 190
+  orig: 760, 760
+  offset: 296, 258
+  index: -1
+attack/0018
+  rotate: false
+  xy: 386, 317
+  size: 190, 190
+  orig: 760, 760
+  offset: 295, 257
+  index: -1
+attack/0019
+  rotate: false
+  xy: 1157, 353
+  size: 190, 190
+  orig: 760, 760
+  offset: 295, 256
+  index: -1
+attack/0020
+  rotate: true
+  xy: 1157, 163
+  size: 188, 190
+  orig: 760, 760
+  offset: 296, 256
+  index: -1
+attack/0021
+  rotate: true
+  xy: 1349, 122
+  size: 183, 189
+  orig: 760, 760
+  offset: 299, 256
+  index: -1
+attack/0022
+  rotate: false
+  xy: 601, 242
+  size: 177, 189
+  orig: 760, 760
+  offset: 302, 256
+  index: -1
+attack/0023
+  rotate: false
+  xy: 612, 433
+  size: 169, 188
+  orig: 760, 760
+  offset: 306, 256
+  index: -1
+attack/0024
+  rotate: true
+  xy: 1540, 146
+  size: 162, 189
+  orig: 760, 760
+  offset: 309, 255
+  index: -1
+attack/0025
+  rotate: true
+  xy: 1156, 4
+  size: 157, 190
+  orig: 760, 760
+  offset: 309, 255
+  index: -1
+attack/0026
+  rotate: false
+  xy: 1403, 498
+  size: 152, 192
+  orig: 760, 760
+  offset: 308, 255
+  index: -1
+attack/0027
+  rotate: false
+  xy: 1731, 198
+  size: 146, 194
+  orig: 760, 760
+  offset: 308, 254
+  index: -1
+attack/0028
+  rotate: true
+  xy: 1540, 5
+  size: 139, 196
+  orig: 760, 760
+  offset: 311, 254
+  index: -1
+attack/0029
+  rotate: false
+  xy: 581, 5
+  size: 134, 198
+  orig: 760, 760
+  offset: 314, 254
+  index: -1
+attack/0030
+  rotate: false
+  xy: 2, 2
+  size: 132, 200
+  orig: 760, 760
+  offset: 316, 253
+  index: -1
+attack/0031
+  rotate: false
+  xy: 447, 2
+  size: 132, 201
+  orig: 760, 760
+  offset: 317, 253
+  index: -1
+attack/0032
+  rotate: false
+  xy: 1879, 189
+  size: 135, 203
+  orig: 760, 760
+  offset: 317, 252
+  index: -1
+attack/0033
+  rotate: true
+  xy: 1749, 394
+  size: 138, 204
+  orig: 760, 760
+  offset: 318, 252
+  index: -1
+attack/0034
+  rotate: false
+  xy: 1011, 29
+  size: 143, 205
+  orig: 760, 760
+  offset: 318, 252
+  index: -1
+attack/0035
+  rotate: true
+  xy: 1754, 534
+  size: 146, 208
+  orig: 760, 760
+  offset: 318, 251
+  index: -1
+attack/0036
+  rotate: false
+  xy: 864, 24
+  size: 145, 210
+  orig: 760, 760
+  offset: 318, 250
+  index: -1
+attack/0037
+  rotate: false
+  xy: 717, 22
+  size: 145, 213
+  orig: 760, 760
+  offset: 316, 249
+  index: -1
+attack/0038
+  rotate: true
+  xy: 783, 428
+  size: 145, 216
+  orig: 760, 760
+  offset: 315, 248
+  index: -1
+attack/0039
+  rotate: true
+  xy: 1754, 682
+  size: 145, 217
+  orig: 760, 760
+  offset: 313, 248
+  index: -1
+attack/0040
+  rotate: true
+  xy: 1184, 545
+  size: 145, 217
+  orig: 760, 760
+  offset: 312, 248
+  index: -1
+dibuyinying
+  rotate: true
+  xy: 1007, 624
+  size: 72, 33
+  orig: 76, 34
+  offset: 2, 1
+  index: -1
+effect/attack/guang
+  rotate: true
+  xy: 1860, 17
+  size: 170, 166
+  orig: 181, 178
+  offset: 5, 6
+  index: -1
+effect/skill2/bigblackball_liekai_nor/00000
+  rotate: true
+  xy: 1973, 739
+  size: 88, 61
+  orig: 400, 416
+  offset: 165, 180
+  index: -1
+effect/skill2/bigblackball_liekai_nor/00001
+  rotate: false
+  xy: 1042, 581
+  size: 107, 73
+  orig: 400, 416
+  offset: 155, 173
+  index: -1
+effect/skill2/bigblackball_liekai_nor/00002
+  rotate: false
+  xy: 1348, 29
+  size: 134, 91
+  orig: 400, 416
+  offset: 148, 166
+  index: -1
+effect/skill2/bigblackball_liekai_nor/00003
+  rotate: true
+  xy: 1738, 20
+  size: 176, 120
+  orig: 400, 416
+  offset: 128, 154
+  index: -1
+effect/skill2/bigblackball_liekai_nor/00004
+  rotate: false
+  xy: 788, 698
+  size: 252, 173
+  orig: 400, 416
+  offset: 96, 131
+  index: -1
+effect/skill2/bigblackball_liekai_nor/00005
+  rotate: false
+  xy: 2, 204
+  size: 382, 404
+  orig: 400, 416
+  offset: 9, 6
+  index: -1
+effect/skill2/bigblackball_liekai_nor/00006
+  rotate: false
+  xy: 2, 610
+  size: 390, 400
+  orig: 400, 416
+  offset: 5, 8
+  index: -1
+effect/skill2/bigblackball_liekai_nor/00007
+  rotate: false
+  xy: 394, 743
+  size: 392, 267
+  orig: 400, 416
+  offset: 4, 75
+  index: -1
+effect/skill2/bigblackball_liekai_nor/00008
+  rotate: false
+  xy: 394, 640
+  size: 392, 101
+  orig: 400, 416
+  offset: 4, 158
+  index: -1
+effect/skill2/bigblackball_liekai_nor/00009
+  rotate: false
+  xy: 788, 919
+  size: 392, 91
+  orig: 400, 416
+  offset: 4, 163
+  index: -1
+effect/skill2/bigblackball_liekai_nor/00010
+  rotate: false
+  xy: 788, 873
+  size: 385, 44
+  orig: 400, 416
+  offset: 7, 177
+  index: -1
+effect/skill2/bigblackball_liekai_nor/00011
+  rotate: false
+  xy: 394, 623
+  size: 376, 15
+  orig: 400, 416
+  offset: 11, 201
+  index: -1

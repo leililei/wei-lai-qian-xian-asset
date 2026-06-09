@@ -1,0 +1,223 @@
+
+huodongrenwu.png
+size: 1100,288
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+a001
+  rotate: false
+  xy: 991, 73
+  size: 102, 101
+  orig: 128, 128
+  offset: 13, 13
+  index: -1
+a1/a1_00000
+  rotate: true
+  xy: 2, 123
+  size: 57, 79
+  orig: 844, 720
+  offset: 154, 350
+  index: -1
+a1/a1_00001
+  rotate: false
+  xy: 874, 89
+  size: 115, 85
+  orig: 844, 720
+  offset: 150, 347
+  index: -1
+a1/a1_00002
+  rotate: false
+  xy: 307, 8
+  size: 175, 85
+  orig: 844, 720
+  offset: 150, 347
+  index: -1
+a1/a1_00003
+  rotate: false
+  xy: 484, 8
+  size: 231, 85
+  orig: 844, 720
+  offset: 151, 347
+  index: -1
+a1/a1_00004
+  rotate: false
+  xy: 177, 97
+  size: 277, 83
+  orig: 844, 720
+  offset: 157, 347
+  index: -1
+a1/a1_00005
+  rotate: false
+  xy: 2, 12
+  size: 303, 83
+  orig: 844, 720
+  offset: 194, 347
+  index: -1
+a1/a1_00006
+  rotate: false
+  xy: 456, 95
+  size: 264, 84
+  orig: 844, 720
+  offset: 249, 347
+  index: -1
+a1/a1_00007
+  rotate: false
+  xy: 717, 2
+  size: 199, 85
+  orig: 844, 720
+  offset: 317, 347
+  index: -1
+a1/a1_00008
+  rotate: false
+  xy: 722, 92
+  size: 150, 84
+  orig: 844, 720
+  offset: 366, 347
+  index: -1
+a1/a1_00009
+  rotate: false
+  xy: 83, 103
+  size: 92, 77
+  orig: 844, 720
+  offset: 423, 347
+  index: -1
+a2/a2_00000
+  rotate: false
+  xy: 2, 237
+  size: 55, 48
+  orig: 100, 100
+  offset: 22, 26
+  index: -1
+a2/a2_00001
+  rotate: false
+  xy: 59, 237
+  size: 55, 48
+  orig: 100, 100
+  offset: 22, 26
+  index: -1
+a2/a2_00002
+  rotate: false
+  xy: 116, 237
+  size: 55, 48
+  orig: 100, 100
+  offset: 22, 26
+  index: -1
+a2/a2_00003
+  rotate: false
+  xy: 173, 237
+  size: 55, 48
+  orig: 100, 100
+  offset: 22, 26
+  index: -1
+a2/a2_00004
+  rotate: false
+  xy: 230, 237
+  size: 55, 48
+  orig: 100, 100
+  offset: 22, 26
+  index: -1
+a2/a2_00005
+  rotate: false
+  xy: 287, 237
+  size: 55, 48
+  orig: 100, 100
+  offset: 22, 26
+  index: -1
+a2/a2_00006
+  rotate: false
+  xy: 344, 237
+  size: 55, 48
+  orig: 100, 100
+  offset: 22, 26
+  index: -1
+a2/a2_00007
+  rotate: false
+  xy: 401, 237
+  size: 55, 48
+  orig: 100, 100
+  offset: 22, 26
+  index: -1
+a2/a2_00008
+  rotate: false
+  xy: 458, 237
+  size: 55, 48
+  orig: 100, 100
+  offset: 22, 26
+  index: -1
+a2/a2_00009
+  rotate: false
+  xy: 515, 237
+  size: 55, 48
+  orig: 100, 100
+  offset: 22, 26
+  index: -1
+s1/s1_00000
+  rotate: false
+  xy: 572, 236
+  size: 153, 49
+  orig: 844, 720
+  offset: 195, 298
+  index: -1
+s1/s1_00001
+  rotate: false
+  xy: 962, 232
+  size: 136, 53
+  orig: 844, 720
+  offset: 249, 294
+  index: -1
+s1/s1_00002
+  rotate: false
+  xy: 2, 182
+  size: 150, 53
+  orig: 844, 720
+  offset: 278, 294
+  index: -1
+s1/s1_00003
+  rotate: false
+  xy: 154, 182
+  size: 186, 53
+  orig: 844, 720
+  offset: 280, 294
+  index: -1
+s1/s1_00004
+  rotate: false
+  xy: 342, 182
+  size: 193, 53
+  orig: 844, 720
+  offset: 316, 294
+  index: -1
+s1/s1_00005
+  rotate: false
+  xy: 537, 181
+  size: 186, 53
+  orig: 844, 720
+  offset: 362, 294
+  index: -1
+s1/s1_00006
+  rotate: false
+  xy: 888, 176
+  size: 184, 54
+  orig: 844, 720
+  offset: 402, 293
+  index: -1
+s1/s1_00007
+  rotate: false
+  xy: 725, 178
+  size: 161, 53
+  orig: 844, 720
+  offset: 442, 294
+  index: -1
+s1/s1_00008
+  rotate: false
+  xy: 825, 233
+  size: 135, 52
+  orig: 844, 720
+  offset: 472, 294
+  index: -1
+s1/s1_00009
+  rotate: false
+  xy: 727, 234
+  size: 96, 51
+  orig: 844, 720
+  offset: 512, 295
+  index: -1

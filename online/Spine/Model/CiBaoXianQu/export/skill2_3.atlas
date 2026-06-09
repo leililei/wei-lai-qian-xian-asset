@@ -1,0 +1,125 @@
+
+skill2_3.png
+size: 1484,444
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+images/effect/leiming_0001
+  rotate: false
+  xy: 1238, 346
+  size: 144, 96
+  orig: 144, 96
+  offset: 0, 0
+  index: -1
+images/effect/leiming_0002
+  rotate: false
+  xy: 1238, 248
+  size: 144, 96
+  orig: 144, 96
+  offset: 0, 0
+  index: -1
+images/effect/leiming_0003
+  rotate: true
+  xy: 1384, 298
+  size: 144, 96
+  orig: 144, 96
+  offset: 0, 0
+  index: -1
+images/effect/leiming_0004
+  rotate: true
+  xy: 1278, 102
+  size: 144, 96
+  orig: 144, 96
+  offset: 0, 0
+  index: -1
+images/effect/leiming_0005
+  rotate: false
+  xy: 1278, 4
+  size: 144, 96
+  orig: 144, 96
+  offset: 0, 0
+  index: -1
+images/effect/leiming_0006
+  rotate: true
+  xy: 1376, 102
+  size: 144, 96
+  orig: 144, 96
+  offset: 0, 0
+  index: -1
+images/effect/wqfm_l1
+  rotate: false
+  xy: 278, 194
+  size: 190, 248
+  orig: 190, 248
+  offset: 0, 0
+  index: -1
+images/effect/wqfm_l2
+  rotate: true
+  xy: 278, 2
+  size: 190, 248
+  orig: 190, 248
+  offset: 0, 0
+  index: -1
+images/effect/wqfm_l3
+  rotate: false
+  xy: 470, 194
+  size: 190, 248
+  orig: 190, 248
+  offset: 0, 0
+  index: -1
+images/effect/wqfm_l4
+  rotate: true
+  xy: 528, 2
+  size: 190, 248
+  orig: 190, 248
+  offset: 0, 0
+  index: -1
+images/effect/wqfm_l5
+  rotate: false
+  xy: 662, 194
+  size: 190, 248
+  orig: 190, 248
+  offset: 0, 0
+  index: -1
+images/effect/wqfm_l6
+  rotate: true
+  xy: 778, 2
+  size: 190, 248
+  orig: 190, 248
+  offset: 0, 0
+  index: -1
+images/effect/wqfm_l7
+  rotate: false
+  xy: 854, 194
+  size: 190, 248
+  orig: 190, 248
+  offset: 0, 0
+  index: -1
+images/effect/wqfm_l8
+  rotate: true
+  xy: 1028, 2
+  size: 190, 248
+  orig: 190, 248
+  offset: 0, 0
+  index: -1
+images/effect/wqfm_l9
+  rotate: false
+  xy: 1046, 194
+  size: 190, 248
+  orig: 190, 248
+  offset: 0, 0
+  index: -1
+images/effect/zbt_d
+  rotate: false
+  xy: 2, 79
+  size: 140, 363
+  orig: 140, 363
+  offset: 0, 0
+  index: -1
+images/effect/zbt_d1
+  rotate: false
+  xy: 144, 86
+  size: 132, 356
+  orig: 132, 356
+  offset: 0, 0
+  index: -1

@@ -1,0 +1,549 @@
+
+yadianna.png
+size: 2036,1012
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+001
+  rotate: false
+  xy: 60, 982
+  size: 66, 25
+  orig: 69, 28
+  offset: 3, 0
+  index: -1
+0010
+  rotate: true
+  xy: 822, 845
+  size: 98, 119
+  orig: 141, 130
+  offset: 35, 0
+  index: -1
+0012
+  rotate: true
+  xy: 192, 981
+  size: 26, 70
+  orig: 26, 70
+  offset: 0, 0
+  index: -1
+0013
+  rotate: true
+  xy: 574, 965
+  size: 42, 106
+  orig: 42, 106
+  offset: 0, 0
+  index: -1
+0014
+  rotate: true
+  xy: 1587, 929
+  size: 78, 79
+  orig: 78, 79
+  offset: 0, 0
+  index: -1
+0015
+  rotate: false
+  xy: 935, 945
+  size: 71, 62
+  orig: 72, 62
+  offset: 0, 0
+  index: -1
+0016
+  rotate: true
+  xy: 1282, 831
+  size: 100, 147
+  orig: 100, 147
+  offset: 0, 0
+  index: -1
+0017
+  rotate: false
+  xy: 1431, 829
+  size: 126, 102
+  orig: 126, 102
+  offset: 0, 0
+  index: -1
+002
+  rotate: true
+  xy: 318, 974
+  size: 33, 46
+  orig: 33, 46
+  offset: 0, 0
+  index: -1
+0021
+  rotate: true
+  xy: 1739, 819
+  size: 104, 131
+  orig: 104, 131
+  offset: 0, 0
+  index: -1
+0023
+  rotate: true
+  xy: 810, 716
+  size: 124, 202
+  orig: 124, 202
+  offset: 0, 0
+  index: -1
+0024
+  rotate: true
+  xy: 1781, 925
+  size: 82, 163
+  orig: 82, 163
+  offset: 0, 0
+  index: -1
+0025
+  rotate: true
+  xy: 640, 721
+  size: 138, 168
+  orig: 138, 168
+  offset: 0, 0
+  index: -1
+0027
+  rotate: true
+  xy: 2, 898
+  size: 82, 123
+  orig: 82, 123
+  offset: 0, 0
+  index: -1
+0028
+  rotate: true
+  xy: 2, 775
+  size: 113, 188
+  orig: 119, 194
+  offset: 0, 6
+  index: -1
+0029
+  rotate: true
+  xy: 1374, 500
+  size: 190, 225
+  orig: 190, 225
+  offset: 0, 0
+  index: -1
+003
+  rotate: true
+  xy: 1410, 933
+  size: 74, 86
+  orig: 74, 86
+  offset: 0, 0
+  index: -1
+0030
+  rotate: true
+  xy: 666, 861
+  size: 93, 154
+  orig: 93, 154
+  offset: 0, 0
+  index: -1
+0031
+  rotate: true
+  xy: 1668, 929
+  size: 78, 111
+  orig: 78, 111
+  offset: 0, 0
+  index: -1
+0032
+  rotate: true
+  xy: 1668, 603
+  size: 185, 278
+  orig: 185, 278
+  offset: 0, 0
+  index: -1
+0033
+  rotate: true
+  xy: 1559, 827
+  size: 100, 178
+  orig: 100, 178
+  offset: 0, 0
+  index: -1
+0034
+  rotate: true
+  xy: 1375, 692
+  size: 133, 291
+  orig: 133, 291
+  offset: 0, 0
+  index: -1
+0035
+  rotate: true
+  xy: 1008, 942
+  size: 65, 154
+  orig: 65, 154
+  offset: 0, 0
+  index: -1
+0036
+  rotate: true
+  xy: 336, 752
+  size: 123, 302
+  orig: 123, 302
+  offset: 0, 0
+  index: -1
+0038
+  rotate: true
+  xy: 128, 982
+  size: 25, 62
+  orig: 25, 62
+  offset: 0, 0
+  index: -1
+0039
+  rotate: true
+  xy: 772, 334
+  size: 205, 316
+  orig: 205, 325
+  offset: 0, 9
+  index: -1
+004
+  rotate: false
+  xy: 682, 962
+  size: 51, 45
+  orig: 55, 46
+  offset: 3, 0
+  index: -1
+0043
+  rotate: true
+  xy: 2, 153
+  size: 234, 697
+  orig: 234, 697
+  offset: 0, 0
+  index: -1
+0045
+  rotate: true
+  xy: 681, 541
+  size: 158, 691
+  orig: 158, 706
+  offset: 0, 0
+  index: -1
+0046
+  rotate: true
+  xy: 2, 985
+  size: 22, 56
+  orig: 22, 56
+  offset: 0, 0
+  index: -1
+0047
+  rotate: true
+  xy: 943, 842
+  size: 98, 165
+  orig: 98, 165
+  offset: 0, 0
+  index: -1
+0048
+  rotate: true
+  xy: 735, 956
+  size: 51, 72
+  orig: 51, 72
+  offset: 0, 0
+  index: -1
+0049
+  rotate: false
+  xy: 809, 956
+  size: 55, 51
+  orig: 55, 51
+  offset: 0, 0
+  index: -1
+005
+  rotate: true
+  xy: 1946, 905
+  size: 102, 85
+  orig: 102, 85
+  offset: 0, 0
+  index: -1
+0050
+  rotate: true
+  xy: 127, 890
+  size: 86, 178
+  orig: 167, 365
+  offset: 78, 177
+  index: -1
+0051
+  rotate: true
+  xy: 264, 978
+  size: 29, 52
+  orig: 29, 52
+  offset: 0, 0
+  index: -1
+0052
+  rotate: true
+  xy: 1110, 833
+  size: 99, 170
+  orig: 99, 170
+  offset: 0, 0
+  index: -1
+0053
+  rotate: true
+  xy: 1498, 933
+  size: 74, 87
+  orig: 74, 87
+  offset: 0, 0
+  index: -1
+0054
+  rotate: true
+  xy: 866, 952
+  size: 55, 67
+  orig: 55, 67
+  offset: 0, 0
+  index: -1
+0055
+  rotate: true
+  xy: 1872, 790
+  size: 113, 158
+  orig: 113, 158
+  offset: 0, 0
+  index: -1
+0058
+  rotate: true
+  xy: 1014, 701
+  size: 128, 359
+  orig: 128, 359
+  offset: 0, 0
+  index: -1
+0059
+  rotate: true
+  xy: 307, 877
+  size: 86, 357
+  orig: 86, 357
+  offset: 0, 0
+  index: -1
+006
+  rotate: true
+  xy: 442, 965
+  size: 42, 130
+  orig: 42, 130
+  offset: 0, 0
+  index: -1
+0063
+  rotate: true
+  xy: 2, 389
+  size: 150, 768
+  orig: 150, 769
+  offset: 0, 0
+  index: -1
+0064
+  rotate: false
+  xy: 192, 754
+  size: 142, 121
+  orig: 142, 128
+  offset: 0, 0
+  index: -1
+0069
+  rotate: true
+  xy: 2, 575
+  size: 144, 677
+  orig: 144, 677
+  offset: 0, 0
+  index: -1
+007
+  rotate: true
+  xy: 366, 968
+  size: 39, 74
+  orig: 43, 76
+  offset: 4, 0
+  index: -1
+0071
+  rotate: true
+  xy: 1592, 83
+  size: 322, 354
+  orig: 322, 354
+  offset: 0, 0
+  index: -1
+0073
+  rotate: false
+  xy: 1601, 407
+  size: 247, 194
+  orig: 247, 194
+  offset: 0, 0
+  index: -1
+0076
+  rotate: false
+  xy: 701, 2
+  size: 348, 330
+  orig: 348, 330
+  offset: 0, 0
+  index: -1
+008
+  rotate: true
+  xy: 1256, 934
+  size: 73, 152
+  orig: 73, 152
+  offset: 0, 0
+  index: -1
+0080
+  rotate: false
+  xy: 1090, 196
+  size: 500, 302
+  orig: 590, 683
+  offset: 0, 381
+  index: -1
+009
+  rotate: false
+  xy: 1164, 935
+  size: 90, 72
+  orig: 90, 72
+  offset: 0, 0
+  index: -1
+
+yadianna2.png
+size: 1896,992
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+0044
+  rotate: true
+  xy: 1229, 122
+  size: 355, 664
+  orig: 465, 994
+  offset: 0, 0
+  index: -1
+0056
+  rotate: true
+  xy: 1273, 479
+  size: 508, 601
+  orig: 508, 601
+  offset: 0, 0
+  index: -1
+0057
+  rotate: true
+  xy: 2, 2
+  size: 246, 659
+  orig: 246, 659
+  offset: 0, 0
+  index: -1
+0070
+  rotate: true
+  xy: 529, 250
+  size: 241, 698
+  orig: 241, 699
+  offset: 0, 0
+  index: -1
+0075
+  rotate: true
+  xy: 529, 493
+  size: 494, 742
+  orig: 494, 742
+  offset: 0, 0
+  index: -1
+0077
+  rotate: false
+  xy: 2, 261
+  size: 525, 726
+  orig: 544, 726
+  offset: 0, 0
+  index: -1
+
+yadianna3.png
+size: 1804,1020
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+000
+  rotate: true
+  xy: 558, 81
+  size: 438, 497
+  orig: 438, 497
+  offset: 0, 0
+  index: -1
+0068
+  rotate: true
+  xy: 1134, 327
+  size: 290, 652
+  orig: 290, 782
+  offset: 0, 26
+  index: -1
+0072
+  rotate: true
+  xy: 2, 42
+  size: 379, 554
+  orig: 394, 554
+  offset: 0, 0
+  index: -1
+0074
+  rotate: false
+  xy: 2, 423
+  size: 532, 595
+  orig: 730, 595
+  offset: 0, 0
+  index: -1
+0078
+  rotate: false
+  xy: 536, 521
+  size: 596, 497
+  orig: 598, 497
+  offset: 2, 0
+  index: -1
+0082
+  rotate: true
+  xy: 1057, 2
+  size: 323, 642
+  orig: 882, 722
+  offset: 559, 0
+  index: -1
+0083
+  rotate: false
+  xy: 1134, 619
+  size: 666, 399
+  orig: 666, 399
+  offset: 0, 0
+  index: -1
+
+yadianna4.png
+size: 1840,864
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+0026
+  rotate: false
+  xy: 333, 363
+  size: 355, 499
+  orig: 355, 504
+  offset: 0, 0
+  index: -1
+0037
+  rotate: true
+  xy: 568, 29
+  size: 332, 497
+  orig: 332, 513
+  offset: 0, 0
+  index: -1
+0060
+  rotate: false
+  xy: 2, 288
+  size: 329, 574
+  orig: 329, 574
+  offset: 0, 0
+  index: -1
+0061
+  rotate: false
+  xy: 1067, 8
+  size: 331, 410
+  orig: 331, 410
+  offset: 0, 0
+  index: -1
+0062
+  rotate: false
+  xy: 1426, 423
+  size: 369, 439
+  orig: 382, 451
+  offset: 0, 5
+  index: -1
+0065
+  rotate: true
+  xy: 1053, 420
+  size: 442, 371
+  orig: 442, 371
+  offset: 0, 0
+  index: -1
+0066
+  rotate: true
+  xy: 2, 2
+  size: 284, 564
+  orig: 284, 564
+  offset: 0, 0
+  index: -1
+0067
+  rotate: false
+  xy: 690, 386
+  size: 361, 476
+  orig: 361, 476
+  offset: 0, 0
+  index: -1
+0079
+  rotate: true
+  xy: 1400, 14
+  size: 404, 436
+  orig: 404, 436
+  offset: 0, 0
+  index: -1

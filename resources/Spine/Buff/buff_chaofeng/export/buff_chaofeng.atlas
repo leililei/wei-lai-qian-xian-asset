@@ -1,0 +1,146 @@
+
+buff_chaofeng.png
+size: 24,412
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+idle/00018
+  rotate: false
+  xy: 2, 40
+  size: 17, 17
+  orig: 25, 25
+  offset: 4, 4
+  index: -1
+idle/00019
+  rotate: false
+  xy: 2, 177
+  size: 18, 18
+  orig: 25, 25
+  offset: 3, 3
+  index: -1
+idle/00020
+  rotate: false
+  xy: 2, 157
+  size: 18, 18
+  orig: 25, 25
+  offset: 3, 3
+  index: -1
+idle/00021
+  rotate: false
+  xy: 2, 280
+  size: 19, 19
+  orig: 25, 25
+  offset: 3, 3
+  index: -1
+idle/00022
+  rotate: false
+  xy: 2, 259
+  size: 19, 19
+  orig: 25, 25
+  offset: 3, 3
+  index: -1
+idle/00023
+  rotate: false
+  xy: 2, 344
+  size: 20, 20
+  orig: 25, 25
+  offset: 2, 2
+  index: -1
+idle/00024
+  rotate: false
+  xy: 2, 389
+  size: 20, 21
+  orig: 25, 25
+  offset: 2, 2
+  index: -1
+idle/00025
+  rotate: false
+  xy: 2, 301
+  size: 20, 19
+  orig: 25, 25
+  offset: 2, 3
+  index: -1
+idle/00026
+  rotate: false
+  xy: 2, 238
+  size: 19, 19
+  orig: 25, 25
+  offset: 3, 3
+  index: -1
+idle/00027
+  rotate: false
+  xy: 2, 217
+  size: 19, 19
+  orig: 25, 25
+  offset: 3, 3
+  index: -1
+idle/00028
+  rotate: false
+  xy: 2, 137
+  size: 18, 18
+  orig: 25, 25
+  offset: 3, 3
+  index: -1
+idle/00029
+  rotate: false
+  xy: 2, 197
+  size: 18, 18
+  orig: 25, 25
+  offset: 3, 3
+  index: -1
+in/00010
+  rotate: false
+  xy: 2, 366
+  size: 20, 21
+  orig: 25, 25
+  offset: 2, 2
+  index: -1
+in/00011
+  rotate: false
+  xy: 2, 322
+  size: 20, 20
+  orig: 25, 25
+  offset: 2, 2
+  index: -1
+in/00012
+  rotate: false
+  xy: 2, 117
+  size: 18, 18
+  orig: 25, 25
+  offset: 3, 3
+  index: -1
+in/00013
+  rotate: false
+  xy: 2, 97
+  size: 18, 18
+  orig: 25, 25
+  offset: 3, 3
+  index: -1
+in/00014
+  rotate: false
+  xy: 2, 21
+  size: 17, 17
+  orig: 25, 25
+  offset: 3, 4
+  index: -1
+in/00015
+  rotate: false
+  xy: 2, 78
+  size: 18, 17
+  orig: 25, 25
+  offset: 3, 4
+  index: -1
+in/00016
+  rotate: false
+  xy: 2, 59
+  size: 18, 17
+  orig: 25, 25
+  offset: 3, 4
+  index: -1
+in/00017
+  rotate: false
+  xy: 2, 2
+  size: 17, 17
+  orig: 25, 25
+  offset: 4, 4
+  index: -1

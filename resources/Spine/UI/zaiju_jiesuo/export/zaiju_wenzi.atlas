@@ -1,0 +1,76 @@
+
+zaiju_wenzi.png
+size: 808,268
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+huodexinzaiju/huodexinzaiju_00000
+  rotate: false
+  xy: 227, 130
+  size: 1, 1
+  orig: 1, 1
+  offset: 0, 0
+  index: -1
+huodexinzaiju/huodexinzaiju_00001
+  rotate: false
+  xy: 665, 31
+  size: 78, 103
+  orig: 720, 256
+  offset: 148, 87
+  index: -1
+huodexinzaiju/huodexinzaiju_00002
+  rotate: false
+  xy: 425, 4
+  size: 138, 129
+  orig: 720, 256
+  offset: 147, 65
+  index: -1
+huodexinzaiju/huodexinzaiju_00003
+  rotate: false
+  xy: 232, 3
+  size: 191, 130
+  orig: 720, 256
+  offset: 154, 63
+  index: -1
+huodexinzaiju/huodexinzaiju_00004
+  rotate: false
+  xy: 232, 135
+  size: 220, 129
+  orig: 720, 256
+  offset: 179, 64
+  index: -1
+huodexinzaiju/huodexinzaiju_00005
+  rotate: false
+  xy: 2, 2
+  size: 223, 129
+  orig: 720, 256
+  offset: 239, 63
+  index: -1
+huodexinzaiju/huodexinzaiju_00006
+  rotate: false
+  xy: 2, 133
+  size: 228, 131
+  orig: 720, 256
+  offset: 296, 63
+  index: -1
+huodexinzaiju/huodexinzaiju_00007
+  rotate: false
+  xy: 454, 135
+  size: 197, 129
+  orig: 720, 256
+  offset: 357, 63
+  index: -1
+huodexinzaiju/huodexinzaiju_00008
+  rotate: false
+  xy: 653, 136
+  size: 153, 128
+  orig: 720, 256
+  offset: 417, 63
+  index: -1
+huodexinzaiju/huodexinzaiju_00009
+  rotate: false
+  xy: 565, 23
+  size: 98, 110
+  orig: 720, 256
+  offset: 475, 65
+  index: -1

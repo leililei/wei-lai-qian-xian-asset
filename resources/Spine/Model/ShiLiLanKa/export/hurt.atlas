@@ -1,0 +1,69 @@
+
+hurt.png
+size: 516,364
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+hurt/00000
+  rotate: true
+  xy: 178, 256
+  size: 104, 164
+  orig: 688, 688
+  offset: 294, 218
+  index: -1
+hurt/00002
+  rotate: true
+  xy: 2, 260
+  size: 100, 174
+  orig: 688, 688
+  offset: 287, 218
+  index: -1
+hurt/00004
+  rotate: true
+  xy: 335, 134
+  size: 120, 176
+  orig: 688, 688
+  offset: 263, 218
+  index: -1
+hurt/00006
+  rotate: true
+  xy: 170, 3
+  size: 129, 172
+  orig: 688, 688
+  offset: 254, 218
+  index: -1
+hurt/00008
+  rotate: true
+  xy: 344, 2
+  size: 130, 168
+  orig: 688, 688
+  offset: 253, 218
+  index: -1
+hurt/00010
+  rotate: true
+  xy: 2, 9
+  size: 126, 166
+  orig: 688, 688
+  offset: 257, 218
+  index: -1
+hurt/00012
+  rotate: true
+  xy: 168, 137
+  size: 117, 165
+  orig: 688, 688
+  offset: 268, 218
+  index: -1
+hurt/00014
+  rotate: true
+  xy: 2, 145
+  size: 113, 164
+  orig: 688, 688
+  offset: 281, 218
+  index: -1
+hurt/00016
+  rotate: true
+  xy: 344, 256
+  size: 104, 164
+  orig: 688, 688
+  offset: 294, 218
+  index: -1

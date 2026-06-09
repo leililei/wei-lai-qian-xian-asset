@@ -1,0 +1,34 @@
+
+skill1_3.png
+size: 296,252
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+effect/guangxian
+  rotate: true
+  xy: 2, 2
+  size: 73, 289
+  orig: 92, 356
+  offset: 10, 25
+  index: -1
+effect/gy5
+  rotate: false
+  xy: 178, 151
+  size: 53, 56
+  orig: 57, 61
+  offset: 2, 3
+  index: -1
+effect/kuosan_ql
+  rotate: false
+  xy: 2, 77
+  size: 174, 170
+  orig: 190, 182
+  offset: 9, 6
+  index: -1
+effect/lz_1
+  rotate: false
+  xy: 178, 77
+  size: 63, 72
+  orig: 66, 76
+  offset: 2, 2
+  index: -1
